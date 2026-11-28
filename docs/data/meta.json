@@ -1,13 +1,14 @@
 {
  "coleta": {
-  "ultimaColeta": "2026-11-28T14:49:19-03:00",
-  "novas": 2,
-  "atualizadas": 2,
+  "ultimaColeta": "2026-11-28T19:14:25-03:00",
+  "novas": 3,
+  "atualizadas": 1,
   "status": "ok",
-  "mensagem": "2 nova(s) e 2 atualizada(s): Mubadala e Kepler em expansão.",
+  "mensagem": "3 nova(s) e 1 atualizada(s): SpaceX cresce com doações; subvenção ao diesel renovada; Estatais e política em jogo.",
   "falhas": [],
   "manual": false,
   "historico": [
+   "2026-11-28T19:14:25-03:00",
    "2026-11-28T14:49:19-03:00",
    "2026-11-28T00:30:20-03:00",
    "2026-11-27T20:44:08-03:00",
@@ -18,12 +19,11 @@
    "2026-11-26T16:17:58-03:00",
    "2026-11-26T00:45:54-03:00",
    "2026-11-25T20:47:48-03:00",
-   "2026-11-25T16:36:39-03:00",
-   "2026-11-25T01:35:33-03:00"
+   "2026-11-25T16:36:39-03:00"
   ],
   "modelo": "gpt-4o-mini",
   "modeloEscrita": "gpt-4.1-mini",
-  "textosCompletos": 4
+  "textosCompletos": 5
  },
  "placar": {
   "itens": [
@@ -48,8 +48,8 @@
    {
     "k": "BTC",
     "nome": "Bitcoin",
-    "v": "US$ 59,3 mil",
-    "var": "-0,35%"
+    "v": "US$ 59,2 mil",
+    "var": "-0,70%"
    },
    {
     "k": "SPX",
@@ -89,13 +89,13 @@
    }
   ],
   "obs": "Último fechamento",
-  "hora": "sáb 14h",
+  "hora": "sáb 19h",
   "data": "2026-11-28",
-  "atualizadoEm": "2026-11-28T14:49:19-03:00",
+  "atualizadoEm": "2026-11-28T19:14:25-03:00",
   "ibov": "176.573",
   "ibovVar": "-0,13%",
   "dolar": "R$ 5,56",
   "dolarVar": "-1,64%",
-  "btc": "US$ 59,3 mil"
+  "btc": "US$ 59,2 mil"
  }
 }
