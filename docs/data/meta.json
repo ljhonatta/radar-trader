@@ -1,13 +1,14 @@
 {
  "coleta": {
-  "ultimaColeta": "2026-11-29T15:19:32-03:00",
+  "ultimaColeta": "2026-11-29T19:16:13-03:00",
   "novas": 5,
-  "atualizadas": 1,
+  "atualizadas": 2,
   "status": "ok",
-  "mensagem": "5 nova(s) e 1 atualizada(s): Reforma Tributária e Data Centers; Eleições na Espanha: impactos globais; Espanha e eleições: participação cresce.",
+  "mensagem": "5 nova(s) e 2 atualizada(s): BRB e depósitos judiciais em risco; PIB estagnado e emprego em baixa; Inadimplência trava agro 2027.",
   "falhas": [],
   "manual": false,
   "historico": [
+   "2026-11-29T19:16:13-03:00",
    "2026-11-29T15:19:32-03:00",
    "2026-11-28T23:37:38-03:00",
    "2026-11-28T19:14:25-03:00",
@@ -18,12 +19,11 @@
    "2026-11-27T09:35:41-03:00",
    "2026-11-27T00:47:06-03:00",
    "2026-11-26T21:00:23-03:00",
-   "2026-11-26T16:17:58-03:00",
-   "2026-11-26T00:45:54-03:00"
+   "2026-11-26T16:17:58-03:00"
   ],
   "modelo": "gpt-4o-mini",
   "modeloEscrita": "gpt-4.1-mini",
-  "textosCompletos": 6
+  "textosCompletos": 9
  },
  "placar": {
   "itens": [
@@ -48,8 +48,8 @@
    {
     "k": "BTC",
     "nome": "Bitcoin",
-    "v": "US$ 60,5 mil",
-    "var": "+1,79%"
+    "v": "US$ 59,3 mil",
+    "var": "+0,10%"
    },
    {
     "k": "SPX",
@@ -67,13 +67,13 @@
     "k": "BRENT",
     "nome": "Petróleo Brent",
     "v": "US$ 95,48",
-    "var": "+0,92%"
+    "var": "+0,04%"
    },
    {
     "k": "OURO",
     "nome": "Ouro",
-    "v": "US$ 3.668,50",
-    "var": "+0,47%"
+    "v": "US$ 3.650,00",
+    "var": "+0,29%"
    },
    {
     "k": "SELIC",
@@ -89,13 +89,13 @@
    }
   ],
   "obs": "Último fechamento",
-  "hora": "dom 15h",
+  "hora": "dom 19h",
   "data": "2026-11-29",
-  "atualizadoEm": "2026-11-29T15:19:32-03:00",
+  "atualizadoEm": "2026-11-29T19:16:13-03:00",
   "ibov": "176.573",
   "ibovVar": "-0,13%",
   "dolar": "R$ 5,56",
   "dolarVar": "-1,64%",
-  "btc": "US$ 60,5 mil"
+  "btc": "US$ 59,3 mil"
  }
 }

@@ -1,5 +1,657 @@
 [
  {
+  "titulo": "TJ do Maranhão abre processo para romper contrato com BRB",
+  "resumo": "O TJMA iniciou procedimento para rescindir contrato com o BRB pela gestão de depósitos judiciais por falhas em 2026. A decisão final depende da defesa do banco.",
+  "fatos": [
+   "TJMA iniciou procedimento administrativo em 2026 contra o BRB.",
+   "Contrato em questão é o n° 0085/2025 para administrar depósitos judiciais.",
+   "BRB falhou nas demonstrações financeiras exigidas e no sistema BRBJus.",
+   "Atrasos nos pagamentos de alvarás judiciais ocorreram em setembro e novembro de 2026.",
+   "BRB administra cerca de R$ 30 bilhões em depósitos judiciais de cinco estados.",
+   "Banco de Brasília enfrenta crise financeira após comprar R$ 12,2 bilhões em créditos fraudulentos do Banco Master.",
+   "Decisão final do TJMA depende da defesa do BRB, com prazo não informado.",
+   "TJMA já inicia processo para contratar outro banco após decisão que retirou exclusividade do BRB.",
+   "Depósitos já existentes continuam sob gestão do BRB enquanto processo corre.",
+   "Ministro Luiz Fux do STF prorrogou contrato similar do BRB com TJ da Bahia por 15 dias."
+  ],
+  "explicacao": [
+   "O Tribunal de Justiça do Maranhão (TJMA) abriu um processo administrativo para encerrar o contrato com o Banco de Brasília (BRB), responsável por administrar depósitos judiciais, precatórios e requisições de pequeno valor (RPVs) no estado.",
+   "O motivo são descumprimentos contratuais acumulados durante 2026, como falta de demonstrações financeiras e falhas no sistema BRBJus, que atrasaram pagamentos autorizados pela Justiça, especialmente em setembro e novembro.",
+   "Enquanto o processo está em andamento, o BRB segue gerenciando os depósitos e terá prazo para apresentar sua defesa, que será analisada antes da decisão final do tribunal.",
+   "Paralelamente, o TJMA já iniciou a busca por outra instituição para gerir os novos depósitos, aproveitando uma decisão judicial que removeu cláusula de exclusividade do contrato com o BRB."
+  ],
+  "detalhes": [
+   "Quem: Tribunal de Justiça do Maranhão e Banco de Brasília (BRB).",
+   "Quanto: BRB administra cerca de R$ 30 bilhões em depósitos judiciais.",
+   "Quando: Procedimento iniciado em 2026, com atrasos de pagamentos em setembro e novembro.",
+   "Como: Contrato número 0085/2025 para gestão dos depósitos judiciais no MA.",
+   "Contexto: BRB enfrenta crise após compra de carteiras fraudulentas do Banco Master.",
+   "Contrato tem cláusula de exclusividade retirada por decisão judicial, permitindo nova instituição.",
+   "Processo segue com BRB mantendo serviços até decisão final e possível transferência seguindo regras do Banco Central."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Tribunal de Justiça do Maranhão (TJMA)",
+    "oque": "Destacou descumprimentos contratuais, falta de demonstrações financeiras e falhas no sistema BRBJus."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "setembro e novembro de 2026",
+    "oque": "Ocorreram atrasos no pagamento de alvarás judiciais pelo BRB."
+   },
+   {
+    "quando": "final de 2026",
+    "oque": "TJMA abriu procedimento para rescindir contrato com o BRB."
+   },
+   {
+    "quando": "sem data informada",
+    "oque": "BRB terá prazo para apresentar defesa ao TJMA."
+   },
+   {
+    "quando": "semana anterior à publicação",
+    "oque": "Ministro Luiz Fux prorrogou contrato do BRB com TJ da Bahia por 15 dias."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Depósitos judiciais",
+    "significado": "Valores guardados em banco conforme ordem judicial durante processos."
+   },
+   {
+    "termo": "Precatórios",
+    "significado": "Ordens judiciais de pagamento de dívidas públicas."
+   },
+   {
+    "termo": "RPVs",
+    "significado": "Requisições de pequeno valor, dívidas menores pagas pelo governo."
+   }
+  ],
+  "pergunta": "Você já sabia como funcionam os depósitos judiciais nos tribunais?",
+  "tamanhoTexto": 3978,
+  "numeros": [
+   {
+    "valor": "R$ 30 bilhões",
+    "rotulo": "depósitos judiciais sob administração do BRB"
+   },
+   {
+    "valor": "R$ 12,2 bilhões",
+    "rotulo": "créditos fraudulentos comprados pelo BRB do Banco Master"
+   },
+   {
+    "valor": "15 dias",
+    "rotulo": "prorrogação do contrato do BRB com TJ da Bahia pelo STF"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "Procedimento para rescindir",
+  "porQueImporta": "A decisão afeta a gestão de bilhões em depósitos judiciais, podendo impactar a liquidez do BRB e gerar mudanças no controle desses recursos, elemento importante para credores e o funcionamento da Justiça no Maranhão.",
+  "impactoMercado": "Romper o contrato pode dificultar a operação do BRB, que já enfrenta crise interna. Setores ligados a bancos públicos e à Justiça acompanharão a troca de instituição financeira responsável pelos depósitos judiciais.",
+  "entenda": "Depósitos judiciais são valores bloqueados enquanto processos correm na Justiça, administrados para garantir pagamentos futuros. A boa gestão desses depósitos é vital para credores receberem ordens oficiais, como precatórios e RPVs.",
+  "observar": "Acompanhe a defesa do BRB e a decisão final do TJMA, além da contratação da nova instituição financeira para depósitos judiciais no Maranhão.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders"
+  ],
+  "angulo": "Notícia mostra como decisões judiciais influenciam a gestão financeira e liquidez dos bancos, uma oportunidade para entender contratos e riscos no mercado financeiro.",
+  "gancho": "*BRB* e *depósitos judiciais* em risco",
+  "ideias": [
+   "O que são depósitos judiciais e por que importam para bancos?",
+   "Crise do BRB: impactos dos descumprimentos contratuais no mercado financeiro",
+   "Como o TJMA pode mudar o gerenciamento dos depósitos judiciais"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Empresas",
+  "icone": "cadeado",
+  "fonte": "Folha Mercado",
+  "impacto": "medio",
+  "ordem": 5,
+  "status": "nova",
+  "coletadoEm": "2026-11-29T19:16:13-03:00",
+  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/11/justica-do-maranhao-abre-processo-para-romper-contrato-de-depositos-com-brb.shtml",
+  "publicadoEm": "2026-11-29T15:58:00-03:00",
+  "data": "2026-11-29",
+  "id": "2026-11-29-04"
+ },
+ {
+  "titulo": "PIB estagnado e menor geração de empregos marcam semana econômica",
+  "resumo": "Economia brasileira parou no 3º trimestre de 2026, com PIB estável e queda na geração de empregos em outubro, prevê André Galhardo, da Análise Econômica.",
+  "fatos": [
+   "PIB do 3º trimestre de 2026 revisado para crescimento nulo, contra 0,2% esperado anteriormente.",
+   "Produção industrial caiu 0,7% em agosto e 0,8% em setembro de 2026.",
+   "Varejo restrito cresceu 0,2% tanto em agosto quanto em setembro.",
+   "Saldo positivo no mercado de trabalho previsto em 64,8 mil empregos formais em outubro de 2026.",
+   "Saldo comercial projetado acima de US$ 8 bilhões em novembro de 2026.",
+   "Exportações de petróleo bruto aumentaram mais de 115% em relação ao ano anterior.",
+   "Inflação anual na zona do euro deve cair de 4% para 3,4% em novembro.",
+   "Taxa de desemprego no Brasil está em 5,1%, mínima histórica."
+  ],
+  "explicacao": [
+   "A economia brasileira mostrou estagnação no terceiro trimestre de 2026, segundo a Análise Econômica, com crescimento do PIB revisado para 0% em relação ao trimestre anterior, abaixo da projeção inicial de 0,2%.",
+   "A estagnação se deve à queda na produção industrial (-0,7% em agosto e -0,8% em setembro) e à estabilidade ou recuo nos serviços e varejo restrito. Além disso, a indústria permanece pressionada por juros elevados e demanda doméstica fraca.",
+   "No mercado de trabalho, a geração de empregos formais desacelerou fortemente em outubro, com previsão de saldo de 64,8 mil vagas, menos da metade do número registrado em setembro, indicando perda de dinamismo nas contratações.",
+   "Apesar disso, o setor exportador deve manter saldo comercial elevado, com superávit estimado acima de US$ 8 bilhões em novembro, impulsionado especialmente pelas vendas de petróleo bruto e commodities agrícolas."
+  ],
+  "detalhes": [
+   "André Galhardo é economista-chefe da consultoria Análise Econômica.",
+   "A estimativa revisada para o PIB reflete dados de produção industrial, serviços e varejo até setembro.",
+   "O IBC-Br acumulou queda de 0,9% no trimestre, sinalizando estabilidade do PIB.",
+   "Previsão de produção industrial para outubro aponta crescimento de 0,6%, insuficiente para alterar cenário.",
+   "Novo Caged deve registrar a menor geração de empregos formais para outubro desde início da série.",
+   "Exportações vêm fortalecendo superávit comercial mesmo com fraqueza da atividade interna.",
+   "Principais produtos de exportação que sustentam saldo: petróleo bruto, soja, milho e carne bovina."
+  ],
+  "declaracoes": [
+   {
+    "quem": "André Galhardo, economista-chefe da Análise Econômica",
+    "oque": "Os dados indicam desempenho mais fraco da economia brasileira até setembro de 2026."
+   },
+   {
+    "quem": "Equipe da Análise Econômica",
+    "oque": "O mercado de trabalho desacelera na margem, com menos contratações novas, sem onda de demissões."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "27/11/2026",
+    "oque": "Publicação do relatório de previsão econômica pela Análise Econômica."
+   },
+   {
+    "quando": "30 nov a 4 dez 2026",
+    "oque": "Agenda econômica da semana com divulgação de indicadores e dados de emprego."
+   },
+   {
+    "quando": "Setembro de 2026",
+    "oque": "Produção industrial atinge menor nível desde abril de 2024."
+   },
+   {
+    "quando": "Outubro de 2026",
+    "oque": "Previsão de desaceleração forte na geração de empregos formais."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "PIB (Produto Interno Bruto)",
+    "significado": "Total de bens e serviços produzidos por um país em determinado período."
+   },
+   {
+    "termo": "Saldo de empregos formais",
+    "significado": "Diferença entre contratações e demissões no mercado formal de trabalho."
+   },
+   {
+    "termo": "Superávit comercial",
+    "significado": "Quando as exportações superam as importações em valor."
+   }
+  ],
+  "pergunta": "Você acha que a estagnação do PIB afetará o mercado financeiro em 2027?",
+  "tamanhoTexto": 5552,
+  "numeros": [
+   {
+    "valor": "0%",
+    "rotulo": "crescimento do PIB no 3º trimestre de 2026"
+   },
+   {
+    "valor": "-0,7%",
+    "rotulo": "queda da produção industrial em agosto de 2026"
+   },
+   {
+    "valor": "-0,8%",
+    "rotulo": "queda da produção industrial em setembro de 2026"
+   },
+   {
+    "valor": "64,8 mil",
+    "rotulo": "saldo projetado de empregos formais em outubro de 2026"
+   },
+   {
+    "valor": "5,1%",
+    "rotulo": "taxa de desemprego no Brasil em outubro de 2026"
+   },
+   {
+    "valor": "US$ 8 bilhões",
+    "rotulo": "superávit comercial estimado para novembro de 2026"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "Saldo de empregos formais em outubro",
+    "antes": "85,1 mil em outubro de 2025",
+    "depois": "64,8 mil em outubro de 2026 (previsão)"
+   },
+   {
+    "item": "PIB trimestral",
+    "antes": "0,5% no 2º trimestre de 2026",
+    "depois": "0% no 3º trimestre de 2026 (estimativa)"
+   }
+  ],
+  "destaque": "0% de crescimento",
+  "porQueImporta": "A estagnação do PIB e a desaceleração do emprego indicam desaceleração econômica interna, afetando expectativas e decisões de investidores e operadores no curto prazo, pois refletem sinais claros da pressão dos juros altos e da demanda fraca.",
+  "impactoMercado": "Setores industriais seguem pressionados pela fraqueza da economia, enquanto exportações fortes sustentam o superávit comercial. Expectativa de moderação da inflação e possível aperto nos juros dos EUA podem influenciar decisões de investimento e estratégias de trade.",
+  "entenda": "O PIB mede a soma de bens e serviços produzidos e indica a saúde da economia. Estagnação significa que essa produção não cresceu no trimestre, sinalizando crescimento fraco ou interrupção na atividade econômica, influenciando mercado e políticas públicas.",
+  "observar": "Acompanhe os dados oficiais do PIB e emprego de outubro nesta semana, incluindo o Novo Caged e saldo comercial, que podem confirmar ou ajustar as previsões divulgadas.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders",
+   "CLT"
+  ],
+  "angulo": "Mostrar como os dados do PIB e emprego traduzem o ritmo da economia real, ajudando quem quer entender como notícias econômica influenciam estratégias e a importância de estudar mercado com base em informações concretas.",
+  "gancho": "*PIB* estagnado e emprego em baixa",
+  "ideias": [
+   "Entenda por que o PIB brasileiro parou em 2026",
+   "O que a queda na geração de empregos diz sobre a economia?",
+   "Como o superávit comercial pode equilibrar a economia fraca"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Economia",
+  "icone": "grafico",
+  "fonte": "Times Brasil",
+  "impacto": "medio",
+  "ordem": 6,
+  "status": "nova",
+  "coletadoEm": "2026-11-29T19:16:13-03:00",
+  "url": "https://timesbrasil.com.br/brasil/economia-brasileira/pib-estagnado-e-menos-empregos-devem-marcar-a-semana/",
+  "publicadoEm": "2026-11-29T18:00:00-03:00",
+  "data": "2026-11-29",
+  "id": "2026-11-29-05"
+ },
+ {
+  "titulo": "Inadimplência no campo deve frear crescimento do PIB agro em 2027",
+  "resumo": "PIB agropecuário cresce só 1% em 2027, contra 3% em 2026, por custos e inadimplência. Câmbio depreciado é alento, mas limitações reduzem investimentos e efeitos na economia.",
+  "fatos": [
+   "PIB da agropecuária deve crescer de 3% em 2026 para cerca de 1% em 2027.",
+   "Banco do Brasil registrou queda de 67,5% no lucro líquido ajustado no 3º trimestre de 2026, com alta na inadimplência rural.",
+   "XP estima crescimento de 3,5% para 2026 e 1% para 2027 no PIB agropecuário.",
+   "MB Associados projeta alta de 4% para 2027, enquanto FGV Ibre prevê queda de 1,4%.",
+   "El Niño e preços elevados de fertilizantes elevam riscos para safras de soja e milho.",
+   "Câmbio depreciado favorece a competitividade das exportações do setor.",
+   "Diferença histórica entre PIB da agropecuária (produção no campo) e PIB do agronegócio (toda cadeia produtiva).",
+   "Em 2023, PIB agropecuário cresceu 16,3%, enquanto PIB do agronegócio caiu 4,23%.",
+   "Produtores reduzem investimentos em máquinas, fertilizantes e serviços devido ao crédito caro e inadimplência.",
+   "XP aponta três impactos da desaceleração do campo: renda menor, investimentos reduzidos e custos altos com energia e insumos."
+  ],
+  "explicacao": [
+   "O PIB da agropecuária deve crescer cerca de 1% em 2027, diminuindo de 3% estimados para 2026. Custos elevados, juros altos e inadimplência crescente limitam a rentabilidade e a capacidade de investimento dos produtores rurais.",
+   "Esse cenário ocorre porque os produtores enfrentam restrições de crédito e aumento das recuperações judiciais, o que reduz gastos com máquinas, fertilizantes e serviços, travando o impacto da safra no restante da economia.",
+   "Apesar disso, a desvalorização do real tem ajudado as exportações do setor, melhorando as receitas cambiais dos produtores e podendo beneficiar indiretamente outras áreas do país.",
+   "As projeções variam, com XP e MB Associados estimando crescimento positivo, enquanto FGV Ibre acredita em retração. O quadro é influenciado também pelo risco climático do El Niño e pela alta dos preços dos insumos."
+  ],
+  "detalhes": [
+   "Economistas do Broadcast do Grupo Estado divulgaram as projeções sobre o PIB agropecuário para 2027.",
+   "Banco do Brasil divulgou balanço do 3º trimestre de 2026 que evidenciou os impactos financeiros no setor rural.",
+   "Cálculo do PIB agropecuário pelo IBGE considera apenas atividades na porteira, diferente do PIB do agronegócio.",
+   "Rodolfo Margato é economista da XP Investimentos, que projeta crescimento menor para 2027.",
+   "Sergio Vale é economista-chefe da MB Associados, que tem a previsão mais otimista de alta para 2027.",
+   "Silvia Matos, coordenadora do Boletim Macro da FGV Ibre, vê cenário mais negativo para o setor em 2027.",
+   "El Niño, fenômeno climático, pode afetar negativamente o plantio e colheita de milho e soja em 2027."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Rodolfo Margato, economista da XP Investimentos",
+    "oque": "Ressalta que crédito restrito e inadimplência reduzem a capacidade de investimento no campo."
+   },
+   {
+    "quem": "Sergio Vale, economista-chefe da MB Associados",
+    "oque": "Destaca incertezas climáticas e riscos na produção de soja devido ao El Niño e preços de insumos."
+   },
+   {
+    "quem": "Silvia Matos, coordenadora do Boletim Macro da FGV Ibre",
+    "oque": "Afirma que a rentabilidade do setor está sendo prejudicada, apesar da produção ainda crescer."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "3º trimestre de 2026",
+    "oque": "Banco do Brasil divulga balanço com alta da inadimplência rural e queda de lucro."
+   },
+   {
+    "quando": "2023",
+    "oque": "PIB agropecuário cresceu 16,3%, PIB do agronegócio caiu 4,23%."
+   },
+   {
+    "quando": "2026",
+    "oque": "Projeção inicial aponta crescimento de cerca de 3% do PIB agropecuário."
+   },
+   {
+    "quando": "2027",
+    "oque": "Estimativa de desaceleração do PIB agropecuário para aproximadamente 1%."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "PIB agropecuário",
+    "significado": "Produção econômica das fazendas e plantações dentro da porteira."
+   },
+   {
+    "termo": "Inadimplência",
+    "significado": "Atraso ou não pagamento de dívidas pelos produtores rurais."
+   },
+   {
+    "termo": "Crédito caro",
+    "significado": "Empréstimos com juros elevados, difícil para o produtor pagar."
+   }
+  ],
+  "pergunta": "Como o crédito caro impacta seus investimentos no mercado agro?",
+  "tamanhoTexto": 8781,
+  "numeros": [
+   {
+    "valor": "67,5%",
+    "rotulo": "queda no lucro líquido ajustado do Banco do Brasil no 3º tri de 2026"
+   },
+   {
+    "valor": "3%",
+    "rotulo": "crescimento do PIB agropecuário projetado para 2026"
+   },
+   {
+    "valor": "1%",
+    "rotulo": "crescimento do PIB agropecuário estimado para 2027"
+   },
+   {
+    "valor": "4%",
+    "rotulo": "projeção de crescimento do PIB agropecuário pela MB Associados para 2027"
+   },
+   {
+    "valor": "-1,4%",
+    "rotulo": "projeção de queda do PIB agropecuário pela FGV Ibre para 2027"
+   },
+   {
+    "valor": "16,3%",
+    "rotulo": "crescimento do PIB agropecuário em 2023"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "PIB agropecuário",
+    "antes": "3%",
+    "depois": "1%"
+   }
+  ],
+  "destaque": "PIB agropecuário cresce",
+  "porQueImporta": "Essa desaceleração mostra que obstáculos financeiros e climáticos no campo impactam não só o setor rural, mas a economia brasileira, especialmente por reduzir investimentos e o efeito multiplicador das safras na indústria e serviços correlatos.",
+  "impactoMercado": "Setores ligados ao agronegócio podem sentir menos dinamismo devido à restrição financeira e maior inadimplência rural. Exportadores podem ter algum benefício pelo câmbio, mas o crédito caro limita compras de máquinas e insumos, afetando ações e commodities do setor.",
+  "entenda": "O PIB agropecuário mede a produção dentro das fazendas e plantações, diferente do PIB do agronegócio, que engloba toda a cadeia produtiva. A inadimplência é quando produtores atrasam pagamentos, e o crédito caro significa juros altos para financiar custos e investimentos.",
+  "observar": "Acompanhe dados agrícolas e balanços do setor em 2027, e os efeitos do El Niño nas safras de soja e milho. Também fique atento a novas projeções econômicas e ao desempenho do Banco do Brasil no segmento rural.",
+  "publico": [
+   "Investidores",
+   "Empresários",
+   "CLT"
+  ],
+  "angulo": "Explicar o impacto dos custos e inadimplência no campo ajuda investidores a compreender riscos e oportunidades no agro, mostrando a importância do crédito e do clima para a economia e para o portfólio de investimentos.",
+  "gancho": "*Inadimplência* trava agro 2027",
+  "ideias": [
+   "Inadimplência e crédito caro limitam safra de 2027",
+   "Por que o PIB agropecuário desacelera em 2027?",
+   "Como o câmbio ajuda o agro apesar dos desafios financeiros"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Economia",
+  "icone": "seta",
+  "fonte": "BP Money",
+  "impacto": "medio",
+  "ordem": 7,
+  "status": "nova",
+  "coletadoEm": "2026-11-29T19:16:13-03:00",
+  "url": "https://bpmoney.com.br/agro/inadimplencia-agro-pib-agropecuario-2027/",
+  "publicadoEm": "2026-11-29T17:30:00-03:00",
+  "data": "2026-11-29",
+  "id": "2026-11-29-06"
+ },
+ {
+  "titulo": "SPX vê sinais de reprecificação positiva dos ativos com governo Lula",
+  "resumo": "Rogério Xavier, sócio da SPX, dá 'direito da dúvida' à condução econômica de Lula, destacando medidas recentes que podem melhorar o humor do mercado brasileiro.",
+  "fatos": [
+   "Rogério Xavier é sócio-fundador da SPX Capital e publicou artigo em 28 de outubro.",
+   "Banco Central vendeu US$ 1 bilhão para atuar no mercado cambial.",
+   "Plano Moretti aprovado no Congresso para ajuste fiscal.",
+   "Luiz Carlos Trabuco indicado para o Ministério da Fazenda.",
+   "PEC fiscal ainda está sendo preparada pelo governo.",
+   "Ibovespa subiu 6,1% após anúncio de Trabuco.",
+   "Dólar caiu 6,6% na mesma semana do anúncio.",
+   "Taxas dos títulos públicos voltaram ao patamar pré-eleições.",
+   "Comparação feita com o início do primeiro governo Lula, que recuperou confiança com Carta ao Povo Brasileiro e indicações como Palocci e Meirelles.",
+   "Xavier permanece cético quanto ao ajuste fiscal, mas revisa a velocidade dos problemas estruturais."
+  ],
+  "explicacao": [
+   "Desde a eleição de Lula para seu quarto mandato, o mercado tem mostrado preocupação com a situação fiscal e a credibilidade da política econômica brasileira. Rogério Xavier, da SPX Capital, publicou em 28/10 uma análise revisando suas expectativas, dando uma chance de reação positiva ao governo.",
+   "Ele ressalta ações concretas que fortalecem esse otimismo, como a venda de US$ 1 bilhão pelo Banco Central para conter o dólar, a aprovação do plano Moretti no Congresso, e a indicação de Luiz Carlos Trabuco para o Ministério da Fazenda.",
+   "Xavier destaca que mesmo que as medidas isoladas pareçam insuficientes, o conjunto pode recuperar a confiança dos investidores, gerando valorização dos ativos, melhorando o câmbio, juros e inflação.",
+   "Apesar disso, o gestor mantém cautela sobre a disposição efetiva do governo em realizar o ajuste fiscal necessário, enfatizando que os próximos meses serão decisivos para a consolidação dessas expectativas."
+  ],
+  "detalhes": [
+   "O artigo foi publicado no sábado, 28 de outubro.",
+   "A intervenção do Banco Central ocorreu para conter a alta do dólar.",
+   "O plano Moretti inclui várias medidas para controle fiscal aprovadas no Congresso.",
+   "Luiz Carlos Trabuco foi anunciado recentemente para a Fazenda, influenciando positivamente o mercado.",
+   "PEC fiscal em elaboração visa aprimorar a disciplina das contas públicas.",
+   "O Ibovespa teve alta de 6,1% na semana do anúncio do ministro.",
+   "A queda do dólar foi de 6,6% no mesmo período, elevando a confiança no real."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Rogério Xavier, sócio-fundador da SPX Capital",
+    "oque": "Prefiro dar o direito da dúvida à condução econômica do governo Lula para possível reprecificação dos ativos."
+   },
+   {
+    "quem": "Rogério Xavier",
+    "oque": "A combinação das ações recentes do governo merece análise cuidadosa apesar de cada evento isolado parecer insuficiente."
+   },
+   {
+    "quem": "Rogério Xavier",
+    "oque": "A recuperação da confiança dos investidores pode devolver graus de liberdade ao governo que pareciam estar desaparecendo."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "28 de outubro",
+    "oque": "Publicação do artigo de Rogério Xavier revisando cenário econômico para o governo Lula."
+   },
+   {
+    "quando": "Semana do anúncio de Trabuco",
+    "oque": "Ibovespa subiu 6,1%, dólar caiu 6,6%, taxas de títulos voltaram a níveis pré-eleição."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "PEC Fiscal",
+    "significado": "Proposta de Emenda à Constituição para reger regras fiscais do governo."
+   },
+   {
+    "termo": "Ibovespa",
+    "significado": "Principal índice da bolsa brasileira que mede o desempenho das ações."
+   },
+   {
+    "termo": "Banco Central",
+    "significado": "Instituição que controla a política monetária e cambial do país."
+   }
+  ],
+  "pergunta": "Você acredita que o governo Lula consegue recuperar a confiança do mercado nos próximos meses?",
+  "tamanhoTexto": 7955,
+  "numeros": [
+   {
+    "valor": "1 bilhão de dólares",
+    "rotulo": "Valor vendido pelo Banco Central no mercado cambial"
+   },
+   {
+    "valor": "6,1%",
+    "rotulo": "Alta do Ibovespa na semana do anúncio de Trabuco"
+   },
+   {
+    "valor": "6,6%",
+    "rotulo": "Queda do dólar na mesma semana"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "direito da dúvida",
+  "porQueImporta": "Para investidores e traders, confiar na possibilidade de melhora na política econômica e ajuste fiscal pode influenciar estratégias e a percepção de risco sobre ativos brasileiros, impactando decisões sem precisar da garantia de resultados imediatos.",
+  "impactoMercado": "O cenário de recuperação da confiança pode valorizar o real, reduzir juros de longo prazo e melhorar expectativas de inflação, criando ambiente potencialmente mais favorável para ativos locais, especialmente ações e títulos públicos.",
+  "entenda": "Reprecificação dos ativos ocorre quando o mercado ajusta o valor esperado de ações e títulos devido a mudanças na percepção de risco ou na economia. No caso, 'direito da dúvida' indica que o mercado pode reconsiderar o otimismo diante das ações econômicas do governo Lula.",
+  "observar": "Fique atento às nomeações oficiais para diretoria do Banco Central, andamento da PEC fiscal e próximos sinais do governo sobre ajuste fiscal, pois podem mudar o humor do mercado ainda neste trimestre.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders"
+  ],
+  "angulo": "Analisar as ações recentes do governo Lula ajuda traders e investidores a entender potenciais mudanças no mercado e os fatores que podem levar à valorização ou reprecificação dos ativos brasileiros.",
+  "gancho": "*Reprecificação* com *Lula* e *mercado*",
+  "ideias": [
+   "O que é o 'direito da dúvida' no mercado financeiro?",
+   "Como medidas governamentais influenciam o Ibovespa e o dólar?",
+   "Perfil de Rogério Xavier e sua visão para a economia do Brasil"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Economia",
+  "icone": "seta",
+  "fonte": "Seu Dinheiro",
+  "impacto": "medio",
+  "ordem": 8,
+  "status": "nova",
+  "coletadoEm": "2026-11-29T19:16:13-03:00",
+  "url": "https://www.seudinheiro.com/2026/economia/faria-lima-vai-fazer-as-pazes-com-o-lula-rogerio-xavier-da-spx-diz-o-que-pode-reprecificar-os-ativos-brasileiros-giov/",
+  "publicadoEm": "2026-11-29T17:40:00-03:00",
+  "data": "2026-11-29",
+  "id": "2026-11-29-07"
+ },
+ {
+  "titulo": "Salário mínimo pode subir 7,4% e chegar a R$ 1.741 em 2027",
+  "resumo": "Proposta orçamentária prevê aumento do salário mínimo para R$ 1.741, com reajuste de 7,4%. Impactos incluem aposentadorias, benefícios sociais e contribuições previdenciárias.",
+  "fatos": [
+   "Salário mínimo atual: R$ 1.621",
+   "Proposta de reajuste: R$ 1.741 para 2027",
+   "Aumento previsto: R$ 120, aproximadamente 7,4%",
+   "Inflação projetada (INPC): 4,93%",
+   "Crescimento real do PIB em 2025: 2,3%",
+   "Ganho real máximo permitido pelo arcabouço fiscal: 2,5%",
+   "Reajuste inclui impacto em aposentadorias, pensões e benefícios sociais",
+   "Confirmação do valor depende do INPC de novembro e decreto formal",
+   "Atualização muda também valores de contribuições previdenciárias de MEIs e segurados facultativos"
+  ],
+  "explicacao": [
+   "A proposta do orçamento federal para 2027 sugere reajuste do salário mínimo dos atuais R$ 1.621 para R$ 1.741, o que representaria uma alta de 7,4%. O valor final ainda depende do fechamento dos dados econômicos e da formalização do governo.",
+   "Esse reajuste se baseia em dois fatores: a inflação medida pelo INPC de dezembro de 2025 a novembro de 2026, estimada em 4,93%, e o crescimento real do PIB de 2025, projetado em 2,3%. O arcabouço fiscal limita o ganho real a 2,5%, e como o crescimento ficou abaixo desse teto, o percentual total foi aplicado.",
+   "O impacto do reajuste vai além dos trabalhadores que recebem o piso, afetando também aposentadorias, pensões, benefícios assistenciais e contribuições previdenciárias, pois muitos desses valores são vinculados ao salário mínimo.",
+   "A confirmação do novo salário mínimo depende da divulgação final do INPC de novembro pelo IBGE e, posteriormente, da publicação oficial do decreto presidencial para formalizar o reajuste, o que deve ocorrer em breve."
+  ],
+  "detalhes": [
+   "O valor de R$ 1.741 foi arredondado para a unidade inteira imediatamente superior, conforme legislação.",
+   "O cálculo considera inflação do período de dezembro de 2025 a novembro de 2026 e crescimento econômico de 2025.",
+   "Benefícios do INSS abaixo de um salário mínimo acompanham o piso com ganho real; acima disso, reajuste só pelo INPC.",
+   "BPC e seguro-desemprego também vinculam seus valores ao salário mínimo reajustado.",
+   "Bolsa Família não acompanha automaticamente o reajuste, pois tem critérios próprios.",
+   "Contribuições previdenciárias de MEIs e segurados facultativos que contribuem sobre o piso serão impactadas.",
+   "Ainda falta a formalização do governo para oficializar o reajuste a ser publicado no Diário Oficial."
+  ],
+  "declaracoes": [],
+  "cronologia": [
+   {
+    "quando": "29/11/2026",
+    "oque": "Projeto de Lei Orçamentária Anual de 2027 divulga previsão de salário mínimo"
+   },
+   {
+    "quando": "dezembro de 2025 a novembro de",
+    "oque": "Período levado em conta para cálculo da inflação pelo INPC"
+   },
+   {
+    "quando": "2025",
+    "oque": "Ano base do crescimento real do PIB considerado para o reajuste"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "INPC",
+    "significado": "Índice Nacional de Preços ao Consumidor, que mede a inflação para famílias de baixa renda"
+   },
+   {
+    "termo": "PIB",
+    "significado": "Produto Interno Bruto, indicador que mede o crescimento econômico do país"
+   },
+   {
+    "termo": "Arcabouço fiscal",
+    "significado": "Regras que limitam gastos e aumentos de despesas do governo federal"
+   }
+  ],
+  "pergunta": "Você já sabia como o reajuste do salário mínimo afeta os benefícios sociais?",
+  "tamanhoTexto": 6236,
+  "numeros": [
+   {
+    "valor": "7,4%",
+    "rotulo": "Reajuste previsto do salário mínimo para 2027"
+   },
+   {
+    "valor": "R$ 1.741",
+    "rotulo": "Salário mínimo estimado para 2027"
+   },
+   {
+    "valor": "R$ 120",
+    "rotulo": "Aumento em reais no salário mínimo"
+   },
+   {
+    "valor": "4,93%",
+    "rotulo": "Inflação estimada pelo INPC"
+   },
+   {
+    "valor": "2,3%",
+    "rotulo": "Crescimento real do PIB usado no cálculo"
+   },
+   {
+    "valor": "2,5%",
+    "rotulo": "Teto máximo de ganho real permitido"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "Salário mínimo",
+    "antes": "R$ 1.621",
+    "depois": "R$ 1.741"
+   }
+  ],
+  "destaque": "7,4%",
+  "porQueImporta": "O reajuste do salário mínimo influencia diretamente a remuneração dos trabalhadores e tem impacto em benefícios sociais e previdenciários, afetando a renda e o consumo de milhões de brasileiros, além do orçamento público.",
+  "impactoMercado": "O aumento do salário mínimo pode pressionar os custos das empresas e despesas do governo, influenciando decisões sobre investimentos, consumo e políticas fiscais, além de alterar contribuições previdenciárias importantes para microempreendedores e segurados.",
+  "entenda": "O salário mínimo é o menor valor que um trabalhador pode receber por lei no país. Ele serve também como base para benefícios sociais e previdenciários, por isso seu reajuste afeta diversos pagamentos além dos salários diretos.",
+  "observar": "Fique atento aos dados finais do INPC de novembro, a serem divulgados pelo IBGE, e à publicação do decreto presidencial que oficializará o novo salário mínimo em 2027.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "CLT",
+   "Aposentados",
+   "Empresários"
+  ],
+  "angulo": "Esta notícia explica o impacto do reajuste do salário mínimo no mercado de trabalho e nos benefícios sociais, mostrando a interligação entre economia, políticas públicas e finanças pessoais.",
+  "gancho": "*Salário Mínimo* e *Reajuste* 2027",
+  "ideias": [
+   "Entenda como o reajuste do salário mínimo é calculado",
+   "Impactos do aumento do salário mínimo para aposentados e MEIs",
+   "O que muda na economia com o salário mínimo a R$ 1.741"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Economia",
+  "icone": "seta",
+  "fonte": "Times Brasil",
+  "impacto": "medio",
+  "ordem": 9,
+  "status": "nova",
+  "coletadoEm": "2026-11-29T19:16:13-03:00",
+  "url": "https://timesbrasil.com.br/brasil/salario-minimo-pode-ter-reajuste-de-74-veja-previsao/",
+  "publicadoEm": "2026-11-29T19:00:00-03:00",
+  "data": "2026-11-29",
+  "id": "2026-11-29-08"
+ },
+ {
   "titulo": "Serpro investe R$ 3 bi em data centers para reforma tributária até 2028",
   "resumo": "Serpro vai construir dois novos data centers em Brasília e São Paulo. Investimento de R$ 3 bilhões atende 110 bilhões de transações ao ano da reforma tributária.",
   "fatos": [
@@ -14288,53 +14940,53 @@
  {
   "tipo": "sinal",
   "slug": "what-price-will-bitcoin-hit-in-november-2026",
-  "titulo": "Mercado de previsões vê 76.5% de chance de Bitcoin acima de 60.000 em novembro",
-  "resumo": "Expectativa elevada para o preço do Bitcoin, mas as apostas podem mudar conforme o mercado.",
+  "titulo": "Mercado de previsões vê 22% de chance do Bitcoin cair para 58,000 até 29 de novembro.",
+  "resumo": "A possibilidade de queda atrai a atenção dos investidores.",
   "probs": [
    {
-    "opcao": "acima de 60.000",
-    "prob": 76.5
+    "opcao": "↓ 58,000",
+    "prob": 35.5
    },
    {
-    "opcao": "abaixo de 57.500",
-    "prob": 40.5
+    "opcao": "↓ 57,000",
+    "prob": 9.5
    },
    {
-    "opcao": "acima de 62.500",
-    "prob": 16.5
+    "opcao": "↓ 56,000",
+    "prob": 9.2
    },
    {
-    "opcao": "abaixo de 55.000",
-    "prob": 11.6
+    "opcao": "↑ 62,000",
+    "prob": 2.7
    }
   ],
   "prazo": "2026-12-01",
-  "volume24h": "US$ 505 mil",
+  "volume24h": "US$ 495 mil",
   "fatos": [
-   "acima de 60.000: 76,5%",
-   "abaixo de 57.500: 40,5%",
-   "acima de 62.500: 16,5%",
-   "abaixo de 55.000: 11,6%"
+   "↓ 58,000: 35,5%",
+   "↓ 57,000: 9,5%",
+   "↓ 56,000: 9,2%",
+   "↑ 62,000: 2,7%"
   ],
   "numeros": [
    {
-    "valor": "76,5%",
-    "rotulo": "acima de 60.000"
+    "valor": "35,5%",
+    "rotulo": "↓ 58,000"
    },
    {
-    "valor": "40,5%",
-    "rotulo": "abaixo de 57.500"
+    "valor": "9,5%",
+    "rotulo": "↓ 57,000"
    },
    {
-    "valor": "16,5%",
-    "rotulo": "acima de 62.500"
+    "valor": "9,2%",
+    "rotulo": "↓ 56,000"
    },
    {
-    "valor": "11,6%",
-    "rotulo": "abaixo de 55.000"
+    "valor": "2,7%",
+    "rotulo": "↑ 62,000"
    }
   ],
-  "destaque": "76,5%",
+  "destaque": "35,5%",
   "gancho": "*Otimismo em alta* para o Bitcoin",
   "entenda": "O valor do Bitcoin é altamente volátil e pode ser influenciado por vários fatores do mercado. As previsões refletem a confiança dos apostadores nas tendências de preço.",
   "categoria": "Previsões",
@@ -14349,58 +15001,58 @@
   "data": "2026-11-22",
   "status": "atualizada",
   "id": "2026-11-22-p1",
-  "atualizadoEm": "2026-11-28T19:14:25-03:00"
+  "atualizadoEm": "2026-11-29T19:16:13-03:00"
  },
  {
   "tipo": "sinal",
   "slug": "what-price-will-ethereum-hit-in-november-2026",
-  "titulo": "Mercado de previsões vê 62,5% de chance de Ethereum ultrapassar $1,700 em novembro.",
-  "resumo": "A probabilidade elevada sugere otimismo entre os apostadores quanto ao preço do Ethereum.",
+  "titulo": "Mercado de previsões vê 56.5% de chance do Ethereum cair para abaixo de 1,600 em novembro.",
+  "resumo": "Expectativas de desvalorização entre os apostadores.",
   "probs": [
    {
-    "opcao": "↑ 1,700",
-    "prob": 62.5
+    "opcao": "↓ 1,600",
+    "prob": 56.5
    },
    {
-    "opcao": "↓ 1,600",
+    "opcao": "↑ 1,700",
     "prob": 31.5
    },
    {
-    "opcao": "↑ 1,800",
-    "prob": 7.8
+    "opcao": "↓ 1,500",
+    "prob": 9.5
    },
    {
-    "opcao": "↓ 1,500",
-    "prob": 5.7
+    "opcao": "↑ 1,800",
+    "prob": 3.2
    }
   ],
   "prazo": "2026-12-01",
-  "volume24h": "US$ 205 mil",
+  "volume24h": "US$ 190 mil",
   "fatos": [
-   "↑ 1,700: 62,5%",
-   "↓ 1,600: 31,5%",
-   "↑ 1,800: 7,8%",
-   "↓ 1,500: 5,7%"
+   "↓ 1,600: 56,5%",
+   "↑ 1,700: 31,5%",
+   "↓ 1,500: 9,5%",
+   "↑ 1,800: 3,2%"
   ],
   "numeros": [
    {
-    "valor": "62,5%",
-    "rotulo": "↑ 1,700"
-   },
-   {
-    "valor": "31,5%",
+    "valor": "56,5%",
     "rotulo": "↓ 1,600"
    },
    {
-    "valor": "7,8%",
-    "rotulo": "↑ 1,800"
+    "valor": "31,5%",
+    "rotulo": "↑ 1,700"
    },
    {
-    "valor": "5,7%",
+    "valor": "9,5%",
     "rotulo": "↓ 1,500"
+   },
+   {
+    "valor": "3,2%",
+    "rotulo": "↑ 1,800"
    }
   ],
-  "destaque": "62,5%",
+  "destaque": "56,5%",
   "gancho": "*Previsão conservadora* para Ethereum",
   "entenda": "Ethereum é uma das principais criptomoedas e seu preço é afetado pela demanda do mercado e pela atividade de investidores. As previsões no mercado indicam tendências esperadas de preço.",
   "categoria": "Previsões",
@@ -14415,7 +15067,7 @@
   "data": "2026-11-22",
   "status": "atualizada",
   "id": "2026-11-22-p2",
-  "atualizadoEm": "2026-11-29T15:19:32-03:00"
+  "atualizadoEm": "2026-11-29T19:16:13-03:00"
  },
  {
   "tipo": "sinal",
