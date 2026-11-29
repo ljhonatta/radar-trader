@@ -1,13 +1,14 @@
 {
  "coleta": {
-  "ultimaColeta": "2026-11-28T23:37:38-03:00",
-  "novas": 3,
+  "ultimaColeta": "2026-11-29T15:19:32-03:00",
+  "novas": 5,
   "atualizadas": 1,
   "status": "ok",
-  "mensagem": "3 nova(s) e 1 atualizada(s): Trabuco, dólar e Ibovespa em alta; Energia e Liberdade até 2028; Quebra Bancária nos EUA.",
+  "mensagem": "5 nova(s) e 1 atualizada(s): Reforma Tributária e Data Centers; Eleições na Espanha: impactos globais; Espanha e eleições: participação cresce.",
   "falhas": [],
   "manual": false,
   "historico": [
+   "2026-11-29T15:19:32-03:00",
    "2026-11-28T23:37:38-03:00",
    "2026-11-28T19:14:25-03:00",
    "2026-11-28T14:49:19-03:00",
@@ -18,12 +19,11 @@
    "2026-11-27T00:47:06-03:00",
    "2026-11-26T21:00:23-03:00",
    "2026-11-26T16:17:58-03:00",
-   "2026-11-26T00:45:54-03:00",
-   "2026-11-25T20:47:48-03:00"
+   "2026-11-26T00:45:54-03:00"
   ],
   "modelo": "gpt-4o-mini",
   "modeloEscrita": "gpt-4.1-mini",
-  "textosCompletos": 5
+  "textosCompletos": 6
  },
  "placar": {
   "itens": [
@@ -48,8 +48,8 @@
    {
     "k": "BTC",
     "nome": "Bitcoin",
-    "v": "US$ 59,2 mil",
-    "var": "-1,27%"
+    "v": "US$ 60,5 mil",
+    "var": "+1,79%"
    },
    {
     "k": "SPX",
@@ -72,8 +72,8 @@
    {
     "k": "OURO",
     "nome": "Ouro",
-    "v": "US$ 3.650,00",
-    "var": "+3,23%"
+    "v": "US$ 3.668,50",
+    "var": "+0,47%"
    },
    {
     "k": "SELIC",
@@ -89,13 +89,13 @@
    }
   ],
   "obs": "Último fechamento",
-  "hora": "sáb 23h",
-  "data": "2026-11-28",
-  "atualizadoEm": "2026-11-28T23:37:38-03:00",
+  "hora": "dom 15h",
+  "data": "2026-11-29",
+  "atualizadoEm": "2026-11-29T15:19:32-03:00",
   "ibov": "176.573",
   "ibovVar": "-0,13%",
   "dolar": "R$ 5,56",
   "dolarVar": "-1,64%",
-  "btc": "US$ 59,2 mil"
+  "btc": "US$ 60,5 mil"
  }
 }
