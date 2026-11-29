@@ -1,13 +1,14 @@
 {
  "coleta": {
-  "ultimaColeta": "2026-11-28T19:14:25-03:00",
+  "ultimaColeta": "2026-11-28T23:37:38-03:00",
   "novas": 3,
   "atualizadas": 1,
   "status": "ok",
-  "mensagem": "3 nova(s) e 1 atualizada(s): SpaceX cresce com doações; subvenção ao diesel renovada; Estatais e política em jogo.",
+  "mensagem": "3 nova(s) e 1 atualizada(s): Trabuco, dólar e Ibovespa em alta; Energia e Liberdade até 2028; Quebra Bancária nos EUA.",
   "falhas": [],
   "manual": false,
   "historico": [
+   "2026-11-28T23:37:38-03:00",
    "2026-11-28T19:14:25-03:00",
    "2026-11-28T14:49:19-03:00",
    "2026-11-28T00:30:20-03:00",
@@ -18,8 +19,7 @@
    "2026-11-26T21:00:23-03:00",
    "2026-11-26T16:17:58-03:00",
    "2026-11-26T00:45:54-03:00",
-   "2026-11-25T20:47:48-03:00",
-   "2026-11-25T16:36:39-03:00"
+   "2026-11-25T20:47:48-03:00"
   ],
   "modelo": "gpt-4o-mini",
   "modeloEscrita": "gpt-4.1-mini",
@@ -49,7 +49,7 @@
     "k": "BTC",
     "nome": "Bitcoin",
     "v": "US$ 59,2 mil",
-    "var": "-0,70%"
+    "var": "-1,27%"
    },
    {
     "k": "SPX",
@@ -89,9 +89,9 @@
    }
   ],
   "obs": "Último fechamento",
-  "hora": "sáb 19h",
+  "hora": "sáb 23h",
   "data": "2026-11-28",
-  "atualizadoEm": "2026-11-28T19:14:25-03:00",
+  "atualizadoEm": "2026-11-28T23:37:38-03:00",
   "ibov": "176.573",
   "ibovVar": "-0,13%",
   "dolar": "R$ 5,56",

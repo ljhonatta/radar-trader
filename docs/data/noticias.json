@@ -1,5 +1,391 @@
 [
  {
+  "titulo": "Ibovespa sobe 6,1%, dólar cai 7%, e Vamos dispara 33% na semana",
+  "resumo": "Ibovespa avançou 6,1%, dólar recuou 7,07% e Vamos teve alta de 33,3%. Indicação de Trabuco como ministro e inflação abaixo das expectativas animaram o mercado.",
+  "fatos": [
+   "Ibovespa subiu 6,1% na semana, fechando em 176.573 pontos.",
+   "Dólar recuou 7,07%, maior queda semanal desde outubro de 2008.",
+   "Vamos (VAMO3) valorizou 33,3%, liderando altas da bolsa.",
+   "Embraer (EMBJ3) caiu 7,5%, impactada por tarifa dos EUA.",
+   "IPCA-15 de novembro teve alta de 0,22%, abaixo da projeção de 0,37%.",
+   "Juros futuros com vencimento em 2031 e 2036 caíram mais de 1 ponto percentual.",
+   "Dólar chegou a mínima intradia de R$ 5,4793 na sexta-feira.",
+   "Investidores estrangeiros retiraram R$ 4,3 bilhões até quarta-feira.",
+   "Bolsas de Wall Street recuperaram, Dow Jones subiu 5,5%.",
+   "Petróleo Brent fechou a US$ 95,4 por barril, alta de 3,1% na semana."
+  ],
+  "explicacao": [
+   "O Ibovespa terminou a semana aos 176.573 pontos, alta de 6,1%, impulsionado pela indicação de Luiz Carlos Trabuco ao Ministério da Fazenda e dados de inflação (IPCA-15) de 0,22%, abaixo das projeções.",
+   "A indicação de Trabuco, presidente do conselho do Bradesco, gerou melhora da percepção do risco fiscal, reduzindo a incerteza e levando à forte queda dos juros futuros e da cotação do dólar, que recuou 7,07%, a maior queda semanal desde 2008.",
+   "Essa combinação favoreceu setores expostos ao ciclo econômico, destacando a valorização de 33,3% da Vamos (locadora), enquanto a Embraer caiu 7,5% por tarifas americanas. No exterior, bolsas de Wall Street também recuperaram-se com ganhos importantes.",
+   "O movimento reflete o otimismo com a equipe econômica para o governo Lula 4, mas analistas destacam que o real ainda depende de confiança e reformas estruturais para manter essa trajetória. Investidores monitoram o dólar e juros futuros para próximos passos."
+  ],
+  "detalhes": [
+   "Trabuco foi confirmado ministro da Fazenda na quinta-feira (26/11).",
+   "A alta do Ibovespa começou forte a partir de quarta-feira (25/11).",
+   "Dólar operou abaixo de R$ 5,50 pela manhã de sexta-feira.",
+   "IPCA-15 indicou alívio disseminado em serviços, bens e núcleos de inflação.",
+   "Juros futuros caíram 1,55 e 1,27 pontos percentuais em contratos 2031 e 2036.",
+   "Petrobras e Vale pressionaram o Ibovespa na sexta-feira.",
+   "Recuperação do real foi apoiada por sinal sobre PEC para conter gastos."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Andres Abadia, economista-chefe da Pantheon Macroeconomics",
+    "oque": "Trabuco é sinal encorajador para política econômica e reformas fiscais."
+   },
+   {
+    "quem": "Ricardo Chiumento, head da Tesouraria do BS2",
+    "oque": "A menor percepção de risco após Trabuco pode levar dólar a R$ 5,40 ou R$ 5,45."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "quarta-feira, 25/11",
+    "oque": "Ibovespa começou alta forte após nomeação de Trabuco ganhar força."
+   },
+   {
+    "quando": "quinta-feira, 26/11 à noite",
+    "oque": "Confirmação oficial de Trabuco como ministro da Fazenda."
+   },
+   {
+    "quando": "sexta-feira, 27/11",
+    "oque": "Dólar caiu quase 4% e fechou no menor nível desde o dia 9."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Ibovespa",
+    "significado": "Índice que mede o desempenho das principais ações negociadas na B3."
+   },
+   {
+    "termo": "IPCA-15",
+    "significado": "Indicador mensal antecipado da inflação oficial brasileira."
+   },
+   {
+    "termo": "Juros futuros",
+    "significado": "Contratos que refletem expectativas de taxa de juros no futuro."
+   }
+  ],
+  "pergunta": "Como você acha que a indicação de Trabuco vai impactar o mercado brasileiro?",
+  "tamanhoTexto": 13162,
+  "numeros": [
+   {
+    "valor": "6,1%",
+    "rotulo": "alta do Ibovespa na semana"
+   },
+   {
+    "valor": "176.573",
+    "rotulo": "pontos do Ibovespa no fechamento semanal"
+   },
+   {
+    "valor": "7,07%",
+    "rotulo": "queda semanal do dólar frente ao real"
+   },
+   {
+    "valor": "33,3%",
+    "rotulo": "valorização das ações da Vamos (VAMO3)"
+   },
+   {
+    "valor": "0,22%",
+    "rotulo": "IPCA-15 de novembro, inflação abaixo das expectativas"
+   },
+   {
+    "valor": "1,55 p.p.",
+    "rotulo": "queda no juro futuro jan/31"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "IPCA-15 de novembro",
+    "antes": "0,37% (projeção XP)",
+    "depois": "0,22% (realizado)"
+   },
+   {
+    "item": "Dólar frente ao real",
+    "antes": "queda de 6,6% do dólar desde quarta-feira",
+    "depois": "7,07% de recuo na semana"
+   }
+  ],
+  "destaque": "7,07% queda do",
+  "porQueImporta": "A queda do dólar e alta do Ibovespa indicam melhora na confiança do mercado brasileiro com a equipe econômica e controle inflacionário. Isso influencia custos, investimentos e avaliações de risco, impactando decisões de quem opera ou investe na bolsa e câmbio.",
+  "impactoMercado": "Redução no dólar e juros futuros favorece setores cíclicos, como locadoras e varejo. A política econômica ganha foco, com investidores atentos ao real, commodities e ações ligadas à política fiscal e internacional, moldando oportunidades e volatilidade.",
+  "entenda": "O Ibovespa é o principal índice da bolsa brasileira, refletindo o desempenho das ações. O dólar influencia preços e investimentos domésticos. Queda na inflação e juros futuros indica menor custo de dinheiro, o que anima o mercado, mas riscos fiscais ainda existem.",
+  "observar": "Acompanhe os próximos dados de inflação, decisões do governo sobre reformas fiscais e movimentações da equipe econômica para entender novos impactos no dólar e na bolsa.",
+  "publico": [
+   "Iniciantes",
+   "Day traders",
+   "Investidores"
+  ],
+  "angulo": "Explicamos a reação do mercado à nomeação de Trabuco e seus efeitos no dólar e ações, mostrando como política e dados econômicos mudam possibilidades para quem quer investir ou operar na bolsa.",
+  "gancho": "*Trabuco*, dólar e Ibovespa em alta",
+  "ideias": [
+   "Como a nomeação de Trabuco animou o Ibovespa",
+   "Por que o dólar caiu forte após indicação do novo ministro",
+   "Vamos sobe 33%: entenda o que impulsiona ações cíclicas"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "categoria": "Bolsa",
+  "icone": "seta",
+  "fonte": "Money Times; Jornal O Sul; GZH",
+  "impacto": "alto",
+  "ordem": 1,
+  "status": "nova",
+  "coletadoEm": "2026-11-28T23:37:38-03:00",
+  "url": "https://www.moneytimes.com.br/efeito-trabuco-dolar-em-queda-e-acao-disparando-33-os-destaques-do-ibovespa-na-semana-jcav/",
+  "publicadoEm": "2026-11-28T10:22:23-03:00",
+  "data": "2026-11-28",
+  "id": "2026-11-28-07"
+ },
+ {
+  "titulo": "Brasileiros poderão escolher fornecedor de energia até 2028",
+  "resumo": "Com a expansão do mercado livre até novembro de 2028, consumidores residenciais e pequenos negócios poderão escolher seu fornecedor de energia elétrica, não ficando mais restritos às distribuidoras locais.",
+  "fatos": [
+   "A expansão do mercado livre para residências e pequenos negócios ocorrerá até novembro de 2028.",
+   "A Lei nº 15.269/2025 prevê a gradual abertura desse mercado.",
+   "Hoje, o mercado livre está disponível principalmente para grandes indústrias e estabelecimentos comerciais.",
+   "Consumidores em baixa tensão poderão ingressar no Ambiente de Contratação Livre (ACL).",
+   "A Empresa de Pesquisa Energética (EPE) divulgou estudo sobre impactos da expansão.",
+   "Os contratos no mercado livre poderão variar em preço, prazo e características específicas.",
+   "A ampliação pode aumentar assimetrias de informação, exigindo transparência e proteção ao consumidor.",
+   "A descentralização deve influenciar investimentos em geração e transmissão de energia.",
+   "A expansão ocorre paralelamente ao crescimento das fontes renováveis e geração distribuída.",
+   "O modelo exige adaptação regulatória e melhorias no planejamento para garantir segurança no abastecimento."
+  ],
+  "explicacao": [
+   "A partir da Lei nº 15.269/2025, o Brasil ampliará o mercado livre de energia elétrica para consumidores residenciais e pequenos negócios até novembro de 2028. Isso permitirá que esses consumidores negociem seus contratos diretamente com fornecedores.",
+   "Essa medida ocorre porque atualmente apenas grandes indústrias e comércios têm essa liberdade, enquanto a maioria depende da distribuidora regional com tarifas reguladas e contratos fixos.",
+   "Com essa abertura, os consumidores poderão comparar e contratar diferentes ofertas com prazos e preços variados, adequados ao seu consumo. Isso traz maior liberdade, mas também exige atenção para evitar práticas abusivas devido à assimetria de informações.",
+   "O processo será gradual e envolverá mudanças no planejamento energético, ampliando a descentralização das decisões de compra e incentivando investimentos em geração, transmissão e uso de fontes renováveis."
+  ],
+  "detalhes": [
+   "O processo será gradual, com liberação completa em novembro de 2028 para todos consumidores conectados ao Sistema Interligado Nacional (SIN).",
+   "Atualmente, a maioria dos consumidores está restrita a distribuidoras regionais que atuam com tarifas reguladas.",
+   "No mercado livre, comercializadoras aproximarão fornecedores e consumidores facilitando negociações personalizadas.",
+   "Contratos poderão ter condições específicas, mas não garantem redução automática nas contas de luz.",
+   "A ampliação tem impacto direto na forma de planejamento e investimento em energia no Brasil.",
+   "Exige melhorias em métodos para integrar fontes renováveis e geração distribuída às operações convencionais.",
+   "A segurança do sistema dependerá de preços que incentivem oferta suficiente nos momentos de pico."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Empresa de Pesquisa Energética (EPE)",
+    "oque": "Destaca que aumento do mercado livre gera necessidade de transparência e proteção contra abusos."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "novembro de 2028",
+    "oque": "Final da expansão do mercado livre de energia para todos consumidores residenciais e pequenos negócios."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Mercado Livre de Energia",
+    "significado": "Sistema que permite ao consumidor negociar energia diretamente com fornecedores."
+   },
+   {
+    "termo": "Ambiente de Contratação Livre -",
+    "significado": "Espaço onde consumidores e fornecedores negociam energia livremente."
+   },
+   {
+    "termo": "Sistema Interligado Nacional - SIN",
+    "significado": "Rede que conecta as principais fontes e consumidores de energia no Brasil."
+   }
+  ],
+  "pergunta": "Você sabia que poderemos escolher nosso fornecedor de energia em 2028? Como acha que isso vai impactar sua conta?",
+  "tamanhoTexto": 6825,
+  "numeros": [
+   {
+    "valor": "15.269/2025",
+    "rotulo": "Lei que regula a expansão do mercado livre de energia elétrica"
+   },
+   {
+    "valor": "novembro de 2028",
+    "rotulo": "Prazo para abertura completa do mercado livre para consumidores residenciais"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "novembro de 2028",
+  "porQueImporta": "A abertura do mercado livre para residências dá mais autonomia para consumidores negociarem energia, podendo escolher ofertas adequadas ao seu perfil. Para investidores, isso sinaliza um cenário mais competitivo no setor elétrico, com potencial aumento de comercializadoras e adaptação regulatória.",
+  "impactoMercado": "O mercado energético brasileiro deve observar maior participação de comercializadoras e diversificação de contratos, além de evitar concentração nas distribuidoras. Os contratos personalizados e a flexibilidade poderão impactar setores ligados à geração e distribuição, além de influenciar políticas de investimento em renováveis e infraestrutura.",
+  "entenda": "O mercado livre de energia é um modelo onde consumidores podem escolher de quem comprar energia, negociando contratos diretamente com fornecedores. Isso contrasta com o mercado cativo, em que a energia vem exclusivamente da distribuidora regional, sem escolha ou negociação direta.",
+  "observar": "Acompanhar o cronograma da Lei 15.269/2025 até novembro de 2028 e os estudos da Empresa de Pesquisa Energética sobre os impactos da abertura para consumidores residenciais e pequenos negócios.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "CLT",
+   "Empresários"
+  ],
+  "angulo": "Explique a abertura do mercado livre de energia para engajar quem quer entender o setor elétrico, mostrando sua relação com escolhas financeiras e planejamento, motivando a conhecer a faculdade para aprofundar esse conhecimento.",
+  "gancho": "*Energia* e *Liberdade* até 2028",
+  "ideias": [
+   "Como funcionará a escolha do fornecedor de energia elétrica?",
+   "Por que o mercado livre de energia vai mudar sua conta de luz?",
+   "Mercado livre de energia: oportunidades e cuidados para consumidores"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Economia",
+  "icone": "raio",
+  "fonte": "Times Brasil",
+  "impacto": "alto",
+  "ordem": 2,
+  "status": "nova",
+  "coletadoEm": "2026-11-28T23:37:38-03:00",
+  "url": "https://timesbrasil.com.br/empresas-e-negocios/energia/fim-de-semana-brasileiros-poderao-escolher-fornecedor-de-energia-eletrica-veja-como-funcionara/",
+  "publicadoEm": "2026-11-28T20:00:00-03:00",
+  "data": "2026-11-28",
+  "id": "2026-11-28-08"
+ },
+ {
+  "titulo": "EUA fecham United Fidelity Bank, maior quebra bancária desde 2024",
+  "resumo": "O United Fidelity Bank foi liquidado pelos órgãos reguladores americanos em 27/11. O First Citizens Bank comprará US$ 5,9 bilhões em ativos e US$ 4,5 bilhões em depósitos.",
+  "fatos": [
+   "United Fidelity Bank fechado em 27 de novembro de 2026.",
+   "Ativos do banco totalizavam US$ 5,9 bilhões em 30 de setembro.",
+   "Depósitos alcançavam US$ 4,5 bilhões no mesmo período.",
+   "Empréstimos somavam US$ 3,1 bilhões.",
+   "First Citizens Bank comprará ativos e depósitos do United Fidelity.",
+   "FDIC conduzirá a liquidação do banco fechado.",
+   "Custo estimado para o Fundo Federal de Seguro de Depósitos é de US$ 1,83 bilhão.",
+   "United Fidelity considerado 'inseguro ou insustentável' pelo Escritório do Controlador da Moeda.",
+   "First Citizens assumirá 20 agências em Indiana, Illinois, Colorado, Flórida e Ilhas Virgens Americanas.",
+   "Aquisição inclui a Pedcor Homes, subsidiária do United Fidelity."
+  ],
+  "explicacao": [
+   "Na sexta-feira, 27 de novembro, o United Fidelity Bank, sediado em Indiana, foi fechado pelos reguladores dos EUA, sendo a maior quebra bancária do país em mais de dois anos. A FDIC assumiu o controle e conduzirá a liquidação da instituição.",
+   "O Escritório do Controlador da Moeda avaliou que o banco estava em um estado inseguro e provavelmente não poderia cumprir suas obrigações financeiras, o que motivou a intervenção. A venda dos ativos foi feita para o First Citizens Bank, da Carolina do Norte.",
+   "Com a operação, o First Citizens adquirirá US$ 5,9 bilhões em ativos, US$ 4,5 bilhões em depósitos e US$ 3,1 bilhões em empréstimos, mantendo os clientes automaticamente e garantindo sua cobertura do seguro de depósitos semelhante ao FGC brasileiro.",
+   "O custo estimado para o Fundo Federal de Seguro de Depósitos, que protege os depositantes, será de US$ 1,83 bilhão. O First Citizens também assumirá 20 agências em vários estados americanos e as subsidiárias do United Fidelity, incluindo a Pedcor Homes."
+  ],
+  "detalhes": [
+   "United Fidelity estava sediado em Indiana, EUA.",
+   "First Citizens é da Carolina do Norte e filial do First Citizens BancShares.",
+   "Compra dos ativos foi fruto de licitação competitiva.",
+   "Primeira quebra bancária desse tamanho desde o Republic Bank em 2024.",
+   "FDIC é equivalente americano ao Fundo Garantidor de Crédito brasileiro.",
+   "First Citizens fará venda com desconto de cerca de US$ 2,6 bilhões sobre ativos.",
+   "Clientes do United Fidelity terão continuidade bancária e cobertura segurada automaticamente."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Escritório do Controlador da Moeda (OCC)",
+    "oque": "United Fidelity estava em situação insegura e provavelmente não honraria suas obrigações."
+   },
+   {
+    "quem": "FDIC",
+    "oque": "Depositantes manterão seus recursos e a cobertura do seguro de depósitos automaticamente."
+   },
+   {
+    "quem": "First Citizens Bank",
+    "oque": "Foi escolhido em processo competitivo para assumir ativos e depósitos do banco falido."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "27 de novembro de 2026",
+    "oque": "United Fidelity Bank foi fechado pelos reguladores americanos."
+   },
+   {
+    "quando": "30 de setembro de 2026",
+    "oque": "Dados financeiros usados: US$ 5,9 bilhões em ativos, US$ 4,5 bilhões em depósitos."
+   },
+   {
+    "quando": "abril de 2024",
+    "oque": "Última grande quebra bancária semelhante: Republic Bank com US$ 6 bilhões em ativos."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "FDIC",
+    "significado": "Agência federal que assegura depósitos bancários nos EUA."
+   },
+   {
+    "termo": "Liquidação bancária",
+    "significado": "Processo de encerrar operações e transferir ativos de um banco falido."
+   },
+   {
+    "termo": "Ativos bancários",
+    "significado": "Bens e direitos que o banco possui, como empréstimos e investimentos."
+   }
+  ],
+  "pergunta": "Como você avalia o risco de bancos menores no mercado atual?",
+  "tamanhoTexto": 2944,
+  "numeros": [
+   {
+    "valor": "5,9 bilhões",
+    "rotulo": "US$ em ativos do United Fidelity"
+   },
+   {
+    "valor": "4,5 bilhões",
+    "rotulo": "US$ em depósitos do banco"
+   },
+   {
+    "valor": "3,1 bilhões",
+    "rotulo": "US$ em empréstimos do banco"
+   },
+   {
+    "valor": "1,83 bilhão",
+    "rotulo": "Custo estimado para o Fundo Federal de Seguro de Depósitos"
+   },
+   {
+    "valor": "2,6 bilhões",
+    "rotulo": "Desconto sobre ativos na compra pelo First Citizens"
+   },
+   {
+    "valor": "20",
+    "rotulo": "Agências bancárias adquiridas pelo First Citizens"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "Maior quebra bancária nos EUA",
+    "antes": "Republic Bank em abril de 2024 com US$ 6 bilhões em ativos",
+    "depois": "United Fidelity Bank em 2026 com US$ 5,9 bilhões em ativos"
+   }
+  ],
+  "destaque": "US$ 5,9 bilhões",
+  "porQueImporta": "Essa quebra mostra como a fragilidade de bancos pode impactar ativos e depósitos, exigindo intervenção regulatória para proteger clientes e estabilidade financeira. Entender casos como esse ajuda investidores e operadores a avaliar riscos no sistema financeiro.",
+  "impactoMercado": "A liquidação pode gerar atenção à saúde dos bancos e influenciar setores ligados a crédito e depósitos. Instituições financeiras passam a ser monitoradas mais de perto, o que afeta decisões estratégicas e potencialmente a dinâmica dos juros e liquidez.",
+  "entenda": "A FDIC é uma agência dos EUA que garante depósitos bancários, protegendo clientes contra perdas em caso de falência. A liquidação transfere ativos e depósitos a outro banco, mantendo clientes protegidos e evitando instabilidade no setor.",
+  "observar": "Fique atento a novas informações sobre o impacto no mercado americano e dados trimestrais dos bancos para entender efeitos financeiros e possíveis mudanças regulatórias.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders",
+   "Empresários"
+  ],
+  "angulo": "Essa notícia conecta o entendimento do funcionamento dos bancos e da proteção do cliente, mostrando riscos e mecanismos de segurança, despertando interesse pela formação em mercado financeiro.",
+  "gancho": "*Quebra* Bancária nos EUA",
+  "ideias": [
+   "O que é FDIC e por que protege investidores?",
+   "Entenda liquidação bancária com a quebra do United Fidelity",
+   "Impactos da maior quebra bancária dos EUA desde 2024"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories",
+   "Reels"
+  ],
+  "categoria": "Empresas",
+  "icone": "escudo",
+  "fonte": "Folha Mercado",
+  "impacto": "medio",
+  "ordem": 4,
+  "status": "nova",
+  "coletadoEm": "2026-11-28T23:37:38-03:00",
+  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/11/eua-liquidam-united-fidelity-bank-maior-quebra-bancaria-do-pais-desde-2024.shtml",
+  "publicadoEm": "2026-11-28T15:20:00-03:00",
+  "data": "2026-11-28",
+  "id": "2026-11-28-09"
+ },
+ {
   "titulo": "SpaceX: ações sobem após Musk anunciar doações de US$ 18 bi",
   "resumo": "Ações da SpaceX subiram até 7,47% após Elon Musk prometer doar ações da empresa para todas as crianças dos EUA, ampliando um plano avaliado em US$ 18 bilhões.",
   "fatos": [
@@ -11917,53 +12303,53 @@
  {
   "tipo": "sinal",
   "slug": "what-price-will-bitcoin-hit-before-2027",
-  "titulo": "What price will Bitcoin hit in 2026?",
-  "resumo": "Previsões do mercado mostram 52.5% de chance de que o preço do Bitcoin fique abaixo de $55,000 até o final de 2026. Esta é uma expectativa formada por apostadores.",
+  "titulo": "Mercado de previsões vê 58,5% de chance de Bitcoin abaixo de $55,000 em 2026",
+  "resumo": "Os apostadores acreditam que existe uma possibilidade significativa de o Bitcoin ficar abaixo de $55,000 antes de 2027.",
   "probs": [
    {
     "opcao": "↓ 55,000",
-    "prob": 52.5
+    "prob": 58.5
    },
    {
     "opcao": "↓ 50,000",
-    "prob": 28.6
+    "prob": 32.4
    },
    {
     "opcao": "↓ 45,000",
-    "prob": 14.4
+    "prob": 13.4
    },
    {
     "opcao": "↓ 40,000",
-    "prob": 8.9
+    "prob": 8.2
    }
   ],
   "prazo": "2027-01-01",
-  "volume24h": "US$ 437 mil",
+  "volume24h": "US$ 332 mil",
   "fatos": [
-   "↓ 55,000: 52,5%",
-   "↓ 50,000: 28,6%",
-   "↓ 45,000: 14,4%",
-   "↓ 40,000: 8,9%"
+   "↓ 55,000: 58,5%",
+   "↓ 50,000: 32,4%",
+   "↓ 45,000: 13,4%",
+   "↓ 40,000: 8,2%"
   ],
   "numeros": [
    {
-    "valor": "52,5%",
+    "valor": "58,5%",
     "rotulo": "↓ 55,000"
    },
    {
-    "valor": "28,6%",
+    "valor": "32,4%",
     "rotulo": "↓ 50,000"
    },
    {
-    "valor": "14,4%",
+    "valor": "13,4%",
     "rotulo": "↓ 45,000"
    },
    {
-    "valor": "8,9%",
+    "valor": "8,2%",
     "rotulo": "↓ 40,000"
    }
   ],
-  "destaque": "52,5%",
+  "destaque": "58,5%",
   "gancho": "*Perspectivas* para Bitcoin em 2026",
   "entenda": "Essas expectativas são formadas com base em análises do mercado de criptomoedas, onde a volatilidade é comum e os preços podem mudar rapidamente.",
   "categoria": "Previsões",
@@ -11976,8 +12362,9 @@
   "horaEstimada": true,
   "coletadoEm": "2026-11-22T22:58:00-03:00",
   "data": "2026-11-22",
-  "status": "nova",
-  "id": "2026-11-22-p6"
+  "status": "atualizada",
+  "id": "2026-11-22-p6",
+  "atualizadoEm": "2026-11-28T23:37:38-03:00"
  },
  {
   "titulo": "Ashmore estima saída de até US$ 420 bi do Brasil em crise fiscal",
