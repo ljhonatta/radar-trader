@@ -1,13 +1,16 @@
 {
  "coleta": {
-  "ultimaColeta": "2026-11-29T19:16:13-03:00",
-  "novas": 5,
-  "atualizadas": 2,
+  "ultimaColeta": "2026-11-29T23:56:40-03:00",
+  "novas": 1,
+  "atualizadas": 0,
   "status": "ok",
-  "mensagem": "5 nova(s) e 2 atualizada(s): BRB e depósitos judiciais em risco; PIB estagnado e emprego em baixa; Inadimplência trava agro 2027.",
-  "falhas": [],
+  "mensagem": "1 nova(s): Lula e o mercado: direito da dúvida.",
+  "falhas": [
+   "Sem cotação confiável: Dólar comercial, Euro"
+  ],
   "manual": false,
   "historico": [
+   "2026-11-29T23:56:40-03:00",
    "2026-11-29T19:16:13-03:00",
    "2026-11-29T15:19:32-03:00",
    "2026-11-28T23:37:38-03:00",
@@ -18,12 +21,11 @@
    "2026-11-27T16:11:20-03:00",
    "2026-11-27T09:35:41-03:00",
    "2026-11-27T00:47:06-03:00",
-   "2026-11-26T21:00:23-03:00",
-   "2026-11-26T16:17:58-03:00"
+   "2026-11-26T21:00:23-03:00"
   ],
   "modelo": "gpt-4o-mini",
   "modeloEscrita": "gpt-4.1-mini",
-  "textosCompletos": 9
+  "textosCompletos": 3
  },
  "placar": {
   "itens": [
@@ -34,28 +36,16 @@
     "var": "-0,13%"
    },
    {
-    "k": "USD",
-    "nome": "Dólar comercial",
-    "v": "R$ 5,56",
-    "var": "-1,64%"
-   },
-   {
-    "k": "EUR",
-    "nome": "Euro",
-    "v": "R$ 6,09",
-    "var": "-1,83%"
-   },
-   {
     "k": "BTC",
     "nome": "Bitcoin",
-    "v": "US$ 59,3 mil",
-    "var": "+0,10%"
+    "v": "US$ 60,5 mil",
+    "var": "+1,91%"
    },
    {
     "k": "SPX",
     "nome": "S&P 500",
     "v": "7.297",
-    "var": "+1,60%"
+    "var": "+1,70%"
    },
    {
     "k": "NDX",
@@ -66,14 +56,14 @@
    {
     "k": "BRENT",
     "nome": "Petróleo Brent",
-    "v": "US$ 95,48",
-    "var": "+0,04%"
+    "v": "US$ 95,63",
+    "var": "+0,20%"
    },
    {
     "k": "OURO",
     "nome": "Ouro",
-    "v": "US$ 3.650,00",
-    "var": "+0,29%"
+    "v": "US$ 3.659,20",
+    "var": "+0,54%"
    },
    {
     "k": "SELIC",
@@ -89,13 +79,13 @@
    }
   ],
   "obs": "Último fechamento",
-  "hora": "dom 19h",
+  "hora": "dom 23h",
   "data": "2026-11-29",
-  "atualizadoEm": "2026-11-29T19:16:13-03:00",
+  "atualizadoEm": "2026-11-29T23:56:40-03:00",
   "ibov": "176.573",
   "ibovVar": "-0,13%",
-  "dolar": "R$ 5,56",
-  "dolarVar": "-1,64%",
-  "btc": "US$ 59,3 mil"
+  "dolar": "",
+  "dolarVar": "",
+  "btc": "US$ 60,5 mil"
  }
 }
