@@ -1,15 +1,17 @@
 {
  "coleta": {
-  "ultimaColeta": "2026-11-30T19:55:19-03:00",
-  "novas": 16,
+  "ultimaColeta": "2026-12-01T03:07:48-03:00",
+  "novas": 4,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "16 nova(s): Gerdau reduz capex para 2026; Raízen reforça caixa vendendo ativos; Alckmin e Segurança em novo Ministério.",
+  "mensagem": "4 nova(s): Ibovespa e Magazine Luiza em alta; Dívida Pública: crescimento em outubro.",
   "falhas": [
-   "Sem cotação confiável: Euro"
+   "Sem cotação confiável: Euro",
+   "Google Notícias 'balanço trimestral resultado lucro' (HTTPError)"
   ],
   "manual": false,
   "historico": [
+   "2026-12-01T03:07:48-03:00",
    "2026-11-30T19:55:19-03:00",
    "2026-11-29T23:56:40-03:00",
    "2026-11-29T19:16:13-03:00",
@@ -20,12 +22,11 @@
    "2026-11-28T00:30:20-03:00",
    "2026-11-27T20:44:08-03:00",
    "2026-11-27T16:11:20-03:00",
-   "2026-11-27T09:35:41-03:00",
-   "2026-11-27T00:47:06-03:00"
+   "2026-11-27T09:35:41-03:00"
   ],
   "modelo": "gpt-4o-mini",
   "modeloEscrita": "gpt-4.1-mini",
-  "textosCompletos": 20
+  "textosCompletos": 5
  },
  "placar": {
   "itens": [
@@ -39,13 +40,13 @@
     "k": "USD",
     "nome": "Dólar comercial",
     "v": "R$ 5,57",
-    "var": "+0,19%"
+    "var": "-0,03%"
    },
    {
     "k": "BTC",
     "nome": "Bitcoin",
-    "v": "US$ 59,1 mil",
-    "var": "-2,33%"
+    "v": "US$ 60,4 mil",
+    "var": "+0,68%"
    },
    {
     "k": "SPX",
@@ -63,13 +64,13 @@
     "k": "BRENT",
     "nome": "Petróleo Brent",
     "v": "US$ 95,82",
-    "var": "+0,40%"
+    "var": "+0,17%"
    },
    {
     "k": "OURO",
     "nome": "Ouro",
-    "v": "US$ 3.625,80",
-    "var": "-0,33%"
+    "v": "US$ 3.628,70",
+    "var": "-0,25%"
    },
    {
     "k": "SELIC",
@@ -84,14 +85,14 @@
     "var": ""
    }
   ],
-  "obs": "Fechamento",
-  "hora": "seg 19h",
-  "data": "2026-11-30",
-  "atualizadoEm": "2026-11-30T19:55:19-03:00",
+  "obs": "Último fechamento",
+  "hora": "ter 3h",
+  "data": "2026-12-01",
+  "atualizadoEm": "2026-12-01T03:07:48-03:00",
   "ibov": "178.348",
   "ibovVar": "+1,01%",
   "dolar": "R$ 5,57",
-  "dolarVar": "+0,19%",
-  "btc": "US$ 59,1 mil"
+  "dolarVar": "-0,03%",
+  "btc": "US$ 60,4 mil"
  }
 }
