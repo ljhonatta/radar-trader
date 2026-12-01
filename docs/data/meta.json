@@ -1,16 +1,18 @@
 {
  "coleta": {
-  "ultimaColeta": "2026-12-01T03:07:48-03:00",
-  "novas": 4,
+  "ultimaColeta": "2026-12-01T07:10:52-03:00",
+  "novas": 7,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "4 nova(s): Ibovespa e Magazine Luiza em alta; Dívida Pública: crescimento em outubro.",
+  "mensagem": "7 nova(s): Índices em alta e baixas técnicas; Bitcoin em queda recorde; Minidólar em lateralização decisiva.",
   "falhas": [
-   "Sem cotação confiável: Euro",
-   "Google Notícias 'balanço trimestral resultado lucro' (HTTPError)"
+   "Google Notícias 'IPCA inflação IBGE' (HTTPError)",
+   "Google Notícias 'Banco Central Galípolo' (HTTPError)",
+   "Google Notícias 'UOL economia bolsa' (HTTPError)"
   ],
   "manual": false,
   "historico": [
+   "2026-12-01T07:10:52-03:00",
    "2026-12-01T03:07:48-03:00",
    "2026-11-30T19:55:19-03:00",
    "2026-11-29T23:56:40-03:00",
@@ -21,8 +23,7 @@
    "2026-11-28T14:49:19-03:00",
    "2026-11-28T00:30:20-03:00",
    "2026-11-27T20:44:08-03:00",
-   "2026-11-27T16:11:20-03:00",
-   "2026-11-27T09:35:41-03:00"
+   "2026-11-27T16:11:20-03:00"
   ],
   "modelo": "gpt-4o-mini",
   "modeloEscrita": "gpt-4.1-mini",
@@ -34,19 +35,25 @@
     "k": "IBOV",
     "nome": "Ibovespa",
     "v": "178.348",
-    "var": "+1,01%"
+    "var": "+8,22%"
    },
    {
     "k": "USD",
     "nome": "Dólar comercial",
     "v": "R$ 5,57",
-    "var": "-0,03%"
+    "var": "+0,07%"
+   },
+   {
+    "k": "EUR",
+    "nome": "Euro",
+    "v": "R$ 6,09",
+    "var": "+0,43%"
    },
    {
     "k": "BTC",
     "nome": "Bitcoin",
-    "v": "US$ 60,4 mil",
-    "var": "+0,68%"
+    "v": "US$ 60,9 mil",
+    "var": "+2,54%"
    },
    {
     "k": "SPX",
@@ -69,8 +76,8 @@
    {
     "k": "OURO",
     "nome": "Ouro",
-    "v": "US$ 3.628,70",
-    "var": "-0,25%"
+    "v": "US$ 3.657,00",
+    "var": "+0,53%"
    },
    {
     "k": "SELIC",
@@ -86,13 +93,13 @@
    }
   ],
   "obs": "Último fechamento",
-  "hora": "ter 3h",
+  "hora": "ter 7h",
   "data": "2026-12-01",
-  "atualizadoEm": "2026-12-01T03:07:48-03:00",
+  "atualizadoEm": "2026-12-01T07:10:52-03:00",
   "ibov": "178.348",
-  "ibovVar": "+1,01%",
+  "ibovVar": "+8,22%",
   "dolar": "R$ 5,57",
-  "dolarVar": "-0,03%",
-  "btc": "US$ 60,4 mil"
+  "dolarVar": "+0,07%",
+  "btc": "US$ 60,9 mil"
  }
 }
