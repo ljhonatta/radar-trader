@@ -1,5 +1,61 @@
 [
  {
+  "tipo": "sinal",
+  "slug": "fed-decisions-sepdec",
+  "titulo": "Mercado de previsões vê 98.4% de chance de 'Aumento–Pausa–Aumento' até dezembro",
+  "resumo": "Com base nas apostas, é altamente provável que o cenário de aumento e pausa do Fed ocorra até dezembro.",
+  "probs": [
+   {
+    "opcao": "Aumento–Pausa–Aumento",
+    "prob": 98.4
+   },
+   {
+    "opcao": "Aumento–Pausa–Pausa",
+    "prob": 1.0
+   },
+   {
+    "opcao": "Outro",
+    "prob": 0.5
+   }
+  ],
+  "prazo": "2026-12-09",
+  "volume24h": "US$ 26 mil",
+  "fatos": [
+   "Aumento–Pausa–Aumento: 98,4%",
+   "Aumento–Pausa–Pausa: 1,0%",
+   "Outro: 0,5%"
+  ],
+  "numeros": [
+   {
+    "valor": "98,4%",
+    "rotulo": "Aumento–Pausa–Aumento"
+   },
+   {
+    "valor": "1,0%",
+    "rotulo": "Aumento–Pausa–Pausa"
+   },
+   {
+    "valor": "0,5%",
+    "rotulo": "Outro"
+   }
+  ],
+  "destaque": "98,4%",
+  "gancho": "*Cenários futuros* em análise",
+  "entenda": "As decisões do Fed a cada trimestre impactam diretamente a política monetária e as expectativas econômicas.",
+  "categoria": "Previsões",
+  "icone": "alvo",
+  "impacto": "medio",
+  "ordem": 50,
+  "fonte": "Polymarket (mercado de previsões)",
+  "url": "https://polymarket.com/event/fed-decisions-sepdec",
+  "publicadoEm": "2026-12-02T10:16:42-03:00",
+  "horaEstimada": true,
+  "coletadoEm": "2026-12-02T10:16:42-03:00",
+  "data": "2026-12-02",
+  "status": "nova",
+  "id": "2026-12-02-p2"
+ },
+ {
   "titulo": "Warren Buffett: vida simples apesar da fortuna de US$ 163 bi",
   "resumo": "Warren Buffett, bilionário com US$ 163 bilhões, manteve hábitos econômicos, como usar cupom no McDonald's e morar em casa de 1958 avaliada em US$ 1,4 milhão.",
   "fatos": [
@@ -8212,20 +8268,20 @@
  {
   "tipo": "sinal",
   "slug": "fed-decision-in-january-20260729233815502",
-  "titulo": "Mercado vê 54.5% de chance de aumento de 25 bps pelo Fed em janeiro",
-  "resumo": "Os apostadores acreditam que há uma boa chance de que o Fed aumente a taxa em 25 bps em janeiro de 2027.",
+  "titulo": "Mercado de previsões vê 59.5% de chance de aumento de 25 bps em janeiro",
+  "resumo": "A maioria dos apostadores acredita que o Fed pode novamente aumentar a taxa em janeiro de 2027.",
   "probs": [
    {
     "opcao": "Aumento de 25 bps",
-    "prob": 54.5
+    "prob": 59.5
    },
    {
-    "opcao": "Sem alteração",
-    "prob": 43.5
+    "opcao": "Sem mudança",
+    "prob": 38.5
    },
    {
     "opcao": "Redução de 25 bps",
-    "prob": 1.5
+    "prob": 1.7
    },
    {
     "opcao": "Aumento de 50+ bps",
@@ -8233,24 +8289,24 @@
    }
   ],
   "prazo": "2027-01-28",
-  "volume24h": "US$ 148 mil",
+  "volume24h": "US$ 272 mil",
   "fatos": [
-   "Aumento de 25 bps: 54,5%",
-   "Sem alteração: 43,5%",
-   "Redução de 25 bps: 1,5%",
+   "Aumento de 25 bps: 59,5%",
+   "Sem mudança: 38,5%",
+   "Redução de 25 bps: 1,7%",
    "Aumento de 50+ bps: 1,1%"
   ],
   "numeros": [
    {
-    "valor": "54,5%",
+    "valor": "59,5%",
     "rotulo": "Aumento de 25 bps"
    },
    {
-    "valor": "43,5%",
-    "rotulo": "Sem alteração"
+    "valor": "38,5%",
+    "rotulo": "Sem mudança"
    },
    {
-    "valor": "1,5%",
+    "valor": "1,7%",
     "rotulo": "Redução de 25 bps"
    },
    {
@@ -8258,7 +8314,7 @@
     "rotulo": "Aumento de 50+ bps"
    }
   ],
-  "destaque": "54,5%",
+  "destaque": "59,5%",
   "gancho": "*Expectativa moderada* de aumento",
   "entenda": "As decisões do Fed sobre a taxa de juros podem impactar a inflação e o crescimento econômico, sendo monitoradas de perto pelo mercado.",
   "categoria": "Previsões",
@@ -8271,8 +8327,9 @@
   "horaEstimada": true,
   "coletadoEm": "2026-11-27T00:47:06-03:00",
   "data": "2026-11-27",
-  "status": "nova",
-  "id": "2026-11-27-p2"
+  "status": "atualizada",
+  "id": "2026-11-27-p2",
+  "atualizadoEm": "2026-12-02T10:16:42-03:00"
  },
  {
   "titulo": "Luiz Carlos Trabuco aceita convite para comandar Ministério da Fazenda",
