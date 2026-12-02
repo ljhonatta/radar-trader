@@ -1,13 +1,16 @@
 {
  "coleta": {
-  "ultimaColeta": "2026-12-02T10:16:42-03:00",
-  "novas": 1,
-  "atualizadas": 1,
+  "ultimaColeta": "2026-12-02T14:00:31-03:00",
+  "novas": 4,
+  "atualizadas": 0,
   "status": "ok",
-  "mensagem": "1 nova(s) e 1 atualizada(s)",
-  "falhas": [],
+  "mensagem": "4 nova(s): Frango em risco: investigação antidumping; Xbox Game Pass recebe BioShock; Emily em Paris: temporada final.",
+  "falhas": [
+   "Sem cotação confiável: Euro"
+  ],
   "manual": false,
   "historico": [
+   "2026-12-02T14:00:31-03:00",
    "2026-12-02T10:16:42-03:00",
    "2026-12-02T04:17:31-03:00",
    "2026-12-01T07:10:52-03:00",
@@ -18,62 +21,55 @@
    "2026-11-29T15:19:32-03:00",
    "2026-11-28T23:37:38-03:00",
    "2026-11-28T19:14:25-03:00",
-   "2026-11-28T14:49:19-03:00",
-   "2026-11-28T00:30:20-03:00"
+   "2026-11-28T14:49:19-03:00"
   ],
   "modelo": "gpt-4o-mini",
   "modeloEscrita": "gpt-4.1-mini",
-  "textosCompletos": 4
+  "textosCompletos": 5
  },
  "placar": {
   "itens": [
    {
     "k": "IBOV",
     "nome": "Ibovespa",
-    "v": "174.637",
-    "var": "+0,00%"
+    "v": "174.034",
+    "var": "-0,34%"
    },
    {
     "k": "USD",
     "nome": "Dólar comercial",
     "v": "R$ 5,59",
-    "var": "-0,04%"
-   },
-   {
-    "k": "EUR",
-    "nome": "Euro",
-    "v": "R$ 6,07",
-    "var": ""
+    "var": "-0,10%"
    },
    {
     "k": "BTC",
     "nome": "Bitcoin",
-    "v": "US$ 59,9 mil",
-    "var": "-1,91%"
+    "v": "US$ 59,7 mil",
+    "var": "-1,65%"
    },
    {
     "k": "SPX",
     "nome": "S&P 500",
-    "v": "7.404",
-    "var": "+0,81%"
+    "v": "7.406",
+    "var": "+0,02%"
    },
    {
     "k": "NDX",
     "nome": "Nasdaq 100",
-    "v": "27.524",
-    "var": "+1,69%"
+    "v": "27.371",
+    "var": "-0,56%"
    },
    {
     "k": "BRENT",
     "nome": "Petróleo Brent",
-    "v": "US$ 93,71",
-    "var": "+6,54%"
+    "v": "US$ 92,72",
+    "var": "+0,59%"
    },
    {
     "k": "OURO",
     "nome": "Ouro",
-    "v": "US$ 3.660,50",
-    "var": "+3,53%"
+    "v": "US$ 3.674,80",
+    "var": "+1,30%"
    },
    {
     "k": "SELIC",
@@ -89,13 +85,13 @@
    }
   ],
   "obs": "Parcial do pregão",
-  "hora": "qua 10h",
+  "hora": "qua 14h",
   "data": "2026-12-02",
-  "atualizadoEm": "2026-12-02T10:16:42-03:00",
-  "ibov": "174.637",
-  "ibovVar": "+0,00%",
+  "atualizadoEm": "2026-12-02T14:00:31-03:00",
+  "ibov": "174.034",
+  "ibovVar": "-0,34%",
   "dolar": "R$ 5,59",
-  "dolarVar": "-0,04%",
-  "btc": "US$ 59,9 mil"
+  "dolarVar": "-0,10%",
+  "btc": "US$ 59,7 mil"
  }
 }
