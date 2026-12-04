@@ -1,15 +1,14 @@
 {
  "coleta": {
-  "ultimaColeta": "2026-12-03T18:10:36-03:00",
-  "novas": 6,
+  "ultimaColeta": "2026-12-04T07:48:21-03:00",
+  "novas": 2,
   "atualizadas": 1,
   "status": "ok",
-  "mensagem": "6 nova(s) e 1 atualizada(s): Dólar sobe com ajuste fiscal travado; PL das Big Techs aprovado; Smart Fit com potencial de alta.",
-  "falhas": [
-   "Google Notícias 'bitcoin ETF' (HTTPError)"
-  ],
+  "mensagem": "2 nova(s) e 1 atualizada(s): Ibovespa e Payroll: entenda.",
+  "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-04T07:48:21-03:00",
    "2026-12-03T18:10:36-03:00",
    "2026-12-03T14:29:43-03:00",
    "2026-12-03T09:04:22-03:00",
@@ -20,38 +19,37 @@
    "2026-12-01T03:07:48-03:00",
    "2026-11-30T19:55:19-03:00",
    "2026-11-29T23:56:40-03:00",
-   "2026-11-29T19:16:13-03:00",
-   "2026-11-29T15:19:32-03:00"
+   "2026-11-29T19:16:13-03:00"
   ],
   "modelo": "gpt-4o-mini",
   "modeloEscrita": "gpt-4.1-mini",
-  "textosCompletos": 8
+  "textosCompletos": 4
  },
  "placar": {
   "itens": [
    {
     "k": "IBOV",
     "nome": "Ibovespa",
-    "v": "170.775",
-    "var": "-1,07%"
+    "v": "170.703",
+    "var": "-1,11%"
    },
    {
     "k": "USD",
     "nome": "Dólar comercial",
     "v": "R$ 5,67",
-    "var": "+1,35%"
+    "var": "+0,21%"
    },
    {
     "k": "EUR",
     "nome": "Euro",
-    "v": "R$ 6,13",
-    "var": "+1,10%"
+    "v": "R$ 6,12",
+    "var": "+0,06%"
    },
    {
     "k": "BTC",
     "nome": "Bitcoin",
-    "v": "US$ 52,1 mil",
-    "var": "-12,43%"
+    "v": "US$ 51,4 mil",
+    "var": "-3,01%"
    },
    {
     "k": "SPX",
@@ -68,14 +66,14 @@
    {
     "k": "BRENT",
     "nome": "Petróleo Brent",
-    "v": "US$ 90,17",
-    "var": "-2,69%"
+    "v": "US$ 88,49",
+    "var": "-4,50%"
    },
    {
     "k": "OURO",
     "nome": "Ouro",
-    "v": "US$ 3.784,20",
-    "var": "+2,85%"
+    "v": "US$ 3.660,70",
+    "var": "-0,51%"
    },
    {
     "k": "SELIC",
@@ -91,13 +89,13 @@
    }
   ],
   "obs": "Fechamento",
-  "hora": "qui 18h",
-  "data": "2026-12-03",
-  "atualizadoEm": "2026-12-03T18:10:36-03:00",
-  "ibov": "170.775",
-  "ibovVar": "-1,07%",
+  "hora": "sex 7h",
+  "data": "2026-12-04",
+  "atualizadoEm": "2026-12-04T07:48:21-03:00",
+  "ibov": "170.703",
+  "ibovVar": "-1,11%",
   "dolar": "R$ 5,67",
-  "dolarVar": "+1,35%",
-  "btc": "US$ 52,1 mil"
+  "dolarVar": "+0,21%",
+  "btc": "US$ 51,4 mil"
  }
 }
