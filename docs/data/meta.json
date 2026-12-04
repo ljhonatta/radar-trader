@@ -1,13 +1,14 @@
 {
  "coleta": {
-  "ultimaColeta": "2026-12-04T07:48:21-03:00",
-  "novas": 2,
+  "ultimaColeta": "2026-12-04T15:24:32-03:00",
+  "novas": 6,
   "atualizadas": 1,
   "status": "ok",
-  "mensagem": "2 nova(s) e 1 atualizada(s): Ibovespa e Payroll: entenda.",
+  "mensagem": "6 nova(s) e 1 atualizada(s): Superávit comercial atinge US$7,66 bi; Pacote fiscal e efeito Trabuco; Lagarde assume Fórum Mundial.",
   "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-04T15:24:32-03:00",
    "2026-12-04T07:48:21-03:00",
    "2026-12-03T18:10:36-03:00",
    "2026-12-03T14:29:43-03:00",
@@ -18,62 +19,61 @@
    "2026-12-01T07:10:52-03:00",
    "2026-12-01T03:07:48-03:00",
    "2026-11-30T19:55:19-03:00",
-   "2026-11-29T23:56:40-03:00",
-   "2026-11-29T19:16:13-03:00"
+   "2026-11-29T23:56:40-03:00"
   ],
   "modelo": "gpt-4o-mini",
   "modeloEscrita": "gpt-4.1-mini",
-  "textosCompletos": 4
+  "textosCompletos": 5
  },
  "placar": {
   "itens": [
    {
     "k": "IBOV",
     "nome": "Ibovespa",
-    "v": "170.703",
-    "var": "-1,11%"
+    "v": "171.207",
+    "var": "+0,30%"
    },
    {
     "k": "USD",
     "nome": "Dólar comercial",
-    "v": "R$ 5,67",
-    "var": "+0,21%"
+    "v": "R$ 5,69",
+    "var": "+0,50%"
    },
    {
     "k": "EUR",
     "nome": "Euro",
-    "v": "R$ 6,12",
-    "var": "+0,06%"
+    "v": "R$ 6,16",
+    "var": "+0,62%"
    },
    {
     "k": "BTC",
     "nome": "Bitcoin",
-    "v": "US$ 51,4 mil",
-    "var": "-3,01%"
+    "v": "US$ 49,7 mil",
+    "var": "-16,47%"
    },
    {
     "k": "SPX",
     "nome": "S&P 500",
-    "v": "7.406",
-    "var": "+0,06%"
+    "v": "7.304",
+    "var": "+0,09%"
    },
    {
     "k": "NDX",
     "nome": "Nasdaq 100",
-    "v": "27.611",
-    "var": "+0,89%"
+    "v": "26.920",
+    "var": "-2,50%"
    },
    {
     "k": "BRENT",
     "nome": "Petróleo Brent",
-    "v": "US$ 88,49",
-    "var": "-4,50%"
+    "v": "US$ 88,53",
+    "var": "-1,93%"
    },
    {
     "k": "OURO",
     "nome": "Ouro",
-    "v": "US$ 3.660,70",
-    "var": "-0,51%"
+    "v": "US$ 3.783,90",
+    "var": "+0,34%"
    },
    {
     "k": "SELIC",
@@ -88,14 +88,14 @@
     "var": ""
    }
   ],
-  "obs": "Fechamento",
-  "hora": "sex 7h",
+  "obs": "Parcial do pregão",
+  "hora": "sex 15h",
   "data": "2026-12-04",
-  "atualizadoEm": "2026-12-04T07:48:21-03:00",
-  "ibov": "170.703",
-  "ibovVar": "-1,11%",
-  "dolar": "R$ 5,67",
-  "dolarVar": "+0,21%",
-  "btc": "US$ 51,4 mil"
+  "atualizadoEm": "2026-12-04T15:24:32-03:00",
+  "ibov": "171.207",
+  "ibovVar": "+0,30%",
+  "dolar": "R$ 5,69",
+  "dolarVar": "+0,50%",
+  "btc": "US$ 49,7 mil"
  }
 }

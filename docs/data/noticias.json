@@ -1,5 +1,669 @@
 [
  {
+  "titulo": "Balança Comercial tem superávit de US$ 7,66 bi em novembro de 2026",
+  "resumo": "Balança comercial brasileira alcançou superávit de US$ 7,66 bilhões em novembro, 33% maior que em 2025. Exportações somaram US$ 35,04 bilhões e importações US$ 27,37 bilhões no mês.",
+  "fatos": [
+   "Superávit comercial de novembro: US$ 7,66 bilhões.",
+   "Crescimento do superávit em relação a novembro de 2025: 33%.",
+   "Exportações de novembro: US$ 35,04 bilhões (+24,4%).",
+   "Importações de novembro: US$ 27,37 bilhões (+22,2%).",
+   "Superávit acumulado de janeiro a novembro: US$ 78,47 bilhões (+33,6%).",
+   "Exportações para os EUA cresceram 45,5% em novembro, chegando a US$ 3,77 bilhões.",
+   "Exportações para a China cresceram 9,7%, totalizando US$ 8,95 bilhões em novembro.",
+   "Exportações para a União Europeia subiram 45,6%, chegando a US$ 6,04 bilhões.",
+   "Exportações de petróleo bruto dobraram (+126,9%), US$ 7,88 bilhões em novembro.",
+   "Importações de bens de capital cresceram 86,9%, para US$ 6,6 bilhões."
+  ],
+  "explicacao": [
+   "Em novembro de 2026, o saldo da balança comercial brasileira registrou superávit de US$ 7,66 bilhões, segundo dados divulgados pela Secretaria de Comércio Exterior (Secex) do Ministério do Desenvolvimento. Este valor representa crescimento de 33% em comparação a novembro de 2025, quando o superávit foi de US$ 5,8 bilhões.",
+   "Esse resultado foi impulsionado pelo aumento expressivo nas exportações, que atingiram US$ 35,04 bilhões, elevação de 24,4% em relação ao mesmo mês do ano anterior. Já as importações também cresceram 22,2%, somando US$ 27,37 bilhões em novembro. Destaques nas exportações incluem petróleo bruto, agropecuária e indústria extrativa.",
+   "O superávit acumulado de janeiro a novembro chegou a US$ 78,47 bilhões, o maior para o período desde 2023, com crescimento de 33,6%. Isso indica um fortalecimento das vendas brasileiras ao exterior na maior parte dos setores e para diferentes blocos econômicos, especialmente a China, Estados Unidos e União Europeia.",
+   "Olhar para as exportações por mercados mostra alta para os EUA (45,5%), Europa (45,6%) e China (9,7%) em novembro. Para as próximas análises, será importante observar a continuidade da demanda global e os preços de commodities, que influenciam a balança no contexto da economia mundial projetada para seguir crescendo em 2026, segundo a OCDE."
+  ],
+  "detalhes": [
+   "Dados divulgados em 4 de dezembro de 2026 pela Secretaria de Comércio Exterior (Secex).",
+   "Petróleo bruto representou 22,5% das exportações brasileiras em novembro.",
+   "Exportações de milho cresceram 52,8% e de soja, 3,9%.",
+   "Importações de plataformas e estruturas flutuantes passaram de US$ 25 milhões em 2025 para US$ 3 bilhões em 2026.",
+   "Correlação entre alta das exportações e aumentos de preços e volumes no setor de petróleo.",
+   "A corrente de comércio (exportações + importações) somou US$ 62,41 bilhões em novembro, aumento de 23,4%.",
+   "Exportações da indústria extrativa cresceram 55,9% com destaque para petróleo."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Ministério do Desenvolvimento, Indústria, Comércio e Serviços (Mdic)",
+    "oque": "Divulgou o superávit comercial e destacou crescimento das vendas externas em novembro."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "04/12/2026",
+    "oque": "Divulgação dos dados da balança comercial de novembro de 2026."
+   },
+   {
+    "quando": "Janeiro a novembro de 2026",
+    "oque": "Acumulado do superávit comercial soma US$ 78,47 bilhões."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Superávit Comercial",
+    "significado": "Quando exportações superam importações em valor."
+   },
+   {
+    "termo": "Corrente de Comércio",
+    "significado": "Soma das exportações e importações num período."
+   },
+   {
+    "termo": "Indústria Extrativa",
+    "significado": "Setor que extrai recursos naturais, como petróleo e minerais."
+   }
+  ],
+  "pergunta": "Você já acompanha como a balança comercial influencia o dólar e os juros no Brasil?",
+  "tamanhoTexto": 10383,
+  "numeros": [
+   {
+    "valor": "7,66 bilhões",
+    "rotulo": "superávit comercial em novembro de 2026 (US$)"
+   },
+   {
+    "valor": "33%",
+    "rotulo": "alta do superávit em relação a novembro de 2025"
+   },
+   {
+    "valor": "35,04 bilhões",
+    "rotulo": "exportações em novembro de 2026 (US$)"
+   },
+   {
+    "valor": "27,37 bilhões",
+    "rotulo": "importações em novembro de 2026 (US$)"
+   },
+   {
+    "valor": "78,47 bilhões",
+    "rotulo": "superávit acumulado janeiro-novembro 2026 (US$)"
+   },
+   {
+    "valor": "126,9%",
+    "rotulo": "alta das exportações de petróleo bruto em novembro"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "Superávit comercial (novembro)",
+    "antes": "US$ 5,8 bilhões (2025)",
+    "depois": "US$ 7,66 bilhões (2026)"
+   },
+   {
+    "item": "Exportações (novembro)",
+    "antes": "US$ 28,15 bilhões (2025)",
+    "depois": "US$ 35,04 bilhões (2026)"
+   },
+   {
+    "item": "Importações (novembro)",
+    "antes": "US$ 22,39 bilhões (2025)",
+    "depois": "US$ 27,37 bilhões (2026)"
+   }
+  ],
+  "destaque": "US$ 7,66 bi",
+  "porQueImporta": "Um superávit comercial robusto indica boa performance das exportações brasileiras, que podem fortalecer setores produtivos e impactar balanços e receitas das empresas exportadoras, além de influenciar o fluxo cambial e a balança de pagamentos do Brasil em 2026.",
+  "impactoMercado": "O crescimento das exportações, especialmente de commodities como petróleo e produtos agropecuários, pode favorecer setores ligados à indústria extrativa e transformação, influenciando cadeias produtivas e setores exportadores do mercado financeiro.",
+  "entenda": "A balança comercial é a diferença entre o valor das exportações e importações de um país. Um superávit indica que o país vende mais ao exterior do que compra, o que pode ajudar na geração de moeda estrangeira e estabilidade da economia.",
+  "observar": "Acompanhe os dados da balança comercial nos próximos meses e o comportamento do mercado internacional, especialmente preços do petróleo e demanda por commodities agrícolas que influenciam as exportações brasileiras.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders",
+   "Empresários"
+  ],
+  "angulo": "A notícia traz uma análise detalhada sobre o desempenho do comércio exterior, essencial para entender como fatores globais e setoriais impactam resultados do Brasil, estimulando o interesse em aprofundar o conhecimento financeiro na Trader School.",
+  "gancho": "*Superávit* comercial atinge US$7,66 bi",
+  "ideias": [
+   "Como a balança comercial impacta seu investimento",
+   "O que impulsionou o superávit em novembro de 2026?",
+   "Exportações brasileiras: setores e destinos em destaque"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Economia",
+  "icone": "seta",
+  "fonte": "Valor Econômico; CNN Brasil; TradingView",
+  "impacto": "alto",
+  "ordem": 1,
+  "status": "nova",
+  "coletadoEm": "2026-12-04T15:24:32-03:00",
+  "url": "https://valor.globo.com/brasil/noticia/2026/12/04/balanca-comercial-tem-superavit-de-us-766-bi-em-novembro-2o-melhor-resultado-para-o-mes.ghtml",
+  "publicadoEm": "2026-12-04T15:11:40-03:00",
+  "data": "2026-12-04",
+  "id": "2026-12-04-02"
+ },
+ {
+  "titulo": "Lula envia PEC com pacote fiscal de R$ 70 bilhões ao Congresso",
+  "resumo": "Proposta combina R$ 50 bilhões em cortes e R$ 20 bilhões em aumento de receitas, segundo equipe econômica.",
+  "fatos": [
+   "Pacote envolve até R$ 50 bilhões em cortes de gastos.",
+   "Inclui R$ 20 bilhões em propostas de aumento de receitas.",
+   "Proposta será enviada ao Congresso nesta sexta-feira.",
+   "Redução de 30% nas emendas parlamentares está prevista.",
+   "Pagamentos de precatórios devem chegar a R$ 100 bilhões em 2027.",
+   "Cerca de R$ 60 bilhões dos precatórios estão fora da meta fiscal.",
+   "Pacote complementa economia de R$ 60 bilhões prevista para 2027.",
+   "Luiz Carlos Trabuco assume Fazenda em 2024 e não participou da elaboração direta.",
+   "Equipe buscou medidas para limitar gastos em saúde e educação, mas sem sucesso.",
+   "Novo Congresso assume em fevereiro, cenário para aprovação das medidas."
+  ],
+  "explicacao": [
+   "O governo de Lula finalizou um segundo pacote de medidas fiscais que inclui até R$ 50 bilhões em cortes de gastos e R$ 20 bilhões em aumento de receitas. A proposta de emenda à Constituição será enviada ao Congresso nesta sexta-feira.",
+   "O pacote prevê redução de 30% nas emendas parlamentares, limitações a dotações de programas sociais, cortes em benefícios tributários e revisão dos pagamentos de precatórios que somam cerca de R$ 100 bilhões previstos para 2027.",
+   "Essas medidas complementam um pacote aprovado recentemente que tinha previsão de gerar economia de R$ 60 bilhões em 2027 e visam reforçar as contas públicas enquanto parte dos recursos economizados será destinada a investimentos públicos.",
+   "A ofensiva fiscal ocorre após eleição de Luiz Carlos Trabuco para o Ministério da Fazenda, considerado capaz de garantir apoio político no Congresso para aprovação das medidas, enfrentando resistências no novo mandato que começa em fevereiro."
+  ],
+  "detalhes": [
+   "Luiz Carlos Trabuco é presidente do Conselho do Bradesco e futuro ministro da Fazenda.",
+   "Pacote atual complementa outro aprovado que gera economia prevista para 2027.",
+   "Redução nas emendas parlamentares deve ajudar a controlar o orçamento público.",
+   "Revisão dos precatórios tenta melhorar o controle sobre essas despesas pressionadas.",
+   "Recursos economizados serão parcialmente destinados a investimentos públicos.",
+   "Equipe econômica tem divergências internas sobre limites a gastos obrigatórios.",
+   "Apoio político no Congresso pode aumentar por causa da nomeação de Trabuco."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Autoridade com conhecimento das discussões",
+    "oque": "Parte da economia dos cortes será destinada a investimentos públicos."
+   },
+   {
+    "quem": "Aliado do presidente Lula",
+    "oque": "Efeito Trabuco pode garantir votos até entre parlamentares de direita."
+   },
+   {
+    "quem": "Aliado do presidente Lula",
+    "oque": "Nomeações no governo criam incentivos para apoio político às medidas."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "sexta-feira (data da matéria)",
+    "oque": "Envio da PEC com pacote fiscal ao Congresso."
+   },
+   {
+    "quando": "2027",
+    "oque": "Precatórios devem alcançar R$ 100 bilhões, com R$ 60 bilhões fora da meta."
+   },
+   {
+    "quando": "fevereiro (próximo ano)",
+    "oque": "Posse do novo Congresso que avaliará as medidas."
+   },
+   {
+    "quando": "2024",
+    "oque": "Luiz Carlos Trabuco assumirá o Ministério da Fazenda."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "PEC",
+    "significado": "Proposta que altera regras da Constituição."
+   },
+   {
+    "termo": "Precatórios",
+    "significado": "Dívidas do governo reconhecidas e pagas via judicial."
+   },
+   {
+    "termo": "Emendas parlamentares",
+    "significado": "Recursos orçamentários indicados por deputados e senadores."
+   }
+  ],
+  "pergunta": "Você acha que o pacote fiscal de Lula terá apoio suficiente no Congresso?",
+  "tamanhoTexto": 3930,
+  "numeros": [
+   {
+    "valor": "70 bilhões",
+    "rotulo": "Total previsto no pacote fiscal (cortes e receitas)"
+   },
+   {
+    "valor": "50 bilhões",
+    "rotulo": "Cortes previstos no pacote fiscal"
+   },
+   {
+    "valor": "20 bilhões",
+    "rotulo": "Aumento previsto em receitas no pacote fiscal"
+   },
+   {
+    "valor": "30%",
+    "rotulo": "Redução prevista nas emendas parlamentares"
+   },
+   {
+    "valor": "100 bilhões",
+    "rotulo": "Pagamentos de precatórios estimados para 2027"
+   },
+   {
+    "valor": "60 bilhões",
+    "rotulo": "Economia prevista no pacote aprovado recentemente"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "R$ 70 bilhões",
+  "porQueImporta": "Esse pacote fiscal é importante para quem investe porque mostra o esforço do governo em controlar gastos e aumentar receitas, o que pode reduzir o risco fiscal e ajudar na confiança do mercado para a dívida pública e investimentos.",
+  "impactoMercado": "Para o mercado, o plano pode influenciar títulos públicos, já que o controle das contas ajuda a reduzir o prêmio de risco. Também impacta setores sensíveis a cortes orçamentários e investimentos públicos, que poderão mudar de acordo com a destinação dos recursos.",
+  "entenda": "A PEC é uma emenda à Constituição que altera regras fiscais para ajudar a equilibrar as contas do governo. Cortes e aumento de receitas são medidas para reduzir despesas e aumentar ingresso de dinheiro público, buscando manter a estabilidade econômica.",
+  "observar": "Fique atento ao envio formal da PEC na sexta, às decisões do novo Congresso a partir de fevereiro e à transição da equipe econômica com Trabuco em 2024 para entender o andamento das medidas.",
+  "publico": [
+   "Investidores",
+   "Iniciantes",
+   "Day traders",
+   "Empresários"
+  ],
+  "angulo": "A notícia mostra como medidas fiscais concretas impactam o mercado e destacam a importância de conhecer o funcionamento do orçamento, políticas e o papel político na aprovação de reformas no Brasil.",
+  "gancho": "*Pacote fiscal* e *efeito Trabuco*",
+  "ideias": [
+   "O que é o pacote fiscal de Lula e por que importa?",
+   "Quem é Luiz Carlos Trabuco e seu papel no Ministério da Fazenda",
+   "Entenda o que são precatórios e como afetam as contas públicas"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Economia",
+  "icone": "seta",
+  "fonte": "InvestNews",
+  "impacto": "alto",
+  "ordem": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-04T15:24:32-03:00",
+  "url": "https://investnews.com.br/economia/novo-pacote-fiscal-de-lula-de-r-70-bilhoes-sera-primeiro-teste-do-efeito-trabuco/",
+  "publicadoEm": "2026-12-03T18:01:35-03:00",
+  "data": "2026-12-03",
+  "id": "2026-12-04-03"
+ },
+ {
+  "titulo": "Christine Lagarde é eleita presidente do Fórum Econômico Mundial",
+  "resumo": "Christine Lagarde, atual presidente do BCE, será a nova presidente do Fórum Econômico Mundial a partir de março. Ela deixará a presidência do BCE em fevereiro de 2027, sucedida pelo espanhol Pablo Hernández de Cos.",
+  "fatos": [
+   "Christine Lagarde é atual presidente do BCE.",
+   "Ela foi eleita presidente do Fórum Econômico Mundial em 4 de fevereiro de 2024.",
+   "A posse será na segunda metade de março, data ainda não definida.",
+   "Lagarde deixará a presidência do BCE em 7 de fevereiro de 2027.",
+   "Larry Fink e André Hoffmann são copresidentes atuais do Fórum Econômico Mundial.",
+   "Klaus Schwab, fundador do Fórum, deixou o cargo em 2023 após denúncias.",
+   "Investigação concluiu que não houve irregularidades por Schwab.",
+   "Pablo Hernández de Cos foi escolhido para suceder Lagarde no BCE em 26 de novembro de 2023.",
+   "A escolha ocorreu em meio a desafios econômicos na Europa."
+  ],
+  "explicacao": [
+   "Christine Lagarde, presidente atual do Banco Central Europeu (BCE), foi eleita presidente do Fórum Econômico Mundial. A decisão unânime do conselho foi anunciada em 4 de fevereiro, com início do mandato previsto para a segunda metade de março, data ainda a ser definida.",
+   "Lagarde anunciou sua saída antecipada do BCE, que ocorrerá em 7 de fevereiro de 2027. Em sua mensagem à equipe do BCE, ela destacou os desafios globais em áreas geopolítica, econômica, tecnológica e climática, ressaltando a importância do diálogo internacional.",
+   "A eleição de Lagarde para o Fórum Econômico Mundial ocorre num contexto em que o fundador Klaus Schwab deixou a presidência no ano passado após denúncias, posteriormente desconstruídas por investigação independente. Larry Fink e André Hoffmann são os atuais copresidentes.",
+   "Pablo Hernández de Cos, ex-presidente do Banco Central da Espanha, foi escolhido em novembro de 2023 para suceder Lagarde no BCE. Sua nomeação ocorre em meio a desafios na política monetária da UE, como inflação e elevada dívida pública."
+  ],
+  "detalhes": [
+   "Quem: Christine Lagarde, francesa e presidente do BCE.",
+   "Quando: Eleita em 4 de fevereiro de 2024; posse em março de 2024; saída do BCE em fevereiro de 2027.",
+   "Onde: Fórum Econômico Mundial organiza o evento anual em Davos.",
+   "Como: Eleita por voto unânime do conselho de administração do Fórum.",
+   "Contexto: Larry Fink e André Hoffmann lideram o Fórum após Schwab.",
+   "Por que: Desafios globais motivam liderança focada na cooperação internacional.",
+   "Comparação: Lagarde sucede Klaus Schwab na presidência do Fórum."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Larry Fink e André Hoffmann, copresidentes do Fórum Econômico Mundial",
+    "oque": "Lagarde é uma líder extraordinária que valoriza cooperação e diálogo para progresso."
+   },
+   {
+    "quem": "Christine Lagarde, presidente do BCE",
+    "oque": "Sinto-me honrada em liderar o Fórum diante dos desafios globais atuais."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "4 de fevereiro de 2024",
+    "oque": "Anúncio da eleição de Christine Lagarde como presidente do Fórum Econômico Mundial."
+   },
+   {
+    "quando": "26 de novembro de 2023",
+    "oque": "Pablo Hernández de Cos escolhido para substituir Lagarde no BCE."
+   },
+   {
+    "quando": "7 de fevereiro de 2027",
+    "oque": "Data prevista para saída oficial de Lagarde da presidência do BCE."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Banco Central Europeu (BCE)",
+    "significado": "Instituição que define a política monetária da zona do euro."
+   },
+   {
+    "termo": "Fórum Econômico Mundial",
+    "significado": "Organização que promove diálogo entre líderes globais em Davos."
+   }
+  ],
+  "pergunta": "Como você acha que a eleição de Lagarde impacta o cenário econômico global?",
+  "tamanhoTexto": 2885,
+  "numeros": [
+   {
+    "valor": "4 de fevereiro de 2024",
+    "rotulo": "Data do anúncio da eleição de Lagarde"
+   },
+   {
+    "valor": "7 de fevereiro de 2027",
+    "rotulo": "Data prevista para saída de Lagarde do BCE"
+   },
+   {
+    "valor": "26 de novembro de 2023",
+    "rotulo": "Data da escolha de Pablo Hernández de Cos para o BCE"
+   },
+   {
+    "valor": "88 anos",
+    "rotulo": "Idade de Klaus Schwab"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "Eleição de Christine",
+  "porQueImporta": "A liderança de Christine Lagarde no Fórum Econômico Mundial indica a importância da cooperação global em desafios econômicos, políticos e climáticos, impactando decisões que influenciam mercados e políticas internacionais.",
+  "impactoMercado": "A transição na presidência do BCE e a eleição de Lagarde no Fórum influenciam confiança e expectativas sobre políticas monetárias europeias e diálogos globais, importantes para investidores e operadores atentos a riscos geopolíticos e econômicos.",
+  "entenda": "O Fórum Econômico Mundial é uma organização que promove debates e cooperação internacional entre líderes políticos e econômicos. Sua presidência guia essas discussões, afetando perspectivas globais que refletem no mercado financeiro.",
+  "observar": "Fique atento à posse de Lagarde no Fórum, prevista para março de 2024, e à transição da presidência do BCE em fevereiro de 2027, além de decisões do BCE com o novo presidente Pablo Hernández de Cos.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders",
+   "Empresários"
+  ],
+  "angulo": "Notícia conecta liderança econômica global e mercado, essencial para entender políticas e decisões que influenciam investimentos, fortalecendo interesse em educação financeira prática.",
+  "gancho": "*Lagarde* assume *Fórum Mundial*",
+  "ideias": [
+   "Por que Lagarde vai liderar o Fórum Econômico Mundial?",
+   "Saiba quem sucederá Lagarde no BCE e seus desafios",
+   "O que o novo presidente do Fórum Econômico Mundial significa para mercados"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Global",
+  "icone": "globo",
+  "fonte": "Estadão Economia",
+  "impacto": "medio",
+  "ordem": 2,
+  "status": "nova",
+  "coletadoEm": "2026-12-04T15:24:32-03:00",
+  "url": "https://www.estadao.com.br/economia/christine-lagarde-presidente-forum-economico-mundial-npr/",
+  "publicadoEm": "2026-12-04T15:08:54-03:00",
+  "data": "2026-12-04",
+  "id": "2026-12-04-04"
+ },
+ {
+  "titulo": "CGI.Br defende regulação ampla e urgente das redes sociais no Brasil",
+  "resumo": "CGI.Br propõe regulação robusta das redes sociais para proteger direitos e eleições 2026. Coordenadora Renata Mielli destaca ausência de marco legal e o papel do STF e TSE no tema.",
+  "fatos": [
+   "CGI.br defende regulação 'geral e robusta' das redes sociais no Brasil.",
+   "Renata Mielli é coordenadora do CGI.br e doutora em Ciências da Comunicação.",
+   "A falta de marco legal levou a decisões do STF e do TSE para suprir o vazio regulatório.",
+   "PL das Fake News (2630/2020) não avançou no Congresso.",
+   "Recomenda-se órgão regulador para fiscalizar plataformas digitais.",
+   "FOCO: Transparência e investigação da isonomia no processo eleitoral 2026.",
+   "Eleições de 2026 reforçam urgência do debate sobre regulação.",
+   "Recomendações incluem monitorar monetização de anúncios antidemocráticos."
+  ],
+  "explicacao": [
+   "O Comitê Gestor da Internet no Brasil (CGI.br), por meio da coordenadora Renata Mielli, defendeu uma regulação ampla e robusta das plataformas digitais para garantir direitos dos usuários, segurança do ambiente digital e proteção da democracia, especialmente diante das eleições de 2026. A proposta inclui criação de um órgão regulador para fiscalizar as empresas.",
+   "A demanda por essa regulamentação cresce pela falta de um marco legal específico que discipline as plataformas digitais, levando a um vazio regulatório preenchido em parte por decisões do Supremo Tribunal Federal (STF) e do Tribunal Superior Eleitoral (TSE). O PL das Fake News (2630/2020), que avançou no debate, não foi aprovado no Congresso.",
+   "A transparência dessas redes sociais é foco do CGI.br, que recomenda investigação de possíveis quebras de isonomia no pleito de 2026, além do monitoramento de instrumentos de monetização e impulsionamento de conteúdos antidemocráticos, como disparos em massa via aplicativos e redes sociais.",
+   "Para avançar, o comitê acredita ser necessária uma discussão pública ampla, com participação social e legislativa, que crie mecanismos permanentes de governança e contemple a moderação protetiva do conteúdo, resguardando a liberdade de expressão e a integridade da informação, garantias essenciais para o Estado Democrático de Direito."
+  ],
+  "detalhes": [
+   "Proposta de regulação busca garantir direitos, segurança e inovação no ambiente digital.",
+   "Renata Mielli destaca ausência de procedimentos para um órgão regulador estatal.",
+   "TSE já criou resoluções para uso das plataformas durante eleições.",
+   "Marco Civil da Internet e LGPD são as legislações vigentes relacionadas.",
+   "Monetização e disparos em massa por apps preocupam e são foco de investigação.",
+   "CGI.br está vinculado ao Ministério da Ciência, Tecnologia e Inovação.",
+   "As recomendações foram discutidas na 10ª Reunião Ordinária do CGI.br em novembro."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Renata Mielli, coordenadora do CGI.br",
+    "oque": "Falta de regras e órgão regulador dificulta fiscalização efetiva das plataformas."
+   },
+   {
+    "quem": "Renata Mielli, coordenadora do CGI.br",
+    "oque": "Moderação deve proteger liberdade de expressão e assegurar acesso a informação de qualidade."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "novembro de 2026",
+    "oque": "10ª Reunião Ordinária do CGI.br debate as propostas de regulação."
+   },
+   {
+    "quando": "2014",
+    "oque": "Marco Civil da Internet é promulgado, iniciando o acompanhamento do tema."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Regulação",
+    "significado": "Conjunto de regras para controlar e orientar funcionamento das redes sociais."
+   },
+   {
+    "termo": "Isonomia",
+    "significado": "Tratamento igual e justo para todos, especialmente em eleições."
+   },
+   {
+    "termo": "Marco Civil da Internet",
+    "significado": "Lei que regula o uso da internet no Brasil desde 2014."
+   }
+  ],
+  "pergunta": "Você acha que as redes sociais precisam de regulação mais rigorosa no Brasil?",
+  "tamanhoTexto": 8826,
+  "numeros": [
+   {
+    "valor": "2630/2020",
+    "rotulo": "Número do PL das Fake News"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "Regulação ampla e",
+  "porQueImporta": "A regulação das redes sociais é vital para garantir direitos digitais, transparência e segurança, especialmente em ano eleitoral. Para quem opera ou investe, entender as normas que podem influenciar o ambiente digital ajuda a compreender riscos, oportunidades e o impacto nas decisões de consumo e comunicação online.",
+  "impactoMercado": "Uma regulação robusta pode afetar plataformas digitais, publicidade online e setores ligados à tecnologia e serviços digitais. Isso pode influenciar a dinâmica de negócios, com maior fiscalização e transparência, alterando o ambiente para anunciantes, usuários e operadores do mercado digital.",
+  "entenda": "O CGI.br é um órgão ligado ao governo que propõe regras para internet no Brasil. A regulação das redes sociais significa criar leis e órgãos para fiscalizar como essas plataformas operam, garantir justiça, transparência e proteger o processo eleitoral contra desinformação e manipulação.",
+  "observar": "Acompanhar possíveis avanços legislativos sobre regulação digital em 2026 e ações do STF e TSE sobre o tema, especialmente para as eleições daquele ano. Monitorar encontros do CGI.br para novas recomendações.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders",
+   "Empresários",
+   "CLT"
+  ],
+  "angulo": "Entender a regulação das redes sociais permite ao público compreender como a governança digital impacta a economia e investimentos, conectado ao conteúdo da faculdade de mercado financeiro e como o ambiente digital influencia decisões financeiras.",
+  "gancho": "*Regulação* nas redes sociais",
+  "ideias": [
+   "Por que o CGI.br pede regulação das redes sociais?",
+   "Como a falta de regras afeta as eleições de 2026?",
+   "O que o PL das Fake News tentou resolver e por que não avançou?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Política monetária",
+  "icone": "escudo",
+  "fonte": "BP Money; Estadão Economia",
+  "impacto": "medio",
+  "ordem": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-04T15:24:32-03:00",
+  "url": "https://bpmoney.com.br/inovacao/tecnologia/cgi-br-regular-redes-sociais-urgente/",
+  "publicadoEm": "2026-12-04T14:50:18-03:00",
+  "data": "2026-12-04",
+  "id": "2026-12-04-05"
+ },
+ {
+  "titulo": "RN abre negociação com descontos de até 70% em dívidas ativas",
+  "resumo": "Procuradoria do RN oferece até 70% de desconto em dívidas ativas, com parcelamento em até 120 vezes. Prazo para adesão vai até 26 de fevereiro de 2027, para pessoas físicas, MEIs e empresas.",
+  "fatos": [
+   "Descontos de até 70% sobre multas, juros e encargos em dívidas ativas.",
+   "Parcelamento disponível em até 120 vezes.",
+   "Públicos contemplados: pessoas físicas, MEIs e empresas.",
+   "Prazo para adesão até 26 de fevereiro de 2027.",
+   "Negociação feita pela plataforma Regularize Mais RN (https://divida.pge.rn.gov.br/regularizemaisrn/)."
+  ],
+  "explicacao": [
+   "A Procuradoria-Geral do Estado do Rio Grande do Norte iniciou uma nova rodada para negociação de débitos inscritos na dívida ativa, que envolve multas, juros e encargos. O programa oferece descontos de até 70% conforme a modalidade e o número de parcelas.",
+   "A iniciativa abrange diversos públicos, incluindo pessoas físicas, microempreendedores individuais (MEIs) e empresas, com possibilidade de parcelar o montante em até 120 vezes, facilitando o pagamento.",
+   "O valor original da dívida não sofre redução; o desconto incide apenas sobre encargos adicionais, o que significa que o principal permanece integral. A negociação acontece pela plataforma digital Regularize Mais RN.",
+   "O prazo para adesão vai até o dia 26 de fevereiro de 2027, oferecendo um período extenso para que os contribuintes regularizem suas pendências com o Estado de forma facilitada."
+  ],
+  "detalhes": [
+   "Quem: Procuradoria-Geral do Estado do Rio Grande do Norte.",
+   "O quê: negociação de débitos inscritos na dívida ativa.",
+   "Desconto: até 70% sobre multas, juros e encargos, sem reduzir o valor principal.",
+   "Parcelamento: até 120 vezes para facilitar o pagamento.",
+   "Abrangência: pessoas físicas, microempreendedores individuais e empresas.",
+   "Meio: plataforma online Regularize Mais RN.",
+   "Prazo final: até 26 de fevereiro de 2027."
+  ],
+  "declaracoes": [],
+  "cronologia": [
+   {
+    "quando": "até 26 de fevereiro de 2027",
+    "oque": "prazo para aderir à negociação dos débitos com desconto"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Dívida ativa",
+    "significado": "Débitos não pagos ao Estado inscritos para cobrança judicial."
+   },
+   {
+    "termo": "Parcelamento",
+    "significado": "Dividir o pagamento em várias vezes."
+   },
+   {
+    "termo": "Multa",
+    "significado": "Penalidade financeira por atraso no pagamento."
+   }
+  ],
+  "pergunta": "Você considera importante usar descontos para quitar dívidas com o Estado?",
+  "tamanhoTexto": 12000,
+  "numeros": [
+   {
+    "valor": "70%",
+    "rotulo": "descontos máximos em multas, juros e encargos"
+   },
+   {
+    "valor": "120",
+    "rotulo": "parcelas máximas para pagamento da dívida"
+   },
+   {
+    "valor": "2027-02-26",
+    "rotulo": "prazo final para adesão à negociação"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "70% de desconto",
+  "porQueImporta": "Essa negociação oferece uma chance significativa para quem tem dívidas com o estado do RN, reduzindo multas e juros em até 70% e facilitando o pagamento com parcelamentos longos, impactando a saúde financeira do contribuinte e possibilitando regularização fiscal.",
+  "impactoMercado": "Com a regularização de dívidas, espera-se um aumento na arrecadação do Estado do RN e maior segurança jurídica para contribuintes e empresas, influenciando positivamente o ambiente de negócios local e a confiança no sistema tributário.",
+  "entenda": "Dívida ativa é o conjunto de débitos tributários inscritos pelo Estado quando não são pagos no prazo. A negociação permite descontos nos encargos que aumentam o valor final, mas o valor principal da dívida permanece igual.",
+  "observar": "Fique atento ao prazo final de adesão que vai até 26 de fevereiro de 2027 e consulte a plataforma Regularize Mais RN para verificar as condições específicas para o seu caso.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Empresários",
+   "CLT"
+  ],
+  "angulo": "Essa notícia mostra como o conhecimento das políticas públicas e tributos pode ajudar a planejar melhor a gestão financeira pessoal e empresarial, destacando a importância de entender o funcionamento do mercado financeiro e as oportunidades legais para regularizar pendências.",
+  "gancho": "*Descontos* em dívidas no RN",
+  "ideias": [
+   "Como negociar suas dívidas com até 70% de desconto no RN",
+   "Parcelamento em até 120 vezes: entenda a oferta do RN",
+   "Passo a passo para usar a plataforma Regularize Mais RN"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Economia",
+  "icone": "cadeado",
+  "fonte": "Blog Lucas Tavares",
+  "impacto": "medio",
+  "ordem": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-04T15:24:32-03:00",
+  "url": "https://bloglucastavares.com/2026/12/04/rn-oferece-descontos-de-ate-70-para-negociacao-de-dividas-com-o-estado/",
+  "publicadoEm": "2026-12-04T15:13:16-03:00",
+  "data": "2026-12-04",
+  "id": "2026-12-04-06"
+ },
+ {
+  "tipo": "sinal",
+  "slug": "what-price-will-ethereum-hit-in-december-2026",
+  "titulo": "Mercado vê 88.5% de chance do Ethereum subindo para 1.600",
+  "resumo": "As apostas sobre o preço do Ethereum são baseadas em expectativas do mercado, não previsões oficiais.",
+  "probs": [
+   {
+    "opcao": "↑ 1,600",
+    "prob": 88.5
+   },
+   {
+    "opcao": "↓ 1,500",
+    "prob": 74.0
+   },
+   {
+    "opcao": "↑ 1,700",
+    "prob": 62.5
+   },
+   {
+    "opcao": "↓ 1,400",
+    "prob": 61.5
+   }
+  ],
+  "prazo": "2027-01-01",
+  "volume24h": "US$ 265 mil",
+  "fatos": [
+   "↑ 1,600: 88,5%",
+   "↓ 1,500: 74,0%",
+   "↑ 1,700: 62,5%",
+   "↓ 1,400: 61,5%"
+  ],
+  "numeros": [
+   {
+    "valor": "88,5%",
+    "rotulo": "↑ 1,600"
+   },
+   {
+    "valor": "74,0%",
+    "rotulo": "↓ 1,500"
+   },
+   {
+    "valor": "62,5%",
+    "rotulo": "↑ 1,700"
+   },
+   {
+    "valor": "61,5%",
+    "rotulo": "↓ 1,400"
+   }
+  ],
+  "destaque": "88,5%",
+  "gancho": "*Expectativa de preço* do Ethereum",
+  "entenda": "Mudanças no preço da Ethereum podem ser influenciadas por inovações tecnológicas e tendências de mercado.",
+  "categoria": "Previsões",
+  "icone": "alvo",
+  "impacto": "medio",
+  "ordem": 50,
+  "fonte": "Polymarket (mercado de previsões)",
+  "url": "https://polymarket.com/event/what-price-will-ethereum-hit-in-december-2026",
+  "publicadoEm": "2026-12-04T15:24:32-03:00",
+  "horaEstimada": true,
+  "coletadoEm": "2026-12-04T15:24:32-03:00",
+  "data": "2026-12-04",
+  "status": "nova",
+  "id": "2026-12-04-p2"
+ },
+ {
   "titulo": "Ibovespa reage ao payroll dos EUA; RBIR11 anuncia amortização de R$ 9 mi",
   "resumo": "Ibovespa segue Wall Street após relatório de empregos dos EUA, payroll, de novembro. RB Capital Desenvolvimento Residencial IV (RBIR11) fará amortização extraordinária de capital de R$ 9 milhões, R$ 5,88 por cota, pagamento em 18 de dezembro.",
   "fatos": [
@@ -3634,53 +4298,53 @@
  {
   "tipo": "sinal",
   "slug": "what-price-will-bitcoin-hit-november-30-december-6-2026",
-  "titulo": "Mercado de previsões vê 77.5% de chance do Bitcoin atingir 62,000 entre 30 de novembro e 6 de",
-  "resumo": "Os participantes acreditam que existe uma alta probabilidade do Bitcoin alcançar um preço considerável nesse período.",
+  "titulo": "Mercado vê 61.8% de chance do Bitcoin caindo para abaixo de 48.000",
+  "resumo": "As cadeias de preços do Bitcoin são estimativas de apostas, não previsões oficiais.",
   "probs": [
    {
-    "opcao": "↑ 62,000",
-    "prob": 77.5
+    "opcao": "↓ 48,000",
+    "prob": 61.8
    },
    {
-    "opcao": "↑ 64,000",
+    "opcao": "↑ 52,000",
+    "prob": 51.5
+   },
+   {
+    "opcao": "↑ 54,000",
     "prob": 39.5
    },
    {
-    "opcao": "↓ 56,000",
-    "prob": 19.0
-   },
-   {
-    "opcao": "↑ 66,000",
-    "prob": 16.5
+    "opcao": "↓ 46,000",
+    "prob": 33.6
    }
   ],
   "prazo": "2026-12-07",
-  "volume24h": "US$ 369 mil",
+  "volume24h": "US$ 931 mil",
   "fatos": [
-   "↑ 62,000: 77,5%",
-   "↑ 64,000: 39,5%",
-   "↓ 56,000: 19,0%",
-   "↑ 66,000: 16,5%"
+   "↓ 48,000: 61,8%",
+   "↑ 52,000: 51,5%",
+   "↑ 54,000: 39,5%",
+   "↓ 46,000: 33,6%"
   ],
   "numeros": [
    {
-    "valor": "77,5%",
-    "rotulo": "↑ 62,000"
+    "valor": "61,8%",
+    "rotulo": "↓ 48,000"
+   },
+   {
+    "valor": "51,5%",
+    "rotulo": "↑ 52,000"
    },
    {
     "valor": "39,5%",
-    "rotulo": "↑ 64,000"
+    "rotulo": "↑ 54,000"
    },
    {
-    "valor": "19,0%",
-    "rotulo": "↓ 56,000"
-   },
-   {
-    "valor": "16,5%",
-    "rotulo": "↑ 66,000"
+    "valor": "33,6%",
+    "rotulo": "↓ 46,000"
    }
   ],
-  "destaque": "77,5%",
+  "destaque": "61,8%",
   "gancho": "*Expectativas positivas* para Bitcoin",
   "entenda": "O preço do Bitcoin é afetado por fatores de mercado, como a adoção crescente e a especulação forte.",
   "categoria": "Previsões",
@@ -3693,8 +4357,9 @@
   "horaEstimada": true,
   "coletadoEm": "2026-12-01T07:10:52-03:00",
   "data": "2026-12-01",
-  "status": "nova",
-  "id": "2026-12-01-p4"
+  "status": "atualizada",
+  "id": "2026-12-01-p4",
+  "atualizadoEm": "2026-12-04T15:24:32-03:00"
  },
  {
   "titulo": "Ibovespa sobe 6% em novembro com alta de 127% da Magazine Luiza",
