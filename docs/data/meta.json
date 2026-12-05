@@ -1,13 +1,14 @@
 {
  "coleta": {
-  "ultimaColeta": "2026-12-05T15:26:11-03:00",
-  "novas": 9,
+  "ultimaColeta": "2026-12-05T19:28:15-03:00",
+  "novas": 3,
   "atualizadas": 1,
   "status": "ok",
-  "mensagem": "9 nova(s) e 1 atualizada(s): Criptomoedas em alerta: queda e segurança; Dólar e Bolsa: R$ 5,70 e queda; Risco de recessão cresce.",
+  "mensagem": "3 nova(s) e 1 atualizada(s): DLT no mercado de capitais; Mercosul em risco: acordos e tensões.",
   "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-05T19:28:15-03:00",
    "2026-12-05T15:26:11-03:00",
    "2026-12-05T00:04:48-03:00",
    "2026-12-04T19:44:22-03:00",
@@ -18,12 +19,11 @@
    "2026-12-03T09:04:22-03:00",
    "2026-12-02T14:00:31-03:00",
    "2026-12-02T10:16:42-03:00",
-   "2026-12-02T04:17:31-03:00",
-   "2026-12-01T07:10:52-03:00"
+   "2026-12-02T04:17:31-03:00"
   ],
   "modelo": "gpt-4o-mini",
   "modeloEscrita": "gpt-4.1-mini",
-  "textosCompletos": 13
+  "textosCompletos": 5
  },
  "placar": {
   "itens": [
@@ -48,8 +48,8 @@
    {
     "k": "BTC",
     "nome": "Bitcoin",
-    "v": "US$ 44,0 mil",
-    "var": "-11,67%"
+    "v": "US$ 43,7 mil",
+    "var": "-9,11%"
    },
    {
     "k": "SPX",
@@ -89,13 +89,13 @@
    }
   ],
   "obs": "Último fechamento",
-  "hora": "sáb 15h",
+  "hora": "sáb 19h",
   "data": "2026-12-05",
-  "atualizadoEm": "2026-12-05T15:26:11-03:00",
+  "atualizadoEm": "2026-12-05T19:28:15-03:00",
   "ibov": "170.284",
   "ibovVar": "-0,25%",
   "dolar": "R$ 5,70",
   "dolarVar": "+0,74%",
-  "btc": "US$ 44,0 mil"
+  "btc": "US$ 43,7 mil"
  }
 }

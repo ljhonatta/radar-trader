@@ -1,5 +1,300 @@
 [
  {
+  "titulo": "CVM aprova redes de teste ABToken no Programa Piloto DLT",
+  "resumo": "CVM autorizou redes de teste da ABToken para avaliar tecnologia DLT na liquidação de ativos digitais. Testes incluem supervisão de operações confidenciais com relatórios quinzenais à autarquia.",
+  "fatos": [
+   "CVM admitiu redes de teste da ABToken para o Programa Piloto DLT.",
+   "A autorização segue a Resolução CVM nº 249/2026.",
+   "As redes de teste envolvem Propostas 1 e 2 da ABToken.",
+   "Testes contemplam a entrega contra pagamento (DvP).",
+   "Relatórios quinzenais deverão ser enviados à CVM.",
+   "Supervisão de operações confidenciais será possibilitada via chave de auditoria da CVM.",
+   "Teste permite verificar saldos antes e depois da liquidação.",
+   "Operações podem ser rejeitadas por insuficiência de saldo e isso será monitorado.",
+   "ABToken busca desenvolver infraestrutura de tokenização no Brasil."
+  ],
+  "explicacao": [
+   "A Comissão de Valores Mobiliários (CVM) admitiu as redes de teste das Propostas 1 e 2, da Associação Brasileira de Tokenização e Ativos Digitais (ABToken), no Programa Piloto DLT, conforme a Resolução CVM nº 249/2026. Isso permite testar a tecnologia de registro distribuído no mercado de capitais brasileiro.",
+   "Esses testes visam avaliar operações como entrega contra pagamento (DvP), permitindo à CVM verificar saldos antes e depois da liquidação, e examinar rejeição de operações por saldo insuficiente. Também avaliariam mecanismos para supervisão de operações confidenciais pela autarquia.",
+   "O objetivo é comprovar, com evidências e em ambiente controlado, que a tokenização pode aumentar a eficiência das operações financeiras sem comprometer a confidencialidade dos dados ou a capacidade de supervisão regulatória.",
+   "A etapa contempla o envio de relatórios quinzenais para a CVM, garantindo monitoramento independente dos testes. Para o futuro, esse avanço pode modernizar o mercado financeiro, fortalecendo a segurança e transparência em operações com ativos digitais."
+  ],
+  "detalhes": [
+   "A ABToken é a Associação Brasileira de Tokenização e Ativos Digitais responsável pelos projetos.",
+   "Programa Piloto DLT é uma iniciativa para testar DLT no mercado brasileiro.",
+   "Relatórios quinzenais são documentos oficiais que mostram os resultados dos testes à CVM.",
+   "Entrega contra pagamento (DvP) é mecanismo que garante troca simultânea entre ativo e pagamento.",
+   "Supervisão com chave de auditoria permite acesso da CVM a dados cifrados sem violar a confidencialidade.",
+   "A Resolução CVM nº 249/2026 regula o Programa Piloto DLT.",
+   "A etapa aprovada permite que a CVM valide, com evidências, a efetividade dos testes."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Regina Pedroso, diretora executiva da ABToken",
+    "oque": "Nosso objetivo é demonstrar a eficiência da tecnologia sem comprometer a confidencialidade e supervisão da CVM."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "2026",
+    "oque": "CVM publica Resolução nº 249 autorizando Programa Piloto DLT"
+   },
+   {
+    "quando": "atualidade",
+    "oque": "CVM admite redes de teste da ABToken para execução no Programa Piloto DLT"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "DLT",
+    "significado": "Tecnologia que registra dados distribuídos em várias redes simultaneamente"
+   },
+   {
+    "termo": "Tokenização",
+    "significado": "Transformar ativos tradicionais em digitais para facilitar negociação"
+   },
+   {
+    "termo": "Entrega contra pagamento (DvP)",
+    "significado": "Garantia de troca simultânea entre ativo e pagamento"
+   }
+  ],
+  "pergunta": "Como você vê o papel da tecnologia DLT para o futuro do mercado financeiro brasileiro?",
+  "tamanhoTexto": 5102,
+  "numeros": [
+   {
+    "valor": "249/2026",
+    "rotulo": "Número e ano da Resolução da CVM que autoriza o programa"
+   },
+   {
+    "valor": "quinzenais",
+    "rotulo": "Periodicidade de envio dos relatórios à CVM"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "Redes de teste",
+  "porQueImporta": "Essa autorização da CVM é crucial para quem opera ou pretende operar com ativos digitais, pois abre caminho para a adoção segura e regulada da tokenização no mercado brasileiro, equilibrando eficiência e supervisão. O projeto também demonstra como a regulação avança para acompanhar inovações tecnológicas.",
+  "impactoMercado": "A execução dos testes no Programa Piloto DLT pode acelerar a modernização do mercado de capitais, favorecendo a liquidação de ativos digitais com maior transparência e segurança. Investidores e instituições poderão contar com processos mais eficientes e fiscalização aprimorada.",
+  "entenda": "DLT é a sigla para tecnologia de registro distribuído, que registra operações em múltiplos computadores para garantir segurança e transparência. A entrega contra pagamento (DvP) assegura que a transferência de ativos só ocorra se o pagamento for efetivado, evitando riscos nas transações.",
+  "observar": "Acompanhar os relatórios quinzenais da ABToken enviados à CVM pode mostrar avanços e desafios nos testes, assim como futuras regulamentações que ampliem o uso da tecnologia DLT no mercado de capitais.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders"
+  ],
+  "angulo": "Explicamos como a autorização da CVM para testes com tecnologia DLT aproxima o mercado financeiro brasileiro das inovações digitais seguras, estimulando o aprendizado e a prática para operadores e interessados.",
+  "gancho": "*DLT* no mercado de capitais",
+  "ideias": [
+   "O que é o Programa Piloto DLT da CVM?",
+   "Como funciona a entrega contra pagamento em ativos digitais?",
+   "Por que a supervisão confidencial é importante para o mercado financeiro?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Cripto",
+  "icone": "cadeado",
+  "fonte": "Livecoins (cripto); InfoMoney",
+  "impacto": "alto",
+  "ordem": 1,
+  "status": "nova",
+  "coletadoEm": "2026-12-05T19:28:15-03:00",
+  "url": "https://livecoins.com.br/cvm-admite-redes-de-teste-da-abtoken-no-programa-piloto-dlt/",
+  "publicadoEm": "2026-12-05T19:15:17-03:00",
+  "data": "2026-12-05",
+  "id": "2026-12-05-10"
+ },
+ {
+  "titulo": "Lula critica sócios do Mercosul e ameaça rever acordos comerciais",
+  "resumo": "Na cúpula de 4/12 em Montevidéu, Lula acusou membros do Mercosul de violar regras ao negociar separadamente e anunciou que Brasil poderá fechar acordos sozinho.",
+  "fatos": [
+   "Cúpula do Mercosul foi em 4 de dezembro de 2026, em Montevidéu, Uruguai.",
+   "Brasil acusa sócios de violar o artigo 1º do Tratado de Assunção.",
+   "Argentina fechou acordo comercial com os EUA no início de 2026.",
+   "Negociações conjuntas do Mercosul com Canadá, Índia, Coreia e Japão estão paralisadas.",
+   "Presidência do Mercosul passa do Uruguai para a Argentina por seis meses.",
+   "Lula anunciou que Brasil pode negociar acordos comerciais sozinho.",
+   "Presidente do Uruguai defende flexibilidade para acordos individuais.",
+   "Lula criticou medidas europeias contra carne, frango e aço do Mercosul.",
+   "Lula propõe revisar regras de origem e tarifa externa comum do bloco.",
+   "Javier Milei defende direito da Argentina negociar sem o Mercosul."
+  ],
+  "explicacao": [
+   "Durante a 69ª cúpula do Mercosul em Montevidéu no dia 4 de dezembro de 2026, o presidente Lula criticou sócios do bloco por negociações comerciais independentes, violando a união aduaneira prevista no Tratado de Assunção. Ele ressaltou que acordos externos devem ser feitos de forma conjunta e anunciou que o Brasil poderá passar a negociar com terceiros isoladamente.",
+   "O motivo das críticas é o recente acordo da Argentina com os EUA, que ainda aguarda aprovação no Congresso. Lula afirmou que essas negociações paralelas abrem espaço para a triangulação comercial, comprometendo a proteção do mercado interno e a política comum do bloco.",
+   "Esse cenário indica um desgaste da coesão do Mercosul, com tensões internas evidentes, sobretudo entre Brasil e Argentina. Ouro sócio, o Uruguai, sugere maior flexibilidade para casos de falta de consenso, mas Lula defende o fortalecimento das regras e pressiona para manter a união aduaneira intacta.",
+   "Com a presidência do bloco passando ao governo argentino, a disputa sobre o formato das negociações pode provocar revisões nas regras de origem e tarifas. Caso os acordos paralelos persistam, o Brasil considera adotar retaliações e negociar isoladamente, mantendo portas abertas a outros parceiros."
+  ],
+  "detalhes": [
+   "A cúpula reuniu os presidentes Lula (Brasil), Javier Milei (Argentina), Yamandú Orsi (Uruguai), Pedro Alliana (Paraguai) e Rodrigo Paz (Bolívia).",
+   "O Tratado de Assunção obriga negociações comerciais com terceiros a serem feitas conjuntamente.",
+   "A decisão número 32 de 2000 reforça essa política comercial comum no Mercosul.",
+   "Lula não citou nomes diretamente, mas apontou possíveis violações pela Argentina.",
+   "O acordo Argentina-EUA ainda depende de aprovação do Congresso argentino.",
+   "Mercosul negocia acordos de livre comércio com países como Canadá, Índia, Coreia do Sul e Japão.",
+   "Javier Milei afirma que o tratado não exige unanimidade a cada negociação."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Luiz Inácio Lula da Silva, presidente do Brasil",
+    "oque": "Alguns sócios violam regras e abrem mão do Mercosul, fragilizando a união aduaneira."
+   },
+   {
+    "quem": "Javier Milei, presidente da Argentina",
+    "oque": "Tratado não obriga que todas as negociações sejam feitas em bloco e com unanimidade."
+   },
+   {
+    "quem": "Yamandú Orsi, presidente do Uruguai",
+    "oque": "Flexibilidade é necessária para negociar quando não há consenso no Mercosul."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "Início de 2026",
+    "oque": "Argentina fechou acordo comercial com os EUA"
+   },
+   {
+    "quando": "4 de dezembro de 2026",
+    "oque": "69ª cúpula do Mercosul em Montevidéu com críticas e ameaças de revisão"
+   },
+   {
+    "quando": "Após cúpula de dezembro de 2026",
+    "oque": "Brasil anuncia possibilidade de negociar acordos sozinho"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "União aduaneira",
+    "significado": "Zona com tarifa externa comum entre países membros para comércio com o resto do mundo."
+   },
+   {
+    "termo": "Tratado de Assunção",
+    "significado": "Acordo que criou o Mercosul e regula suas políticas e funcionamento."
+   },
+   {
+    "termo": "Triangulação comercial",
+    "significado": "Quando produtos entram por país do bloco com tarifa menor que o país real destinatário."
+   }
+  ],
+  "pergunta": "Você acha que o Mercosul deve permitir acordos comerciais individuais?",
+  "tamanhoTexto": 6151,
+  "numeros": [
+   {
+    "valor": "69ª",
+    "rotulo": "cúpula do Mercosul realizada"
+   },
+   {
+    "valor": "2000",
+    "rotulo": "decisão que reafirma negociacões conjuntas no Mercosul"
+   },
+   {
+    "valor": "6 meses",
+    "rotulo": "duração da presidência argentina no Mercosul"
+   },
+   {
+    "valor": "35 anos",
+    "rotulo": "existência do Mercosul até 2026"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "Brasil ameaça negociar",
+  "porQueImporta": "A coesão do Mercosul impacta diretamente o comércio regional e as políticas tarifárias, afetando as condições de mercado para importadores e exportadores. Para quem investe, acompanhar essas tensões ajuda a entender riscos políticos e possíveis mudanças nas regras comerciais do bloco.",
+  "impactoMercado": "A possibilidade de negociações individuais pode alterar dinâmica competitiva e tarifas entre os países do Mercosul, influenciando setores como agronegócio e indústria. A instabilidade no bloco e retaliações tarifárias também afetam o ambiente de negócios e investimentos na região.",
+  "entenda": "O Mercosul é uma união aduaneira formada por países do Mercosul que devem negociar acordos comerciais em comum. Isso significa que os sócios devem acertar tratados com terceiros juntos, mantendo uma política única para tarifas e comércio exterior, evitando triangulação comercial e conflitos internos.",
+  "observar": "Fique de olho na evolução das negociações entre Mercosul e Canadá, Índia, Coreia e Japão, e se realmente o Brasil começará a negociar sozinho. A próxima avaliação da presidência argentina e os posicionamentos políticos são decisivos para o futuro do bloco.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Empresários"
+  ],
+  "angulo": "A notícia mostra as tensões internas do Mercosul e seus efeitos sobre o comércio regional, ajudando a entender como políticas comerciais impactam mercados e oportunidades, e mostra a importância de conhecer o funcionamento do mercado financeiro e seus blocos.",
+  "gancho": "*Mercosul* em risco: acordos e tensões",
+  "ideias": [
+   "Como o Mercosul pode mudar após a cúpula de 2026?",
+   "Entenda as regras para acordos comerciais no Mercosul",
+   "O que a disputa entre Brasil e Argentina significa para o mercado?"
+  ],
+  "formatos": [
+   "Carrossel"
+  ],
+  "categoria": "Política monetária",
+  "icone": "globo",
+  "fonte": "InfoMoney",
+  "impacto": "alto",
+  "ordem": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-05T19:28:15-03:00",
+  "url": "https://www.infomoney.com.br/mundo/lula-acusa-paises-do-mercosul-de-violar-acordo-e-ameaca-revisar-regras/",
+  "publicadoEm": "2026-12-05T17:44:10-03:00",
+  "data": "2026-12-05",
+  "id": "2026-12-05-11"
+ },
+ {
+  "tipo": "sinal",
+  "slug": "fed-decision-in-january-20260729233815502",
+  "titulo": "Mercado de previsões vê 53,5% de chance de aumento de 25 bps pelo Fed em janeiro",
+  "resumo": "Expectativas de apostadores indicam possibilidade de aumento na próxima reunião, não uma previsão oficial.",
+  "probs": [
+   {
+    "opcao": "Aumento de 25 bps",
+    "prob": 53.5
+   },
+   {
+    "opcao": "Sem mudança",
+    "prob": 40.5
+   },
+   {
+    "opcao": "Redução de 25 bps",
+    "prob": 1.7
+   },
+   {
+    "opcao": "Aumento de 50+ bps",
+    "prob": 1.5
+   }
+  ],
+  "prazo": "2027-01-28",
+  "volume24h": "US$ 71 mil",
+  "fatos": [
+   "Aumento de 25 bps: 53,5%",
+   "Sem mudança: 40,5%",
+   "Redução de 25 bps: 1,7%",
+   "Aumento de 50+ bps: 1,5%"
+  ],
+  "numeros": [
+   {
+    "valor": "53,5%",
+    "rotulo": "Aumento de 25 bps"
+   },
+   {
+    "valor": "40,5%",
+    "rotulo": "Sem mudança"
+   },
+   {
+    "valor": "1,7%",
+    "rotulo": "Redução de 25 bps"
+   },
+   {
+    "valor": "1,5%",
+    "rotulo": "Aumento de 50+ bps"
+   }
+  ],
+  "destaque": "53,5%",
+  "gancho": "*O que esperar* em janeiro?",
+  "entenda": "Decisões do Fed sobre taxas podem alterar a confiança do consumidor e o cenário econômico mais amplo.",
+  "categoria": "Previsões",
+  "icone": "alvo",
+  "impacto": "medio",
+  "ordem": 50,
+  "fonte": "Polymarket (mercado de previsões)",
+  "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+  "publicadoEm": "2026-12-05T19:28:15-03:00",
+  "horaEstimada": true,
+  "coletadoEm": "2026-12-05T19:28:15-03:00",
+  "data": "2026-12-05",
+  "status": "nova",
+  "id": "2026-12-05-p2"
+ },
+ {
   "titulo": "Mercado cripto perde US$ 242 bi após alerta dos EUA sobre segurança digital",
   "resumo": "Criptomoedas recuam US$ 242 bilhões em 24h com bitcoin caindo 14,4%. Alerta da NSA sobre vulnerabilidade cripto alimenta incertezas.",
   "fatos": [
@@ -5239,53 +5534,53 @@
  {
   "tipo": "sinal",
   "slug": "what-price-will-bitcoin-hit-in-december-2026",
-  "titulo": "Mercado de previsões vê 85% de chance de Bitcoin abaixo de 50.000 em dezembro",
-  "resumo": "Apostadores consideram forte a probabilidade de o Bitcoin não atingir a marca de 50.000 até dezembro de 2026.",
+  "titulo": "Mercado de previsões vê 90,5% de chance do Bitcoin cair para abaixo de 42.500 USD em dezembro",
+  "resumo": "Análise do mercado de apostas sugere queda acentuada do Bitcoin, não uma previsão oficial.",
   "probs": [
    {
-    "opcao": "abaixo de 50.000",
-    "prob": 85.0
+    "opcao": "↓ 42,500",
+    "prob": 90.5
    },
    {
-    "opcao": "acima de 55.000",
-    "prob": 72.5
+    "opcao": "↑ 45,000",
+    "prob": 80.5
    },
    {
-    "opcao": "abaixo de 47.500",
-    "prob": 64.5
+    "opcao": "↑ 47,500",
+    "prob": 69.5
    },
    {
-    "opcao": "acima de 57.500",
-    "prob": 55.5
+    "opcao": "↓ 40,000",
+    "prob": 67.6
    }
   ],
   "prazo": "2027-01-01",
-  "volume24h": "US$ 875 mil",
+  "volume24h": "US$ 901 mil",
   "fatos": [
-   "abaixo de 50.000: 85,0%",
-   "acima de 55.000: 72,5%",
-   "abaixo de 47.500: 64,5%",
-   "acima de 57.500: 55,5%"
+   "↓ 42,500: 90,5%",
+   "↑ 45,000: 80,5%",
+   "↑ 47,500: 69,5%",
+   "↓ 40,000: 67,6%"
   ],
   "numeros": [
    {
-    "valor": "85,0%",
-    "rotulo": "abaixo de 50.000"
+    "valor": "90,5%",
+    "rotulo": "↓ 42,500"
    },
    {
-    "valor": "72,5%",
-    "rotulo": "acima de 55.000"
+    "valor": "80,5%",
+    "rotulo": "↑ 45,000"
    },
    {
-    "valor": "64,5%",
-    "rotulo": "abaixo de 47.500"
+    "valor": "69,5%",
+    "rotulo": "↑ 47,500"
    },
    {
-    "valor": "55,5%",
-    "rotulo": "acima de 57.500"
+    "valor": "67,6%",
+    "rotulo": "↓ 40,000"
    }
   ],
-  "destaque": "85,0%",
+  "destaque": "90,5%",
   "gancho": "*Futuro do Bitcoin* debate.",
   "entenda": "Os preços do Bitcoin são influenciados por fatores como demanda, segurança do mercado e mudanças na regulamentação.",
   "categoria": "Previsões",
@@ -5300,7 +5595,7 @@
   "data": "2026-12-02",
   "status": "atualizada",
   "id": "2026-12-02-p1",
-  "atualizadoEm": "2026-12-04T07:48:21-03:00"
+  "atualizadoEm": "2026-12-05T19:28:15-03:00"
  },
  {
   "titulo": "Ibovespa busca média de 200 dias; Bitcoin testa suporte decisivo",
