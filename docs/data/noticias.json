@@ -1,5 +1,1172 @@
 [
  {
+  "titulo": "Mercado cripto perde US$ 242 bi após alerta dos EUA sobre segurança digital",
+  "resumo": "Criptomoedas recuam US$ 242 bilhões em 24h com bitcoin caindo 14,4%. Alerta da NSA sobre vulnerabilidade cripto alimenta incertezas.",
+  "fatos": [
+   "Mercado cripto perdeu US$ 242 bilhões em menos de 24 horas.",
+   "Bitcoin caiu 14,4% em 5 de dezembro, valendo US$ 43.296,32.",
+   "Valor total do mercado caiu de US$ 1,917 trilhão para US$ 1,675 trilhão.",
+   "NSA alertou sobre vulnerabilidade das técnicas de criptografia para ataques quânticos.",
+   "Desenvolvedores propuseram atualização de software do bitcoin para segurança.",
+   "Retiradas líquidas em ETFs de bitcoin somaram US$ 716 milhões em um dia.",
+   "Liquidações em contratos futuros de cripto ultrapassaram US$ 4 bilhões.",
+   "Ethereum caiu 12%, Solana 14,29% e XRP 6,47% no mesmo período.",
+   "Índice de medo e ganância permanece em zona de extremo medo."
+  ],
+  "explicacao": [
+   "O mercado de criptomoedas sofreu uma queda expressiva de US$ 242 bilhões em menos de 24 horas, após alerta da Agência de Segurança Nacional dos Estados Unidos (NSA) sobre vulnerabilidades nas técnicas de criptografia usadas para proteger dados online. Em 5 de dezembro de 2026, o bitcoin caiu 14,4%, chegando a US$ 43.296,32.",
+   "O alerta da NSA chamou a atenção para o risco futuro de ataques por computadores quânticos, que podem quebrar as proteções atuais das chaves privadas usadas nas transações de bitcoin e outras criptomoedas. Essa ameaça tecnológica gera temor de roubo irreversível pelos investidores.",
+   "Diante da descentralização do bitcoin, a atualização de segurança exigiria coordenação global e migração dos investidores para carteiras mais seguras, o que é complexo. Enquanto isso, a incerteza prejudica o sentimento do mercado, que reage com liquidações e retiradas de fundos.",
+   "No curto prazo, investidores monitoram o desdobramento da atualização técnica, fluxos em ETFs e decisões do Federal Reserve americano que influenciam o apetite por risco e a volatilidade das criptomoedas."
+  ],
+  "detalhes": [
+   "A queda se deu em 5 de dezembro de 2026, com bitcoin próximo aos US$ 43 mil.",
+   "O alerta da NSA não indica ameaça imediata, mas estimula acelerar novas proteções.",
+   "Computadores quânticos podem resolver problemas matemáticos inacessíveis hoje.",
+   "Proposta de atualização envolveria migração para carteiras digitais mais seguras.",
+   "O mercado cripto reagiu também a saídas expressivas de ETFs e revisões negativas de projeções.",
+   "Pressões macroeconômicas, como esperado aumento de juros pelo Fed, agravam cenário.",
+   "Bitcoin foi cotado perto de R$ 250–260 mil, com impacto do dólar frente ao real."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Agência de Segurança Nacional dos EUA (NSA)",
+    "oque": "Alertou que criptografia atual pode ser vulnerável a ataques de computadores quânticos."
+   },
+   {
+    "quem": "Desenvolvedores do bitcoin (sugerido pela Associated Press)",
+    "oque": "Propuseram atualização de software para reforçar a segurança das carteiras digitais."
+   },
+   {
+    "quem": "Analistas do mercado (citação geral)",
+    "oque": "Descreveram o dia como de capitulação em larga escala nas criptomoedas."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "4 de dezembro de 2026",
+    "oque": "Bitcoin valia US$ 50.562,79 antes da queda."
+   },
+   {
+    "quando": "5 de dezembro de 2026",
+    "oque": "Bitcoin caiu 14,4%, influenciado por alerta da NSA e saídas de ETFs."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Criptografia",
+    "significado": "Técnica que protege dados digitais tornando-os ilegíveis para quem não tem a chave."
+   },
+   {
+    "termo": "Computador quântico",
+    "significado": "Máquina que processa informações em nível quântico para resolver problemas complexos."
+   },
+   {
+    "termo": "Chave privada",
+    "significado": "Senha digital que autoriza movimentações em carteiras de criptomoedas."
+   }
+  ],
+  "pergunta": "Você acha que a criptografia atual das criptomoedas ainda é segura diante da tecnologia quântica?",
+  "tamanhoTexto": 15648,
+  "numeros": [
+   {
+    "valor": "242 bilhões",
+    "rotulo": "Perda do mercado cripto em dólares em 24 horas"
+   },
+   {
+    "valor": "14,4%",
+    "rotulo": "Queda do bitcoin em 5 de dezembro"
+   },
+   {
+    "valor": "1,675 trilhão",
+    "rotulo": "Valor total do mercado cripto após queda (em dólares)"
+   },
+   {
+    "valor": "716 milhões",
+    "rotulo": "Retiradas líquidas em ETFs de bitcoin em um dia, em dólares"
+   },
+   {
+    "valor": "4 bilhões",
+    "rotulo": "Liquidações em contratos futuros de criptomoedas, em dólares"
+   },
+   {
+    "valor": "43.296,32",
+    "rotulo": "Cotação do bitcoin em dólares em 5 de dezembro"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "Bitcoin",
+    "antes": "US$ 50.562,79 em 4/12/2026",
+    "depois": "US$ 43.296,32 em 5/12/2026"
+   },
+   {
+    "item": "Valor total do mercado cripto",
+    "antes": "US$ 1,917 trilhão em 4/12/2026",
+    "depois": "US$ 1,675 trilhão em 5/12/2026"
+   }
+  ],
+  "destaque": "US$ 242 bilhões",
+  "porQueImporta": "Alerta da NSA expõe fragilidades futuras na segurança de criptomoedas, afetando a confiança e a percepção de risco dos investidores, a base para a proteção do ativo digital, que depende da criptografia para garantir a posse e transações sem intermediários.",
+  "impactoMercado": "A queda generalizada nas criptomoedas indica volatilidade elevada, impactando fundos, ETFs e contratos futuros. O cenário reforça a atenção em setores tecnológicos e pode influenciar ativos relacionados à inovação, além de manter investidores cautelosos em relação ao risco e liquidez no mercado digital.",
+  "entenda": "Bitcoin e outras criptomoedas usam criptografia para proteger as transações e assegurar que apenas o dono da chave privada possa movimentar os recursos. Computadores quânticos podem quebrar essas proteções no futuro, exigindo melhorias no software para garantir segurança e evitar roubos irreversíveis.",
+  "observar": "Acompanhe futuras discussões sobre atualizações no software do bitcoin, fluxos de ETFs, liquidações nos mercados futuros e decisões do Federal Reserve, que podem influenciar o sentimento e a direção dos preços das criptomoedas.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders"
+  ],
+  "angulo": "Essa notícia explica o impacto de avanços tecnológicos e alertas oficiais na segurança das criptomoedas, despertando o interesse em entender riscos, segurança digital e o funcionamento do mercado cripto, tema fundamental na faculdade de mercado financeiro.",
+  "gancho": "*Criptomoedas* em alerta: queda e segurança",
+  "ideias": [
+   "Por que o bitcoin caiu 14% em um dia?",
+   "Como a criptografia protege as suas moedas digitais",
+   "O que são computadores quânticos e o risco para o cripto"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Cripto",
+  "icone": "cadeado",
+  "fonte": "G1 Economia; Seu Dinheiro; boca.com.br",
+  "impacto": "alto",
+  "ordem": 1,
+  "status": "nova",
+  "coletadoEm": "2026-12-05T15:26:11-03:00",
+  "url": "https://g1.globo.com/economia/noticia/2026/12/05/mercado-de-criptomoedas-derrete-e-perde-mais-de-us-200-bilhoes-em-um-dia-apos-alerta-dos-eua-sobre-seguranca-digital.ghtml",
+  "publicadoEm": "2026-12-05T14:51:06-03:00",
+  "data": "2026-12-05",
+  "id": "2026-12-05-01"
+ },
+ {
+  "titulo": "Dólar supera R$ 5,70; bolsa cai 0,25% com incertezas fiscais",
+  "resumo": "Dólar fecha a R$ 5,7084, alta de 0,39% no dia e 3,5% na semana. Ibovespa recua 0,25%, acumulando quatro sessões seguidas de queda, pressionado por dúvidas sobre pacote fiscal.",
+  "fatos": [
+   "Dólar comercial fechou a R$ 5,7084 em alta de 0,39% no dia.",
+   "Dólar acumulou valorização de 3,5% na semana e 4% no ano.",
+   "Ibovespa recuou 0,25%, fechando aos 170.284,48 pontos.",
+   "Ibovespa tem quatro sessões consecutivas de queda e queda semanal de 3,56%.",
+   "Volume financeiro negociado na sexta foi de R$ 24,74 bilhões.",
+   "EUA fecharam 6 mil vagas de emprego em novembro, bem abaixo dos 90 mil esperados.",
+   "Petróleo Brent recuou 1,41% a US$ 91,63 o barril; WTI caiu 1,43% a US$ 83,15.",
+   "Índice DXY do dólar global caiu 0,13%, para 104,904 pontos.",
+   "Governo federal prevê apresentar medidas fiscais para ajuste das contas na próxima semana.",
+   "Reunião entre atual equipe econômica e futuro ministro da Fazenda, Luiz Carlos Trabuco, ocorrerá neste fim de semana."
+  ],
+  "explicacao": [
+   "Na sexta-feira (4), o dólar comercial fechou em alta de 0,39%, cotado a R$ 5,7084, e acumulou cinco dias consecutivos de valorização, totalizando 3,5% na semana. O Ibovespa recuou 0,25%, situando-se próximo a 170.284 pontos e completou quatro pregões seguidos de queda.",
+   "A valorização do dólar é impulsionada pelas incertezas sobre as medidas fiscais que o governo federal pretende anunciar para ajustar as contas públicas, com apresentação prevista para a próxima semana. Investidores demonstram cautela diante da indefinição do pacote fiscal e sua repercussão na economia brasileira.",
+   "No cenário externo, dados negativos sobre o emprego nos EUA — com fechamento de 6 mil vagas em novembro, muito abaixo da expectativa de 90 mil — influenciaram o dólar global, que recuou frente a moedas fortes, enquanto subiu em relação às emergentes. O petróleo caiu mais de 1% após dados de estoques e oferta nos EUA, mas tensões no Oriente Médio limitaram perdas.",
+   "A próxima semana tem agenda relevante para o mercado brasileiro, com expectativa de manutenção da taxa Selic em 13,75% pelo Banco Central e a divulgação do pacote fiscal que poderá definir o rumo do câmbio e da bolsa. A atenção dos investidores permanece na política econômica federal e nos efeitos externos sobre o mercado."
+  ],
+  "detalhes": [
+   "O dólar atingiu máxima intradia de R$ 5,7140 à manhã de sexta-feira.",
+   "Em seguida, recuou a mínima de R$ 5,668 após notícias de diálogo com futuro ministro da Fazenda.",
+   "Pacote fiscal sofreu adiamento, previsto para chegar ao Congresso em 7 de dezembro.",
+   "Presidente Lula reuniu-se com líderes do Congresso para discutir cenário fiscal recentemente.",
+   "Dados dos EUA influenciam queda do dólar global, mas não seguraram alta doméstica contra emergentes.",
+   "Petróleo sofreu pressão por dados da Administração de Informação de Energia dos EUA mostrando aumento de estoques.",
+   "Tensões no Estreito de Ormuz seguem no radar por explosões em petroleiros iranianos."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Emerson Junior, head de câmbio e contas internacionais da Convexa",
+    "oque": "Alta do dólar reflete prêmio de risco fiscal no Brasil diante de incertezas."
+   },
+   {
+    "quem": "William Castro, estrategista-chefe da Avenue",
+    "oque": "Resultado de emprego dos EUA não altera substancialmente cenário econômico, média móvel está saudável."
+   },
+   {
+    "quem": "James Knightley, economista-chefe internacional do ING",
+    "oque": "Payroll dos EUA está inconsistente; aumento de juros é esperado, mas não demais."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "4 de dezembro",
+    "oque": "Dólar fecha a R$ 5,7084 após cinco dias consecutivos de alta."
+   },
+   {
+    "quando": "Próxima semana (a partir de 7",
+    "oque": "Governo deve apresentar novas medidas fiscais para o ajuste das contas."
+   },
+   {
+    "quando": "9 de dezembro",
+    "oque": "Decisão sobre juros pelo Fed, com alta esperada de 25 pontos-base."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Ibovespa",
+    "significado": "Índice que mede o desempenho das ações mais negociadas na Bolsa brasileira."
+   },
+   {
+    "termo": "Selic",
+    "significado": "Taxa básica de juros da economia brasileira definida pelo Banco Central."
+   },
+   {
+    "termo": "Payroll",
+    "significado": "Relatório mensal de empregos nos EUA, importante para política monetária."
+   }
+  ],
+  "pergunta": "Como você acha que a política fiscal influencia o dólar e a bolsa?",
+  "tamanhoTexto": 14225,
+  "numeros": [
+   {
+    "valor": "5,7084",
+    "rotulo": "Cotação do dólar em reais no fechamento"
+   },
+   {
+    "valor": "0,39%",
+    "rotulo": "Alta do dólar no dia"
+   },
+   {
+    "valor": "3,5%",
+    "rotulo": "Valorização do dólar na semana"
+   },
+   {
+    "valor": "170.284",
+    "rotulo": "Fechamento do Ibovespa em pontos"
+   },
+   {
+    "valor": "0,25%",
+    "rotulo": "Queda do Ibovespa no dia"
+   },
+   {
+    "valor": "3,56%",
+    "rotulo": "Queda acumulada do Ibovespa na semana"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "Dólar comercial",
+    "antes": "R$ 5,515 (aprox.)",
+    "depois": "R$ 5,7084"
+   },
+   {
+    "item": "Ibovespa",
+    "antes": "177.039 (aprox.)",
+    "depois": "170.284,48"
+   }
+  ],
+  "destaque": "R$ 5,7084",
+  "porQueImporta": "A alta do dólar com incertezas fiscais indica maior volatilidade no mercado financeiro, afetando investidores e operações em câmbio e renda variável. A incerteza no pacote fiscal pode alterar o apetite a risco, impacto direto para quem opera ou investe no Brasil.",
+  "impactoMercado": "Setores sensíveis ao câmbio e à política fiscal, como exportadores e bancos, podem sofrer maior volatilidade. A manutenção da Selic esperada pelo Banco Central, em meio a dados externos e fiscais, influencia decisões sobre renda fixa e ações de empresas brasileiras.",
+  "entenda": "O Ibovespa é o principal índice da bolsa brasileira, refletindo o desempenho das ações mais negociadas. A alta do dólar indica valorização da moeda americana, muitas vezes associada a riscos fiscais. O payroll é um relatório mensal que mede empregos nos EUA, influenciando decisões globais de juros.",
+  "observar": "Fique atento às medidas fiscais que o governo apresentará na próxima semana, à decisão do Banco Central sobre a Selic e aos dados econômicos nos EUA, que podem influenciar o dólar e a bolsa.",
+  "publico": [
+   "Iniciantes",
+   "Day traders",
+   "Investidores"
+  ],
+  "angulo": "Explicar como as incertezas fiscais influenciam a cotação do dólar e a queda do Ibovespa ajuda quem quer entender o mercado antes de operar ou investir, mostrando a importância de acompanhar notícias e política econômica.",
+  "gancho": "*Dólar* e *Bolsa*: R$ 5,70 e queda",
+  "ideias": [
+   "Por que o dólar subiu para R$ 5,70? Entenda o fiscal",
+   "Ibovespa cai quatro dias seguidos: saiba os motivos",
+   "Impactos do payroll fraco dos EUA no mercado brasileiro"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Câmbio",
+  "icone": "moeda",
+  "fonte": "Agência Brasil Economia; bra1.com.br; Money Times",
+  "impacto": "alto",
+  "ordem": 2,
+  "status": "nova",
+  "coletadoEm": "2026-12-05T15:26:11-03:00",
+  "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-fecha-acima-de-r-570-e-sobe-35-na-semana",
+  "publicadoEm": "2026-12-04T19:43:00-03:00",
+  "data": "2026-12-04",
+  "id": "2026-12-05-02"
+ },
+ {
+  "titulo": "Risco de recessão cresce com perda do poder de compra das famílias",
+  "resumo": "Economistas alertam que endividamento e alta dos preços devem limitar consumo em 2027, ameaçando a economia. Projeções indicam possível retração do PIB de até 0,3% no próximo ano.",
+  "fatos": [
+   "Elevada pressão sobre preços reduz poder de compra das famílias.",
+   "Endividamento e juros altos limitam o consumo da população.",
+   "Expectativa de menor geração de empregos para 2027.",
+   "Crescimento da renda deverá ser mais moderado no próximo ano.",
+   "Redução de estímulos fiscais afeta a atividade econômica.",
+   "Restrições ao crédito dificultam o consumo das famílias.",
+   "Instituições financeiras projetam queda de até 0,3% do PIB em 2027.",
+   "IBGE mostrou recuo de 0,4% do PIB no 3º trimestre de 2026.",
+   "Consumo das famílias caiu 0,1% no 3º trimestre de 2026."
+  ],
+  "explicacao": [
+   "Economistas apontam que o aumento dos preços, aliado ao endividamento das famílias e juros elevados, compromete o poder de compra dos brasileiros. Isso deve reduzir o consumo em 2027, impactando a atividade econômica nacional.",
+   "O cenário econômico também é influenciado pela expectativa de menor geração de empregos, crescimento mais lento da renda, fim de estímulos fiscais e restrições ao crédito para as famílias, limitando ainda mais o consumo.",
+   "Embora uma recessão técnica — dois trimestres seguidos de queda do PIB — não seja o cenário mais provável, algumas instituições financeiras preveem uma retração de até 0,3% do PIB para 2027, sinalizando preocupação com o desempenho da economia.",
+   "Recentemente, o IBGE divulgou que no terceiro trimestre de 2026 o PIB brasileiro caiu 0,4% e o consumo das famílias caiu 0,1%, reforçando os sinais de desaceleração econômica observados pelos especialistas."
+  ],
+  "detalhes": [
+   "O estudo se baseia em estimativas enviadas ao Banco Central por instituições financeiras.",
+   "Recessão técnica seria definida por queda do PIB em dois trimestres consecutivos.",
+   "Dados do IBGE são fundamentais para acompanhar o desempenho recente da economia.",
+   "A perda do poder de compra está relacionada à inflação e juros elevados.",
+   "Redução dos estímulos fiscais limita o apoio do governo ao consumo.",
+   "Endividamento das famílias afeta a capacidade de consumir no futuro.",
+   "Restrições ao crédito significam menos acesso a empréstimos e financiamentos."
+  ],
+  "declaracoes": [],
+  "cronologia": [
+   {
+    "quando": "02/12/2026",
+    "oque": "IBGE divulgou queda de 0,4% do PIB e 0,1% no consumo das famílias"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "PIB",
+    "significado": "Produto interno bruto, soma dos bens e serviços produzidos"
+   },
+   {
+    "termo": "Recessão técnica",
+    "significado": "Queda do PIB por dois trimestres consecutivos"
+   },
+   {
+    "termo": "Estímulos fiscais",
+    "significado": "Medidas do governo para incentivar a economia"
+   }
+  ],
+  "pergunta": "Você acha que o consumo das famílias vai melhorar em 2027?",
+  "tamanhoTexto": 1859,
+  "numeros": [
+   {
+    "valor": "-0,4%",
+    "rotulo": "queda do PIB no 3º trimestre de 2026"
+   },
+   {
+    "valor": "-0,1%",
+    "rotulo": "redução do consumo das famílias no 3º trimestre de 2026"
+   },
+   {
+    "valor": "-0,3%",
+    "rotulo": "projeção máxima de queda do PIB em 2027 por algumas instituições"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "-0,3% PIB projetado",
+  "porQueImporta": "A queda no poder de compra impacta diretamente o consumo, que representa grande parte do PIB. Isso indica menor crescimento econômico, afetando investimentos, empregos e a rentabilidade de empresas que dependem da demanda das famílias.",
+  "impactoMercado": "O cenário de consumo limitado e risco de recessão pode influenciar negativamente setores ligados ao varejo e serviços, enquanto juros elevados e crédito restrito afetam o mercado de crédito e investimentos em geral.",
+  "entenda": "Recessão técnica ocorre quando o PIB cai por dois trimestres seguidos. O PIB mede a soma de bens e serviços produzidos no país, enquanto o consumo das famílias é o gasto delas, que move grande parte da economia.",
+  "observar": "Acompanhe os próximos dados trimestrais do IBGE e comunicados do Banco Central para verificar se a retração da economia se confirma ou melhora em 2027.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "CLT"
+  ],
+  "angulo": "Essa notícia ajuda a entender como fatores econômicos reais afetam o mercado financeiro e o dia a dia dos investidores e operadores. Compreender esses cenários é essencial para quem quer estudar e atuar no mercado financeiro.",
+  "gancho": "*Risco* de recessão cresce",
+  "ideias": [
+   "Como o endividamento das famílias afeta a economia",
+   "Entenda o que é recessão técnica e seus impactos",
+   "O que esperar do consumo das famílias em 2027"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Economia",
+  "icone": "queda",
+  "fonte": "Times Brasil",
+  "impacto": "medio",
+  "ordem": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-05T15:26:11-03:00",
+  "url": "https://timesbrasil.com.br/brasil/mercado-ve-aumento-do-risco-de-recessao-com-perda-do-poder-de-compra-das-familias/",
+  "publicadoEm": "2026-12-05T13:40:00-03:00",
+  "data": "2026-12-05",
+  "id": "2026-12-05-03"
+ },
+ {
+  "titulo": "Ibovespa cai 3,6% na primeira semana de dezembro com dólar em alta",
+  "resumo": "Ibovespa recuou 3,56% na semana até 170.284 pontos, com dólar subindo 3,5% a R$ 5,7084. Incertezas fiscais e dados fracos do PIB influenciaram o mercado.",
+  "fatos": [
+   "Ibovespa caiu 3,56% entre 30/11 e 4/12",
+   "Fechou a semana em 170.284,48 pontos",
+   "Dólar à vista valorizou 3,5% e fechou a R$ 5,7084",
+   "PIB brasileiro recuou 0,4% no 3º trimestre de 2026",
+   "Produto Interno Bruto cresceu 1,1% na comparação anual",
+   "Ministro Luiz Carlos Trabuco assumiu Fazenda",
+   "Governo adiou pacote fiscal para 7 de dezembro",
+   "Apenas seis ações do Ibovespa fecharam em alta na semana",
+   "Expectativa de manutenção da Selic em 13,75% ao ano",
+   "Probabilidade de alta de juros nos EUA caiu de 7,5% para 3,1%"
+  ],
+  "explicacao": [
+   "O Ibovespa iniciou dezembro com queda de 3,56% na primeira semana, fechando aos 170.284,48 pontos. O dólar valorizaram 3,5% frente ao real, chegando a R$ 5,7084 no mesmo período. O movimento reverteu ganhos expressivos de novembro, quando o índice subiu mais de 6%.",
+   "A queda foi motivada por dúvidas sobre o cenário fiscal após a posse do governo Lula 4 e dados econômicos recentes. O PIB brasileiro recuou 0,4% no terceiro trimestre de 2026, indicando desaceleração da economia. Além disso, o adiamento do pacote fiscal ao Congresso criou mais incertezas.",
+   "Esse cenário mostrou que o mercado está cauteloso quanto às reformas e medidas fiscais, apesar do discurso do novo ministro Luiz Carlos Trabuco, que enfatizou responsabilidade fiscal e diálogo com o mercado. A valorização do dólar reforçou a pressão sobre ativos locais.",
+   "Para a próxima semana, destaque para a ‘Super Quarta’, com decisões de juro no Brasil e EUA. Espera-se estabilidade da taxa Selic em 13,75%, enquanto nos EUA há grande probabilidade de alta dos juros pelo Fed, o que pode influenciar a direção do Ibovespa e do dólar."
+  ],
+  "detalhes": [
+   "O Ibovespa sofreu influência negativa em dezembro após rali superior a 6% em novembro",
+   "O governo Lula 4 enfrenta pressão fiscal que gera dúvidas no mercado",
+   "Luiz Carlos Trabuco ressaltou compromisso com responsabilidade fiscal e diálogo com setores financeiros",
+   "Pacote fiscal atrasou após reunião com líderes do Congresso e presidente Lula",
+   "O PIB teve seu primeiro recuo trimestral desde a pandemia",
+   "Dólar valorizado favoreceu ações exportadoras, únicas em alta no Ibovespa",
+   "Decisões sobre juros no Brasil e EUA devem impactar mercados na próxima semana"
+  ],
+  "declaracoes": [
+   {
+    "quem": "Bruna Sene, analista de Renda Variável da Rico",
+    "oque": "A definição de Trabuco trouxe alívio, mas mercado espera medidas fiscais detalhadas"
+   },
+   {
+    "quem": "Luiz Carlos Trabuco, ministro da Fazenda",
+    "oque": "Transmitiu mensagem de continuidade, responsabilidade fiscal e busca diálogo com mercado"
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "1º de dezembro",
+    "oque": "Trabuco participou de almoço na Febraban com mensagem fiscal"
+   },
+   {
+    "quando": "3 de dezembro",
+    "oque": "Secretaria de Comunicação do Planalto negou cogitação de teto para saúde e educação"
+   },
+   {
+    "quando": "7 de dezembro",
+    "oque": "Previsto envio da segunda etapa do pacote fiscal ao Congresso"
+   },
+   {
+    "quando": "9 de dezembro",
+    "oque": "Decisão do Fed sobre juros deve ocorrer na 'Super Quarta'"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Ibovespa",
+    "significado": "Índice que mede desempenho das ações mais negociadas na B3"
+   },
+   {
+    "termo": "PIB",
+    "significado": "Produto Interno Bruto, soma dos bens e serviços produzidos"
+   },
+   {
+    "termo": "Selic",
+    "significado": "Taxa básica de juros da economia brasileira"
+   }
+  ],
+  "pergunta": "Como você avalia o impacto das incertezas fiscais no seu investimento?",
+  "tamanhoTexto": 5934,
+  "numeros": [
+   {
+    "valor": "3,56%",
+    "rotulo": "Queda do Ibovespa na primeira semana de dezembro"
+   },
+   {
+    "valor": "170.284,48",
+    "rotulo": "Pontos finais do Ibovespa na última sessão da semana"
+   },
+   {
+    "valor": "3,5%",
+    "rotulo": "Valorização do dólar na semana contra o real"
+   },
+   {
+    "valor": "R$ 5,7084",
+    "rotulo": "Cotação do dólar à vista ao fechar a semana"
+   },
+   {
+    "valor": "-0,4%",
+    "rotulo": "Recuo do PIB no 3º trimestre de 2026"
+   },
+   {
+    "valor": "13,75%",
+    "rotulo": "Taxa Selic esperada para manutenção no Brasil"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "Ibovespa",
+    "antes": "+6% em novembro",
+    "depois": "-3,56% na primeira semana de dezembro"
+   },
+   {
+    "item": "Probabilidade alta 50 pontos-base Fed",
+    "antes": "7,5%",
+    "depois": "3,1%"
+   }
+  ],
+  "destaque": "3,56% queda do",
+  "porQueImporta": "O desempenho do Ibovespa na primeira semana de dezembro reflete como as incertezas fiscais e dados econômicos impactam o mercado. Investidores e traders devem acompanhar essas influências para entender a volatilidade e ajustar suas análises diante das medidas do governo e decisões de juros internacionais.",
+  "impactoMercado": "A valorização do dólar e a alta da taxa Selic mantida indicam maior custo de crédito e pressão sobre ações locais. O movimento influi em setores exportadores e pode impactar fundos e investidores focados no mercado brasileiro, enquanto decisões externas como a do Fed permeiam o sentimento global.",
+  "entenda": "O Ibovespa é o principal índice de ações da bolsa brasileira, representando o desempenho das empresas listadas. Alterações no cenário fiscal e dados do PIB influenciam a confiança dos investidores, afetando o valor das ações. A taxa Selic é o juro básico e influencia empréstimos, investimentos e a economia em geral.",
+  "observar": "Fique atento às decisões de juros na 'Super Quarta' (9/12) no Brasil e EUA, e ao envio do pacote fiscal ao Congresso em 7/12, que podem alterar o rumo do mercado e a percepção sobre risco econômico.",
+  "publico": [
+   "Iniciantes",
+   "Day traders",
+   "Investidores",
+   "Empresários",
+   "CLT"
+  ],
+  "angulo": "Compreender as variações do Ibovespa e o impacto das decisões fiscais e de juros é essencial para quem quer operar ou investir, conectando notícias atuais a conceitos básicos de economia e mercado.",
+  "gancho": "*Ibovespa* cai, dólar *sobe* e cenário fiscal preocupa",
+  "ideias": [
+   "Entenda a queda do Ibovespa em dezembro",
+   "Dólar em alta: o que isso significa para o investidor?",
+   "Cenário fiscal do governo Lula e o impacto no mercado"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Bolsa",
+  "icone": "queda",
+  "fonte": "Money Times",
+  "impacto": "medio",
+  "ordem": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-05T15:26:11-03:00",
+  "url": "https://www.moneytimes.com.br/ibovespa-destaques-da-semana-dezembro-26-lils/",
+  "publicadoEm": "2026-12-05T08:30:00-03:00",
+  "data": "2026-12-05",
+  "id": "2026-12-05-04"
+ },
+ {
+  "titulo": "Ibovespa tem pior semana global e Natura cai 17%, liderando perdas",
+  "resumo": "Ibovespa caiu 6% em dólar e 3,6% em reais na última semana, a pior entre bolsas globais. Natura despencou 17,5%, pressionada por corte de preço-alvo e ambiente desfavorável ao varejo.",
+  "fatos": [
+   "Ibovespa caiu 3,6% em reais na semana, fechando em 170.284,48 pontos.",
+   "Queda de 6% em dólar para o Ibovespa na semana.",
+   "Dólar subiu 2,8% frente ao real no mesmo período.",
+   "Setores mais afetados: varejo, construção civil e locação de veículos.",
+   "Natura (NATU3) despencou 17,5%, liderando perdas do índice.",
+   "Embraer (EMBJ3) avançou 8,9%, melhor desempenho da semana.",
+   "PIB do terceiro trimestre recuou 0,4% em relação ao trimestre anterior.",
+   "Criação líquida de empregos formais em outubro foi 3,3 mil, menor do ano.",
+   "Expectativa dos agentes por aumento de 0,25 ponto percentual na taxa de juros dos EUA pelo Fed.",
+   "FTSE 100 (Reino Unido) subiu 1,8%, Nikkei 225 (Japão) +1,4%, Nasdaq 100 +0,6%."
+  ],
+  "explicacao": [
+   "Nesta semana, o Ibovespa recuou 3,6% em reais, fechando a 170.284 pontos, e 6% em dólar, enfrentando a pior performance entre bolsas globais. O dólar subiu 2,8% frente ao real, ampliando perdas para investidores estrangeiros. A queda reflete dúvidas sobre ajuste fiscal e dados econômicos negativos.",
+   "A falta de respostas claras sobre o ajuste das contas públicas, a desaceleração da economia brasileira e expectativas crescentes de juros pressionaram os ativos locais. Setores ligados ao consumo interno, como varejo, construção e locação de veículos, foram os mais impactados, enquanto exportadoras resistiram melhor devido ao dólar forte.",
+   "Esse cenário indica um ambiente desafiador para o mercado doméstico, especialmente para empresas sensíveis aos juros e à economia interna. Dentre as ações, a Natura teve a maior perda, caindo 17,5% após corte de preço-alvo e observações negativas sobre a concorrência no e-commerce e o contexto do varejo.",
+   "Para o futuro próximo, o mercado aguarda a última reunião do Copom para definição da Selic, dados de inflação e atividade, além do avanço nas discussões do pacote fiscal e decisões nos EUA e China, que podem influenciar o comportamento dos ativos brasileiros."
+  ],
+  "detalhes": [
+   "Ibovespa recuou 3,6% em reais, mas queda foi maior em dólar devido à alta da moeda americana.",
+   "Pressão no Ibovespa vem da falta de medidas claras para o ajuste fiscal do Brasil.",
+   "PIB brasileiro desacelerou no 3º trimestre, com queda na indústria e serviços.",
+   "Dados do Caged mostram menor geração de empregos formais mensal do ano em outubro.",
+   "Setores ligados ao consumo interno foram os mais impactados negativamente na bolsa.",
+   "Natura sofreu impacto extra do corte de preço-alvo pelo Santander, destacando desafios operacionais.",
+   "Investidores ficam atentos à reunião do Copom e dados econômicos da próxima semana."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Santander",
+    "oque": "Corte de preço-alvo para Natura destacou desafios operacionais e aumento da concorrência."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "última semana",
+    "oque": "Ibovespa registrou queda semanal de 3,6% em reais e 6% em dólar."
+   },
+   {
+    "quando": "terceiro trimestre",
+    "oque": "PIB brasileiro recuou 0,4% em relação ao trimestre anterior."
+   },
+   {
+    "quando": "outubro",
+    "oque": "Criação líquida de empregos formais caiu para 3,3 mil, menor do ano."
+   },
+   {
+    "quando": "próxima semana",
+    "oque": "Reunião do Copom definirá a taxa Selic de fim de ano."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Ibovespa",
+    "significado": "Índice que representa as ações mais negociadas na bolsa brasileira."
+   },
+   {
+    "termo": "Copom",
+    "significado": "Comitê do Banco Central que define a taxa básica de juros."
+   },
+   {
+    "termo": "PIB",
+    "significado": "Produto Interno Bruto, soma de bens e serviços produzidos no país."
+   }
+  ],
+  "pergunta": "Como você vê o impacto da crise fiscal no seu investimento?",
+  "tamanhoTexto": 9051,
+  "numeros": [
+   {
+    "valor": "6%",
+    "rotulo": "queda do Ibovespa em dólar na semana"
+   },
+   {
+    "valor": "3,6%",
+    "rotulo": "queda do Ibovespa em reais na semana"
+   },
+   {
+    "valor": "2,8%",
+    "rotulo": "alta do dólar frente ao real na semana"
+   },
+   {
+    "valor": "17,5%",
+    "rotulo": "queda das ações da Natura na semana"
+   },
+   {
+    "valor": "0,4%",
+    "rotulo": "retração do PIB no 3º trimestre"
+   },
+   {
+    "valor": "3,3 mil",
+    "rotulo": "criação líquida de empregos formais em outubro"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "Ibovespa em reais",
+    "antes": "nível prévio da semana",
+    "depois": "queda de 3,6% para 170.284,48 pontos"
+   }
+  ],
+  "destaque": "6% queda em",
+  "porQueImporta": "A queda do Ibovespa indica maior aversão a riscos locais, ampliada pelo dólar mais alto, o que afeta estrangeiros e setores internos. Com a economia desacelerando e dúvidas fiscais maiores, investidores precisam acompanhar esse cenário para entender a volatilidade e ajustar estratégias sem buscar ganhos fáceis.",
+  "impactoMercado": "Setores ligados ao consumo e juros sofrem mais, enquanto exportadoras ganham relativa força com o dólar. A alta da moeda e juros futuros pode influenciar custos de empréstimos e retorno esperado, afetando ações e fundos, principalmente os mais sensíveis ao ambiente econômico doméstico.",
+  "entenda": "O Ibovespa é o principal índice da bolsa brasileira, refletindo o desempenho das ações mais negociadas. Quedas indicam pessimismo no mercado, influenciado aqui pelas dúvidas sobre o controle das contas públicas e sinais de fraqueza na economia, o que pode elevar juros e pressiona o real contra o dólar.",
+  "observar": "Fique atento à reunião do Copom, divulgação do IPCA e dados de vendas e serviços, além das definições do pacote fiscal e movimentos do Fed nos EUA, que podem movimentar o mercado brasileiro.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders"
+  ],
+  "angulo": "Essa notícia explica de forma clara como o cenário fiscal e econômico local influencia a bolsa, mostrando que é essencial entender dados e políticas para operar melhor e se preparar para mudanças no mercado.",
+  "gancho": "*Ibovespa* e dólar em queda",
+  "ideias": [
+   "Entenda por que o Ibovespa caiu 6% em dólar",
+   "Natura afunda 17%: o que isso significa para o varejo?",
+   "Como a desaceleração econômica brasileira afeta seu investimento"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Bolsa",
+  "icone": "queda",
+  "fonte": "Seu Dinheiro",
+  "impacto": "medio",
+  "ordem": 7,
+  "status": "nova",
+  "coletadoEm": "2026-12-05T15:26:11-03:00",
+  "url": "https://www.seudinheiro.com/2026/bolsa-dolar/ibovespa-cai-6-em-dolar-na-semana-natura-tomba-17-e-lidera-perdas-mlim/",
+  "publicadoEm": "2026-12-05T10:56:00-03:00",
+  "data": "2026-12-05",
+  "id": "2026-12-05-05"
+ },
+ {
+  "titulo": "Bitcoin cai abaixo de US$ 42 mil por risco de IA à sua segurança",
+  "resumo": "O bitcoin despencou para menos de US$ 42 mil em meio à preocupação de que a inteligência artificial possa quebrar sua criptografia. Especialistas pedem atualizações urgentes para proteger a moeda digital.",
+  "fatos": [
+   "O bitcoin caiu 11,6% na sexta-feira (4) para cerca de US$ 47.452.",
+   "No sábado, o preço recuou para menos de US$ 42 mil, o menor desde fevereiro de 2024.",
+   "O valor de mercado do bitcoin é próximo de US$ 850 bilhões.",
+   "No último mês, o bitcoin acumulou queda de quase 50%.",
+   "NSA alertou que IA representa ameaça significativa à criptografia.",
+   "Criptografia atual do bitcoin usa curvas elípticas.",
+   "Propostas como BIP 361 e Shrincs buscam atualizar a segurança do bitcoin.",
+   "Bitcoin Security Consortium foi criado para financiar pesquisas sobre segurança.",
+   "Última atualização do bitcoin (Taproot) ocorreu em 2021 após anos de debate.",
+   "Some atualizações podem gerar debates conturbados por afetarem moedas antigas de Satoshi Nakamoto."
+  ],
+  "explicacao": [
+   "O bitcoin sofreu uma queda significativa, atingindo seu menor valor em quase três anos, abaixo de US$ 42 mil (cerca de R$ 240 mil), após alertas da NSA sobre riscos à segurança causados pela inteligência artificial. Na sexta (4), chegou a cair 11,6% para cerca de US$ 47.452 e no sábado recuou ainda mais.",
+   "Esse movimento ocorreu após a NSA declarar que avanços recentes em IA representam uma ameaça significativa aos sistemas criptográficos que protegem moedas digitais, incluindo o bitcoin, que usa criptografia de curvas elípticas para garantir transações.",
+   "A criptomoeda é descentralizada e baseada em código aberto, uma característica que facilita sua operação, mas também a torna vulnerável a tecnologias disruptivas como IA e computação quântica. Sem atualizações, especialistas alertam para um risco existencial, podendo inclusive levar à 'morte do bitcoin'.",
+   "Atualmente, desenvolvedores e empresas de cripto trabalham em propostas para migrar o bitcoin para criptografia pós-quântica mais segura, mas há desafios de consenso e implementação que podem levar anos, enquanto a comunidade é pressionada a agir urgentemente."
+  ],
+  "detalhes": [
+   "NSA (Agência Nacional de Segurança dos EUA) alertou recentemente o governo sobre riscos da IA.",
+   "A criptografia de curvas elípticas é base para as chaves públicas e privadas do bitcoin.",
+   "Chaves privadas podem ser vulneráveis se IA conseguir decifrá-las.",
+   "Algumas empresas como Circle, Ethereum e Solana já investem em criptografia pós-quântica.",
+   "No bitcoin, não existe um comando central para tomar decisões de segurança.",
+   "Bitcoin Security Consortium inclui Coinbase, BlackRock e Strategy.",
+   "Pesquisadores e desenvolvedores propõem atualizações em fóruns e conferências da comunidade."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Christian Papathanasiou, especialista em segurança cibernética",
+    "oque": "Sem atualização, o bitcoin sofre ameaça existencial e pode 'morrer'."
+   },
+   {
+    "quem": "Justin Drake, pesquisador de segurança do bitcoin",
+    "oque": "Agora a criptografia pode ser quebrada pela computação comum, não só quântica."
+   },
+   {
+    "quem": "Jihan Wu, presidente-executivo da mineradora Bitdeer",
+    "oque": "Precisamos agir imediatamente; o risco chega antes do esperado."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "quinta-feira (3)",
+    "oque": "Queda de 14% do bitcoin após aviso da NSA."
+   },
+   {
+    "quando": "sexta-feira (4)",
+    "oque": "Queda de 11,6% para US$ 47.452."
+   },
+   {
+    "quando": "sábado",
+    "oque": "Bitcoin cai para menos de US$ 42 mil, menor desde 2024."
+   },
+   {
+    "quando": "2021",
+    "oque": "Última atualização do bitcoin chamada Taproot foi implementada."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Criptografia de curvas elípticas",
+    "significado": "Método matemático usado para proteger chaves e transações no bitcoin."
+   },
+   {
+    "termo": "Criptografia pós-quântica",
+    "significado": "Algoritmos resistentes a ataques de computadores quânticos e avançados."
+   },
+   {
+    "termo": "Chaves públicas e privadas",
+    "significado": "Códigos que permitem endereço e acesso seguro às moedas digitais."
+   }
+  ],
+  "pergunta": "Como você acha que a inteligência artificial vai impactar o bitcoin?",
+  "tamanhoTexto": 10979,
+  "numeros": [
+   {
+    "valor": "US$ 42 mil",
+    "rotulo": "Menor preço do bitcoin em quase 3 anos"
+   },
+   {
+    "valor": "US$ 850 bilhões",
+    "rotulo": "Valor de mercado aproximado do bitcoin"
+   },
+   {
+    "valor": "11,6%",
+    "rotulo": "Queda de preço na sexta-feira (4)"
+   },
+   {
+    "valor": "14%",
+    "rotulo": "Queda de preço na quinta-feira (3)"
+   },
+   {
+    "valor": "50%",
+    "rotulo": "Queda acumulada do bitcoin no último mês"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "US$ 42 mil",
+  "porQueImporta": "Essa queda e alerta mostram que avanços da inteligência artificial podem impactar a segurança do bitcoin, colocando em risco investimentos e operações que dependem da confiança na criptografia da moeda digital.",
+  "impactoMercado": "A vulnerabilidade da criptografia pode gerar mais volatilidade no preço do bitcoin e abrir espaço para discussões sobre atualizações tecnológicas, afetando mineradores, seguradoras e investidores do setor de criptomoedas.",
+  "entenda": "O bitcoin usa criptografia para garantir a segurança das transações e das chaves privadas dos usuários. Se a inteligência artificial conseguir quebrar essa criptografia, ativos podem ser roubados, e a confiança no mercado pode ruir, por isso atualizações para criptografia pós-quântica são essenciais.",
+  "observar": "Acompanhe debates na comunidade bitcoin sobre atualizações de segurança e próximos lançamentos de BIPs, além de novas análises sobre impacto da IA no mercado de criptomoedas.",
+  "publico": [
+   "Iniciantes",
+   "Day traders",
+   "Investidores"
+  ],
+  "angulo": "A notícia destaca o desafio tecnológico do bitcoin frente à IA, despertando interesse para entender segurança digital e o processo de atualizações na moeda, aproximando o público da cultura e inovação do mercado financeiro.",
+  "gancho": "*Bitcoin* ameaça: queda e risco de *IA*",
+  "ideias": [
+   "Por que o bitcoin caiu tanto com o avanço da IA?",
+   "Entenda a ameaça da inteligência artificial à segurança do bitcoin",
+   "Como o bitcoin pode se proteger contra ameaças de IA e computação quântica"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Cripto",
+  "icone": "cadeado",
+  "fonte": "Folha Mercado",
+  "impacto": "medio",
+  "ordem": 8,
+  "status": "nova",
+  "coletadoEm": "2026-12-05T15:26:11-03:00",
+  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/bitcoin-despenca-abaixo-de-us-42-mil-em-meio-a-temor-de-que-ia-possa-comprometer-sua-seguranca.shtml",
+  "publicadoEm": "2026-12-05T13:00:00-03:00",
+  "data": "2026-12-05",
+  "id": "2026-12-05-06"
+ },
+ {
+  "titulo": "Binance cria fundo de US$ 10 mi e reforça segurança contra ameaça quântica",
+  "resumo": "Binance investirá US$ 10 milhões para mitigar riscos da computação quântica em criptomoedas. Empresa fará ajustes preventivos nas carteiras frias e não vê necessidade de movimentação imediata de ativos.",
+  "fatos": [
+   "Binance declarou não haver evidências públicas de máquinas quânticas quebrarem algoritmos do Bitcoin ou Ethereum.",
+   "Computadores quânticos atuais ainda estão longe de ameaçar criptomoedas.",
+   "Usuários da Binance não precisam movimentar seus ativos imediatamente.",
+   "Carteiras frias serão ajustadas gradualmente para novos endereços com chaves públicas inéditas na blockchain.",
+   "Programa pós-quântico da Binance terá aporte inicial de ao menos US$ 10 milhões.",
+   "Beneficiários do fundo serão escolhidos por comitê independente com auditoria anual externa.",
+   "Medidas foram anunciadas em 5 de abril, após EUA defenderem acelerar segurança digital.",
+   "Binance pretende complementar iniciativas como as da Fundação Ethereum.",
+   "São previstas análises técnicas, substituição de algoritmos, transferência de chaves e adaptação de carteiras."
+  ],
+  "explicacao": [
+   "A Binance anunciou em 5 de abril que está adotando medidas para proteger seus ativos digitais contra possíveis ameaças futuras da computação quântica. A empresa ressaltou que atualmente não existem evidências que CPUs quânticas quebrem a criptografia do Bitcoin ou Ethereum.",
+   "Essa iniciativa preventiva ocorre após os EUA defenderem acelerar a modernização da segurança digital, motivada pelos avanços na inteligência artificial e computação quântica, que levantam dúvidas sobre a segurança dos algoritmos criptográficos atuais.",
+   "Para garantir segurança a longo prazo, a Binance fará ajustes em suas carteiras frias, transferindo ativos para novos endereços cujas chaves públicas nunca estiveram na blockchain, ao longo de várias etapas, como parte do processo de migração pós-quântica.",
+   "Além disso, a empresa criou um fundo inicial de pelo menos US$ 10 milhões para financiar pesquisas e suporte técnico em criptografia pós-quântica, com beneficiários escolhidos por comitê independente e auditoria anual, convidando parceiros do setor a colaborarem."
+  ],
+  "detalhes": [
+   "As carteiras frias armazenam ativos digitais offline para maior segurança.",
+   "Novos endereços usados nunca terão suas chaves públicas aparecido antes na blockchain.",
+   "Fundo de US$ 10 milhões é para financiar pesquisas e desenvolvimento técnico pós-quântico.",
+   "Comitê independente definirá projetos apoiados, garantindo transparência ao processo.",
+   "Auditoria anual verificará uso dos recursos e resultados das iniciativas.",
+   "Medida preventiva visa garantir segurança a longo prazo, mesmo sem ameaça atual.",
+   "Binance convida parceiros do setor a participarem da migração pós-quântica."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Binance",
+    "oque": "Computação quântica não representa ameaça imediata às criptomoedas."
+   },
+   {
+    "quem": "Binance",
+    "oque": "A migração pós-quântica é um esforço de longo prazo que envolve todo o sistema."
+   },
+   {
+    "quem": "Binance",
+    "oque": "Transparência é parte essencial do processo para segurança futura."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "5 de abril de 2024",
+    "oque": "Binance anuncia medidas preventivas e cria fundo de US$ 10 milhões."
+   },
+   {
+    "quando": "dias antes de 5 de abril",
+    "oque": "Governo dos EUA defende acelerar modernização da segurança digital."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Carteira fria",
+    "significado": "Dispositivo que armazena criptomoedas offline para maior segurança."
+   },
+   {
+    "termo": "Computação quântica",
+    "significado": "Tecnologia que utiliza qubits para processar informações de forma diferente do computador comum."
+   },
+   {
+    "termo": "Migração pós-quântica",
+    "significado": "Atualização dos sistemas de segurança para resistir a ataques quânticos futuros."
+   }
+  ],
+  "pergunta": "Você já sabia dessa ameaça da computação quântica para criptomoedas?",
+  "tamanhoTexto": 5036,
+  "numeros": [
+   {
+    "valor": "US$ 10 milhões",
+    "rotulo": "investimento inicial no programa pós-quântico"
+   },
+   {
+    "valor": "5 de abril de 2024",
+    "rotulo": "data do comunicado da Binance"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "US$ 10 milhões",
+  "porQueImporta": "Essa notícia é relevante para investidores e traders pois antecipa adaptações necessárias para proteger criptomoedas frente a futuras tecnologias como a computação quântica, impactando a segurança dos ativos digitais no longo prazo.",
+  "impactoMercado": "A Binance reforçar a segurança e criar fundos para pesquisa pós-quântica pode aumentar a confiança no mercado cripto e influenciar a adoção de novas práticas de segurança, com possíveis efeitos em carteiras, protocolos e em investidores cautelosos.",
+  "entenda": "Computação quântica é uma tecnologia que pode, no futuro, quebrar os códigos criptográficos usados para proteger criptomoedas. Carteiras frias guardam moedas offline para evitar ataques. A migração pós-quântica adapta essas proteções para resistir a esses avanços.",
+  "observar": "Fique atento a atualizações do programa pós-quântico da Binance e anúncios de resultados da auditoria anual, além de novas recomendações sobre movimentação de ativos.",
+  "publico": [
+   "Iniciantes",
+   "Day traders",
+   "Investidores"
+  ],
+  "angulo": "Explicamos como a Binance se antecipa a um risco tecnológico futuro e o que isso significa para proteger seus ativos digitais, conectando novidades do mercado digital à educação financeira.",
+  "gancho": "Segurança *cripto* e ameaça *quântica*",
+  "ideias": [
+   "O que é computação quântica e por que importa para criptomoedas?",
+   "Binance e a segurança das carteiras frias: como funciona na prática",
+   "Fundo de US$ 10 milhões para inovação em segurança cripto: o que esperar?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Cripto",
+  "icone": "cadeado",
+  "fonte": "BP Money",
+  "impacto": "medio",
+  "ordem": 9,
+  "status": "nova",
+  "coletadoEm": "2026-12-05T15:26:11-03:00",
+  "url": "https://bpmoney.com.br/mercado/cripto/binance-medidas-ciberseguranca-computacao-quantica/",
+  "publicadoEm": "2026-12-05T12:30:00-03:00",
+  "data": "2026-12-05",
+  "id": "2026-12-05-07"
+ },
+ {
+  "titulo": "Comerc vence leilão e investirá R$ 420 milhões em baterias em MG",
+  "resumo": "Comerc Energia venceu leilão da Aneel e contratará 80 MW em dois projetos em Minas Gerais, com investimento de R$ 420 milhões e contratos de 15 anos.",
+  "fatos": [
+   "Comerc Energia venceu leilão da Aneel para baterias em 4 de agosto de 2023.",
+   "Contrato assinado prevê 80 megawatts de potência em dois projetos.",
+   "Capacidade total de armazenamento será de 320 megawatts-hora.",
+   "Investimento total previsto é de R$ 420 milhões.",
+   "Contrato dura 15 anos, com início previsto em 1º de agosto de 2028.",
+   "Receita fixa anual prevista é R$ 68,8 milhões corrigida pelo IPCA.",
+   "Receita total prevista em 15 anos é R$ 1,031 bilhão a valores de dezembro de 2026.",
+   "Cada projeto terá 40 MW de potência e 160 MWh de armazenamento.",
+   "94% do investimento já está contratado em reais e a preços fixos.",
+   "A Comerc deve apresentar garantia de fiel cumprimento de R$ 48 milhões."
+  ],
+  "explicacao": [
+   "Nesta sexta-feira (4), a Comerc Energia ganhou o leilão da Agência Nacional de Energia Elétrica (Aneel) para reserva de capacidade de armazenamento em baterias. A empresa vai desenvolver dois projetos em Minas Gerais, totalizando 80 MW de potência e 320 MWh de armazenamento.",
+   "O investimento previsto é de R$ 420 milhões, direcionado a equipamentos como baterias, conversores, conexão e arrendamento de terrenos. O recurso tem 94% já contratado em reais, reduzindo riscos de custos. Os contratos terão 15 anos, iniciando a operação em 1º de agosto de 2028.",
+   "A remuneração da Comerc será uma receita anual fixa de R$ 68,8 milhões corrigida pela inflação (IPCA), totalizando R$ 1,031 bilhão em 15 anos, remunerando a disponibilidade de energia, mesmo sem acionamento constante. Isso traz segurança financeira para a empresa.",
+   "Os projetos podem receber financiamento do BNDES pelo Fundo Clima, financiando até 80% do investimento, e benefícios fiscais pelo Reidi. A iniciativa faz parte de esforços para ampliar o uso de redes confiáveis que armazenam energia de fontes renováveis, garantindo mais estabilidade ao sistema."
+  ],
+  "detalhes": [
+   "Os dois projetos, chamados HLV X e HLV XI, ficam em Minas Gerais.",
+   "O investimento de R$ 420 milhões equivale a R$ 5,2 milhões por MW contratado.",
+   "Os recursos investirão em compra de baterias, conversores, conexão e arrendamento.",
+   "Financiamento pode ser obtido do BNDES pelo Fundo Clima, até 80% do aporte.",
+   "Benefícios fiscais previstos são do Regime Especial de Incentivos para a Infraestrutura (Reidi).",
+   "O leilão não exigiu conteúdo nacional nos equipamentos, diferente do primeiro leilão.",
+   "A Comerc tem mais de oito anos de experiência e opera 57 MWh em sistemas no mercado."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Comerc Energia",
+    "oque": "94% do valor do investimento está contratado em reais e a preços fixos"
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "4 de agosto de 2023",
+    "oque": "Leilão da Aneel para armazenamento em baterias realizado."
+   },
+   {
+    "quando": "1º de agosto de 2028",
+    "oque": "Início previsto da operação dos dois projetos contratados."
+   },
+   {
+    "quando": "2 de dezembro de 2022",
+    "oque": "Primeiro leilão de baterias com exigência de conteúdo nacional."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Leilão de reserva de capacidade",
+    "significado": "Processo para contratar oferta garantida de energia futura."
+   },
+   {
+    "termo": "MWh",
+    "significado": "Megawatt-hora, unidade de energia armazenada ou consumida."
+   },
+   {
+    "termo": "IPCA",
+    "significado": "Índice que mede a inflação oficial no Brasil."
+   }
+  ],
+  "pergunta": "Você acredita que o armazenamento em baterias vai transformar o setor elétrico brasileiro?",
+  "tamanhoTexto": 5254,
+  "numeros": [
+   {
+    "valor": "80 MW",
+    "rotulo": "Potência contratada em dois projetos"
+   },
+   {
+    "valor": "320 MWh",
+    "rotulo": "Capacidade total de armazenamento"
+   },
+   {
+    "valor": "R$ 420 milhões",
+    "rotulo": "Investimento previsto pela Comerc"
+   },
+   {
+    "valor": "15 anos",
+    "rotulo": "Duração dos contratos"
+   },
+   {
+    "valor": "R$ 68,8 milhões",
+    "rotulo": "Receita fixa anual prevista pela Comerc"
+   },
+   {
+    "valor": "R$ 1,031 bilhão",
+    "rotulo": "Receita fixa total prevista em 15 anos"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "R$ 420 milhões",
+  "porQueImporta": "Esse investimento da Comerc representa avanço crucial na expansão da infraestrutura para armazenamento de energia, fundamental para integrar fontes renováveis ao sistema elétrico. Para investidores, mostra como o mercado de energia limpa ganha contratos estáveis e impulso financeiro relevante.",
+  "impactoMercado": "A ampliação da capacidade de baterias pode melhorar a gestão da rede, beneficiando setores ligados a energias renováveis e transmitiendo maior segurança aos contratos de energia. Isso pode impactar positivamente empresas de tecnologia energética e distribuição, sem prever preços específicos.",
+  "entenda": "Armazenamento em baterias funciona como reserva de energia, mantendo eletricidade para usar quando a geração de fontes como sol e vento cai. Essa técnica ajuda a equilibrar oferta e demanda, fundamental para um sistema elétrico sustentável e eficiente no Brasil.",
+  "observar": "Fique atento às etapas de habilitação, homologação e assinatura do contrato pela Aneel e à possível liberação do financiamento do BNDES, que poderão confirmar o avanço dos projetos.",
+  "publico": [
+   "Investidores",
+   "Empresários",
+   "Iniciantes"
+  ],
+  "angulo": "A vitória da Comerc no leilão mostra como projetos de energia limpa ganham escala e estabilidade, um tema importante para quem quer entender o mercado e conhecer carreiras ligadas a investimentos sustentáveis.",
+  "gancho": "*Energia* e *investimento* em baterias",
+  "ideias": [
+   "Conheça o leilão de armazenamento de energia da Aneel",
+   "Como a Comerc investirá R$ 420 milhões em baterias",
+   "Por que as baterias são essenciais para a energia renovável"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories",
+   "Reels"
+  ],
+  "categoria": "Empresas",
+  "icone": "raio",
+  "fonte": "InvestNews",
+  "impacto": "medio",
+  "ordem": 12,
+  "status": "nova",
+  "coletadoEm": "2026-12-05T15:26:11-03:00",
+  "url": "https://investnews.com.br/negocios/comerc-vence-leilao-de-baterias-e-preve-investimento-de-r-420-milhoes/",
+  "publicadoEm": "2026-12-04T15:31:23-03:00",
+  "data": "2026-12-04",
+  "id": "2026-12-05-08"
+ },
+ {
+  "titulo": "Isack Hadjar conquista primeira pole na F1 em Abu Dhabi",
+  "resumo": "Isack Hadjar, da Red Bull, garantiu sua primeira pole position no GP de Abu Dhabi. Max Verstappen, seu companheiro, ficou em quarto lugar na classificação realizada em 5 de dezembro de 2026.",
+  "fatos": [
+   "Isack Hadjar tem 22 anos e é piloto da Red Bull.",
+   "Hadjar conquistou a primeira pole position da carreira em Abu Dhabi.",
+   "Data da classificação: 5 de dezembro de 2026.",
+   "Hadjar superou Kimi Antonelli e George Russell, da Mercedes.",
+   "Max Verstappen, companheiro de equipe de Hadjar, terminou em quarto.",
+   "Lando Norris, campeão de 2025, teve o sétimo tempo e decepcionou.",
+   "McLaren está empatada em pontos com Red Bull no campeonato de construtores.",
+   "Rafael Câmara foi 18º na classificação e eliminado no Q1.",
+   "Gabriel Bortoleto abandonou no Q2 por falha mecânica e largará em 16º.",
+   "Circuito da prova: Yas Marina, Abu Dhabi."
+  ],
+  "explicacao": [
+   "No dia 5 de dezembro de 2026, Isack Hadjar fez a melhor volta na classificação do Grande Prêmio de Abu Dhabi e conquistou sua primeira pole position na Fórmula 1. Com 22 anos, o piloto francês da Red Bull superou rivais da Mercedes e seus próprios companheiros de equipe.",
+   "Hadjar superou os pilotos da Mercedes Kimi Antonelli, que já é campeão mundial, e George Russell. Seu colega de equipe, Max Verstappen, ficou em quarto lugar. A classificação foi realizada no circuito de Yas Marina e colocou Hadjar em ótima posição para tentar sua primeira vitória na categoria.",
+   "O britânico Lando Norris, campeão mundial de 2025, liderava treinos livres, mas teve desempenho abaixo do esperado na classificação, ficando apenas com o sétimo melhor tempo. Isso prejudica a McLaren, que empata em pontos com a Red Bull no campeonato de construtores.",
+   "Dois brasileiros participaram: Rafael Câmara, da Haas, ficou em 18º e foi eliminado ainda no Q1. Gabriel Bortoleto, da Audi, abandonou a classificação no Q2 por falha mecânica e largará em 16º. O sábado em Abu Dhabi definiu posições importantes para a corrida final da temporada."
+  ],
+  "detalhes": [
+   "Classificação realizada no sábado, 5 de dezembro de 2026.",
+   "Hadjar é o 11º piloto francês a conquistar pole na F1.",
+   "Kimi Antonelli, italiano, é já campeão mundial.",
+   "Lando Norris liderou treinos livres, mas caiu na classificação.",
+   "Oscar Piastri, companheiro de Norris, ficou à frente dele na classificação.",
+   "Lewis Hamilton, da Ferrari, também superou Norris na classificação.",
+   "Top 10 ainda inclui Charles Leclerc e dois pilotos da Racing Bull."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Isack Hadjar, piloto da Red Bull",
+    "oque": "Sentimento positivo ao melhorar com o carro e alegria pela pole na última etapa do ano"
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "5 de dezembro de 2026",
+    "oque": "Classificação para o GP de Abu Dhabi com Hadjar em pole"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Pole position",
+    "significado": "Melhor tempo no qualifying, vale largar na frente na corrida"
+   },
+   {
+    "termo": "Classificação (qualifying)",
+    "significado": "Sessão para definir ordem de largada da corrida"
+   },
+   {
+    "termo": "Campeonato de construtores",
+    "significado": "Classificação das equipes na temporada de F1"
+   }
+  ],
+  "pergunta": "Quem você acha que vai vencer a corrida em Abu Dhabi depois dessa pole histórica?",
+  "tamanhoTexto": 2857,
+  "numeros": [
+   {
+    "valor": "22",
+    "rotulo": "idade de Isack Hadjar"
+   },
+   {
+    "valor": "11º",
+    "rotulo": "piloto francês a conquistar pole na F1"
+   },
+   {
+    "valor": "18º",
+    "rotulo": "posição de Rafael Câmara na classificação"
+   },
+   {
+    "valor": "16º",
+    "rotulo": "posição de largada de Gabriel Bortoleto após falha"
+   },
+   {
+    "valor": "7º",
+    "rotulo": "posição de Lando Norris na classificação"
+   },
+   {
+    "valor": "4º",
+    "rotulo": "posição de Max Verstappen na classificação"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "Lando Norris",
+    "antes": "liderava treinos livres",
+    "depois": "ficou em 7º na classificação"
+   }
+  ],
+  "destaque": "primeira pole position",
+  "porQueImporta": "A primeira pole position de um piloto jovem como Hadjar é um marco na carreira, mostrando evolução e potencial de competitividade na F1. Isso mexe com as expectativas para a corrida final, influenciando estratégias e atenção do mercado para o futuro da categoria.",
+  "impactoMercado": "O desempenho da Red Bull com Hadjar na pole e Verstappen em boa posição reforça a força da equipe no campeonato. A decepção da McLaren pode alterar as apostas na corrida por posições no campeonato de construtores e pilotos, afetando interesses e patrocinadores.",
+  "entenda": "Pole position é o melhor tempo entre os pilotos na classificação, que define quem largará na frente da corrida. Conquistar a pole é importante porque oferece vantagem estratégica e simboliza alto desempenho, essencial para bons resultados na Fórmula 1.",
+  "observar": "A corrida de Abu Dhabi será decisiva para pilotos e equipes. Vale acompanhar estratégias que podem mudar com a largada e o desempenho dos brasileiros Rafael Câmara e Gabriel Bortoleto.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders",
+   "Empresários"
+  ],
+  "angulo": "A notícia torna interessante ver como um jovem piloto quebra a ordem esperada e impacta o campeonato, despertando curiosidade sobre o mercado de patrocínios e resultados esportivos.",
+  "gancho": "Primeira *pole* de *Hadjar* em Abu Dhabi",
+  "ideias": [
+   "Primeira pole de Isack Hadjar: o que isso significa?",
+   "Impacto da pole de Hadjar no campeonato de construtores",
+   "Brasileiros no GP de Abu Dhabi: desempenho e posições"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Empresas",
+  "icone": "foguete",
+  "fonte": "Exame",
+  "impacto": "medio",
+  "ordem": 14,
+  "status": "nova",
+  "coletadoEm": "2026-12-05T15:26:11-03:00",
+  "url": "https://exame.com/esporte/isack-hadjar-conquista-a-primeira-pole-da-carreira-no-gp-de-abu-dhabi/",
+  "publicadoEm": "2026-12-05T11:06:37-03:00",
+  "data": "2026-12-05",
+  "id": "2026-12-05-09"
+ },
+ {
   "tipo": "sinal",
   "slug": "bank-of-canada-decision-in-december-20260908230600011",
   "titulo": "Mercado de previsões vê 93.2% de chance de aumento de 25 bps pelo Banco do Canadá",
@@ -1122,53 +2289,53 @@
  {
   "tipo": "sinal",
   "slug": "what-price-will-ethereum-hit-in-december-2026",
-  "titulo": "Mercado de previsões vê 77.5% de chance do Ethereum abaixo de $1,400 em dezembro",
-  "resumo": "Os apostadores estão apostando que o preço do Ethereum ficará abaixo de $1,400 até dezembro de 2026.",
+  "titulo": "Mercado de previsões vê 86,3% de chance de Ethereum acima de 1.400 em dezembro de 2026",
+  "resumo": "Apostadores acreditam em alta significativa para Ethereum; essa é a probabilidade precificada por eles.",
   "probs": [
    {
-    "opcao": "↓ 1,400",
-    "prob": 77.5
+    "opcao": "↑ 1.400",
+    "prob": 86.3
    },
    {
-    "opcao": "↑ 1,600",
+    "opcao": "↓ 1.200",
     "prob": 69.0
    },
    {
-    "opcao": "↓ 1,300",
-    "prob": 63.5
+    "opcao": "↓ 1.300",
+    "prob": 64.5
    },
    {
-    "opcao": "↓ 1,200",
-    "prob": 44.0
+    "opcao": "↑ 1.500",
+    "prob": 63.5
    }
   ],
   "prazo": "2027-01-01",
-  "volume24h": "US$ 249 mil",
+  "volume24h": "US$ 262 mil",
   "fatos": [
-   "↓ 1,400: 77,5%",
-   "↑ 1,600: 69,0%",
-   "↓ 1,300: 63,5%",
-   "↓ 1,200: 44,0%"
+   "↑ 1.400: 86,3%",
+   "↓ 1.200: 69,0%",
+   "↓ 1.300: 64,5%",
+   "↑ 1.500: 63,5%"
   ],
   "numeros": [
    {
-    "valor": "77,5%",
-    "rotulo": "↓ 1,400"
+    "valor": "86,3%",
+    "rotulo": "↑ 1.400"
    },
    {
     "valor": "69,0%",
-    "rotulo": "↑ 1,600"
+    "rotulo": "↓ 1.200"
+   },
+   {
+    "valor": "64,5%",
+    "rotulo": "↓ 1.300"
    },
    {
     "valor": "63,5%",
-    "rotulo": "↓ 1,300"
-   },
-   {
-    "valor": "44,0%",
-    "rotulo": "↓ 1,200"
+    "rotulo": "↑ 1.500"
    }
   ],
-  "destaque": "77,5%",
+  "destaque": "86,3%",
   "gancho": "*Expectativa de preço* do Ethereum",
   "entenda": "Mudanças no preço da Ethereum podem ser influenciadas por inovações tecnológicas e tendências de mercado.",
   "categoria": "Previsões",
@@ -1183,7 +2350,7 @@
   "data": "2026-12-04",
   "status": "atualizada",
   "id": "2026-12-04-p2",
-  "atualizadoEm": "2026-12-04T19:44:22-03:00"
+  "atualizadoEm": "2026-12-05T15:26:11-03:00"
  },
  {
   "titulo": "Ibovespa reage ao payroll dos EUA; RBIR11 anuncia amortização de R$ 9 mi",
