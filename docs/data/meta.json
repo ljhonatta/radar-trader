@@ -1,13 +1,14 @@
 {
  "coleta": {
-  "ultimaColeta": "2026-12-04T19:44:22-03:00",
-  "novas": 4,
-  "atualizadas": 2,
+  "ultimaColeta": "2026-12-05T00:04:48-03:00",
+  "novas": 1,
+  "atualizadas": 0,
   "status": "ok",
-  "mensagem": "4 nova(s) e 2 atualizada(s): Carbono e mercado em expansão; Pregão quase 24h nos EUA; Casas Bahia adia resultados 3T.",
+  "mensagem": "1 nova(s)",
   "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-05T00:04:48-03:00",
    "2026-12-04T19:44:22-03:00",
    "2026-12-04T15:24:32-03:00",
    "2026-12-04T07:48:21-03:00",
@@ -18,12 +19,11 @@
    "2026-12-02T10:16:42-03:00",
    "2026-12-02T04:17:31-03:00",
    "2026-12-01T07:10:52-03:00",
-   "2026-12-01T03:07:48-03:00",
-   "2026-11-30T19:55:19-03:00"
+   "2026-12-01T03:07:48-03:00"
   ],
   "modelo": "gpt-4o-mini",
   "modeloEscrita": "gpt-4.1-mini",
-  "textosCompletos": 6
+  "textosCompletos": 8
  },
  "placar": {
   "itens": [
@@ -48,8 +48,8 @@
    {
     "k": "BTC",
     "nome": "Bitcoin",
-    "v": "US$ 47,3 mil",
-    "var": "-12,09%"
+    "v": "US$ 44,2 mil",
+    "var": "-15,17%"
    },
    {
     "k": "SPX",
@@ -88,14 +88,14 @@
     "var": ""
    }
   ],
-  "obs": "Fechamento",
-  "hora": "sex 19h",
-  "data": "2026-12-04",
-  "atualizadoEm": "2026-12-04T19:44:22-03:00",
+  "obs": "Último fechamento",
+  "hora": "sáb 0h",
+  "data": "2026-12-05",
+  "atualizadoEm": "2026-12-05T00:04:48-03:00",
   "ibov": "170.284",
   "ibovVar": "-0,25%",
   "dolar": "R$ 5,70",
   "dolarVar": "+0,74%",
-  "btc": "US$ 47,3 mil"
+  "btc": "US$ 44,2 mil"
  }
 }
