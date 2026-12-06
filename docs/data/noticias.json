@@ -1,5 +1,366 @@
 [
  {
+  "titulo": "Trump critica Fed e pede cortes agressivos nos juros dos EUA",
+  "resumo": "Donald Trump afirmou que os juros básicos americanos, entre 3,75% e 4%, estão altos demais. Ele defende cortes fortes para aliviar o serviço da dívida e criticou a política monetária do Fed.",
+  "fatos": [
+   "Donald Trump fez críticas ao Fed em 6 de dezembro de 2026 na Truth Social.",
+   "Taxa básica de juros do Fed está entre 3,75% e 4%.",
+   "Trump exige cortes agressivos e acusa a alta dos juros.",
+   "Mercado estima 95,6% de chance de alta para 4% a 4,25% em 9 de dezembro.",
+   "Expectativa é de juros entre 4,50% e 4,75% até o fim de 2027.",
+   "O relatório de emprego de novembro dos EUA mostrou fechamento líquido de 6 mil vagas.",
+   "Trump afirma que não há inflação real, mas deflação na economia americana.",
+   "Mercado imobiliário americano está ‘morto’ devido à política do Fed.",
+   "Trump pede ação rápida do Federal Reserve para cortar juros."
+  ],
+  "explicacao": [
+   "O presidente dos EUA, Donald Trump, criticou o Federal Reserve em uma postagem na rede social Truth Social no dia 6 de dezembro de 2026. Ele afirmou que a taxa básica de juros do Fed, atualmente na faixa de 3,75% a 4%, está alta e prejudica o país.",
+   "Trump argumenta que não há inflação real, mas deflação, e culpa o Fed pela fraqueza no mercado imobiliário e outros setores. Ele defendeu 'cortes gigantescos' para que os recursos públicos possam ser usados para reduzir a dívida, e não para pagar juros elevados.",
+   "A declaração vem pouco antes de uma expectativa generalizada de alta da taxa de juros para 4% a 4,25% na reunião do Fed em 9 de dezembro, com probabilidades de 95,6% segundo dados do CME Group. O mercado projeta ainda outras duas altas em 2027, elevando a taxa até 4,75%.",
+   "Apesar de dados de emprego de novembro mostrarem fechamento de 6 mil postos, recaindo pressão sobre o Fed, a expectativa segue por juros elevados no curto prazo. Trump pressiona por um ajuste monetário oposto ao previsto pelo banco central americano."
+  ],
+  "detalhes": [
+   "Quem: Donald Trump, presidente dos EUA.",
+   "Quanto: taxa de juros entre 3,75% e 4%, podendo subir para 4,25%.",
+   "Quando: críticas públicas em 6 de dezembro de 2026, antes da reunião do Fed em 9 de dezembro.",
+   "Onde: postagem na rede social Truth Social.",
+   "Como: defende cortes agressivos para aliviar a dívida pública.",
+   "Comparação: mercado espera mais duas altas de juros em 2027 após a de dezembro.",
+   "Contexto: dados recentes de mercado de trabalho mostram leve perda de vagas, diminuindo pressão por alta momentaneamente."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Donald Trump, presidente dos EUA",
+    "oque": "Os juros estão altos demais, o Fed é o culpado e deve agir rápido com cortes gigantescos."
+   },
+   {
+    "quem": "Donald Trump, presidente dos EUA",
+    "oque": "Não há inflação real, há deflação, e o mercado imobiliário está morto por causa do Fed."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "6 de dezembro de 2026",
+    "oque": "Trump publica críticas ao Fed na Truth Social."
+   },
+   {
+    "quando": "9 de dezembro de 2026 (previsto)",
+    "oque": "Fed deve anunciar alta dos juros para 4% a 4,25%."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Federal Reserve (Fed)",
+    "significado": "Banco central dos EUA que define a política monetária."
+   },
+   {
+    "termo": "Taxa básica de juros",
+    "significado": "Percentual que determina o custo do dinheiro no mercado."
+   },
+   {
+    "termo": "Deflação",
+    "significado": "Queda generalizada e persistente dos preços."
+   }
+  ],
+  "pergunta": "Como você acha que a alta dos juros nos EUA impacta a economia brasileira?",
+  "tamanhoTexto": 3375,
+  "numeros": [
+   {
+    "valor": "3,75% a 4,00%",
+    "rotulo": "Taxa básica atual do Fed"
+   },
+   {
+    "valor": "4,00% a 4,25%",
+    "rotulo": "Alta prevista dos juros em 9/dez"
+   },
+   {
+    "valor": "95,6%",
+    "rotulo": "Chance de alta dos juros segundo CME Group"
+   },
+   {
+    "valor": "4,50% a 4,75%",
+    "rotulo": "Expectativa de juros até fim de 2027"
+   },
+   {
+    "valor": "6 mil",
+    "rotulo": "Fechamento líquido de vagas nos EUA em novembro"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "Taxa básica de juros do Fed",
+    "antes": "3,75% a 4,00%",
+    "depois": "4,00% a 4,25% previsto na reunião de 9 de dezembro"
+   }
+  ],
+  "destaque": "3,75% a 4,00%",
+  "porQueImporta": "A pressão do presidente dos EUA contra a alta de juros do Fed indica tensão política sobre a política monetária que impacta o custo do crédito, o dólar e o risco-país. Para investidores, sinais de conflito entre governo e banco central podem gerar volatilidade e desafiar expectativas de retornos em renda fixa e ações.",
+  "impactoMercado": "A previsão de altas adicionais nos juros americanos pode fortalecer o dólar, encarecer financiamentos e reduzir apetite por risco global. Os setores de crédito sensíveis a taxas, como imobiliário, devem ser afetados. Para mercado brasileiro, isso pode refletir em fluxos externos e oscilações de juros locais.",
+  "entenda": "A taxa básica de juros do Fed é a referência para o custo do dinheiro nos EUA e influencia mercados globais. Quando o Fed sobe os juros, o crédito fica mais caro e a economia pode desacelerar. Políticos e investidores observam essas decisões para planejar investimentos e avaliar riscos.",
+  "observar": "Fique atento à reunião do Fed no dia 9 de dezembro e ao relatório de emprego americano nos próximos meses. Essas divulgações podem mudar expectativas sobre juros e influenciar investimentos globais.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders"
+  ],
+  "angulo": "Mostramos como decisões do Fed e críticas presidenciais podem movimentar mercados e influenciar ativos, despertando interesse em entender política monetária na prática.",
+  "gancho": "*Fed* e *Juros* em foco",
+  "ideias": [
+   "Entenda as críticas de Trump ao Fed",
+   "O que muda com a alta dos juros americanos?",
+   "Por que o Fed vai subir a taxa mesmo com críticas?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Política monetária",
+  "icone": "seta",
+  "fonte": "Valor Econômico; InfoMoney",
+  "impacto": "alto",
+  "ordem": 2,
+  "status": "nova",
+  "coletadoEm": "2026-12-06T15:17:43-03:00",
+  "url": "https://valor.globo.com/financas/noticia/2026/12/06/trump-critica-o-fed-s-vsperas-de-provvel-alta-de-juros.ghtml",
+  "publicadoEm": "2026-12-06T14:04:35-03:00",
+  "data": "2026-12-06",
+  "id": "2026-12-06-01"
+ },
+ {
+  "titulo": "PEC do ajuste limita gastos reais a 2% se dívida pública subir",
+  "resumo": "A PEC de ajuste vai manter a expansão real dos gastos públicos abaixo de 2% caso a dívida pública aumente, reforçando regras fiscais atuais.",
+  "fatos": [
+   "PEC prevê limite de expansão real de gastos abaixo de 2% se a dívida subir.",
+   "Dívida bruta do governo alcançou 83,7% do PIB em outubro de 2026.",
+   "Dívida aumentou 12 pontos percentuais desde início do terceiro mandato de Lula.",
+   "Plano Moretti aprovado inclui congelamento de despesas e aumento de receitas.",
+   "Corte de 30% previsto nas emendas parlamentares na PEC.",
+   "Medidas também abrangem revisão de benefícios previdenciários e BPC.",
+   "Limitação nas compensações tributárias faz parte do ajuste.",
+   "Projetos para conter supersalários e gastos com precatórios estão em discussão.",
+   "Lula rejeita cortes que comprometam políticas sociais.",
+   "PEC reforça arcabouço fiscal que atualiza limite de gastos pela inflação mais percentual."
+  ],
+  "explicacao": [
+   "A proposta de emenda à Constituição (PEC) do governo Lula prevê um gatilho que limita o crescimento real dos gastos públicos a menos de 2% se a dívida pública iniciar uma trajetória de alta. A ideia foi comunicada recentemente a agentes do mercado financeiro e Congresso.",
+   "Esse gatilho visa reforçar o arcabouço fiscal vigente, que determina manter a dívida pública em níveis sustentáveis. O governo implementa essa medida diante do aumento da dívida, que em outubro chegou a 83,7% do PIB, maior patamar desde 2021.",
+   "A PEC incluirá também cortes de 30% em emendas parlamentares e metas para revisão de gastos previdenciários e do BPC, além de limitação nas compensações tributárias e medidas contra despesas com precatórios. A intenção é equilibrar as contas e manter a solvência do país.",
+   "Após a aprovação dessa primeira etapa, que analistas consideram ainda insuficiente, o governo pode precisar reforçar mecanismos de contenção, especialmente focados em despesas, visando cumprir metas fiscais futuras e manter a confiança do mercado."
+  ],
+  "detalhes": [
+   "Quem: Governo Luiz Inácio Lula da Silva e ministro Bruno Moretti.",
+   "Quando: Medidas discutidas em novembro e anunciadas em dezembro de 2026.",
+   "Onde: Brasil, ações aprovadas no Congresso Nacional.",
+   "Como: Com gatilhos automáticos para conter gastos se a dívida subir.",
+   "Comparação: Dívida vigente subiu de 71,7% do PIB para 83,7% desde início do mandato atual.",
+   "Contexto: Pressão do mercado por medidas fiscais mais rígidas após aumento da dívida pública.",
+   "Instrumentos: Arcabouço fiscal vigente será reforçado, mantendo limites anuais de gastos."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Guilherme Boulos, ministro-chefe da Secretaria-Geral da Presidência",
+    "oque": "As novas medidas incluem cortes em emendas parlamentares, gastos tributários, privilégios e supersalários."
+   },
+   {
+    "quem": "Luiz Inácio Lula da Silva, presidente",
+    "oque": "Responsabilidade fiscal deve estar a serviço do desenvolvimento e da justiça social."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "Outubro de 2026",
+    "oque": "Dívida bruta do governo chegou a 83,7% do PIB."
+   },
+   {
+    "quando": "Novembro de 2026",
+    "oque": "Governo aprovou plano Moretti com medidas de ajuste."
+   },
+   {
+    "quando": "Dezembro de 2026",
+    "oque": "PEC do ajuste com gatilhos para limitar gastos prevista para discussão."
+   },
+   {
+    "quando": "4 de dezembro de 2026",
+    "oque": "Discurso de Lula enfatiza responsabilidade fiscal e sociais."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "PEC",
+    "significado": "Proposta de Emenda à Constituição que altera regras do país."
+   },
+   {
+    "termo": "Dívida Pública",
+    "significado": "Total de obrigações financeiras do governo com terceiros."
+   },
+   {
+    "termo": "Arcabouço Fiscal",
+    "significado": "Conjunto de regras para limitar gastos e controlar finanças públicas."
+   }
+  ],
+  "pergunta": "Como você vê o impacto dessa nova regra fiscal nos investimentos do Brasil?",
+  "tamanhoTexto": 8484,
+  "numeros": [
+   {
+    "valor": "83,7%",
+    "rotulo": "Dívida bruta do governo em relação ao PIB (out/2026)"
+   },
+   {
+    "valor": "71,7%",
+    "rotulo": "Dívida no início do terceiro mandato de Lula"
+   },
+   {
+    "valor": "12 pontos percentuais",
+    "rotulo": "Aumento da dívida desde o início do mandato atual"
+   },
+   {
+    "valor": "2%",
+    "rotulo": "Teto para expansão real de gastos se dívida subir"
+   },
+   {
+    "valor": "30%",
+    "rotulo": "Corte previsto em emendas parlamentares"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "limite de 2%",
+  "porQueImporta": "Essa PEC impacta diretamente o controle das despesas públicas, principal demanda do mercado diante do aumento da dívida. Para investidores e operadores, o ajuste indica esforço em proteger a sustentabilidade fiscal, influenciando a percepção de risco dos títulos públicos e a estabilidade econômica.",
+  "impactoMercado": "O reforço no arcabouço fiscal pode influenciar taxas de juros, dólar e bolsas, pois tende a reduzir preocupações sobre déficit e dívida. Além disso, medidas que limitam gastos e aumentam receitas podem afetar setores ligados ao gasto público e à tributação.",
+  "entenda": "A dívida pública mede o total de compromissos financeiros do governo diante do PIB. A PEC propõe gatilhos para limitar gastos se a dívida subir, buscando garantir o equilíbrio fiscal. Quanto menores as despesas no crescimento real, menor a pressão sobre a dívida e a economia.",
+  "observar": "Acompanhe os debates no Congresso sobre a PEC, dados mensais da dívida pública e medidas fiscais, pois ajustes futuros podem afetar o ritmo de gastos e políticas sociais.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders",
+   "Empresários"
+  ],
+  "angulo": "A notícia explica como o governo pretende manter a saúde fiscal do país ao limitar gastos em alta da dívida, trazendo clareza ao funcionamento das regras orçamentárias para interessados no mercado e no dia a dia financeiro.",
+  "gancho": "*PEC* limita gastos se dívida subir",
+  "ideias": [
+   "Entenda o gatilho da PEC contra alta da dívida pública",
+   "Como o limite de gastos pode afetar o mercado financeiro",
+   "O que a PEC do ajuste significa para investidores e a economia"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Política monetária",
+  "icone": "cadeado",
+  "fonte": "Folha Mercado",
+  "impacto": "medio",
+  "ordem": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-06T15:17:43-03:00",
+  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/pec-do-ajuste-vai-prever-expansao-real-de-gastos-abaixo-de-2-se-divida-publica-subir.shtml",
+  "publicadoEm": "2026-12-05T23:00:00-03:00",
+  "data": "2026-12-05",
+  "id": "2026-12-06-02"
+ },
+ {
+  "titulo": "Última Superquarta de 2026 traz Copom, Fed e IPCA na agenda",
+  "resumo": "Na semana de 6 a 11 de dezembro, Copom define Selic e Fed anuncia juros; IPCA e PIB também são destaques.",
+  "fatos": [
+   "Copom decide taxa Selic na quarta-feira, dia 9, com Selic em 13,75% ao ano.",
+   "Fed divulga decisão de juros, projeções e coletiva de imprensa na quarta-feira, às 16h.",
+   "IPCA de novembro e IBC-Br de outubro são divulgados na sexta-feira, 11.",
+   "Zona do Euro apresenta PIB e dados do mercado de trabalho do 3º trimestre na segunda-feira, 7.",
+   "China divulga balança comercial e índices CPI e PPI de novembro na terça-feira, 8.",
+   "Reino Unido divulga PIB, produção industrial, balança comercial e setor de serviços de outubro na sexta-feira.",
+   "Japão divulga reservas internacionais em 6 de dezembro e segunda estimativa do PIB do 3º trimestre em 7 de dezembro."
+  ],
+  "explicacao": [
+   "Na semana de 6 a 11 de dezembro de 2026, ocorre a última Superquarta do ano com decisões importantes para a política monetária global. No Brasil, o Copom se reúne na quarta-feira, 9, para decidir sobre a taxa Selic, atualmente em 13,75% ao ano.",
+   "Além do Copom, o Federal Reserve (Fed) dos EUA divulga sua decisão de juros também na quarta-feira, junto com novas projeções econômicas e coletiva de imprensa. O IPCA de novembro e o IBC-Br de outubro serão divulgados na sexta-feira, acompanhados de dados de vendas no varejo e volume de serviços.",
+   "A agenda global traz dados relevantes para a zona do euro, Reino Unido, China e Japão, com divulgação de PIB, índices de preços e balanças comerciais nas primeiras datas da semana. Esses indicadores influenciam as expectativas de política monetária e atividade econômica mundial.",
+   "Essa concentração de dados e decisões impacta a análise de investidores e traders para calibrar expectativas de mercados, juros, inflação e atividade. Acompanhar a Superquarta ajuda a entender os próximos movimentos econômicos e para a formação de estratégias dentro do mercado financeiro."
+  ],
+  "detalhes": [
+   "Selic está em 13,75% ao ano antes da reunião do Copom.",
+   "Decisão do Fed prevista para quarta-feira, 16h, no horário de Brasília.",
+   "IPCA mede a inflação ao consumidor no Brasil, fundamental para política monetária.",
+   "IBC-Br é um indicador mensal do Banco Central para medir atividade econômica no país.",
+   "Dados do varejo, serviços e boletim Focus também serão divulgados durante a semana.",
+   "Na zona do euro, PIB e mercado de trabalho referentes ao terceiro trimestre são foco inicial.",
+   "Na China, dados importantes são divulgados na terça-feira, incluindo balança comercial e inflação."
+  ],
+  "declaracoes": [],
+  "cronologia": [
+   {
+    "quando": "7 de dezembro",
+    "oque": "PIB e mercado de trabalho do 3º trimestre da zona do euro divulgados"
+   },
+   {
+    "quando": "8 de dezembro",
+    "oque": "Principais indicadores da China, incluindo CPI e PPI de novembro"
+   },
+   {
+    "quando": "9 de dezembro",
+    "oque": "Reuniões do Copom e do Federal Reserve para decisões de juros"
+   },
+   {
+    "quando": "11 de dezembro",
+    "oque": "Divulgação do IPCA de novembro e IBC-Br de outubro no Brasil"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Copom",
+    "significado": "Comitê do Banco Central que define a taxa básica de juros no Brasil"
+   },
+   {
+    "termo": "Selic",
+    "significado": "Taxa básica de juros da economia brasileira"
+   },
+   {
+    "termo": "IPCA",
+    "significado": "Índice de Preços ao Consumidor Amplo, mede inflação no Brasil"
+   }
+  ],
+  "pergunta": "Como você acha que a decisão do Copom vai impactar o mercado brasileiro?",
+  "tamanhoTexto": 4905,
+  "numeros": [
+   {
+    "valor": "13,75%",
+    "rotulo": "Taxa Selic atual no Brasil antes do Copom"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "13,75% Selic atual",
+  "porQueImporta": "Essa Superquarta reúne decisões que influenciam juros e inflação no Brasil e no mundo. Entender esses eventos ajuda investidores e traders a avaliar riscos e oportunidades em renda fixa, bolsa, câmbio e outros mercados financeiros, alinhando estratégias com o cenário econômico.",
+  "impactoMercado": "As decisões do Copom e do Fed podem alterar expectativas para juros, afetando taxas, crédito e investimentos. Dados de inflação e PIB ajudam a calibrar o cenário macro e ajustar posições em moedas, ações e títulos, pois indicam o rumo da economia global e local.",
+  "entenda": "Superquarta é um dia com várias decisões e dados econômicos importantes, impactando mercado financeiro. Selic é a taxa básica de juros no Brasil, e o IPCA mede inflação. Fed é o banco central dos EUA, que define os juros por lá, influenciando globalmente.",
+  "observar": "Acompanhe as decisões do Copom e Fed na quarta-feira e o IPCA na sexta-feira para entender possíveis mudanças em juros e inflação. Preste também atenção aos indicadores de PIB e mercados globais para contexto externo.",
+  "publico": [
+   "Iniciantes",
+   "Day traders",
+   "Investidores",
+   "Empresários"
+  ],
+  "angulo": "Explicamos a importância da última Superquarta para entender decisões de juros, inflação e indicadores econômicos, mostrando como acompanhar a agenda ajuda em estratégias financeiras. Uma porta de entrada para aprender sobre a faculdade de mercado financeiro.",
+  "gancho": "*Superquarta* decisiva nesta semana",
+  "ideias": [
+   "O que é a Superquarta e por que importa para investidores?",
+   "Entenda a reunião do Copom e seus impactos na Selic",
+   "Como o Fed influencia o mercado global e sua carteira"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Agenda",
+  "icone": "relogio",
+  "fonte": "Money Times",
+  "impacto": "medio",
+  "ordem": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-06T15:17:43-03:00",
+  "url": "https://www.moneytimes.com.br/a-ultima-superquarta-do-ano-chegou-copom-fed-e-ipca-dominam-a-agenda-da-semana-jcav/",
+  "publicadoEm": "2026-12-06T11:45:00-03:00",
+  "data": "2026-12-06",
+  "id": "2026-12-06-03"
+ },
+ {
   "titulo": "Lula fecha PEC com gatilhos para conter despesas e dívida pública",
   "resumo": "Presidente Lula definiu PEC que prevê gatilhos para controlar gastos e dívida, com potencial de economia de R$ 80 bilhões em 2027.",
   "fatos": [
@@ -10160,1040 +10521,5 @@
   "data": "2026-11-29",
   "status": "nova",
   "id": "2026-11-29-p1"
- },
- {
-  "titulo": "Ibovespa sobe 6,1%, dólar cai 7%, e Vamos dispara 33% na semana",
-  "resumo": "Ibovespa avançou 6,1%, dólar recuou 7,07% e Vamos teve alta de 33,3%. Indicação de Trabuco como ministro e inflação abaixo das expectativas animaram o mercado.",
-  "fatos": [
-   "Ibovespa subiu 6,1% na semana, fechando em 176.573 pontos.",
-   "Dólar recuou 7,07%, maior queda semanal desde outubro de 2008.",
-   "Vamos (VAMO3) valorizou 33,3%, liderando altas da bolsa.",
-   "Embraer (EMBJ3) caiu 7,5%, impactada por tarifa dos EUA.",
-   "IPCA-15 de novembro teve alta de 0,22%, abaixo da projeção de 0,37%.",
-   "Juros futuros com vencimento em 2031 e 2036 caíram mais de 1 ponto percentual.",
-   "Dólar chegou a mínima intradia de R$ 5,4793 na sexta-feira.",
-   "Investidores estrangeiros retiraram R$ 4,3 bilhões até quarta-feira.",
-   "Bolsas de Wall Street recuperaram, Dow Jones subiu 5,5%.",
-   "Petróleo Brent fechou a US$ 95,4 por barril, alta de 3,1% na semana."
-  ],
-  "explicacao": [
-   "O Ibovespa terminou a semana aos 176.573 pontos, alta de 6,1%, impulsionado pela indicação de Luiz Carlos Trabuco ao Ministério da Fazenda e dados de inflação (IPCA-15) de 0,22%, abaixo das projeções.",
-   "A indicação de Trabuco, presidente do conselho do Bradesco, gerou melhora da percepção do risco fiscal, reduzindo a incerteza e levando à forte queda dos juros futuros e da cotação do dólar, que recuou 7,07%, a maior queda semanal desde 2008.",
-   "Essa combinação favoreceu setores expostos ao ciclo econômico, destacando a valorização de 33,3% da Vamos (locadora), enquanto a Embraer caiu 7,5% por tarifas americanas. No exterior, bolsas de Wall Street também recuperaram-se com ganhos importantes.",
-   "O movimento reflete o otimismo com a equipe econômica para o governo Lula 4, mas analistas destacam que o real ainda depende de confiança e reformas estruturais para manter essa trajetória. Investidores monitoram o dólar e juros futuros para próximos passos."
-  ],
-  "detalhes": [
-   "Trabuco foi confirmado ministro da Fazenda na quinta-feira (26/11).",
-   "A alta do Ibovespa começou forte a partir de quarta-feira (25/11).",
-   "Dólar operou abaixo de R$ 5,50 pela manhã de sexta-feira.",
-   "IPCA-15 indicou alívio disseminado em serviços, bens e núcleos de inflação.",
-   "Juros futuros caíram 1,55 e 1,27 pontos percentuais em contratos 2031 e 2036.",
-   "Petrobras e Vale pressionaram o Ibovespa na sexta-feira.",
-   "Recuperação do real foi apoiada por sinal sobre PEC para conter gastos."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Andres Abadia, economista-chefe da Pantheon Macroeconomics",
-    "oque": "Trabuco é sinal encorajador para política econômica e reformas fiscais."
-   },
-   {
-    "quem": "Ricardo Chiumento, head da Tesouraria do BS2",
-    "oque": "A menor percepção de risco após Trabuco pode levar dólar a R$ 5,40 ou R$ 5,45."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "quarta-feira, 25/11",
-    "oque": "Ibovespa começou alta forte após nomeação de Trabuco ganhar força."
-   },
-   {
-    "quando": "quinta-feira, 26/11 à noite",
-    "oque": "Confirmação oficial de Trabuco como ministro da Fazenda."
-   },
-   {
-    "quando": "sexta-feira, 27/11",
-    "oque": "Dólar caiu quase 4% e fechou no menor nível desde o dia 9."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "Ibovespa",
-    "significado": "Índice que mede o desempenho das principais ações negociadas na B3."
-   },
-   {
-    "termo": "IPCA-15",
-    "significado": "Indicador mensal antecipado da inflação oficial brasileira."
-   },
-   {
-    "termo": "Juros futuros",
-    "significado": "Contratos que refletem expectativas de taxa de juros no futuro."
-   }
-  ],
-  "pergunta": "Como você acha que a indicação de Trabuco vai impactar o mercado brasileiro?",
-  "tamanhoTexto": 13162,
-  "numeros": [
-   {
-    "valor": "6,1%",
-    "rotulo": "alta do Ibovespa na semana"
-   },
-   {
-    "valor": "176.573",
-    "rotulo": "pontos do Ibovespa no fechamento semanal"
-   },
-   {
-    "valor": "7,07%",
-    "rotulo": "queda semanal do dólar frente ao real"
-   },
-   {
-    "valor": "33,3%",
-    "rotulo": "valorização das ações da Vamos (VAMO3)"
-   },
-   {
-    "valor": "0,22%",
-    "rotulo": "IPCA-15 de novembro, inflação abaixo das expectativas"
-   },
-   {
-    "valor": "1,55 p.p.",
-    "rotulo": "queda no juro futuro jan/31"
-   }
-  ],
-  "comparativo": [
-   {
-    "item": "IPCA-15 de novembro",
-    "antes": "0,37% (projeção XP)",
-    "depois": "0,22% (realizado)"
-   },
-   {
-    "item": "Dólar frente ao real",
-    "antes": "queda de 6,6% do dólar desde quarta-feira",
-    "depois": "7,07% de recuo na semana"
-   }
-  ],
-  "destaque": "7,07% queda do",
-  "porQueImporta": "A queda do dólar e alta do Ibovespa indicam melhora na confiança do mercado brasileiro com a equipe econômica e controle inflacionário. Isso influencia custos, investimentos e avaliações de risco, impactando decisões de quem opera ou investe na bolsa e câmbio.",
-  "impactoMercado": "Redução no dólar e juros futuros favorece setores cíclicos, como locadoras e varejo. A política econômica ganha foco, com investidores atentos ao real, commodities e ações ligadas à política fiscal e internacional, moldando oportunidades e volatilidade.",
-  "entenda": "O Ibovespa é o principal índice da bolsa brasileira, refletindo o desempenho das ações. O dólar influencia preços e investimentos domésticos. Queda na inflação e juros futuros indica menor custo de dinheiro, o que anima o mercado, mas riscos fiscais ainda existem.",
-  "observar": "Acompanhe os próximos dados de inflação, decisões do governo sobre reformas fiscais e movimentações da equipe econômica para entender novos impactos no dólar e na bolsa.",
-  "publico": [
-   "Iniciantes",
-   "Day traders",
-   "Investidores"
-  ],
-  "angulo": "Explicamos a reação do mercado à nomeação de Trabuco e seus efeitos no dólar e ações, mostrando como política e dados econômicos mudam possibilidades para quem quer investir ou operar na bolsa.",
-  "gancho": "*Trabuco*, dólar e Ibovespa em alta",
-  "ideias": [
-   "Como a nomeação de Trabuco animou o Ibovespa",
-   "Por que o dólar caiu forte após indicação do novo ministro",
-   "Vamos sobe 33%: entenda o que impulsiona ações cíclicas"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Reels"
-  ],
-  "categoria": "Bolsa",
-  "icone": "seta",
-  "fonte": "Money Times; Jornal O Sul; GZH",
-  "impacto": "alto",
-  "ordem": 1,
-  "status": "nova",
-  "coletadoEm": "2026-11-28T23:37:38-03:00",
-  "url": "https://www.moneytimes.com.br/efeito-trabuco-dolar-em-queda-e-acao-disparando-33-os-destaques-do-ibovespa-na-semana-jcav/",
-  "publicadoEm": "2026-11-28T10:22:23-03:00",
-  "data": "2026-11-28",
-  "id": "2026-11-28-07"
- },
- {
-  "titulo": "Brasileiros poderão escolher fornecedor de energia até 2028",
-  "resumo": "Com a expansão do mercado livre até novembro de 2028, consumidores residenciais e pequenos negócios poderão escolher seu fornecedor de energia elétrica, não ficando mais restritos às distribuidoras locais.",
-  "fatos": [
-   "A expansão do mercado livre para residências e pequenos negócios ocorrerá até novembro de 2028.",
-   "A Lei nº 15.269/2025 prevê a gradual abertura desse mercado.",
-   "Hoje, o mercado livre está disponível principalmente para grandes indústrias e estabelecimentos comerciais.",
-   "Consumidores em baixa tensão poderão ingressar no Ambiente de Contratação Livre (ACL).",
-   "A Empresa de Pesquisa Energética (EPE) divulgou estudo sobre impactos da expansão.",
-   "Os contratos no mercado livre poderão variar em preço, prazo e características específicas.",
-   "A ampliação pode aumentar assimetrias de informação, exigindo transparência e proteção ao consumidor.",
-   "A descentralização deve influenciar investimentos em geração e transmissão de energia.",
-   "A expansão ocorre paralelamente ao crescimento das fontes renováveis e geração distribuída.",
-   "O modelo exige adaptação regulatória e melhorias no planejamento para garantir segurança no abastecimento."
-  ],
-  "explicacao": [
-   "A partir da Lei nº 15.269/2025, o Brasil ampliará o mercado livre de energia elétrica para consumidores residenciais e pequenos negócios até novembro de 2028. Isso permitirá que esses consumidores negociem seus contratos diretamente com fornecedores.",
-   "Essa medida ocorre porque atualmente apenas grandes indústrias e comércios têm essa liberdade, enquanto a maioria depende da distribuidora regional com tarifas reguladas e contratos fixos.",
-   "Com essa abertura, os consumidores poderão comparar e contratar diferentes ofertas com prazos e preços variados, adequados ao seu consumo. Isso traz maior liberdade, mas também exige atenção para evitar práticas abusivas devido à assimetria de informações.",
-   "O processo será gradual e envolverá mudanças no planejamento energético, ampliando a descentralização das decisões de compra e incentivando investimentos em geração, transmissão e uso de fontes renováveis."
-  ],
-  "detalhes": [
-   "O processo será gradual, com liberação completa em novembro de 2028 para todos consumidores conectados ao Sistema Interligado Nacional (SIN).",
-   "Atualmente, a maioria dos consumidores está restrita a distribuidoras regionais que atuam com tarifas reguladas.",
-   "No mercado livre, comercializadoras aproximarão fornecedores e consumidores facilitando negociações personalizadas.",
-   "Contratos poderão ter condições específicas, mas não garantem redução automática nas contas de luz.",
-   "A ampliação tem impacto direto na forma de planejamento e investimento em energia no Brasil.",
-   "Exige melhorias em métodos para integrar fontes renováveis e geração distribuída às operações convencionais.",
-   "A segurança do sistema dependerá de preços que incentivem oferta suficiente nos momentos de pico."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Empresa de Pesquisa Energética (EPE)",
-    "oque": "Destaca que aumento do mercado livre gera necessidade de transparência e proteção contra abusos."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "novembro de 2028",
-    "oque": "Final da expansão do mercado livre de energia para todos consumidores residenciais e pequenos negócios."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "Mercado Livre de Energia",
-    "significado": "Sistema que permite ao consumidor negociar energia diretamente com fornecedores."
-   },
-   {
-    "termo": "Ambiente de Contratação Livre -",
-    "significado": "Espaço onde consumidores e fornecedores negociam energia livremente."
-   },
-   {
-    "termo": "Sistema Interligado Nacional - SIN",
-    "significado": "Rede que conecta as principais fontes e consumidores de energia no Brasil."
-   }
-  ],
-  "pergunta": "Você sabia que poderemos escolher nosso fornecedor de energia em 2028? Como acha que isso vai impactar sua conta?",
-  "tamanhoTexto": 6825,
-  "numeros": [
-   {
-    "valor": "15.269/2025",
-    "rotulo": "Lei que regula a expansão do mercado livre de energia elétrica"
-   },
-   {
-    "valor": "novembro de 2028",
-    "rotulo": "Prazo para abertura completa do mercado livre para consumidores residenciais"
-   }
-  ],
-  "comparativo": [],
-  "destaque": "novembro de 2028",
-  "porQueImporta": "A abertura do mercado livre para residências dá mais autonomia para consumidores negociarem energia, podendo escolher ofertas adequadas ao seu perfil. Para investidores, isso sinaliza um cenário mais competitivo no setor elétrico, com potencial aumento de comercializadoras e adaptação regulatória.",
-  "impactoMercado": "O mercado energético brasileiro deve observar maior participação de comercializadoras e diversificação de contratos, além de evitar concentração nas distribuidoras. Os contratos personalizados e a flexibilidade poderão impactar setores ligados à geração e distribuição, além de influenciar políticas de investimento em renováveis e infraestrutura.",
-  "entenda": "O mercado livre de energia é um modelo onde consumidores podem escolher de quem comprar energia, negociando contratos diretamente com fornecedores. Isso contrasta com o mercado cativo, em que a energia vem exclusivamente da distribuidora regional, sem escolha ou negociação direta.",
-  "observar": "Acompanhar o cronograma da Lei 15.269/2025 até novembro de 2028 e os estudos da Empresa de Pesquisa Energética sobre os impactos da abertura para consumidores residenciais e pequenos negócios.",
-  "publico": [
-   "Iniciantes",
-   "Investidores",
-   "CLT",
-   "Empresários"
-  ],
-  "angulo": "Explique a abertura do mercado livre de energia para engajar quem quer entender o setor elétrico, mostrando sua relação com escolhas financeiras e planejamento, motivando a conhecer a faculdade para aprofundar esse conhecimento.",
-  "gancho": "*Energia* e *Liberdade* até 2028",
-  "ideias": [
-   "Como funcionará a escolha do fornecedor de energia elétrica?",
-   "Por que o mercado livre de energia vai mudar sua conta de luz?",
-   "Mercado livre de energia: oportunidades e cuidados para consumidores"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Economia",
-  "icone": "raio",
-  "fonte": "Times Brasil",
-  "impacto": "alto",
-  "ordem": 2,
-  "status": "nova",
-  "coletadoEm": "2026-11-28T23:37:38-03:00",
-  "url": "https://timesbrasil.com.br/empresas-e-negocios/energia/fim-de-semana-brasileiros-poderao-escolher-fornecedor-de-energia-eletrica-veja-como-funcionara/",
-  "publicadoEm": "2026-11-28T20:00:00-03:00",
-  "data": "2026-11-28",
-  "id": "2026-11-28-08"
- },
- {
-  "titulo": "EUA fecham United Fidelity Bank, maior quebra bancária desde 2024",
-  "resumo": "O United Fidelity Bank foi liquidado pelos órgãos reguladores americanos em 27/11. O First Citizens Bank comprará US$ 5,9 bilhões em ativos e US$ 4,5 bilhões em depósitos.",
-  "fatos": [
-   "United Fidelity Bank fechado em 27 de novembro de 2026.",
-   "Ativos do banco totalizavam US$ 5,9 bilhões em 30 de setembro.",
-   "Depósitos alcançavam US$ 4,5 bilhões no mesmo período.",
-   "Empréstimos somavam US$ 3,1 bilhões.",
-   "First Citizens Bank comprará ativos e depósitos do United Fidelity.",
-   "FDIC conduzirá a liquidação do banco fechado.",
-   "Custo estimado para o Fundo Federal de Seguro de Depósitos é de US$ 1,83 bilhão.",
-   "United Fidelity considerado 'inseguro ou insustentável' pelo Escritório do Controlador da Moeda.",
-   "First Citizens assumirá 20 agências em Indiana, Illinois, Colorado, Flórida e Ilhas Virgens Americanas.",
-   "Aquisição inclui a Pedcor Homes, subsidiária do United Fidelity."
-  ],
-  "explicacao": [
-   "Na sexta-feira, 27 de novembro, o United Fidelity Bank, sediado em Indiana, foi fechado pelos reguladores dos EUA, sendo a maior quebra bancária do país em mais de dois anos. A FDIC assumiu o controle e conduzirá a liquidação da instituição.",
-   "O Escritório do Controlador da Moeda avaliou que o banco estava em um estado inseguro e provavelmente não poderia cumprir suas obrigações financeiras, o que motivou a intervenção. A venda dos ativos foi feita para o First Citizens Bank, da Carolina do Norte.",
-   "Com a operação, o First Citizens adquirirá US$ 5,9 bilhões em ativos, US$ 4,5 bilhões em depósitos e US$ 3,1 bilhões em empréstimos, mantendo os clientes automaticamente e garantindo sua cobertura do seguro de depósitos semelhante ao FGC brasileiro.",
-   "O custo estimado para o Fundo Federal de Seguro de Depósitos, que protege os depositantes, será de US$ 1,83 bilhão. O First Citizens também assumirá 20 agências em vários estados americanos e as subsidiárias do United Fidelity, incluindo a Pedcor Homes."
-  ],
-  "detalhes": [
-   "United Fidelity estava sediado em Indiana, EUA.",
-   "First Citizens é da Carolina do Norte e filial do First Citizens BancShares.",
-   "Compra dos ativos foi fruto de licitação competitiva.",
-   "Primeira quebra bancária desse tamanho desde o Republic Bank em 2024.",
-   "FDIC é equivalente americano ao Fundo Garantidor de Crédito brasileiro.",
-   "First Citizens fará venda com desconto de cerca de US$ 2,6 bilhões sobre ativos.",
-   "Clientes do United Fidelity terão continuidade bancária e cobertura segurada automaticamente."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Escritório do Controlador da Moeda (OCC)",
-    "oque": "United Fidelity estava em situação insegura e provavelmente não honraria suas obrigações."
-   },
-   {
-    "quem": "FDIC",
-    "oque": "Depositantes manterão seus recursos e a cobertura do seguro de depósitos automaticamente."
-   },
-   {
-    "quem": "First Citizens Bank",
-    "oque": "Foi escolhido em processo competitivo para assumir ativos e depósitos do banco falido."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "27 de novembro de 2026",
-    "oque": "United Fidelity Bank foi fechado pelos reguladores americanos."
-   },
-   {
-    "quando": "30 de setembro de 2026",
-    "oque": "Dados financeiros usados: US$ 5,9 bilhões em ativos, US$ 4,5 bilhões em depósitos."
-   },
-   {
-    "quando": "abril de 2024",
-    "oque": "Última grande quebra bancária semelhante: Republic Bank com US$ 6 bilhões em ativos."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "FDIC",
-    "significado": "Agência federal que assegura depósitos bancários nos EUA."
-   },
-   {
-    "termo": "Liquidação bancária",
-    "significado": "Processo de encerrar operações e transferir ativos de um banco falido."
-   },
-   {
-    "termo": "Ativos bancários",
-    "significado": "Bens e direitos que o banco possui, como empréstimos e investimentos."
-   }
-  ],
-  "pergunta": "Como você avalia o risco de bancos menores no mercado atual?",
-  "tamanhoTexto": 2944,
-  "numeros": [
-   {
-    "valor": "5,9 bilhões",
-    "rotulo": "US$ em ativos do United Fidelity"
-   },
-   {
-    "valor": "4,5 bilhões",
-    "rotulo": "US$ em depósitos do banco"
-   },
-   {
-    "valor": "3,1 bilhões",
-    "rotulo": "US$ em empréstimos do banco"
-   },
-   {
-    "valor": "1,83 bilhão",
-    "rotulo": "Custo estimado para o Fundo Federal de Seguro de Depósitos"
-   },
-   {
-    "valor": "2,6 bilhões",
-    "rotulo": "Desconto sobre ativos na compra pelo First Citizens"
-   },
-   {
-    "valor": "20",
-    "rotulo": "Agências bancárias adquiridas pelo First Citizens"
-   }
-  ],
-  "comparativo": [
-   {
-    "item": "Maior quebra bancária nos EUA",
-    "antes": "Republic Bank em abril de 2024 com US$ 6 bilhões em ativos",
-    "depois": "United Fidelity Bank em 2026 com US$ 5,9 bilhões em ativos"
-   }
-  ],
-  "destaque": "US$ 5,9 bilhões",
-  "porQueImporta": "Essa quebra mostra como a fragilidade de bancos pode impactar ativos e depósitos, exigindo intervenção regulatória para proteger clientes e estabilidade financeira. Entender casos como esse ajuda investidores e operadores a avaliar riscos no sistema financeiro.",
-  "impactoMercado": "A liquidação pode gerar atenção à saúde dos bancos e influenciar setores ligados a crédito e depósitos. Instituições financeiras passam a ser monitoradas mais de perto, o que afeta decisões estratégicas e potencialmente a dinâmica dos juros e liquidez.",
-  "entenda": "A FDIC é uma agência dos EUA que garante depósitos bancários, protegendo clientes contra perdas em caso de falência. A liquidação transfere ativos e depósitos a outro banco, mantendo clientes protegidos e evitando instabilidade no setor.",
-  "observar": "Fique atento a novas informações sobre o impacto no mercado americano e dados trimestrais dos bancos para entender efeitos financeiros e possíveis mudanças regulatórias.",
-  "publico": [
-   "Iniciantes",
-   "Investidores",
-   "Day traders",
-   "Empresários"
-  ],
-  "angulo": "Essa notícia conecta o entendimento do funcionamento dos bancos e da proteção do cliente, mostrando riscos e mecanismos de segurança, despertando interesse pela formação em mercado financeiro.",
-  "gancho": "*Quebra* Bancária nos EUA",
-  "ideias": [
-   "O que é FDIC e por que protege investidores?",
-   "Entenda liquidação bancária com a quebra do United Fidelity",
-   "Impactos da maior quebra bancária dos EUA desde 2024"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories",
-   "Reels"
-  ],
-  "categoria": "Empresas",
-  "icone": "escudo",
-  "fonte": "Folha Mercado",
-  "impacto": "medio",
-  "ordem": 4,
-  "status": "nova",
-  "coletadoEm": "2026-11-28T23:37:38-03:00",
-  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/11/eua-liquidam-united-fidelity-bank-maior-quebra-bancaria-do-pais-desde-2024.shtml",
-  "publicadoEm": "2026-11-28T15:20:00-03:00",
-  "data": "2026-11-28",
-  "id": "2026-11-28-09"
- },
- {
-  "titulo": "SpaceX: ações sobem após Musk anunciar doações de US$ 18 bi",
-  "resumo": "Ações da SpaceX subiram até 7,47% após Elon Musk prometer doar ações da empresa para todas as crianças dos EUA, ampliando um plano avaliado em US$ 18 bilhões.",
-  "fatos": [
-   "O anúncio foi feito por Elon Musk na rede social X na tarde de quinta-feira (26).",
-   "SpaceX já tem plano de doação avaliado em quase US$ 18 bilhões.",
-   "Elon Musk promete doar mais uma ação da empresa para cada criança nos EUA anualmente.",
-   "Ações da SpaceX subiram até 7,47% no pré-mercado da sexta-feira (27).",
-   "Papel atingiu US$ 133,79 no pré-mercado, contra US$ 127,44 na última sessão antes do feriado.",
-   "As bolsas americanas ficaram fechadas na quinta-feira (26) por feriado de Ação de Graças.",
-   "Na quarta-feira (25), ações tiveram valorização de 1,3%.",
-   "A proposta amplia compromisso anterior de distribuição de ações da SpaceX."
-  ],
-  "explicacao": [
-   "Na sexta-feira (27), antes da abertura do mercado, as ações da SpaceX avançaram após Elon Musk anunciar que vai doar pessoalmente uma ação da companhia para cada criança americana todos os anos, ampliando um plano já estimado em cerca de US$ 18 bilhões.",
-   "Esse movimento ocorre para reforçar o compromisso de Musk com a distribuição de participações entre crianças nos Estados Unidos, estratégia que foi divulgada em sua rede social X, trazendo atenção dos investidores e impulsionando o valor das ações no pré-mercado.",
-   "As ações da empresa chegaram a subir quase 5% no pré-mercado, chegando a US$ 133,79, após terminarem a última sessão antes do feriado de Ação de Graças cotadas a US$ 127,44, com valorização de 1,3%.",
-   "O anúncio reforça a estratégia de Musk de distribuir ações da SpaceX anualmente às crianças americanas, o que pode manter o interesse dos investidores focado na movimentação dos papéis e no futuro da companhia."
-  ],
-  "detalhes": [
-   "Quem: Elon Musk, bilionário e fundador da SpaceX.",
-   "O quê: Doação anual de ações da SpaceX para todas as crianças americanas.",
-   "Quando: Anunciado em 26 de novembro de 2026, com efeitos anuais a partir de agora.",
-   "Quanto: Doações avaliam cerca de US$ 18 bilhões na soma total da iniciativa.",
-   "Onde: Estados Unidos, abrangendo todas as crianças do país.",
-   "Como: Musk fará doação pessoalmente, além de compromisso da empresa.",
-   "Comparação: Ações subiram de US$ 127,44 para US$ 133,79 após a notícia."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Elon Musk, bilionário e fundador da SpaceX",
-    "oque": "Pretende doar para cada criança nos EUA uma ação da SpaceX anualmente."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "25 de novembro de 2026",
-    "oque": "Ações da SpaceX fecharam a US$ 127,44 antes do feriado."
-   },
-   {
-    "quando": "26 de novembro de 2026",
-    "oque": "Anúncio de Musk na rede social X sobre doação de ações."
-   },
-   {
-    "quando": "27 de novembro de 2026",
-    "oque": "Ações da SpaceX sobem até 7,47% no pré-mercado, chegando a US$ 133,79."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "Pré-mercado",
-    "significado": "Período antes da abertura oficial da bolsa para negociar ações."
-   },
-   {
-    "termo": "Doação de ações",
-    "significado": "Transferência gratuita de ações para outra pessoa ou grupo."
-   }
-  ],
-  "pergunta": "Você acha positiva a estratégia de distribuir ações para crianças nos EUA?",
-  "tamanhoTexto": 7467,
-  "numeros": [
-   {
-    "valor": "7,47%",
-    "rotulo": "alta das ações da SpaceX no pré-mercado"
-   },
-   {
-    "valor": "US$ 18 bilhões",
-    "rotulo": "valor estimado do plano de doação de ações"
-   },
-   {
-    "valor": "US$ 133,79",
-    "rotulo": "cotação máxima das ações no pré-mercado em 27/11/2026"
-   },
-   {
-    "valor": "US$ 127,44",
-    "rotulo": "fechamento das ações antes do feriado em 25/11/2026"
-   },
-   {
-    "valor": "1,3%",
-    "rotulo": "valorização das ações na última sessão antes do feriado"
-   }
-  ],
-  "comparativo": [
-   {
-    "item": "Ações da SpaceX",
-    "antes": "US$ 127,44 em 25/11/2026",
-    "depois": "US$ 133,79 em 27/11/2026"
-   }
-  ],
-  "destaque": "US$ 18 bilhões",
-  "porQueImporta": "O anúncio da doação anual de ações da SpaceX para crianças americanas pode sinalizar compromisso de longo prazo da empresa, influenciando a percepção dos investidores sobre seu valor e impacto social, além de atrair atenção para os papéis da companhia em um mercado competitivo.",
-  "impactoMercado": "A valorização das ações após o anúncio mostra interesse de investidores frente a iniciativas que ligam valor econômico a causas sociais. Este movimento pode impactar setores ligados a tecnologia e inovação, impulsionando ações da SpaceX e possivelmente influenciando ativos correlacionados, sem garantia de tendência futura.",
-  "entenda": "Ações representam parcelas de propriedade de uma empresa. Quando Elon Musk doa ações para crianças, ele está distribuindo partes da SpaceX, que podem valorizar com o tempo. A reação do mercado financeiro costuma ser positiva a ações relacionadas à expansão ou iniciativas sociais, refletindo confiança na empresa.",
-  "observar": "Fique atento às próximas movimentações das ações da SpaceX e comunicados de Musk, além do impacto nos preços após feriados e eventos oficiais, que podem influenciar a liquidez e volatilidade dos papéis.",
-  "publico": [
-   "Iniciantes",
-   "Investidores",
-   "Day traders"
-  ],
-  "angulo": "Entender como anúncios de figuras como Elon Musk podem movimentar o mercado e despertar interesse em estudar mais sobre investimentos e empresas inovadoras ajuda a quem quer aprender e operar melhor.",
-  "gancho": "*SpaceX* cresce com doações",
-  "ideias": [
-   "Por que as ações da SpaceX subiram após doações de Musk?",
-   "Como doações de ações impactam investidores?",
-   "Elon Musk e a estratégia de distribuir ações para crianças"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Bolsa",
-  "icone": "foguete",
-  "fonte": "Times Brasil; Valor Econômico; Agência Brasil Economia",
-  "impacto": "alto",
-  "ordem": 1,
-  "status": "nova",
-  "coletadoEm": "2026-11-28T19:14:25-03:00",
-  "url": "https://timesbrasil.com.br/empresas-e-negocios/spacex-acoes-sobem-apos-musk-anunciar-plano-de-doacoes-que-chega-a-us-18-bilhoes/",
-  "publicadoEm": "2026-11-28T18:47:11-03:00",
-  "data": "2026-11-28",
-  "id": "2026-11-28-04"
- },
- {
-  "titulo": "Governo renova por 30 dias subvenção ao diesel com custo de até R$ 10,5 bi",
-  "resumo": "O governo federal prorrogou a subvenção de R$ 2,12 por litro de diesel, com um custo estimado entre R$ 8 bi e R$ 10,5 bi. A medida tem início em 28/11 e busca conter o impacto da volatilidade dos preços internacionais.",
-  "fatos": [
-   "Subvenção prorrogada: R$ 2,12 por litro de diesel",
-   "Duração da prorrogação: 30 dias a partir de 28/11/2026",
-   "Custo estimado mensal da subvenção: entre R$ 8 bilhões e R$ 10,5 bilhões",
-   "Mais de 25% do diesel consumido no país é importado",
-   "Tributos federais sobre gasolina e etanol continuam zerados",
-   "Subvenção adicional ao etanol: R$ 0,428 por litro",
-   "Até novembro, políticas de contenção de preços somam impacto de R$ 75 bilhões",
-   "O governo retirou em 13/11 a subvenção extra de R$ 1,40 por litro ao diesel importado",
-   "Meta fiscal de 2026 autorizou exclusão de até R$ 10,5 bilhões em custos com subvenção",
-   "Pacote inclui desoneração de tributos que reduziu receitas em R$ 10 bilhões"
-  ],
-  "explicacao": [
-   "O governo federal decidiu estender por mais 30 dias a subvenção de R$ 2,12 paga por litro de diesel vendido no Brasil. A portaria publicada pelo Ministério da Fazenda no dia 27 de novembro estabelece a nova vigência a partir do dia 28, quando termina a medida provisória anterior.",
-   "Essa prorrogação ocorre devido à persistência das restrições no mercado internacional de combustíveis, que elevam os preços globais e impactam o Brasil, já que mais de 25% do consumo nacional de diesel depende de importações, aumentando a exposição às condições externas.",
-   "Com a manutenção da subvenção, o governo busca amortecer a volatilidade dos preços internacionais para evitar que o aumento seja repassado integralmente aos consumidores brasileiros, reduzindo o impacto inflacionário e o efeito sobre setores que usam diesel intensivamente.",
-   "Além do diesel, o governo também mantém zerados os tributos federais sobre a gasolina e o etanol, e prorrogou o subsídio adicional ao etanol para preservar sua competitividade frente à gasolina. O custo dessas políticas já representa cerca de R$ 75 bilhões em 2026, podendo aumentar com a renovação."
-  ],
-  "detalhes": [
-   "Ministério da Fazenda publicou portaria no dia 27/11 formalizando medida",
-   "Subvenção visa reduzir efeitos do aumento dos preços internacionais de combustíveis",
-   "Prorrogação substitui vigência de medida provisória que expirou em 28/11",
-   "Custo estimado da política varia na execução prática entre R$ 8 bi e R$ 10,5 bi mensalmente",
-   "Aumento mundial do petróleo impulsionado pelo conflito no Oriente Médio",
-   "Governo buscou compensar subsídios com receitas extras de royalties e impostos sobre petróleo",
-   "Pressão fiscal levou o Congresso a permitir exclusão parcial dos gastos da meta fiscal de 2026"
-  ],
-  "declaracoes": [
-   {
-    "quem": "Ministério da Fazenda",
-    "oque": "A prorrogação é necessária devido às restrições e impactos persistentes no mercado internacional do diesel."
-   },
-   {
-    "quem": "Bruno Moretti, ministro do Planejamento e Orçamento",
-    "oque": "O custo da subvenção está entre R$ 8 bilhões e R$ 10,5 bilhões, e o governo já incorporou gastos de cerca de R$ 65 bilhões neste ano."
-   },
-   {
-    "quem": "Bruno Moretti, ministro do Planejamento e Orçamento",
-    "oque": "Sem a política de subsídios, o superávit primário seria maior, mas teria riscos de instabilidade econômica e impacto negativo para a população."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "27/11/2026",
-    "oque": "Publicação da portaria prorrogando subvenção ao diesel por 30 dias"
-   },
-   {
-    "quando": "28/11/2026",
-    "oque": "Início da vigência da nova prorrogação da subvenção"
-   },
-   {
-    "quando": "13/11/2026",
-    "oque": "Fim da subvenção extra de R$ 1,40 por litro para diesel importado"
-   },
-   {
-    "quando": "Início de outubro de 2026",
-    "oque": "Anúncio da desoneração de tributos sobre gasolina e etanol"
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "Subvenção",
-    "significado": "Auxílio financeiro do governo para reduzir preço de produto."
-   },
-   {
-    "termo": "Medida provisória (MP)",
-    "significado": "Norma com força de lei, válida por tempo limitado."
-   },
-   {
-    "termo": "Tributos federais",
-    "significado": "Impostos e contribuições cobrados pelo governo federal."
-   }
-  ],
-  "pergunta": "Você acha que a prorrogação da subvenção ao diesel é positiva para o mercado?",
-  "tamanhoTexto": 8740,
-  "numeros": [
-   {
-    "valor": "2,12",
-    "rotulo": "valor da subvenção por litro de diesel"
-   },
-   {
-    "valor": "30",
-    "rotulo": "dias de prorrogação da subvenção"
-   },
-   {
-    "valor": "8 a 10,5 bilhões",
-    "rotulo": "custo mensal estimado da subvenção"
-   },
-   {
-    "valor": "25%",
-    "rotulo": "percentual do consumo de diesel atendido por importações"
-   },
-   {
-    "valor": "0,89",
-    "rotulo": "tributos federais zerados por litro de gasolina"
-   },
-   {
-    "valor": "0,19",
-    "rotulo": "tributos federais zerados por litro de etanol"
-   }
-  ],
-  "comparativo": [],
-  "destaque": "R$ 10,5 bilhões",
-  "porQueImporta": "Essa prorrogação é crucial para quem opera ou investe porque influencia diretamente os custos de transporte e produção no Brasil, setores que usam diesel intensamente. Essencial para entender efeitos na inflação e nos resultados de empresas ligadas a energia e logística.",
-  "impactoMercado": "O mercado deve acompanhar o impacto da política na inflação e nos custos corporativos. Setores como transporte, agricultura e indústria são os mais afetados. A continuidade da subvenção também afeta as expectativas de política fiscal e de preços controlados.",
-  "entenda": "Subvenção é um auxílio financeiro do governo para reduzir o preço final de um produto, neste caso, o diesel, para evitar repasses integrais dos aumentos internacionais ao consumidor. É uma forma de controlar inflação e os impactos econômicos decorrentes da alta do petróleo.",
-  "observar": "Acompanhe possíveis novas prorrogações da subvenção e dados sobre a arrecadação com tributos do setor de petróleo para avaliar impactos fiscais e de preços nos próximos meses.",
-  "publico": [
-   "Investidores",
-   "Day traders",
-   "Iniciantes"
-  ],
-  "angulo": "A notícia mostra como decisões do governo influenciam diretamente o preço dos combustíveis e, consequentemente, o mercado financeiro, despertando interesse para aprender sobre políticas públicas e seus reflexos econômicos.",
-  "gancho": "*subvenção* ao diesel renovada",
-  "ideias": [
-   "O que é subvenção e como afeta o preço do diesel?",
-   "Impactos da prorrogação da subvenção ao diesel no mercado",
-   "Entenda a relação entre política fiscal e preços dos combustíveis"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Economia",
-  "icone": "cadeado",
-  "fonte": "Folha Mercado",
-  "impacto": "medio",
-  "ordem": 4,
-  "status": "nova",
-  "coletadoEm": "2026-11-28T19:14:25-03:00",
-  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/governo-federal-renova-subvencao-ao-diesel-por-mais-30-dias-com-custo-de-ate-r-105-bi.shtml",
-  "publicadoEm": "2026-11-28T11:14:00-03:00",
-  "data": "2026-11-28",
-  "id": "2026-11-28-05"
- },
- {
-  "titulo": "Governo e Congresso tentam driblar Lei das Estatais para indicações políticas",
-  "resumo": "O governo Lula e o Congresso estudam formas de flexibilizar restrições da Lei das Estatais para nomear aliados derrotados nas urnas em estatais e agências reguladoras.",
-  "fatos": [
-   "Lei das Estatais em vigor impõe quarentena de 36 meses para indicações políticas.",
-   "Projeto para reduzir quarentena a 30 dias tramita no Congresso em regime de urgência.",
-   "Senado resgatou projeto aprovado pela Câmara há quatro anos para mudar regras.",
-   "Mudanças focam em estatais e agências reguladoras, eliminando restrição para dirigentes partidários.",
-   "Governo Lula tentou driblar a lei em 2023 via liminar do STF, que foi derrubada depois.",
-   "Senadora Eliziane Gama relatora da proposta, tenta limitar alterações às agências reguladoras.",
-   "Senadora Daniella Ribeiro, que perderá mandato em 2027, lidera articulação no Senado.",
-   "Presidente do Senado Davi Alcolumbre anunciou discussão da proposta para 1º de dezembro.",
-   "Nomeações em estatais são feitas pelo Executivo e não têm controle do Senado.",
-   "Agências reguladoras exigem aprovação pelo Senado para indicação dos cargos de direção."
-  ],
-  "explicacao": [
-   "O governo Lula e o Congresso Nacional estão articulando mudanças para reduzir ou eliminar a quarentena obrigatória de 36 meses que limita indicações políticas em cargos de direção de empresas estatais e agências reguladoras. A proposta passou por mudanças e está em regime de urgência no Senado.",
-   "Essa articulação ocorre diante do desafio de acomodar parlamentares e aliados políticos derrotados na última eleição, que buscam cargos no Estado. A quarentena atual serve para evitar nomeações políticas imediatas, mas suas restrições dificultam a formação da base governista.",
-   "O projeto de lei resgatado no Senado prevê reduzir a quarentena de 3 anos para 30 dias e eliminar a restrição para dirigentes partidários e coordenadores de campanha. A ideia é também permitir nomeações em agências sem tempo mínimo de desligamento das funções políticas.",
-   "Caso a proposta não avance no Congresso, o Planalto avalia recorrer a um parecer da Advocacia-Geral da União para flexibilizar a interpretação da lei, mesmo com risco de judicialização, para viabilizar as nomeações desejadas."
-  ],
-  "detalhes": [
-   "Alvo da mudança são políticos derrotados nas eleições e aliados do centrão.",
-   "Quarentena atual quer evitar uso de estatais para acomodação política imediata.",
-   "Liminar em 2023 liberou indicações temporariamente, mas o plenário do STF reverteu.",
-   "Projeto em pauta também permite sindicalistas e pessoas do setor regulado indicados.",
-   "Nomeações podem ser usadas para fortalecer base governista com cargos estratégicos.",
-   "Regra citada estabelece que quem exerceu coordenação eleitoral deve respeitar quarentena.",
-   "Pedido de urgência aprovado com plenário esvaziado e protestos da oposição."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Senadora Eliziane Gama (PT-MA)",
-    "oque": "É preciso desbloquear nomeações nas agências para evitar apagão regulatório."
-   },
-   {
-    "quem": "Presidente do Senado Davi Alcolumbre (União Brasil-AP)",
-    "oque": "A discussão sobre a proposta será realizada em plenário no dia 1º de dezembro."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "2023",
-    "oque": "Lula conseguiu liminar do STF para liberar indicações políticas em estatais."
-   },
-   {
-    "quando": "Mais de um ano depois de",
-    "oque": "Plenário do STF derrubou liminar e retomou quarentena para nomeações."
-   },
-   {
-    "quando": "25 de novembro de 2026",
-    "oque": "Senado resgatou projeto para alterar a Lei das Estatais."
-   },
-   {
-    "quando": "Última semana antes de 28/11/2026",
-    "oque": "Senado aprovou regime de urgência para votar a proposta."
-   },
-   {
-    "quando": "1º de dezembro de 2026",
-    "oque": "Está prevista discussão em plenário do Senado sobre o projeto."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "Lei das Estatais",
-    "significado": "Regula nomeações, governança e regras para empresas públicas no Brasil."
-   },
-   {
-    "termo": "Quarentena",
-    "significado": "Período obrigatório de espera para indicação a cargos públicos após eleição."
-   },
-   {
-    "termo": "AGU",
-    "significado": "Advocacia-Geral da União, órgão que dá pareceres jurídicos ao governo."
-   }
-  ],
-  "pergunta": "Você acha que a flexibilização da quarentena pode afetar a transparência nas estatais?",
-  "tamanhoTexto": 8859,
-  "numeros": [
-   {
-    "valor": "36 meses",
-    "rotulo": "Quarentena atual para indicação a cargos em estatais e agências"
-   },
-   {
-    "valor": "30 dias",
-    "rotulo": "Quarentena proposta na mudança da Lei das Estatais"
-   },
-   {
-    "valor": "7 acessos",
-    "rotulo": "Número de acessos diários que não assinantes têm à Folha"
-   }
-  ],
-  "comparativo": [
-   {
-    "item": "Quarentena para cargos operacionais políticos",
-    "antes": "36 meses",
-    "depois": "30 dias (proposto)"
-   }
-  ],
-  "destaque": "Redução de quarentena",
-  "porQueImporta": "A flexibilização da Lei das Estatais para nomeação de políticos pode alterar a governança das estatais e agências reguladoras, impactando a estabilidade e a independência dessas instituições. Para quem investe, isso significa atenção ao ambiente regulatório e político, pois mudanças nos comandos podem afetar setores econômicos e decisões estratégicas.",
-  "impactoMercado": "Cargos em agências reguladoras influenciam setores como telecomunicações, energia e transportes, essenciais para o mercado. Mudanças nas nomeações podem gerar instabilidade regulatória, afetar a confiança do investidor e alterar expectativas quanto a políticas futuras e riscos associados às estatais e ao mercado.",
-  "entenda": "A Lei das Estatais define regras para indicar políticos a cargos dirigentes, evitando nomeações imediatas após eleições para preservar a autonomia institucional. A quarentena é o tempo mínimo que uma pessoa deve esperar antes de assumir cargo executivo em empresas públicas ou agências, protegendo o Estado de indicação puramente política, que pode interferir na eficiência e transparência.",
-  "observar": "Acompanhe a votação do projeto em plenário no Senado no dia 1º de dezembro e possíveis ações da AGU e decisões do STF, que podem influenciar a validade das mudanças propostas.",
-  "publico": [
-   "Investidores",
-   "Empresários",
-   "CLT",
-   "Iniciantes"
-  ],
-  "angulo": "A notícia mostra como regras políticas impactam diretamente a governança das estatais e agências, um tema essencial para entender o ambiente de investimento e os riscos do mercado, incentivando aprender sobre instituições e política no setor financeiro.",
-  "gancho": "*Estatais* e *política* em jogo",
-  "ideias": [
-   "Como a Lei das Estatais protege a governança pública",
-   "O que muda se reduzir a quarentena para indicações políticas",
-   "Por que estatais e agências são estratégicas para o governo e investidores"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Política monetária",
-  "icone": "cadeado",
-  "fonte": "Folha Mercado",
-  "impacto": "medio",
-  "ordem": 5,
-  "status": "nova",
-  "coletadoEm": "2026-11-28T19:14:25-03:00",
-  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/governo-e-congresso-articulam-drible-a-lei-das-estatais-para-acomodar-derrotados-nas-urnas.shtml",
-  "publicadoEm": "2026-11-28T18:23:00-03:00",
-  "data": "2026-11-28",
-  "id": "2026-11-28-06"
- },
- {
-  "titulo": "Fundo Mubadala aumenta participação na Kepler Weber e abre OPA",
-  "resumo": "Fundo Brazil Galáxia, ligado ao Mubadala, chegou a 9,3% da Kepler Weber e lançou OPA para subir a 45%. Pretende investir até R$ 460 milhões até 17 de dezembro.",
-  "fatos": [
-   "Brazil Galáxia chegou a 9,3% do capital social da Kepler Weber.",
-   "Corresponde a 16,7 milhões de ações da empresa na B3.",
-   "Fundo anunciou OPA para atingir até 45% da Kepler Weber.",
-   "Valor ofertado por ação na OPA é R$ 7,50, próximo ao fechamento recente.",
-   "OPA terá leilão marcado para 17 de dezembro.",
-   "Investimento potencial do fundo é de até R$ 460 milhões.",
-   "Kepler Weber negou intenção de mudar gestão ou sair da bolsa.",
-   "Atualmente, família Heller e Trígono Capital são os maiores acionistas com 11,6% e 10%, respectivamente.",
-   "Kepler Weber teve queda de 25% nas ações desde o começo do ano.",
-   "A fusão com GPT que ocorreu em março não avançou, afetando o mercado da empresa."
-  ],
-  "explicacao": [
-   "Nesta sexta-feira, o fundo Brazil Galáxia, associado ao grupo Mubadala, comunicou a compra de mais ações da Kepler Weber, totalizando 9,3% do capital social da empresa. O volume equivale a 16,7 milhões de papéis listados na B3.",
-   "Após avançar na participação, o fundo lançou uma Oferta Pública de Aquisição (OPA) para ampliar a fatia na fabricante de equipamentos agrícolas, visando alcançar até 45% do capital social. Para isso, planeja gastar até R$ 460 milhões em um processo marcado para 17 de dezembro.",
-   "A gestora que controla o Brazil Galáxia já anunciou que não pretende alterar a gestão atual da Kepler Weber, diferentemente do que ocorreu em outras aquisições, como na Zamp. A companhia continua listada na B3 e manterá seu registro como emissora.",
-   "Esse movimento reforça o interesse de players estrangeiros em setores estratégicos no Brasil, especialmente o agrícola. A expectativa é que o resultado da OPA e eventuais desdobramentos fiquem claros após o leilão em dezembro."
-  ],
-  "detalhes": [
-   "Quem: Brazil Galáxia, fundo ligado ao Mubadala, e Kepler Weber, fabricante de equipamentos agrícolas.",
-   "Quanto: 9,3% do capital social, 16,7 milhões de ações, OPA para chegar a 45%, até R$ 460 milhões em valores.",
-   "Quando: compra anunciada em 27 de outubro; leilão da OPA previsto para 17 de dezembro.",
-   "Onde: ações negociadas na B3, bolsa de valores brasileira.",
-   "Como: compra via mercado e oferta pública de aquisição com preço de R$ 7,50 por ação.",
-   "Comparação: Desde janeiro, ação caiu 25%, e fusão anterior com GPT não se concretizou.",
-   "Contexto: Mubadala tem histórico recente de aquisições no Brasil, como aquisição da Zamp."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Fonte do mercado em entrevista ao Brazil Journal",
-    "oque": "Mubadala quer manter a gestão atual da Kepler Weber, não pretende mudança na direção."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "março de 2025",
-    "oque": "Fusão entre Kepler Weber e GPT não avançou."
-   },
-   {
-    "quando": "27 de outubro de 2025",
-    "oque": "Brazil Galáxia anuncia compra e abertura da OPA para ações da Kepler Weber."
-   },
-   {
-    "quando": "17 de dezembro de 2025",
-    "oque": "Leilão da OPA previsto para definir ampliação da participação do fundo."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "Oferta Pública de Aquisição (OPA)",
-    "significado": "Proposta formal para comprar ações e aumentar participação numa empresa."
-   },
-   {
-    "termo": "Capital social",
-    "significado": "Total das ações emitidas por uma empresa, representando sua propriedade."
-   },
-   {
-    "termo": "Leilão",
-    "significado": "Momento da bolsa para negociar ações ofertadas numa OPA."
-   }
-  ],
-  "pergunta": "O que você acha da estratégia do fundo Mubadala aumentar participação na Kepler Weber?",
-  "tamanhoTexto": 5679,
-  "numeros": [
-   {
-    "valor": "9,3%",
-    "rotulo": "Participação do Brazil Galáxia na Kepler Weber"
-   },
-   {
-    "valor": "16,7 milhões",
-    "rotulo": "Número de ações adquiridas pelo fundo"
-   },
-   {
-    "valor": "R$ 7,50",
-    "rotulo": "Preço ofertado por ação na OPA"
-   },
-   {
-    "valor": "45%",
-    "rotulo": "Alvo de participação do fundo na empresa"
-   },
-   {
-    "valor": "R$ 460 milhões",
-    "rotulo": "Valor máximo previsto para desembolso no leilão"
-   },
-   {
-    "valor": "25%",
-    "rotulo": "Queda das ações da Kepler Weber no ano"
-   }
-  ],
-  "comparativo": [],
-  "destaque": "9,3% compra e",
-  "porQueImporta": "A entrada e expansão do fundo Brazil Galáxia no capital da Kepler Weber mostra movimento de investidores institucionais no setor agrícola, um dos pilares da economia brasileira, influenciando a liquidez e a governança da empresa com potencial impacto no valor das ações.",
-  "impactoMercado": "O aumento da participação do Mubadala pode reforçar a estabilidade da Kepler Weber, favorecendo a confiança de outros investidores e a percepção de governabilidade. Isso pode influenciar o desempenho das ações na bolsa, especialmente para quem acompanha setor de commodities agrícolas e equipamentos.",
-  "entenda": "Uma Oferta Pública de Aquisição (OPA) é um convite para comprar ações de uma empresa com eficácia para aumentar participação acionária. Fundos estrangeiros usam OPA para fortalecer posição e influência na companhia, o que pode alterar a gestão ou direcionamento dos negócios.",
-  "observar": "Fique atento para o resultado do leilão da OPA em 17 de dezembro, que definirá se o fundo Mubadala ampliará sua participação para 45% e possíveis efeitos na governança da Kepler Weber.",
-  "publico": [
-   "Iniciantes",
-   "Investidores",
-   "Empresários"
-  ],
-  "angulo": "Esta notícia mostra como grandes fundos internacionais operam na bolsa brasileira, usando OPA para expandir investimento. Ideal para quem quer entender participação acionária e movimento de capitais no mercado financeiro.",
-  "gancho": "*Mubadala* e *Kepler* em expansão",
-  "ideias": [
-   "Entenda o que é uma OPA na bolsa e como funciona",
-   "Como fundos internacionais aumentam participação em empresas brasileiras",
-   "Análise do movimento do Mubadala na Kepler Weber e seu impacto"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Empresas",
-  "icone": "grafico",
-  "fonte": "UOL Notícias; www.plantaobrasil.net; Investidor10",
-  "impacto": "alto",
-  "ordem": 3,
-  "status": "nova",
-  "coletadoEm": "2026-11-28T14:49:19-03:00",
-  "url": "https://noticias.uol.com.br/colunas/leonardo-sakamoto/2026/11/28/patrao-que-xinga-o-bolsa-familia-deveria-tentar-pagar-melhor.amp.htm",
-  "publicadoEm": "2026-11-28T11:53:20-03:00",
-  "data": "2026-11-28",
-  "id": "2026-11-28-03"
- },
- {
-  "tipo": "sinal",
-  "slug": "fed-decision-in-december-20260729232808632",
-  "titulo": "Mercado de previsões vê 94.5% de chance de aumento de 25 bps pelo Fed em dezembro",
-  "resumo": "Os apostadores acreditam fortemente na possibilidade de um aumento de juros em dezembro de 2026.",
-  "probs": [
-   {
-    "opcao": "aumento de 25 bps",
-    "prob": 94.5
-   },
-   {
-    "opcao": "sem mudança",
-    "prob": 3.6
-   },
-   {
-    "opcao": "aumento de 50+ bps",
-    "prob": 1.8
-   },
-   {
-    "opcao": "redução de 50+ bps",
-    "prob": 0.1
-   }
-  ],
-  "prazo": "2026-12-10",
-  "volume24h": "US$ 3,3 mi",
-  "fatos": [
-   "aumento de 25 bps: 94,5%",
-   "sem mudança: 3,6%",
-   "aumento de 50+ bps: 1,8%",
-   "redução de 50+ bps: 0,1%"
-  ],
-  "numeros": [
-   {
-    "valor": "94,5%",
-    "rotulo": "aumento de 25 bps"
-   },
-   {
-    "valor": "3,6%",
-    "rotulo": "sem mudança"
-   },
-   {
-    "valor": "1,8%",
-    "rotulo": "aumento de 50+ bps"
-   },
-   {
-    "valor": "0,1%",
-    "rotulo": "redução de 50+ bps"
-   }
-  ],
-  "destaque": "94,5%",
-  "gancho": "*Expectativa* de aumento de juros",
-  "entenda": "Esse evento se refere à decisão do Federal Reserve sobre a taxa de juros, que impacta a economia e os mercados financeiros.",
-  "categoria": "Previsões",
-  "icone": "alvo",
-  "impacto": "medio",
-  "ordem": 50,
-  "fonte": "Polymarket (mercado de previsões)",
-  "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632",
-  "publicadoEm": "2026-11-28T14:49:19-03:00",
-  "horaEstimada": true,
-  "coletadoEm": "2026-11-28T14:49:19-03:00",
-  "data": "2026-11-28",
-  "status": "nova",
-  "id": "2026-11-28-p2"
- },
- {
-  "tipo": "sinal",
-  "slug": "bank-of-england-decision-in-december-2026",
-  "titulo": "Mercado de previsões vê 77,5% de chance de aumento de 25 bps pelo Banco da Inglaterra em dezembro",
-  "resumo": "Essa é uma probabilidade dada por apostadores e não uma previsão formal do banco.",
-  "probs": [
-   {
-    "opcao": "Aumento de 25 bps",
-    "prob": 77.5
-   },
-   {
-    "opcao": "Sem mudança",
-    "prob": 20.5
-   },
-   {
-    "opcao": "Redução de 50+ bps",
-    "prob": 0.1
-   },
-   {
-    "opcao": "Redução de 25 bps",
-    "prob": 0.1
-   }
-  ],
-  "prazo": "2026-12-17",
-  "volume24h": "US$ 28 mil",
-  "fatos": [
-   "Aumento de 25 bps: 77,5%",
-   "Sem mudança: 20,5%",
-   "Redução de 50+ bps: 0,1%",
-   "Redução de 25 bps: 0,1%"
-  ],
-  "numeros": [
-   {
-    "valor": "77,5%",
-    "rotulo": "Aumento de 25 bps"
-   },
-   {
-    "valor": "20,5%",
-    "rotulo": "Sem mudança"
-   },
-   {
-    "valor": "0,1%",
-    "rotulo": "Redução de 50+ bps"
-   },
-   {
-    "valor": "0,1%",
-    "rotulo": "Redução de 25 bps"
-   }
-  ],
-  "destaque": "77,5%",
-  "gancho": "*Expectativa* para o BoE",
-  "entenda": "As decisões de política monetária do Banco da Inglaterra impactam a economia do Reino Unido, muitas vezes focando no controle da inflação.",
-  "categoria": "Previsões",
-  "icone": "alvo",
-  "impacto": "medio",
-  "ordem": 50,
-  "fonte": "Polymarket (mercado de previsões)",
-  "url": "https://polymarket.com/event/bank-of-england-decision-in-december-2026",
-  "publicadoEm": "2026-11-28T00:30:20-03:00",
-  "horaEstimada": true,
-  "coletadoEm": "2026-11-28T00:30:20-03:00",
-  "data": "2026-11-28",
-  "status": "nova",
-  "id": "2026-11-28-p1"
  }
 ]
