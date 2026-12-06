@@ -1,13 +1,14 @@
 {
  "coleta": {
-  "ultimaColeta": "2026-12-05T19:28:15-03:00",
+  "ultimaColeta": "2026-12-05T23:44:57-03:00",
   "novas": 3,
-  "atualizadas": 1,
+  "atualizadas": 0,
   "status": "ok",
-  "mensagem": "3 nova(s) e 1 atualizada(s): DLT no mercado de capitais; Mercosul em risco: acordos e tensões.",
+  "mensagem": "3 nova(s): PEC de ajuste e gatilhos fiscais; Reversão econômica na prática; Criptografia e IA: futuro seguro.",
   "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-05T23:44:57-03:00",
    "2026-12-05T19:28:15-03:00",
    "2026-12-05T15:26:11-03:00",
    "2026-12-05T00:04:48-03:00",
@@ -18,8 +19,7 @@
    "2026-12-03T14:29:43-03:00",
    "2026-12-03T09:04:22-03:00",
    "2026-12-02T14:00:31-03:00",
-   "2026-12-02T10:16:42-03:00",
-   "2026-12-02T04:17:31-03:00"
+   "2026-12-02T10:16:42-03:00"
   ],
   "modelo": "gpt-4o-mini",
   "modeloEscrita": "gpt-4.1-mini",
@@ -49,7 +49,7 @@
     "k": "BTC",
     "nome": "Bitcoin",
     "v": "US$ 43,7 mil",
-    "var": "-9,11%"
+    "var": "+0,54%"
    },
    {
     "k": "SPX",
@@ -89,9 +89,9 @@
    }
   ],
   "obs": "Último fechamento",
-  "hora": "sáb 19h",
+  "hora": "sáb 23h",
   "data": "2026-12-05",
-  "atualizadoEm": "2026-12-05T19:28:15-03:00",
+  "atualizadoEm": "2026-12-05T23:44:57-03:00",
   "ibov": "170.284",
   "ibovVar": "-0,25%",
   "dolar": "R$ 5,70",
