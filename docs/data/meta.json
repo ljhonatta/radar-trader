@@ -1,13 +1,14 @@
 {
  "coleta": {
-  "ultimaColeta": "2026-12-06T15:17:43-03:00",
-  "novas": 3,
+  "ultimaColeta": "2026-12-06T19:28:49-03:00",
+  "novas": 5,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "3 nova(s): Fed e Juros em foco; PEC limita gastos se dívida subir; Superquarta decisiva nesta semana.",
+  "mensagem": "5 nova(s): PEC e controle fiscal em debate; Wall Street e pregão 23h; Previdência e Imposto: entenda vantagens.",
   "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-06T19:28:49-03:00",
    "2026-12-06T15:17:43-03:00",
    "2026-12-05T23:44:57-03:00",
    "2026-12-05T19:28:15-03:00",
@@ -18,12 +19,11 @@
    "2026-12-04T07:48:21-03:00",
    "2026-12-03T18:10:36-03:00",
    "2026-12-03T14:29:43-03:00",
-   "2026-12-03T09:04:22-03:00",
-   "2026-12-02T14:00:31-03:00"
+   "2026-12-03T09:04:22-03:00"
   ],
   "modelo": "gpt-4o-mini",
   "modeloEscrita": "gpt-4.1-mini",
-  "textosCompletos": 5
+  "textosCompletos": 7
  },
  "placar": {
   "itens": [
@@ -48,8 +48,8 @@
    {
     "k": "BTC",
     "nome": "Bitcoin",
-    "v": "US$ 46,4 mil",
-    "var": "+4,83%"
+    "v": "US$ 46,2 mil",
+    "var": "+5,76%"
    },
    {
     "k": "SPX",
@@ -89,13 +89,13 @@
    }
   ],
   "obs": "Último fechamento",
-  "hora": "dom 15h",
+  "hora": "dom 19h",
   "data": "2026-12-06",
-  "atualizadoEm": "2026-12-06T15:17:43-03:00",
+  "atualizadoEm": "2026-12-06T19:28:49-03:00",
   "ibov": "170.284",
   "ibovVar": "-0,25%",
   "dolar": "R$ 5,70",
   "dolarVar": "+0,74%",
-  "btc": "US$ 46,4 mil"
+  "btc": "US$ 46,2 mil"
  }
 }
