@@ -1,13 +1,16 @@
 {
  "coleta": {
-  "ultimaColeta": "2026-12-06T19:28:49-03:00",
-  "novas": 5,
-  "atualizadas": 0,
+  "ultimaColeta": "2026-12-06T23:53:11-03:00",
+  "novas": 3,
+  "atualizadas": 1,
   "status": "ok",
-  "mensagem": "5 nova(s): PEC e controle fiscal em debate; Wall Street e pregão 23h; Previdência e Imposto: entenda vantagens.",
-  "falhas": [],
+  "mensagem": "3 nova(s) e 1 atualizada(s): Super Quarta e Selic em foco; Formalização e mercado em foco.",
+  "falhas": [
+   "Sem cotação confiável: Euro"
+  ],
   "manual": false,
   "historico": [
+   "2026-12-06T23:53:11-03:00",
    "2026-12-06T19:28:49-03:00",
    "2026-12-06T15:17:43-03:00",
    "2026-12-05T23:44:57-03:00",
@@ -18,12 +21,11 @@
    "2026-12-04T15:24:32-03:00",
    "2026-12-04T07:48:21-03:00",
    "2026-12-03T18:10:36-03:00",
-   "2026-12-03T14:29:43-03:00",
-   "2026-12-03T09:04:22-03:00"
+   "2026-12-03T14:29:43-03:00"
   ],
   "modelo": "gpt-4o-mini",
   "modeloEscrita": "gpt-4.1-mini",
-  "textosCompletos": 7
+  "textosCompletos": 5
  },
  "placar": {
   "itens": [
@@ -37,19 +39,13 @@
     "k": "USD",
     "nome": "Dólar comercial",
     "v": "R$ 5,70",
-    "var": "+0,74%"
-   },
-   {
-    "k": "EUR",
-    "nome": "Euro",
-    "v": "R$ 6,18",
-    "var": "+0,93%"
+    "var": "+0,02%"
    },
    {
     "k": "BTC",
     "nome": "Bitcoin",
-    "v": "US$ 46,2 mil",
-    "var": "+5,76%"
+    "v": "US$ 47,1 mil",
+    "var": "+7,56%"
    },
    {
     "k": "SPX",
@@ -66,14 +62,14 @@
    {
     "k": "BRENT",
     "nome": "Petróleo Brent",
-    "v": "US$ 88,60",
-    "var": "-0,21%"
+    "v": "US$ 89,72",
+    "var": "+1,05%"
    },
    {
     "k": "OURO",
     "nome": "Ouro",
-    "v": "US$ 3.820,10",
-    "var": "+0,97%"
+    "v": "US$ 3.797,30",
+    "var": "+0,37%"
    },
    {
     "k": "SELIC",
@@ -89,13 +85,13 @@
    }
   ],
   "obs": "Último fechamento",
-  "hora": "dom 19h",
+  "hora": "dom 23h",
   "data": "2026-12-06",
-  "atualizadoEm": "2026-12-06T19:28:49-03:00",
+  "atualizadoEm": "2026-12-06T23:53:11-03:00",
   "ibov": "170.284",
   "ibovVar": "-0,25%",
   "dolar": "R$ 5,70",
-  "dolarVar": "+0,74%",
-  "btc": "US$ 46,2 mil"
+  "dolarVar": "+0,02%",
+  "btc": "US$ 47,1 mil"
  }
 }
