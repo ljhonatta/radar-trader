@@ -1,5 +1,380 @@
 [
  {
+  "titulo": "Ações de bancos caem com proposta de aumento da CSLL para 25%",
+  "resumo": "Governo propõe elevar CSLL de bancos de 20% para 25%, impactando Itaú, Bradesco e BB. A medida pode reduzir lucros e dividendos, pressionando o setor financeiro e o Ibovespa.",
+  "fatos": [
+   "CSLL para bancos aumenta de 20% para 25%, elevando imposto sobre lucros.",
+   "Estimativa de arrecadação adicional de R$ 5 bilhões em 2027 e R$ 21,2 bilhões até 2030.",
+   "Ações do Itaú Unibanco caíram até 2,5% em 7 de dezembro de 2026.",
+   "Bradesco PN recuou 2,02%, Banco do Brasil 1,89% e BTG Pactual caiu 3,06%.",
+   "A tributação conjunta de IRPJ e CSLL sobe de 45% para cerca de 50%.",
+   "Simulação indica redução de 9% no lucro líquido dos bancos com nova alíquota.",
+   "Setor financeiro representa peso relevante no Ibovespa, que caiu 0,83% na sessão.",
+   "Pacote fiscal também prevê cobrança de 5% de IR sobre títulos incentivados de renda fixa.",
+   "Crédito pode ficar mais caro se bancos repassarem aumento dos impostos aos clientes.",
+   "Bancos podem reconhecer ganhos contábeis de curto prazo com reavaliação de créditos tributários."
+  ],
+  "explicacao": [
+   "O governo anunciou um pacote fiscal no dia 7 de dezembro de 2026, que inclui a proposta de aumentar a Contribuição Social sobre o Lucro Líquido (CSLL) dos bancos de 20% para 25%. A expectativa é arrecadar R$ 5 bilhões em 2027 e R$ 21,2 bilhões até 2030.",
+   "Esse aumento eleva a tributação nominal sobre os lucros bancários de aproximadamente 45% para 50%, considerando a soma com o Imposto de Renda (IRPJ). Isso pode reduzir em cerca de 9% o lucro líquido das instituições financeiras, caso outras variáveis permaneçam constantes.",
+   "A proposta gerou queda nas ações dos principais bancos brasileiros: Itaú Unibanco caiu até 2,5%, Bradesco 2%, Banco do Brasil 1,9% e BTG Pactual 3%, o que contribuiu para a perda de 0,83% do Ibovespa na sessão. A elevação da CSLL deve impactar a lucratividade e potencialmente a distribuição de dividendos do setor.",
+   "Especialistas alertam que o impacto varia conforme a rentabilidade e estrutura de cada banco. Instituições mais lucrativas, como Itaú, BTG e Nubank, podem absorver melhor a carga tributária. Também há preocupação com possível repasse do custo ao cliente via spreads de crédito, afetando o crescimento do setor."
+  ],
+  "detalhes": [
+   "O projeto foi anunciado pelo governo em 7 de dezembro de 2026.",
+   "A CSLL é um tributo cobrado sobre o lucro das empresas, aplicada aqui especificamente aos bancos.",
+   "Itaú, Bradesco, Banco do Brasil e BTG Pactual são os principais bancos impactados.",
+   "O aumento da alíquota representa uma elevação de 25% na contribuição, de 20% para 25%.",
+   "A tributação total na prática pode subir de cerca de 45% para 50%, somando IRPJ e CSLL.",
+   "Essa mudança pode reduzir o lucro líquido dos bancos em cerca de 9% conforme simulações.",
+   "Além dos bancos, a reforma também tributa investimentos isentos como LCIs, LCAs, CRIs, CRAs e debêntures incentivadas."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Olívia Flôres de Brás, CEO da Magno Investimentos",
+    "oque": "O aumento da CSLL para 25% eleva em 25% a alíquota da contribuição social dos bancos."
+   },
+   {
+    "quem": "Gustavo Assis, CEO da Asset",
+    "oque": "O aumento pode reduzir a lucratividade e os dividendos, e também impactar o Ibovespa pelo peso do setor."
+   },
+   {
+    "quem": "Pedro Gonzaga, gestor da Mantaro Capital",
+    "oque": "Se o aumento for estrutural, o governo ficará com metade do lucro dos bancos, aumentando a carga tributária."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "7 de dezembro de 2026",
+    "oque": "Governo anuncia pacote fiscal com aumento da CSLL para bancos."
+   },
+   {
+    "quando": "7 de dezembro de 2026, fechamento",
+    "oque": "Ações de Itaú, Bradesco, Banco do Brasil e BTG recuam no pregão."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "CSLL",
+    "significado": "Contribuição Social sobre o Lucro Líquido, imposto sobre o lucro das empresas."
+   },
+   {
+    "termo": "Lucro líquido",
+    "significado": "Resultado final da empresa depois de descontados impostos e despesas."
+   },
+   {
+    "termo": "Dividendos",
+    "significado": "Parte do lucro distribuída aos acionistas como remuneração."
+   }
+  ],
+  "pergunta": "Você acha que o aumento da CSLL vai refletir no preço do crédito bancário?",
+  "tamanhoTexto": 12885,
+  "numeros": [
+   {
+    "valor": "25%",
+    "rotulo": "nova alíquota da CSLL para bancos"
+   },
+   {
+    "valor": "20%",
+    "rotulo": "antiga alíquota da CSLL para bancos"
+   },
+   {
+    "valor": "R$ 5 bilhões",
+    "rotulo": "arrecadação adicional prevista para 2027"
+   },
+   {
+    "valor": "R$ 21,2 bilhões",
+    "rotulo": "arrecadação adicional entre 2027 e 2030"
+   },
+   {
+    "valor": "9%",
+    "rotulo": "redução teórica no lucro líquido dos bancos com o aumento da CSLL"
+   },
+   {
+    "valor": "0,83%",
+    "rotulo": "queda do Ibovespa no dia do anúncio"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "CSLL dos bancos",
+    "antes": "20%",
+    "depois": "25%"
+   },
+   {
+    "item": "tributação total sobre lucro (IRPJ + CSLL)",
+    "antes": "aprox. 45%",
+    "depois": "aprox. 50%"
+   },
+   {
+    "item": "lucro líquido teórico dos bancos",
+    "antes": "100%",
+    "depois": "91% (redução de cerca de 9%)"
+   }
+  ],
+  "destaque": "CSLL sobe para",
+  "porQueImporta": "O aumento da CSLL muda o cenário para bancos e investidores, pois eleva os impostos sobre os lucros, podendo reduzir os dividendos e afetar a avaliação dessas instituições no mercado. Isso é relevante para quem opera ações ou acompanha o setor financeiro, já que impacta diretamente a rentabilidade dos bancos.",
+  "impactoMercado": "A proposta pressiona as ações do setor financeiro, que tem peso significativo no Ibovespa. Os investidores devem acompanhar o risco de queda na lucratividade bancária e possível ajuste nas taxas de crédito, o que pode afetar setores ligados ao consumo e investimentos, além de influenciar o desempenho do índice acionário.",
+  "entenda": "A CSLL é um tributo cobrado sobre o lucro das empresas, especialmente bancos neste caso. O aumento de sua alíquota significa que uma fatia maior do lucro bancário será paga ao governo, diminuindo o que sobra para os acionistas e para o reinvestimento no negócio. Isso pode impactar preços das ações e dividendos distribuídos.",
+  "observar": "Acompanhe próximas etapas da tramitação do projeto de lei e divulgação de detalhes sobre compensações fiscais. Também observe o impacto sobre investimentos isentos e decisões dos bancos sobre repasse ao consumidor no próximo ano.",
+  "publico": [
+   "Iniciantes",
+   "Day traders",
+   "Investidores"
+  ],
+  "angulo": "A notícia explica como uma mudança tributária afeta os bancos, ajudando o seguidor a compreender efeitos das políticas fiscais no mercado financeiro e a importância de acompanhar propostas legais para decisões de investimento.",
+  "gancho": "*CSLL* sobe e pressiona ações bancárias",
+  "ideias": [
+   "Entenda o que é CSLL e seu impacto nos lucros dos bancos",
+   "Por que o aumento da CSLL faz as ações bancárias caírem?",
+   "Como o pacote fiscal pode afetar seus investimentos no setor financeiro"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Empresas",
+  "icone": "seta",
+  "fonte": "InfoMoney; Money Times; Seu Dinheiro",
+  "impacto": "alto",
+  "ordem": 2,
+  "status": "nova",
+  "coletadoEm": "2026-12-07T20:19:41-03:00",
+  "url": "https://www.infomoney.com.br/mercados/itau-bradesco-bb-acoes-de-bancos-caem-com-proposta-para-elevar-csll-para-25/",
+  "publicadoEm": "2026-12-07T18:37:47-03:00",
+  "data": "2026-12-07",
+  "id": "2026-12-07-01"
+ },
+ {
+  "titulo": "Ibovespa cai 0,83% após anúncio do pacote fiscal; dólar recua a R$ 5,69",
+  "resumo": "Ibovespa fechou a 168.866,78 pontos, recuando 0,83% na segunda (7). Dólar terminou o dia em R$ 5,69, queda de 0,30%.",
+  "fatos": [
+   "Ibovespa fechou em 168.866,78 pontos, queda de 0,83% no dia 7.",
+   "Volume negociado na B3 foi de R$ 26,3 bilhões.",
+   "Dólar comercial caiu 0,30%, para R$ 5,69.",
+   "Pacote fiscal prevê economia de R$ 78,4 bilhões em 2027 e R$ 297,8 bilhões até 2030.",
+   "Corte de 30% nas emendas parlamentares e fundos Partidário e Eleitoral está no pacote.",
+   "A CSLL sobre bancos sobe de 20% para 25%, aumentando a tributação do setor.",
+   "Opções de Copom indicam 97% de chance de manutenção da Selic na próxima reunião.",
+   "No pregão, Dow Jones caiu 0,67%, S&P 500 recuou 1,02%, Nasdaq teve queda de 1,49%.",
+   "Tesla e SpaceX encerraram negociações para fusão, pressionando bolsas nos EUA.",
+   "Pacote limita crescimento dos gastos públicos a 1,8% acima da inflação."
+  ],
+  "explicacao": [
+   "Nesta segunda-feira (7), o Ibovespa iniciou o pregão em alta, mas recuou 0,83%, fechando aos 168.866,78 pontos. O volume negociado foi de R$ 26,3 bilhões. Já o dólar comercial caiu 0,30%, fechando a R$ 5,69.",
+   "A volatilidade no mercado foi influenciada pelo anúncio da nova etapa do pacote de ajuste fiscal do governo, que prevê economias de R$ 78,4 bilhões em 2027 e R$ 297,8 bilhões até 2030. Entre as medidas estão corte de 30% nas emendas parlamentares, aumento de impostos para bancos e produtores rurais, cobrança da Cide para big techs e limite para crescimento dos gastos públicos.",
+   "Os investidores reagiram com cautela porque o pacote elevou preocupações sobre as contas públicas, especialmente pela dificuldade de aprovação no Congresso e o risco de redução das despesas discricionárias. O índice financeiro caiu 1,65%, refletindo o impacto maior nos bancos, pela alta da CSLL de 20% para 25%.",
+   "Além disso, o mercado local aguardava a Super Quarta, com decisões de juros no Brasil e nos Estados Unidos. A B3 precifica 97% de chance de manutenção da Selic, enquanto nos EUA a expectativa é de alta de 0,25 a 0,26 pontos percentuais."
+  ],
+  "detalhes": [
+   "O pacote fiscal inclui medidas de aumento da arrecadação e contenção de despesas.",
+   "Além do aumento da CSLL, haverá cobrança da Cide sobre grandes plataformas digitais.",
+   "O pacote tem impacto total estimado de R$ 17,3 bilhões em 2027 e R$ 75,5 bilhões entre 2027 e 2030, segundo outra fonte.",
+   "O índice financeiro da B3, que reúne bancos, teve o pior desempenho setorial, com queda de 1,65%.",
+   "Mercado projetava estabilidade para a Selic, mas aguardava decisão do Fed nos EUA.",
+   "O Ibovespa oscilou entre 172.277,48 pontos na máxima e 168.363,23 pontos na mínima intradiária.",
+   "O Boletim Focus indicou inflação prevista para 2026 em 5,18%, praticamente estável."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Luiz Carlos Trabuco, futuro chefe da pasta econômica",
+    "oque": "Afirma que as medidas do pacote não são uma 'bala de prata', mas um legado de ajuste planejado."
+   },
+   {
+    "quem": "Étore Sanchez, economista-chefe da Ativa Investimentos",
+    "oque": "Avalia que o pacote melhora as contas públicas em R$ 43,2 bilhões em 2027, 0,29% do PIB."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "7 de dezembro de 2023",
+    "oque": "Anúncio da segunda etapa do pacote fiscal pelo governo federal."
+   },
+   {
+    "quando": "9 de dezembro de 2023 (Super",
+    "oque": "Decisões sobre juros do Banco Central do Brasil e do Fed nos EUA."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "CSLL",
+    "significado": "Contribuição Social sobre o Lucro Líquido, tributo sobre lucro das empresas."
+   },
+   {
+    "termo": "Cide",
+    "significado": "Contribuição de Intervenção no Domínio Econômico, imposto para regular certos setores."
+   },
+   {
+    "termo": "Selic",
+    "significado": "Taxa básica de juros da economia brasileira."
+   }
+  ],
+  "pergunta": "Como você avalia o impacto do pacote fiscal para o seu investimento?",
+  "tamanhoTexto": 10988,
+  "numeros": [
+   {
+    "valor": "168866,78",
+    "rotulo": "Fechamento do Ibovespa no dia 7/12"
+   },
+   {
+    "valor": "-0,83%",
+    "rotulo": "Queda percentual do Ibovespa no dia 7/12"
+   },
+   {
+    "valor": "5,69",
+    "rotulo": "Cotação do dólar comercial em reais no fechamento"
+   },
+   {
+    "valor": "78,4 bilhões",
+    "rotulo": "Economia prevista pelo pacote fiscal para 2027 (R$)"
+   },
+   {
+    "valor": "297,8 bilhões",
+    "rotulo": "Economia prevista até 2030 pelo pacote fiscal (R$)"
+   },
+   {
+    "valor": "97%",
+    "rotulo": "Probabilidade de manutenção da Selic na próxima reunião"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "Inflação prevista para 2026",
+    "antes": "5,17%",
+    "depois": "5,18%"
+   }
+  ],
+  "destaque": "0,83% queda do",
+  "porQueImporta": "O impacto do pacote fiscal e as expectativas sobre juros influenciam os riscos e a volatilidade na Bolsa e no dólar, afetando decisões de investidores e traders sobre alocação e proteção das carteiras em um cenário de incertezas fiscais e monetárias.",
+  "impactoMercado": "Setores como bancos sofreram queda por aumento da tributação, enquanto mercados aguardam decisões do Copom e do Fed. O dólar recua no curto prazo, mas o pacote pode influenciar juros futuros, risco país e desempenho do Ibovespa.",
+  "entenda": "O Ibovespa é o principal índice da Bolsa brasileira, refletindo o desempenho das ações mais negociadas. O pacote fiscal busca controlar gastos e aumentar arrecadação para melhorar as contas públicas, o que afeta diretamente o mercado financeiro, especialmente ações e juros.",
+  "observar": "Acompanhe a decisão do Copom em 13/12 e a reunião do Fed em 9/12, além da tramitação do pacote fiscal no Congresso e os dados econômicos de inflação e PIB para 2026.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders",
+   "CLT",
+   "Aposentados"
+  ],
+  "angulo": "Explicar o impacto do pacote fiscal e decisões de juros no Ibovespa e dólar ajuda a compreender riscos do mercado, mostrando a importância de acompanhar notícias econômicas para operar com mais conhecimento.",
+  "gancho": "*Ibovespa* cai após *pacote fiscal*",
+  "ideias": [
+   "Entenda o pacote fiscal que mexeu com o Ibovespa",
+   "Por que o dólar caiu apesar da crise fiscal?",
+   "Como o mercado reage à nova etapa do pacote fiscal"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "categoria": "Economia",
+  "icone": "seta",
+  "fonte": "Bora Investir (B3); Seu Dinheiro; Suno Notícias",
+  "impacto": "alto",
+  "ordem": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-07T20:19:41-03:00",
+  "url": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-recua-083-apos-anuncio-do-pacote-fiscal-dolar-cai-a-r-569/",
+  "publicadoEm": "2026-12-07T18:53:47-03:00",
+  "data": "2026-12-07",
+  "id": "2026-12-07-02"
+ },
+ {
+  "titulo": "Taxação de LCIs pode elevar custo do crédito imobiliário, alerta Abecip",
+  "resumo": "Abecip alerta que taxar LCIs pode impactar o funding bancário e elevar as taxas para compradores de imóveis. Diretor Filipe Pontual destaca riscos para uma fonte importante de financiamento.",
+  "fatos": [
+   "A eventual cobrança de imposto incidiria sobre as Letras de Crédito Imobiliário (LCIs).",
+   "LCIs são uma das principais fontes complementares de funding para bancos.",
+   "A taxação afetaria as remunerações dos papéis, elevando custos.",
+   "Filipe Pontual é diretor executivo da Abecip.",
+   "O impacto ocorre no custo do crédito imobiliário para quem compra imóvel."
+  ],
+  "explicacao": [
+   "A Associação Brasileira das Entidades de Crédito Imobiliário e Poupança (Abecip) avaliou que uma eventual cobrança de imposto sobre as Letras de Crédito Imobiliário (LCIs) pode afetar uma das principais fontes complementares de funding para os bancos.",
+   "Filipe Pontual, diretor executivo da entidade, afirmou que essa medida deve repercutir nas taxas cobradas de quem compra imóvel, tornando o crédito imobiliário mais caro no mercado.",
+   "Esse impacto ocorre porque a taxação deve elevar o custo para os investidores que aplicam em LCIs, exigindo aumento de remuneração para atrair capital, o que pode elevar o custo bancário.",
+   "Diante disso, a tendência é que os bancos repassem esse custo maior para as taxas de financiamento imobiliário, afetando potenciais compradores e o mercado habitacional como um todo."
+  ],
+  "detalhes": [
+   "A notícia foi publicada em 7 de dezembro de 2026, no Valor Econômico.",
+   "LCIs são títulos usados para financiar o crédito imobiliário via captação do investidor.",
+   "A Abecip representa entidades ligadas ao crédito imobiliário e poupança.",
+   "Taxação significa cobrança de imposto até hoje inexistente sobre LCIs.",
+   "A elevação prevista na taxa de remuneração, em outro estudo sobre CRIs, foi de 0,74 ponto percentual.",
+   "O diretor Filipe Pontual ligou a taxação à elevação das taxas para compradores.",
+   "Crédito imobiliário influencia diretamente o mercado de habitação e financiamento."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Filipe Pontual, diretor executivo da Abecip",
+    "oque": "A taxação das LCIs pode encarecer o crédito imobiliário, afetando compradores."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "07/12/2026",
+    "oque": "Abecip manifestou preocupação sobre possível taxação das LCIs."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "LCI",
+    "significado": "Letra de Crédito Imobiliário, título para financiar imóveis e isento de imposto"
+   },
+   {
+    "termo": "Funding",
+    "significado": "Captação de recursos para financiar operações, como empréstimos"
+   },
+   {
+    "termo": "Taxação",
+    "significado": "Cobrança de imposto sobre determinado ativo ou operação"
+   }
+  ],
+  "pergunta": "Você sabia que taxar LCIs pode encarecer o crédito imobiliário? O que acha disso?",
+  "tamanhoTexto": 1485,
+  "numeros": [
+   {
+    "valor": "0,74",
+    "rotulo": "ponto percentual que pode subir taxa de remuneração dos papéis (CRIs)"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "Taxação pode encarecer",
+  "porQueImporta": "A possível taxação das LCIs representa um aumento do custo para bancos, que podem repassar a elevação para o crédito imobiliário. Isso significa potencial aumento nas taxas para quem financia imóveis, fator crucial para compradores e investidores do setor habitacional.",
+  "impactoMercado": "O mercado imobiliário pode enfrentar maior custo de crédito, afetando a demanda por financiamento e investimento em imóveis. Bancos podem buscar novas fontes de funding, e investidores ficarão atentos ao impacto na rentabilidade dos papéis vinculados ao setor.",
+  "entenda": "LCIs são títulos que bancos emitem para captar recursos de investidores, aplicando no crédito imobiliário. Hoje, eles são isentos de imposto, o que atrai investidores. Taxar essas letras tornaria os investimentos menos atrativos, elevando os custos para quem busca financiamento imobiliário.",
+  "observar": "Fique atento a decisões jurídicas ou legislativas sobre tributação de LCIs que podem surgir nas próximas semanas, pois terão impacto direto no mercado imobiliário e financeiro.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Empresários",
+   "CLT"
+  ],
+  "angulo": "Abordar a taxação das LCIs ajuda a entender como mudanças fiscais afetam financiamento e custos no mercado imobiliário, despertando interesse em educação financeira e mercado para proteger investimentos.",
+  "gancho": "Crédito *imobiliário* e *LCIs* sob risco",
+  "ideias": [
+   "O que são LCIs e por que são isentas de imposto?",
+   "Como a taxação das LCIs pode impactar seu financiamento imobiliário?",
+   "Entenda o papel das LCIs no mercado imobiliário e crédito"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Economia",
+  "icone": "moeda",
+  "fonte": "Valor Econômico",
+  "impacto": "medio",
+  "ordem": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-07T20:19:41-03:00",
+  "url": "https://valor.globo.com/financas/noticia/2026/12/07/taxao-de-lcis-pode-afetar-fonte-complementar-de-funding-e-encarecer-crdito-imobilirio-diz-abecip.ghtml",
+  "publicadoEm": "2026-12-07T19:41:57-03:00",
+  "data": "2026-12-07",
+  "id": "2026-12-07-03"
+ },
+ {
   "titulo": "Copom decide Selic e IPCA de novembro sai nesta semana",
   "resumo": "Na última Super Quarta de 2026, Copom define a Selic em 9 de dezembro; IPCA e IBC-Br saem na sexta, dia 11.",
   "fatos": [
@@ -8228,53 +8603,53 @@
  {
   "tipo": "sinal",
   "slug": "what-price-will-bitcoin-hit-before-2027",
-  "titulo": "Mercado de previsões vê 73.8% de chance do Bitcoin abaixo de $45,000 até 2026",
-  "resumo": "Os apostadores acreditam que o preço do Bitcoin pode cair para menos de $45,000 antes de 2027.",
+  "titulo": "Mercado de previsões vê 36% de chance de Bitcoin cair para menos de $40,000 antes de 2027",
+  "resumo": "Os apostadores estão considerando uma queda significativa no preço do Bitcoin, com 36% de chance de atingir esse nível.",
   "probs": [
    {
-    "opcao": "↓ 45,000",
-    "prob": 73.8
+    "opcao": "abaixo de $40,000",
+    "prob": 36.0
    },
    {
-    "opcao": "↓ 40,000",
-    "prob": 42.4
+    "opcao": "abaixo de $35,000",
+    "prob": 16.4
    },
    {
-    "opcao": "↓ 35,000",
-    "prob": 22.9
+    "opcao": "abaixo de $30,000",
+    "prob": 10.3
    },
    {
-    "opcao": "↓ 30,000",
-    "prob": 11.8
+    "opcao": "abaixo de $25,000",
+    "prob": 5.2
    }
   ],
   "prazo": "2027-01-01",
-  "volume24h": "US$ 2,6 mi",
+  "volume24h": "US$ 1,4 mi",
   "fatos": [
-   "↓ 45,000: 73,8%",
-   "↓ 40,000: 42,4%",
-   "↓ 35,000: 22,9%",
-   "↓ 30,000: 11,8%"
+   "abaixo de $40,000: 36,0%",
+   "abaixo de $35,000: 16,4%",
+   "abaixo de $30,000: 10,3%",
+   "abaixo de $25,000: 5,2%"
   ],
   "numeros": [
    {
-    "valor": "73,8%",
-    "rotulo": "↓ 45,000"
+    "valor": "36,0%",
+    "rotulo": "abaixo de $40,000"
    },
    {
-    "valor": "42,4%",
-    "rotulo": "↓ 40,000"
+    "valor": "16,4%",
+    "rotulo": "abaixo de $35,000"
    },
    {
-    "valor": "22,9%",
-    "rotulo": "↓ 35,000"
+    "valor": "10,3%",
+    "rotulo": "abaixo de $30,000"
    },
    {
-    "valor": "11,8%",
-    "rotulo": "↓ 30,000"
+    "valor": "5,2%",
+    "rotulo": "abaixo de $25,000"
    }
   ],
-  "destaque": "73,8%",
+  "destaque": "36,0%",
   "gancho": "*Possível queda* no preço do Bitcoin!",
   "entenda": "As flutuações no valor do Bitcoin podem ser influenciadas por mudanças em políticas monetárias e percepções econômicas gerais.",
   "categoria": "Previsões",
@@ -8289,7 +8664,7 @@
   "data": "2026-12-01",
   "status": "atualizada",
   "id": "2026-12-01-p2",
-  "atualizadoEm": "2026-12-04T19:44:22-03:00"
+  "atualizadoEm": "2026-12-07T20:19:41-03:00"
  },
  {
   "titulo": "Gerdau reduz investimentos para R$ 4,4 bi em 2026 e prevê R$ 4,2 bi para 2027",
@@ -10157,1218 +10532,5 @@
   "publicadoEm": "2026-11-30T13:49:00-03:00",
   "data": "2026-11-30",
   "id": "2026-11-30-16"
- },
- {
-  "titulo": "Mercado concede 'direito da dúvida' a Lula, diz gestor da SPX",
-  "resumo": "Banco Central vendeu US$ 1 bi, Congresso aprovou pacote Moretti, e Trabuco aceitou Fazenda. Rogério Xavier avalia que confiança pode melhorar câmbio, juros e inflação.",
-  "fatos": [
-   "Banco Central vendeu US$ 1 bilhão em duas semanas no câmbio.",
-   "Congresso aprovou o pacote Moretti com placares altos.",
-   "Luiz Carlos Trabuco aceitou o Ministério da Fazenda.",
-   "PEC fiscal prevista para ser enviada ao Congresso em dezembro.",
-   "Posse de Trabuco está marcada para janeiro de 2027.",
-   "Eleição para o comando do Congresso ocorre em fevereiro de 2027.",
-   "Rogério Xavier concede 'direito da dúvida' a Lula temporariamente.",
-   "Mercado pode valorizar o real e reduzir juros longos se a confiança melhorar."
-  ],
-  "explicacao": [
-   "Em novembro de 2026, o Banco Central vendeu US$ 1 bilhão para conter a alta do dólar e o Congresso aprovou o pacote financeiro Moretti. Paralelamente, Luiz Carlos Trabuco aceitou assumir o Ministério da Fazenda, trazendo autoridade ao governo Lula.",
-   "Para Rogério Xavier, da SPX Capital, esses movimentos indicam que o mercado pode conceder ao presidente Lula o 'direito da dúvida' sobre a condução do ajuste fiscal, mesmo sem ter certeza da sua execução.",
-   "A aprovação do pacote Moretti mostrou forte apoio, com votações que lembram emenda constitucional, sinalizando que o governo tem articulação política sólida, importante para a possível aprovação da PEC fiscal prevista para dezembro.",
-   "Se a confiança continuar, Xavier acredita que pode ocorrer valorização do real, queda nos juros longos e melhora nas expectativas de inflação, com o Banco Central podendo até cortar juros antes de um ajuste fiscal efetivo."
-  ],
-  "detalhes": [
-   "Banco Central atuou para segurar o dólar, indicando preocupação com câmbio.",
-   "Pacote Moretti teve votação com quórum aproximado de emenda constitucional, mostrando força no Congresso.",
-   "Nomeação de Trabuco ao Ministério da Fazenda fortalece a credibilidade fiscal do governo.",
-   "Rogério Xavier mantém ceticismo quanto ao compromisso real do ajuste fiscal.",
-   "Mercado financeiro valoriza sinais que indicam articulação política e estabilidade econômica.",
-   "Expectativa de envio da PEC fiscal ao Congresso em dezembro é o primeiro teste concreto.",
-   "Marcos políticos de janeiro e fevereiro serão decisivos para a continuidade da confiança."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Rogério Xavier, sócio-fundador da SPX Capital",
-    "oque": "Concedo a Lula o direito da dúvida enquanto mercado deixa de duvidar do ajuste fiscal"
-   },
-   {
-    "quem": "Rogério Xavier, sócio-fundador da SPX Capital",
-    "oque": "Credibilidade emprestada por Trabuco compra tempo para o governo"
-   },
-   {
-    "quem": "Rogério Xavier, sócio-fundador da SPX Capital",
-    "oque": "O Brasil não precisa resolver o problema fiscal nos próximos três meses para que os ativos valorizem"
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "Novembro de 2026",
-    "oque": "Banco Central vendeu US$ 1 bilhão em câmbio"
-   },
-   {
-    "quando": "Novembro de 2026",
-    "oque": "Congresso aprovou pacote Moretti"
-   },
-   {
-    "quando": "Novembro de 2026",
-    "oque": "Luiz Carlos Trabuco aceitou o Ministério da Fazenda"
-   },
-   {
-    "quando": "Dezembro de 2026",
-    "oque": "Previsto envio da PEC fiscal ao Congresso"
-   },
-   {
-    "quando": "Janeiro de 2027",
-    "oque": "Posse de Luiz Carlos Trabuco no Ministério da Fazenda"
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "PEC Fiscal",
-    "significado": "Proposta de emenda constitucional sobre regras fiscais e orçamento público"
-   },
-   {
-    "termo": "Pacote Moretti",
-    "significado": "Conjunto de medidas aprovadas no Congresso para ajuste financeiro"
-   },
-   {
-    "termo": "Banco Central",
-    "significado": "Instituição que regula a moeda e política econômica"
-   }
-  ],
-  "pergunta": "Você acredita que o mercado deve mesmo conceder o 'direito da dúvida' a Lula?",
-  "tamanhoTexto": 2228,
-  "numeros": [
-   {
-    "valor": "US$ 1 bilhão",
-    "rotulo": "Vendas do Banco Central para conter câmbio"
-   }
-  ],
-  "comparativo": [],
-  "destaque": "US$ 1 bilhão",
-  "porQueImporta": "Essa notícia é importante porque mostra como a articulação política e medidas econômicas iniciais podem influenciar o comportamento do mercado e as expectativas sobre câmbio, juros e inflação, impactando investidores e operadores no curto prazo.",
-  "impactoMercado": "Com a possível melhora da confiança e valorização do real, pode haver queda nos juros de longo prazo, o que afeta ativos de renda fixa, enquanto o mercado monitorará o ajuste fiscal e as decisões políticas parametrizando riscos e oportunidades.",
-  "entenda": "O 'direito da dúvida' é a concessão do mercado para o governo tentar implementar políticas sem que haja completa certeza, mas com base em sinais de articulação e medidas tomadas, importante para estabilizar expectativas financeiras.",
-  "observar": "Acompanhe o envio da PEC fiscal ao Congresso em dezembro, posse de Trabuco em janeiro e eleição do Congresso em fevereiro para entender os próximos passos do mercado.",
-  "publico": [
-   "Iniciantes",
-   "Investidores",
-   "Day traders"
-  ],
-  "angulo": "A notícia explica como sinais políticos e econômicos recentes podem transformar a percepção do mercado, despertando interesse em entender a dinâmica do ajuste fiscal e o impacto no câmbio e juros via nosso conteúdo educacional.",
-  "gancho": "*Lula* e o *mercado*: direito da dúvida",
-  "ideias": [
-   "O que é o direito da dúvida no mercado financeiro?",
-   "Impacto da nomeação de Trabuco na economia brasileira",
-   "Como o pacote Moretti pode influenciar juros e câmbio"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Política monetária",
-  "icone": "escudo",
-  "fonte": "InfoMoney",
-  "impacto": "medio",
-  "ordem": 3,
-  "status": "nova",
-  "coletadoEm": "2026-11-29T23:56:40-03:00",
-  "url": "https://www.infomoney.com.br/onde-investir/mercado-pode-dar-a-lula-o-direito-da-duvida-diz-rogerio-xavier-da-spx/",
-  "publicadoEm": "2026-11-29T18:30:00-03:00",
-  "data": "2026-11-29",
-  "id": "2026-11-29-09"
- },
- {
-  "titulo": "TJ do Maranhão abre processo para romper contrato com BRB",
-  "resumo": "O TJMA iniciou procedimento para rescindir contrato com o BRB pela gestão de depósitos judiciais por falhas em 2026. A decisão final depende da defesa do banco.",
-  "fatos": [
-   "TJMA iniciou procedimento administrativo em 2026 contra o BRB.",
-   "Contrato em questão é o n° 0085/2025 para administrar depósitos judiciais.",
-   "BRB falhou nas demonstrações financeiras exigidas e no sistema BRBJus.",
-   "Atrasos nos pagamentos de alvarás judiciais ocorreram em setembro e novembro de 2026.",
-   "BRB administra cerca de R$ 30 bilhões em depósitos judiciais de cinco estados.",
-   "Banco de Brasília enfrenta crise financeira após comprar R$ 12,2 bilhões em créditos fraudulentos do Banco Master.",
-   "Decisão final do TJMA depende da defesa do BRB, com prazo não informado.",
-   "TJMA já inicia processo para contratar outro banco após decisão que retirou exclusividade do BRB.",
-   "Depósitos já existentes continuam sob gestão do BRB enquanto processo corre.",
-   "Ministro Luiz Fux do STF prorrogou contrato similar do BRB com TJ da Bahia por 15 dias."
-  ],
-  "explicacao": [
-   "O Tribunal de Justiça do Maranhão (TJMA) abriu um processo administrativo para encerrar o contrato com o Banco de Brasília (BRB), responsável por administrar depósitos judiciais, precatórios e requisições de pequeno valor (RPVs) no estado.",
-   "O motivo são descumprimentos contratuais acumulados durante 2026, como falta de demonstrações financeiras e falhas no sistema BRBJus, que atrasaram pagamentos autorizados pela Justiça, especialmente em setembro e novembro.",
-   "Enquanto o processo está em andamento, o BRB segue gerenciando os depósitos e terá prazo para apresentar sua defesa, que será analisada antes da decisão final do tribunal.",
-   "Paralelamente, o TJMA já iniciou a busca por outra instituição para gerir os novos depósitos, aproveitando uma decisão judicial que removeu cláusula de exclusividade do contrato com o BRB."
-  ],
-  "detalhes": [
-   "Quem: Tribunal de Justiça do Maranhão e Banco de Brasília (BRB).",
-   "Quanto: BRB administra cerca de R$ 30 bilhões em depósitos judiciais.",
-   "Quando: Procedimento iniciado em 2026, com atrasos de pagamentos em setembro e novembro.",
-   "Como: Contrato número 0085/2025 para gestão dos depósitos judiciais no MA.",
-   "Contexto: BRB enfrenta crise após compra de carteiras fraudulentas do Banco Master.",
-   "Contrato tem cláusula de exclusividade retirada por decisão judicial, permitindo nova instituição.",
-   "Processo segue com BRB mantendo serviços até decisão final e possível transferência seguindo regras do Banco Central."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Tribunal de Justiça do Maranhão (TJMA)",
-    "oque": "Destacou descumprimentos contratuais, falta de demonstrações financeiras e falhas no sistema BRBJus."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "setembro e novembro de 2026",
-    "oque": "Ocorreram atrasos no pagamento de alvarás judiciais pelo BRB."
-   },
-   {
-    "quando": "final de 2026",
-    "oque": "TJMA abriu procedimento para rescindir contrato com o BRB."
-   },
-   {
-    "quando": "sem data informada",
-    "oque": "BRB terá prazo para apresentar defesa ao TJMA."
-   },
-   {
-    "quando": "semana anterior à publicação",
-    "oque": "Ministro Luiz Fux prorrogou contrato do BRB com TJ da Bahia por 15 dias."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "Depósitos judiciais",
-    "significado": "Valores guardados em banco conforme ordem judicial durante processos."
-   },
-   {
-    "termo": "Precatórios",
-    "significado": "Ordens judiciais de pagamento de dívidas públicas."
-   },
-   {
-    "termo": "RPVs",
-    "significado": "Requisições de pequeno valor, dívidas menores pagas pelo governo."
-   }
-  ],
-  "pergunta": "Você já sabia como funcionam os depósitos judiciais nos tribunais?",
-  "tamanhoTexto": 3978,
-  "numeros": [
-   {
-    "valor": "R$ 30 bilhões",
-    "rotulo": "depósitos judiciais sob administração do BRB"
-   },
-   {
-    "valor": "R$ 12,2 bilhões",
-    "rotulo": "créditos fraudulentos comprados pelo BRB do Banco Master"
-   },
-   {
-    "valor": "15 dias",
-    "rotulo": "prorrogação do contrato do BRB com TJ da Bahia pelo STF"
-   }
-  ],
-  "comparativo": [],
-  "destaque": "Procedimento para rescindir",
-  "porQueImporta": "A decisão afeta a gestão de bilhões em depósitos judiciais, podendo impactar a liquidez do BRB e gerar mudanças no controle desses recursos, elemento importante para credores e o funcionamento da Justiça no Maranhão.",
-  "impactoMercado": "Romper o contrato pode dificultar a operação do BRB, que já enfrenta crise interna. Setores ligados a bancos públicos e à Justiça acompanharão a troca de instituição financeira responsável pelos depósitos judiciais.",
-  "entenda": "Depósitos judiciais são valores bloqueados enquanto processos correm na Justiça, administrados para garantir pagamentos futuros. A boa gestão desses depósitos é vital para credores receberem ordens oficiais, como precatórios e RPVs.",
-  "observar": "Acompanhe a defesa do BRB e a decisão final do TJMA, além da contratação da nova instituição financeira para depósitos judiciais no Maranhão.",
-  "publico": [
-   "Iniciantes",
-   "Investidores",
-   "Day traders"
-  ],
-  "angulo": "Notícia mostra como decisões judiciais influenciam a gestão financeira e liquidez dos bancos, uma oportunidade para entender contratos e riscos no mercado financeiro.",
-  "gancho": "*BRB* e *depósitos judiciais* em risco",
-  "ideias": [
-   "O que são depósitos judiciais e por que importam para bancos?",
-   "Crise do BRB: impactos dos descumprimentos contratuais no mercado financeiro",
-   "Como o TJMA pode mudar o gerenciamento dos depósitos judiciais"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Empresas",
-  "icone": "cadeado",
-  "fonte": "Folha Mercado",
-  "impacto": "medio",
-  "ordem": 5,
-  "status": "nova",
-  "coletadoEm": "2026-11-29T19:16:13-03:00",
-  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/11/justica-do-maranhao-abre-processo-para-romper-contrato-de-depositos-com-brb.shtml",
-  "publicadoEm": "2026-11-29T15:58:00-03:00",
-  "data": "2026-11-29",
-  "id": "2026-11-29-04"
- },
- {
-  "titulo": "PIB estagnado e menor geração de empregos marcam semana econômica",
-  "resumo": "Economia brasileira parou no 3º trimestre de 2026, com PIB estável e queda na geração de empregos em outubro, prevê André Galhardo, da Análise Econômica.",
-  "fatos": [
-   "PIB do 3º trimestre de 2026 revisado para crescimento nulo, contra 0,2% esperado anteriormente.",
-   "Produção industrial caiu 0,7% em agosto e 0,8% em setembro de 2026.",
-   "Varejo restrito cresceu 0,2% tanto em agosto quanto em setembro.",
-   "Saldo positivo no mercado de trabalho previsto em 64,8 mil empregos formais em outubro de 2026.",
-   "Saldo comercial projetado acima de US$ 8 bilhões em novembro de 2026.",
-   "Exportações de petróleo bruto aumentaram mais de 115% em relação ao ano anterior.",
-   "Inflação anual na zona do euro deve cair de 4% para 3,4% em novembro.",
-   "Taxa de desemprego no Brasil está em 5,1%, mínima histórica."
-  ],
-  "explicacao": [
-   "A economia brasileira mostrou estagnação no terceiro trimestre de 2026, segundo a Análise Econômica, com crescimento do PIB revisado para 0% em relação ao trimestre anterior, abaixo da projeção inicial de 0,2%.",
-   "A estagnação se deve à queda na produção industrial (-0,7% em agosto e -0,8% em setembro) e à estabilidade ou recuo nos serviços e varejo restrito. Além disso, a indústria permanece pressionada por juros elevados e demanda doméstica fraca.",
-   "No mercado de trabalho, a geração de empregos formais desacelerou fortemente em outubro, com previsão de saldo de 64,8 mil vagas, menos da metade do número registrado em setembro, indicando perda de dinamismo nas contratações.",
-   "Apesar disso, o setor exportador deve manter saldo comercial elevado, com superávit estimado acima de US$ 8 bilhões em novembro, impulsionado especialmente pelas vendas de petróleo bruto e commodities agrícolas."
-  ],
-  "detalhes": [
-   "André Galhardo é economista-chefe da consultoria Análise Econômica.",
-   "A estimativa revisada para o PIB reflete dados de produção industrial, serviços e varejo até setembro.",
-   "O IBC-Br acumulou queda de 0,9% no trimestre, sinalizando estabilidade do PIB.",
-   "Previsão de produção industrial para outubro aponta crescimento de 0,6%, insuficiente para alterar cenário.",
-   "Novo Caged deve registrar a menor geração de empregos formais para outubro desde início da série.",
-   "Exportações vêm fortalecendo superávit comercial mesmo com fraqueza da atividade interna.",
-   "Principais produtos de exportação que sustentam saldo: petróleo bruto, soja, milho e carne bovina."
-  ],
-  "declaracoes": [
-   {
-    "quem": "André Galhardo, economista-chefe da Análise Econômica",
-    "oque": "Os dados indicam desempenho mais fraco da economia brasileira até setembro de 2026."
-   },
-   {
-    "quem": "Equipe da Análise Econômica",
-    "oque": "O mercado de trabalho desacelera na margem, com menos contratações novas, sem onda de demissões."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "27/11/2026",
-    "oque": "Publicação do relatório de previsão econômica pela Análise Econômica."
-   },
-   {
-    "quando": "30 nov a 4 dez 2026",
-    "oque": "Agenda econômica da semana com divulgação de indicadores e dados de emprego."
-   },
-   {
-    "quando": "Setembro de 2026",
-    "oque": "Produção industrial atinge menor nível desde abril de 2024."
-   },
-   {
-    "quando": "Outubro de 2026",
-    "oque": "Previsão de desaceleração forte na geração de empregos formais."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "PIB (Produto Interno Bruto)",
-    "significado": "Total de bens e serviços produzidos por um país em determinado período."
-   },
-   {
-    "termo": "Saldo de empregos formais",
-    "significado": "Diferença entre contratações e demissões no mercado formal de trabalho."
-   },
-   {
-    "termo": "Superávit comercial",
-    "significado": "Quando as exportações superam as importações em valor."
-   }
-  ],
-  "pergunta": "Você acha que a estagnação do PIB afetará o mercado financeiro em 2027?",
-  "tamanhoTexto": 5552,
-  "numeros": [
-   {
-    "valor": "0%",
-    "rotulo": "crescimento do PIB no 3º trimestre de 2026"
-   },
-   {
-    "valor": "-0,7%",
-    "rotulo": "queda da produção industrial em agosto de 2026"
-   },
-   {
-    "valor": "-0,8%",
-    "rotulo": "queda da produção industrial em setembro de 2026"
-   },
-   {
-    "valor": "64,8 mil",
-    "rotulo": "saldo projetado de empregos formais em outubro de 2026"
-   },
-   {
-    "valor": "5,1%",
-    "rotulo": "taxa de desemprego no Brasil em outubro de 2026"
-   },
-   {
-    "valor": "US$ 8 bilhões",
-    "rotulo": "superávit comercial estimado para novembro de 2026"
-   }
-  ],
-  "comparativo": [
-   {
-    "item": "Saldo de empregos formais em outubro",
-    "antes": "85,1 mil em outubro de 2025",
-    "depois": "64,8 mil em outubro de 2026 (previsão)"
-   },
-   {
-    "item": "PIB trimestral",
-    "antes": "0,5% no 2º trimestre de 2026",
-    "depois": "0% no 3º trimestre de 2026 (estimativa)"
-   }
-  ],
-  "destaque": "0% de crescimento",
-  "porQueImporta": "A estagnação do PIB e a desaceleração do emprego indicam desaceleração econômica interna, afetando expectativas e decisões de investidores e operadores no curto prazo, pois refletem sinais claros da pressão dos juros altos e da demanda fraca.",
-  "impactoMercado": "Setores industriais seguem pressionados pela fraqueza da economia, enquanto exportações fortes sustentam o superávit comercial. Expectativa de moderação da inflação e possível aperto nos juros dos EUA podem influenciar decisões de investimento e estratégias de trade.",
-  "entenda": "O PIB mede a soma de bens e serviços produzidos e indica a saúde da economia. Estagnação significa que essa produção não cresceu no trimestre, sinalizando crescimento fraco ou interrupção na atividade econômica, influenciando mercado e políticas públicas.",
-  "observar": "Acompanhe os dados oficiais do PIB e emprego de outubro nesta semana, incluindo o Novo Caged e saldo comercial, que podem confirmar ou ajustar as previsões divulgadas.",
-  "publico": [
-   "Iniciantes",
-   "Investidores",
-   "Day traders",
-   "CLT"
-  ],
-  "angulo": "Mostrar como os dados do PIB e emprego traduzem o ritmo da economia real, ajudando quem quer entender como notícias econômica influenciam estratégias e a importância de estudar mercado com base em informações concretas.",
-  "gancho": "*PIB* estagnado e emprego em baixa",
-  "ideias": [
-   "Entenda por que o PIB brasileiro parou em 2026",
-   "O que a queda na geração de empregos diz sobre a economia?",
-   "Como o superávit comercial pode equilibrar a economia fraca"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Economia",
-  "icone": "grafico",
-  "fonte": "Times Brasil",
-  "impacto": "medio",
-  "ordem": 6,
-  "status": "nova",
-  "coletadoEm": "2026-11-29T19:16:13-03:00",
-  "url": "https://timesbrasil.com.br/brasil/economia-brasileira/pib-estagnado-e-menos-empregos-devem-marcar-a-semana/",
-  "publicadoEm": "2026-11-29T18:00:00-03:00",
-  "data": "2026-11-29",
-  "id": "2026-11-29-05"
- },
- {
-  "titulo": "Inadimplência no campo deve frear crescimento do PIB agro em 2027",
-  "resumo": "PIB agropecuário cresce só 1% em 2027, contra 3% em 2026, por custos e inadimplência. Câmbio depreciado é alento, mas limitações reduzem investimentos e efeitos na economia.",
-  "fatos": [
-   "PIB da agropecuária deve crescer de 3% em 2026 para cerca de 1% em 2027.",
-   "Banco do Brasil registrou queda de 67,5% no lucro líquido ajustado no 3º trimestre de 2026, com alta na inadimplência rural.",
-   "XP estima crescimento de 3,5% para 2026 e 1% para 2027 no PIB agropecuário.",
-   "MB Associados projeta alta de 4% para 2027, enquanto FGV Ibre prevê queda de 1,4%.",
-   "El Niño e preços elevados de fertilizantes elevam riscos para safras de soja e milho.",
-   "Câmbio depreciado favorece a competitividade das exportações do setor.",
-   "Diferença histórica entre PIB da agropecuária (produção no campo) e PIB do agronegócio (toda cadeia produtiva).",
-   "Em 2023, PIB agropecuário cresceu 16,3%, enquanto PIB do agronegócio caiu 4,23%.",
-   "Produtores reduzem investimentos em máquinas, fertilizantes e serviços devido ao crédito caro e inadimplência.",
-   "XP aponta três impactos da desaceleração do campo: renda menor, investimentos reduzidos e custos altos com energia e insumos."
-  ],
-  "explicacao": [
-   "O PIB da agropecuária deve crescer cerca de 1% em 2027, diminuindo de 3% estimados para 2026. Custos elevados, juros altos e inadimplência crescente limitam a rentabilidade e a capacidade de investimento dos produtores rurais.",
-   "Esse cenário ocorre porque os produtores enfrentam restrições de crédito e aumento das recuperações judiciais, o que reduz gastos com máquinas, fertilizantes e serviços, travando o impacto da safra no restante da economia.",
-   "Apesar disso, a desvalorização do real tem ajudado as exportações do setor, melhorando as receitas cambiais dos produtores e podendo beneficiar indiretamente outras áreas do país.",
-   "As projeções variam, com XP e MB Associados estimando crescimento positivo, enquanto FGV Ibre acredita em retração. O quadro é influenciado também pelo risco climático do El Niño e pela alta dos preços dos insumos."
-  ],
-  "detalhes": [
-   "Economistas do Broadcast do Grupo Estado divulgaram as projeções sobre o PIB agropecuário para 2027.",
-   "Banco do Brasil divulgou balanço do 3º trimestre de 2026 que evidenciou os impactos financeiros no setor rural.",
-   "Cálculo do PIB agropecuário pelo IBGE considera apenas atividades na porteira, diferente do PIB do agronegócio.",
-   "Rodolfo Margato é economista da XP Investimentos, que projeta crescimento menor para 2027.",
-   "Sergio Vale é economista-chefe da MB Associados, que tem a previsão mais otimista de alta para 2027.",
-   "Silvia Matos, coordenadora do Boletim Macro da FGV Ibre, vê cenário mais negativo para o setor em 2027.",
-   "El Niño, fenômeno climático, pode afetar negativamente o plantio e colheita de milho e soja em 2027."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Rodolfo Margato, economista da XP Investimentos",
-    "oque": "Ressalta que crédito restrito e inadimplência reduzem a capacidade de investimento no campo."
-   },
-   {
-    "quem": "Sergio Vale, economista-chefe da MB Associados",
-    "oque": "Destaca incertezas climáticas e riscos na produção de soja devido ao El Niño e preços de insumos."
-   },
-   {
-    "quem": "Silvia Matos, coordenadora do Boletim Macro da FGV Ibre",
-    "oque": "Afirma que a rentabilidade do setor está sendo prejudicada, apesar da produção ainda crescer."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "3º trimestre de 2026",
-    "oque": "Banco do Brasil divulga balanço com alta da inadimplência rural e queda de lucro."
-   },
-   {
-    "quando": "2023",
-    "oque": "PIB agropecuário cresceu 16,3%, PIB do agronegócio caiu 4,23%."
-   },
-   {
-    "quando": "2026",
-    "oque": "Projeção inicial aponta crescimento de cerca de 3% do PIB agropecuário."
-   },
-   {
-    "quando": "2027",
-    "oque": "Estimativa de desaceleração do PIB agropecuário para aproximadamente 1%."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "PIB agropecuário",
-    "significado": "Produção econômica das fazendas e plantações dentro da porteira."
-   },
-   {
-    "termo": "Inadimplência",
-    "significado": "Atraso ou não pagamento de dívidas pelos produtores rurais."
-   },
-   {
-    "termo": "Crédito caro",
-    "significado": "Empréstimos com juros elevados, difícil para o produtor pagar."
-   }
-  ],
-  "pergunta": "Como o crédito caro impacta seus investimentos no mercado agro?",
-  "tamanhoTexto": 8781,
-  "numeros": [
-   {
-    "valor": "67,5%",
-    "rotulo": "queda no lucro líquido ajustado do Banco do Brasil no 3º tri de 2026"
-   },
-   {
-    "valor": "3%",
-    "rotulo": "crescimento do PIB agropecuário projetado para 2026"
-   },
-   {
-    "valor": "1%",
-    "rotulo": "crescimento do PIB agropecuário estimado para 2027"
-   },
-   {
-    "valor": "4%",
-    "rotulo": "projeção de crescimento do PIB agropecuário pela MB Associados para 2027"
-   },
-   {
-    "valor": "-1,4%",
-    "rotulo": "projeção de queda do PIB agropecuário pela FGV Ibre para 2027"
-   },
-   {
-    "valor": "16,3%",
-    "rotulo": "crescimento do PIB agropecuário em 2023"
-   }
-  ],
-  "comparativo": [
-   {
-    "item": "PIB agropecuário",
-    "antes": "3%",
-    "depois": "1%"
-   }
-  ],
-  "destaque": "PIB agropecuário cresce",
-  "porQueImporta": "Essa desaceleração mostra que obstáculos financeiros e climáticos no campo impactam não só o setor rural, mas a economia brasileira, especialmente por reduzir investimentos e o efeito multiplicador das safras na indústria e serviços correlatos.",
-  "impactoMercado": "Setores ligados ao agronegócio podem sentir menos dinamismo devido à restrição financeira e maior inadimplência rural. Exportadores podem ter algum benefício pelo câmbio, mas o crédito caro limita compras de máquinas e insumos, afetando ações e commodities do setor.",
-  "entenda": "O PIB agropecuário mede a produção dentro das fazendas e plantações, diferente do PIB do agronegócio, que engloba toda a cadeia produtiva. A inadimplência é quando produtores atrasam pagamentos, e o crédito caro significa juros altos para financiar custos e investimentos.",
-  "observar": "Acompanhe dados agrícolas e balanços do setor em 2027, e os efeitos do El Niño nas safras de soja e milho. Também fique atento a novas projeções econômicas e ao desempenho do Banco do Brasil no segmento rural.",
-  "publico": [
-   "Investidores",
-   "Empresários",
-   "CLT"
-  ],
-  "angulo": "Explicar o impacto dos custos e inadimplência no campo ajuda investidores a compreender riscos e oportunidades no agro, mostrando a importância do crédito e do clima para a economia e para o portfólio de investimentos.",
-  "gancho": "*Inadimplência* trava agro 2027",
-  "ideias": [
-   "Inadimplência e crédito caro limitam safra de 2027",
-   "Por que o PIB agropecuário desacelera em 2027?",
-   "Como o câmbio ajuda o agro apesar dos desafios financeiros"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Economia",
-  "icone": "seta",
-  "fonte": "BP Money",
-  "impacto": "medio",
-  "ordem": 7,
-  "status": "nova",
-  "coletadoEm": "2026-11-29T19:16:13-03:00",
-  "url": "https://bpmoney.com.br/agro/inadimplencia-agro-pib-agropecuario-2027/",
-  "publicadoEm": "2026-11-29T17:30:00-03:00",
-  "data": "2026-11-29",
-  "id": "2026-11-29-06"
- },
- {
-  "titulo": "SPX vê sinais de reprecificação positiva dos ativos com governo Lula",
-  "resumo": "Rogério Xavier, sócio da SPX, dá 'direito da dúvida' à condução econômica de Lula, destacando medidas recentes que podem melhorar o humor do mercado brasileiro.",
-  "fatos": [
-   "Rogério Xavier é sócio-fundador da SPX Capital e publicou artigo em 28 de outubro.",
-   "Banco Central vendeu US$ 1 bilhão para atuar no mercado cambial.",
-   "Plano Moretti aprovado no Congresso para ajuste fiscal.",
-   "Luiz Carlos Trabuco indicado para o Ministério da Fazenda.",
-   "PEC fiscal ainda está sendo preparada pelo governo.",
-   "Ibovespa subiu 6,1% após anúncio de Trabuco.",
-   "Dólar caiu 6,6% na mesma semana do anúncio.",
-   "Taxas dos títulos públicos voltaram ao patamar pré-eleições.",
-   "Comparação feita com o início do primeiro governo Lula, que recuperou confiança com Carta ao Povo Brasileiro e indicações como Palocci e Meirelles.",
-   "Xavier permanece cético quanto ao ajuste fiscal, mas revisa a velocidade dos problemas estruturais."
-  ],
-  "explicacao": [
-   "Desde a eleição de Lula para seu quarto mandato, o mercado tem mostrado preocupação com a situação fiscal e a credibilidade da política econômica brasileira. Rogério Xavier, da SPX Capital, publicou em 28/10 uma análise revisando suas expectativas, dando uma chance de reação positiva ao governo.",
-   "Ele ressalta ações concretas que fortalecem esse otimismo, como a venda de US$ 1 bilhão pelo Banco Central para conter o dólar, a aprovação do plano Moretti no Congresso, e a indicação de Luiz Carlos Trabuco para o Ministério da Fazenda.",
-   "Xavier destaca que mesmo que as medidas isoladas pareçam insuficientes, o conjunto pode recuperar a confiança dos investidores, gerando valorização dos ativos, melhorando o câmbio, juros e inflação.",
-   "Apesar disso, o gestor mantém cautela sobre a disposição efetiva do governo em realizar o ajuste fiscal necessário, enfatizando que os próximos meses serão decisivos para a consolidação dessas expectativas."
-  ],
-  "detalhes": [
-   "O artigo foi publicado no sábado, 28 de outubro.",
-   "A intervenção do Banco Central ocorreu para conter a alta do dólar.",
-   "O plano Moretti inclui várias medidas para controle fiscal aprovadas no Congresso.",
-   "Luiz Carlos Trabuco foi anunciado recentemente para a Fazenda, influenciando positivamente o mercado.",
-   "PEC fiscal em elaboração visa aprimorar a disciplina das contas públicas.",
-   "O Ibovespa teve alta de 6,1% na semana do anúncio do ministro.",
-   "A queda do dólar foi de 6,6% no mesmo período, elevando a confiança no real."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Rogério Xavier, sócio-fundador da SPX Capital",
-    "oque": "Prefiro dar o direito da dúvida à condução econômica do governo Lula para possível reprecificação dos ativos."
-   },
-   {
-    "quem": "Rogério Xavier",
-    "oque": "A combinação das ações recentes do governo merece análise cuidadosa apesar de cada evento isolado parecer insuficiente."
-   },
-   {
-    "quem": "Rogério Xavier",
-    "oque": "A recuperação da confiança dos investidores pode devolver graus de liberdade ao governo que pareciam estar desaparecendo."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "28 de outubro",
-    "oque": "Publicação do artigo de Rogério Xavier revisando cenário econômico para o governo Lula."
-   },
-   {
-    "quando": "Semana do anúncio de Trabuco",
-    "oque": "Ibovespa subiu 6,1%, dólar caiu 6,6%, taxas de títulos voltaram a níveis pré-eleição."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "PEC Fiscal",
-    "significado": "Proposta de Emenda à Constituição para reger regras fiscais do governo."
-   },
-   {
-    "termo": "Ibovespa",
-    "significado": "Principal índice da bolsa brasileira que mede o desempenho das ações."
-   },
-   {
-    "termo": "Banco Central",
-    "significado": "Instituição que controla a política monetária e cambial do país."
-   }
-  ],
-  "pergunta": "Você acredita que o governo Lula consegue recuperar a confiança do mercado nos próximos meses?",
-  "tamanhoTexto": 7955,
-  "numeros": [
-   {
-    "valor": "1 bilhão de dólares",
-    "rotulo": "Valor vendido pelo Banco Central no mercado cambial"
-   },
-   {
-    "valor": "6,1%",
-    "rotulo": "Alta do Ibovespa na semana do anúncio de Trabuco"
-   },
-   {
-    "valor": "6,6%",
-    "rotulo": "Queda do dólar na mesma semana"
-   }
-  ],
-  "comparativo": [],
-  "destaque": "direito da dúvida",
-  "porQueImporta": "Para investidores e traders, confiar na possibilidade de melhora na política econômica e ajuste fiscal pode influenciar estratégias e a percepção de risco sobre ativos brasileiros, impactando decisões sem precisar da garantia de resultados imediatos.",
-  "impactoMercado": "O cenário de recuperação da confiança pode valorizar o real, reduzir juros de longo prazo e melhorar expectativas de inflação, criando ambiente potencialmente mais favorável para ativos locais, especialmente ações e títulos públicos.",
-  "entenda": "Reprecificação dos ativos ocorre quando o mercado ajusta o valor esperado de ações e títulos devido a mudanças na percepção de risco ou na economia. No caso, 'direito da dúvida' indica que o mercado pode reconsiderar o otimismo diante das ações econômicas do governo Lula.",
-  "observar": "Fique atento às nomeações oficiais para diretoria do Banco Central, andamento da PEC fiscal e próximos sinais do governo sobre ajuste fiscal, pois podem mudar o humor do mercado ainda neste trimestre.",
-  "publico": [
-   "Iniciantes",
-   "Investidores",
-   "Day traders"
-  ],
-  "angulo": "Analisar as ações recentes do governo Lula ajuda traders e investidores a entender potenciais mudanças no mercado e os fatores que podem levar à valorização ou reprecificação dos ativos brasileiros.",
-  "gancho": "*Reprecificação* com *Lula* e *mercado*",
-  "ideias": [
-   "O que é o 'direito da dúvida' no mercado financeiro?",
-   "Como medidas governamentais influenciam o Ibovespa e o dólar?",
-   "Perfil de Rogério Xavier e sua visão para a economia do Brasil"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Economia",
-  "icone": "seta",
-  "fonte": "Seu Dinheiro",
-  "impacto": "medio",
-  "ordem": 8,
-  "status": "nova",
-  "coletadoEm": "2026-11-29T19:16:13-03:00",
-  "url": "https://www.seudinheiro.com/2026/economia/faria-lima-vai-fazer-as-pazes-com-o-lula-rogerio-xavier-da-spx-diz-o-que-pode-reprecificar-os-ativos-brasileiros-giov/",
-  "publicadoEm": "2026-11-29T17:40:00-03:00",
-  "data": "2026-11-29",
-  "id": "2026-11-29-07"
- },
- {
-  "titulo": "Salário mínimo pode subir 7,4% e chegar a R$ 1.741 em 2027",
-  "resumo": "Proposta orçamentária prevê aumento do salário mínimo para R$ 1.741, com reajuste de 7,4%. Impactos incluem aposentadorias, benefícios sociais e contribuições previdenciárias.",
-  "fatos": [
-   "Salário mínimo atual: R$ 1.621",
-   "Proposta de reajuste: R$ 1.741 para 2027",
-   "Aumento previsto: R$ 120, aproximadamente 7,4%",
-   "Inflação projetada (INPC): 4,93%",
-   "Crescimento real do PIB em 2025: 2,3%",
-   "Ganho real máximo permitido pelo arcabouço fiscal: 2,5%",
-   "Reajuste inclui impacto em aposentadorias, pensões e benefícios sociais",
-   "Confirmação do valor depende do INPC de novembro e decreto formal",
-   "Atualização muda também valores de contribuições previdenciárias de MEIs e segurados facultativos"
-  ],
-  "explicacao": [
-   "A proposta do orçamento federal para 2027 sugere reajuste do salário mínimo dos atuais R$ 1.621 para R$ 1.741, o que representaria uma alta de 7,4%. O valor final ainda depende do fechamento dos dados econômicos e da formalização do governo.",
-   "Esse reajuste se baseia em dois fatores: a inflação medida pelo INPC de dezembro de 2025 a novembro de 2026, estimada em 4,93%, e o crescimento real do PIB de 2025, projetado em 2,3%. O arcabouço fiscal limita o ganho real a 2,5%, e como o crescimento ficou abaixo desse teto, o percentual total foi aplicado.",
-   "O impacto do reajuste vai além dos trabalhadores que recebem o piso, afetando também aposentadorias, pensões, benefícios assistenciais e contribuições previdenciárias, pois muitos desses valores são vinculados ao salário mínimo.",
-   "A confirmação do novo salário mínimo depende da divulgação final do INPC de novembro pelo IBGE e, posteriormente, da publicação oficial do decreto presidencial para formalizar o reajuste, o que deve ocorrer em breve."
-  ],
-  "detalhes": [
-   "O valor de R$ 1.741 foi arredondado para a unidade inteira imediatamente superior, conforme legislação.",
-   "O cálculo considera inflação do período de dezembro de 2025 a novembro de 2026 e crescimento econômico de 2025.",
-   "Benefícios do INSS abaixo de um salário mínimo acompanham o piso com ganho real; acima disso, reajuste só pelo INPC.",
-   "BPC e seguro-desemprego também vinculam seus valores ao salário mínimo reajustado.",
-   "Bolsa Família não acompanha automaticamente o reajuste, pois tem critérios próprios.",
-   "Contribuições previdenciárias de MEIs e segurados facultativos que contribuem sobre o piso serão impactadas.",
-   "Ainda falta a formalização do governo para oficializar o reajuste a ser publicado no Diário Oficial."
-  ],
-  "declaracoes": [],
-  "cronologia": [
-   {
-    "quando": "29/11/2026",
-    "oque": "Projeto de Lei Orçamentária Anual de 2027 divulga previsão de salário mínimo"
-   },
-   {
-    "quando": "dezembro de 2025 a novembro de",
-    "oque": "Período levado em conta para cálculo da inflação pelo INPC"
-   },
-   {
-    "quando": "2025",
-    "oque": "Ano base do crescimento real do PIB considerado para o reajuste"
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "INPC",
-    "significado": "Índice Nacional de Preços ao Consumidor, que mede a inflação para famílias de baixa renda"
-   },
-   {
-    "termo": "PIB",
-    "significado": "Produto Interno Bruto, indicador que mede o crescimento econômico do país"
-   },
-   {
-    "termo": "Arcabouço fiscal",
-    "significado": "Regras que limitam gastos e aumentos de despesas do governo federal"
-   }
-  ],
-  "pergunta": "Você já sabia como o reajuste do salário mínimo afeta os benefícios sociais?",
-  "tamanhoTexto": 6236,
-  "numeros": [
-   {
-    "valor": "7,4%",
-    "rotulo": "Reajuste previsto do salário mínimo para 2027"
-   },
-   {
-    "valor": "R$ 1.741",
-    "rotulo": "Salário mínimo estimado para 2027"
-   },
-   {
-    "valor": "R$ 120",
-    "rotulo": "Aumento em reais no salário mínimo"
-   },
-   {
-    "valor": "4,93%",
-    "rotulo": "Inflação estimada pelo INPC"
-   },
-   {
-    "valor": "2,3%",
-    "rotulo": "Crescimento real do PIB usado no cálculo"
-   },
-   {
-    "valor": "2,5%",
-    "rotulo": "Teto máximo de ganho real permitido"
-   }
-  ],
-  "comparativo": [
-   {
-    "item": "Salário mínimo",
-    "antes": "R$ 1.621",
-    "depois": "R$ 1.741"
-   }
-  ],
-  "destaque": "7,4%",
-  "porQueImporta": "O reajuste do salário mínimo influencia diretamente a remuneração dos trabalhadores e tem impacto em benefícios sociais e previdenciários, afetando a renda e o consumo de milhões de brasileiros, além do orçamento público.",
-  "impactoMercado": "O aumento do salário mínimo pode pressionar os custos das empresas e despesas do governo, influenciando decisões sobre investimentos, consumo e políticas fiscais, além de alterar contribuições previdenciárias importantes para microempreendedores e segurados.",
-  "entenda": "O salário mínimo é o menor valor que um trabalhador pode receber por lei no país. Ele serve também como base para benefícios sociais e previdenciários, por isso seu reajuste afeta diversos pagamentos além dos salários diretos.",
-  "observar": "Fique atento aos dados finais do INPC de novembro, a serem divulgados pelo IBGE, e à publicação do decreto presidencial que oficializará o novo salário mínimo em 2027.",
-  "publico": [
-   "Iniciantes",
-   "Investidores",
-   "CLT",
-   "Aposentados",
-   "Empresários"
-  ],
-  "angulo": "Esta notícia explica o impacto do reajuste do salário mínimo no mercado de trabalho e nos benefícios sociais, mostrando a interligação entre economia, políticas públicas e finanças pessoais.",
-  "gancho": "*Salário Mínimo* e *Reajuste* 2027",
-  "ideias": [
-   "Entenda como o reajuste do salário mínimo é calculado",
-   "Impactos do aumento do salário mínimo para aposentados e MEIs",
-   "O que muda na economia com o salário mínimo a R$ 1.741"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Economia",
-  "icone": "seta",
-  "fonte": "Times Brasil",
-  "impacto": "medio",
-  "ordem": 9,
-  "status": "nova",
-  "coletadoEm": "2026-11-29T19:16:13-03:00",
-  "url": "https://timesbrasil.com.br/brasil/salario-minimo-pode-ter-reajuste-de-74-veja-previsao/",
-  "publicadoEm": "2026-11-29T19:00:00-03:00",
-  "data": "2026-11-29",
-  "id": "2026-11-29-08"
- },
- {
-  "titulo": "Serpro investe R$ 3 bi em data centers para reforma tributária até 2028",
-  "resumo": "Serpro vai construir dois novos data centers em Brasília e São Paulo. Investimento de R$ 3 bilhões atende 110 bilhões de transações ao ano da reforma tributária.",
-  "fatos": [
-   "Serpro vai construir dois novos data centers até 2028.",
-   "Investimento estimado em R$ 3 bilhões, oriundos do orçamento da empresa.",
-   "Os data centers ficarão em Brasília e São Paulo.",
-   "Reforma tributária deverá registrar 110 bilhões de transações por ano.",
-   "Volume de transações da reforma é maior que o do PIX.",
-   "Centro em Brasília já está em construção e consumirá 12 megawatts de energia.",
-   "Capacidade energética do novo centro é seis vezes maior que a atual.",
-   "Split payment deve iniciar em agosto, com fase de testes por 20 empresas.",
-   "Operação de cashback previsto para começar em janeiro de 2027 para baixa renda.",
-   "Serpro mantém contratos com STF, Congresso, Presidência e ministérios."
-  ],
-  "explicacao": [
-   "O Serpro, empresa pública de tecnologia do governo federal, planeja construir dois novos data centers até 2028, localizados em Brasília e São Paulo. O investimento total será de aproximadamente R$ 3 bilhões, com o objetivo de suportar a alta demanda da reforma tributária.",
-   "Essa iniciativa é motivada pelo volume expressivo de informações na reforma tributária, que deverá gerar cerca de 110 bilhões de transações anualmente, superando o volume gerado pelo PIX. Existe um foco importante na soberania digital, visando manter os dados sensíveis de brasileiros armazenados e processados no Brasil.",
-   "O plano não só amplia a capacidade tecnológica do Serpro, mas também busca reduzir a dependência de processamento externo, atualmente em 60%. O novo centro em Brasília já está em construção e terá uma capacidade energética seis vezes maior que a atual. Futuramente, a estatal planeja abrir outros centros no Sul e no Nordeste do país.",
-   "Além de suportar a reforma, os novos data centers fazem parte de um projeto maior de nacionalizar o processamento de dados digitais brasileiros, com uso da nuvem soberana, inaugurada em 2025. Parcerias com empresas chinesas e americanas, como Huawei e Google, fazem parte dessa estratégia, junto à busca por fornecedores nacionais."
-  ],
-  "detalhes": [
-   "O presidente do Serpro é Wilton Mota.",
-   "O processamento externo responde por 60% da carga atual do Serpro.",
-   "A quantidade de dados acumulados em 10 anos será o dobro dos 61 anos anteriores.",
-   "A nuvem soberana do Serpro foi implementada em 2025, com hardware da Huawei.",
-   "Parceria em negociação com Google para serviços na nuvem soberana.",
-   "Serpro busca parceiro nacional para aumentar soberania digital, com empresas como Magalu cotadas.",
-   "A entrada do split payment depende de regulamentação e integração dos bancos."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Wilton Mota, presidente do Serpro",
-    "oque": "Queremos que dados sensíveis sejam processados em território nacional, aumentando a soberania digital."
-   },
-   {
-    "quem": "Wilton Mota, presidente do Serpro",
-    "oque": "Com mais centros e capacidade energética, podemos reduzir processamento fora do Brasil, hoje em 60%."
-   },
-   {
-    "quem": "Ariadne Fonseca, diretora de desenvolvimento do Serpro",
-    "oque": "A reforma terá volumes gigantes e sistemas que vão superar tudo que processamos hoje."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "2025",
-    "oque": "Implementação da nuvem soberana do Serpro com hardware da Huawei."
-   },
-   {
-    "quando": "2027-01",
-    "oque": "Início previsto da operação de cashback na reforma tributária."
-   },
-   {
-    "quando": "2027-08",
-    "oque": "Início previsto do split payment, sistema de recolhimento automático de impostos."
-   },
-   {
-    "quando": "2028",
-    "oque": "Conclusão da construção dos novos data centers em Brasília e São Paulo."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "Data center",
-    "significado": "Local onde dados são armazenados e processados com alta tecnologia."
-   },
-   {
-    "termo": "Reforma tributária",
-    "significado": "Mudanças nas regras de impostos e arrecadação no país."
-   },
-   {
-    "termo": "Soberania digital",
-    "significado": "Controle nacional sobre dados e infraestrutura digital."
-   }
-  ],
-  "pergunta": "Você sabia da importância dos data centers na reforma tributária?",
-  "tamanhoTexto": 5564,
-  "numeros": [
-   {
-    "valor": "110 bilhões",
-    "rotulo": "transações anuais previstas com a reforma tributária"
-   },
-   {
-    "valor": "R$ 3 bilhões",
-    "rotulo": "investimento na construção dos novos data centers"
-   },
-   {
-    "valor": "12 megawatts",
-    "rotulo": "consumo de energia do novo data center em Brasília"
-   },
-   {
-    "valor": "6 vezes",
-    "rotulo": "capacidade energética maior do novo centro em relação ao atual"
-   },
-   {
-    "valor": "60%",
-    "rotulo": "percentual do processamento atual feito fora do Brasil"
-   },
-   {
-    "valor": "20",
-    "rotulo": "empresas testando o sistema de split payment"
-   }
-  ],
-  "comparativo": [],
-  "destaque": "110 bilhões de",
-  "porQueImporta": "Esse investimento mostra a importância tecnológica da reforma tributária, que alterará como os dados fiscais são processados, impactando muitos setores. Para investidores e operadores, entender essa escala ajuda a captar a relevância dos sistemas digitais no futuro da economia digital do Brasil.",
-  "impactoMercado": "O aumento da capacidade de processamento e a soberania digital podem influenciar a confiança no sistema tributário, bancos e empresas que lidam com pagamentos e impostos eletrônicos. Setores de tecnologia e serviços digitais podem ter maior interesse em acompanhar essa evolução.",
-  "entenda": "Data centers são centros físicos que armazenam e processam grandes volumes de dados. A reforma tributária vai gerar muitas transações, que exigirão infraestrutura robusta para garantir rapidez e segurança. A soberania digital busca que esses dados fiquem armazenados dentro do Brasil, protegendo informações sensíveis.",
-  "observar": "Acompanhe o andamento da reforma tributária e o início das operações de cashback em janeiro de 2027, bem como a regulamentação e testes do split payment a partir de agosto de 2027.",
-  "publico": [
-   "Iniciantes",
-   "Investidores",
-   "Empresários"
-  ],
-  "angulo": "Mostra como infraestrutura digital e política pública se conectam para apoiar a reforma tributária, despertando interesse em mercado financeiro e tecnologia digital.",
-  "gancho": "*Reforma Tributária* e *Data Centers*",
-  "ideias": [
-   "Por que o Serpro investe R$ 3 bi na reforma tributária?",
-   "Entenda a importância dos data centers para a economia digital",
-   "Como a soberania digital impacta o processamento de impostos"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Economia",
-  "icone": "grafico",
-  "fonte": "Folha Mercado",
-  "impacto": "medio",
-  "ordem": 4,
-  "status": "nova",
-  "coletadoEm": "2026-11-29T15:19:32-03:00",
-  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/serpro-vai-construir-dois-data-centers-a-r-3-bi-para-processar-informacoes-da-reforma-tributaria-diz-presidente.shtml",
-  "publicadoEm": "2026-11-29T11:00:00-03:00",
-  "data": "2026-11-29",
-  "id": "2026-11-29-01"
- },
- {
-  "titulo": "Eleições na Espanha podem mudar políticas e afetar o Brasil",
-  "resumo": "Mais de 38 milhões de espanhóis votam em 29/11 para escolher novo governo. Aliança PP e Vox pode endurecer imigração e influenciar relações UE-Mercosul.",
-  "fatos": [
-   "Mais de 38 milhões de espanhóis votaram em 29 de novembro de 2026",
-   "São eleitos 350 deputados e 209 senadores no Parlamento espanhol",
-   "Para maioria absoluta no Congresso são necessários 176 assentos",
-   "Pesquisa previa 130 deputados ao PP, 124 ao PSOE e 57 ao Vox",
-   "PP e Vox juntos teriam 187 cadeiras, maior que a maioria necessária",
-   "Pedro Sánchez governava há oito anos antes das eleições antecipadas",
-   "Sánchez antecipou as eleições após derrota em medidas sobre política habitacional",
-   "Vox defende políticas de imigração restritivas e maior autonomia nacional",
-   "PP é historicamente pró-União Europeia, Vox tem postura mais nacionalista",
-   "Empresas espanholas como Santander, Telefónica e Iberdrola têm forte presença no Brasil"
-  ],
-  "explicacao": [
-   "Em 29 de novembro de 2026, mais de 38 milhões de espanhóis foram às urnas para votar nos deputados e senadores, podendo encerrar oito anos de governo de Pedro Sánchez e alterar o cenário político europeu.",
-   "A coalizão entre o Partido Popular, de centro-direita, e o Vox, de extrema direita, liderada por Alberto Núñez Feijóo e Santiago Abascal, ameaça mudar políticas de imigração e enfraquecer a social-democracia na União Europeia.",
-   "As consequências dessa mudança incluem impacto no acordo comercial entre União Europeia e Mercosul e possível esfriamento nas relações políticas entre Espanha e Brasil, apesar do forte vínculo empresarial entre os países.",
-   "A influência do Vox dependerá do peso que terá no governo, especialmente em temas como imigração e integração europeia. O futuro do acordo UE-Mercosul e a cooperação com o Marrocos para controle migratório serão pontos essenciais a observar."
-  ],
-  "detalhes": [
-   "Eleições em 29/11/2026 interromperam oito anos de governo de Pedro Sánchez",
-   "PP liderado por Alberto Núñez Feijóo; Vox por Santiago Abascal",
-   "PP e Vox têm visões diferentes sobre a UE e comércio com Mercosul",
-   "Tema imigração marcado por crises nas Ilhas Canárias e Ceuta",
-   "Governo Sánchez apoiava regularização de imigrantes; Vox quer deportações",
-   "Cooperação com Marrocos será fundamental para controle migratório",
-   "Relações Brasil-Espanha podem perder afinidade política, mas continuar pragmáticas"
-  ],
-  "declaracoes": [
-   {
-    "quem": "Sérgio Castaño Riaño, analista político na Espanha",
-    "oque": "Mudança para direita enfraquecerá social-democracia europeia e mudará alianças na UE"
-   },
-   {
-    "quem": "Sérgio Castaño Riaño, analista político na Espanha",
-    "oque": "Influência do Vox dependerá do peso no governo especialmente em imigração e integração"
-   },
-   {
-    "quem": "Sérgio Castaño Riaño, analista político na Espanha",
-    "oque": "Relações Brasil-Espanha continuarão pragmáticas apesar da possível perda de afinidade ideológica"
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "outubro de 2026",
-    "oque": "Pedro Sánchez antecipou eleições após derrota em Congresso"
-   },
-   {
-    "quando": "29 de novembro de 2026",
-    "oque": "Eleitores espanhóis votaram para escolher novo Parlamento"
-   },
-   {
-    "quando": "até 6 de dezembro de 2026",
-    "oque": "Rival de Sánchez tem prazo para formar coalizão de governo"
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "Partido Popular (PP)",
-    "significado": "Partido político de centro-direita na Espanha"
-   },
-   {
-    "termo": "Vox",
-    "significado": "Partido político de extrema direita na Espanha"
-   },
-   {
-    "termo": "Mercosul",
-    "significado": "Bloco econômico sul-americano com Brasil, Argentina, etc."
-   }
-  ],
-  "pergunta": "Como você vê o impacto dessas eleições espanholas no Brasil e no comércio internacional?",
-  "tamanhoTexto": 7455,
-  "numeros": [
-   {
-    "valor": "38 milhões",
-    "rotulo": "eleitores convocados para voto na Espanha"
-   },
-   {
-    "valor": "350",
-    "rotulo": "deputados a serem eleitos no Congresso espanhol"
-   },
-   {
-    "valor": "209",
-    "rotulo": "senadores a serem eleitos no Senado espanhol"
-   },
-   {
-    "valor": "176",
-    "rotulo": "cadeiras para maioria absoluta no Congresso"
-   },
-   {
-    "valor": "130",
-    "rotulo": "deputados projetados para o PP"
-   },
-   {
-    "valor": "124",
-    "rotulo": "deputados projetados para o PSOE"
-   }
-  ],
-  "comparativo": [],
-  "destaque": "187 cadeiras de",
-  "porQueImporta": "A eleição na Espanha pode mudar a direção política da UE, afetando o comércio com o Mercosul e as políticas migratórias. Isso influencia diretamente temas importantes para investidores, como estabilidade comercial e relações diplomáticas com o Brasil.",
-  "impactoMercado": "Mudanças na política espanhola podem afetar setores ligados ao comércio entre UE e Mercosul, especialmente empresas espanholas no Brasil. Políticas migratórias e relação com Marrocos também podem influenciar o ambiente econômico europeu.",
-  "entenda": "A eleição na Espanha definirá o equilíbrio entre esquerda e direita no país, impactando o Parlamento Europeu. O acordo UE-Mercosul pode sofrer mudanças conforme o posicionamento do novo governo, afetando o comércio internacional e políticas migratórias.",
-  "observar": "Acompanhe o prazo até 6 de dezembro para a formação da coalizão governamental na Espanha e o andamento das discussões sobre o acordo UE-Mercosul e políticas migratórias.",
-  "publico": [
-   "Iniciantes",
-   "Investidores",
-   "Empresários"
-  ],
-  "angulo": "A notícia mostra como decisões políticas internacionais influenciam o mercado, comércio e diplomacia. Entender essas conexões ajuda quem quer investir ou operar com visão global e estratégica.",
-  "gancho": "Eleições na Espanha: *impactos* globais",
-  "ideias": [
-   "Eleições na Espanha: o que muda para o Brasil?",
-   "Como a aliança PP e Vox pode afetar o mercado?",
-   "Imigração e comércio: o que está em jogo na Espanha?"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Política monetária",
-  "icone": "globo",
-  "fonte": "Exame",
-  "impacto": "medio",
-  "ordem": 5,
-  "status": "nova",
-  "coletadoEm": "2026-11-29T15:19:32-03:00",
-  "url": "https://exame.com/mundo/eleicoes-na-espanha-o-que-um-novo-presidente-pode-mudar-para-o-brasil-e-a-uniao-europeia/",
-  "publicadoEm": "2026-11-29T10:11:12-03:00",
-  "data": "2026-11-29",
-  "id": "2026-11-29-02"
- },
- {
-  "titulo": "Eleições na Espanha têm comparecimento de 68% às 18h, maior que 2023",
-  "resumo": "Nas eleições parlamentares de 2026 na Espanha, o comparecimento às 18h chegou a 68,1%, superando os 53,1% no mesmo horário em 2023, segundo dados do Ministério do Interior.",
-  "fatos": [
-   "Comparecimento de 68,1% às 18h nas eleições de 2026 na Espanha.",
-   "Comparecimento às 18h foi 53,1% em julho de 2023.",
-   "Comparecimento final em 2023 foi 66,6%.",
-   "Pedro Sánchez é o primeiro-ministro e candidato à reeleição.",
-   "Sánchez aposta em 75% ou mais de participação para maioria progressista.",
-   "PP e Vox juntos precisam de 176 cadeiras para maioria no Parlamento.",
-   "Eleições ocorreram em 29 de novembro de 2026.",
-   "PP teve maior número de votos em 2023, mas sem maioria parlamentar."
-  ],
-  "explicacao": [
-   "Neste domingo, 29 de novembro de 2026, a participação nas eleições parlamentares da Espanha atingiu 68,1% às 18h, conforme dados preliminares do Ministério do Interior. Esse índice é significativamente maior do que os 53,1% registrados no mesmo horário nas eleições nacionais de julho de 2023.",
-   "O aumento da participação se deve em parte à mobilização do primeiro-ministro Pedro Sánchez, do Partido Socialista, que busca reeleição e tenta envolver eleitores de esquerda. Ele ressaltou que 75% de comparecimento pode favorecer uma maioria progressista no Parlamento.",
-   "Apesar disso, pesquisas prévias indicam que a coalizão entre o Partido Popular (conservador) e Vox (extrema direita) deve alcançar as 176 cadeiras necessárias para o controle parlamentar. Isso reflete o cenário político fragmentado e competitivo na Espanha.",
-   "Nas eleições anteriores em 2023, o comparecimento final foi de 66,6%, o PP teve mais votos, mas não conseguiu assegurar apoio para governar. O atual dado preliminar sugere que a disputa pode ser ainda mais acirrada neste ano."
-  ],
-  "detalhes": [
-   "Dados preliminares do Ministério do Interior com base no domingo, 29/11/2026, às 18h.",
-   "Pedro Sánchez é do Partido Socialista e tenta reeleição.",
-   "Eleições parlamentares nacionais na Espanha ocorrem para escolher cadeiras legislativas.",
-   "A última eleição foi em julho de 2023.",
-   "O PP é partido conservador e Vox é de extrema direita.",
-   "Necessário 176 cadeiras para formar maioria no Parlamento espanhol.",
-   "Maior comparecimento pode influenciar a composição política do governo."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Pedro Sánchez, primeiro-ministro socialista",
-    "oque": "Participação final de 75% ou mais pode formar maioria progressista."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "29/11/2026 às 18h",
-    "oque": "Comparecimento registrado em 68,1% nas eleições."
-   },
-   {
-    "quando": "Julho de 2023 às 18h",
-    "oque": "Comparecimento registrado em 53,1% nas eleições."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "Comparecimento",
-    "significado": "Porcentagem de eleitores que votam em uma eleição."
-   },
-   {
-    "termo": "Partido Popular (PP)",
-    "significado": "Partido conservador da Espanha."
-   },
-   {
-    "termo": "Vox",
-    "significado": "Partido de extrema direita espanhol."
-   }
-  ],
-  "pergunta": "Você acha que maior participação eleitoral pode mudar resultados políticos?",
-  "tamanhoTexto": 1035,
-  "numeros": [
-   {
-    "valor": "68,1%",
-    "rotulo": "comparecimento às 18h em 29/11/2026"
-   },
-   {
-    "valor": "53,1%",
-    "rotulo": "comparecimento às 18h em julho de 2023"
-   },
-   {
-    "valor": "66,6%",
-    "rotulo": "comparecimento final nas eleições de 2023"
-   },
-   {
-    "valor": "176",
-    "rotulo": "cadeiras para maioria parlamentar na Espanha"
-   },
-   {
-    "valor": "29/11/2026",
-    "rotulo": "data das eleições atuais"
-   }
-  ],
-  "comparativo": [
-   {
-    "item": "Comparecimento às 18h",
-    "antes": "53,1% em julho de 2023",
-    "depois": "68,1% em novembro de 2026"
-   }
-  ],
-  "destaque": "68,1% comparecimento às",
-  "porQueImporta": "A maior participação nas eleições indica maior engajamento do eleitorado, fundamental para a formação do governo e a definição da política econômica e social, fatores que influenciam o cenário político e, indiretamente, os mercados.",
-  "impactoMercado": "A composição do Parlamento pode afetar decisões políticas que impactam setores econômicos, investimentos e reformas. A disputa entre partidos progressistas e conservadores pode gerar volatilidade em setores sensíveis à política nacional.",
-  "entenda": "Comparecimento eleitoral é a porcentagem de eleitores que vão às urnas. Eleições parlamentares definem representantes que formarão o governo e influenciarão decisões políticas importantes para a economia do país.",
-  "observar": "Acompanhe o resultado final da eleição e análises dos impactos políticos até a formação do novo governo, prevista para as próximas semanas.",
-  "publico": [
-   "Investidores",
-   "Iniciantes",
-   "Day traders"
-  ],
-  "angulo": "A notícia ajuda a entender como a participação eleitoral influencia o cenário político, que impacta o mercado e destaca a importância de conhecer o funcionamento das eleições e seus efeitos econômicos.",
-  "gancho": "*Espanha* e eleições: participação cresce",
-  "ideias": [
-   "Por que o comparecimento eleitoral alto importa no mercado?",
-   "Quem são os principais partidos nas eleições espanholas de 2026?",
-   "Impactos políticos das eleições na economia espanhola"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Política monetária",
-  "icone": "globo",
-  "fonte": "InfoMoney",
-  "impacto": "medio",
-  "ordem": 6,
-  "status": "nova",
-  "coletadoEm": "2026-11-29T15:19:32-03:00",
-  "url": "https://www.infomoney.com.br/mundo/espanha-comparecimento-em-eleicao-chega-a-68-as-18h-acima-de-2023-mostram-dados/",
-  "publicadoEm": "2026-11-29T15:05:00-03:00",
-  "data": "2026-11-29",
-  "id": "2026-11-29-03"
- },
- {
-  "tipo": "sinal",
-  "slug": "another-fed-rate-hike-in-2026",
-  "titulo": "Mercado de previsões vê 96,1% de chance de mais um aumento de taxa pelo Fed em 2026.",
-  "resumo": "A alta probabilidade indica que os apostadores esperam mais ajustes nas taxas pelo Fed no próximo ano.",
-  "probs": [
-   {
-    "opcao": "Sim",
-    "prob": 96.1
-   },
-   {
-    "opcao": "Não",
-    "prob": 3.9
-   }
-  ],
-  "prazo": "2026-12-10",
-  "volume24h": "US$ 40 mil",
-  "fatos": [
-   "Sim: 96,1%",
-   "Não: 3,9%"
-  ],
-  "numeros": [
-   {
-    "valor": "96,1%",
-    "rotulo": "Sim"
-   },
-   {
-    "valor": "3,9%",
-    "rotulo": "Não"
-   }
-  ],
-  "destaque": "96,1%",
-  "gancho": "Mais um *aumento* previsto?",
-  "entenda": "A expectativa de novos aumentos sugere que o Fed deve continuar sua política de aumento de taxas para combater a inflação.",
-  "categoria": "Previsões",
-  "icone": "alvo",
-  "impacto": "medio",
-  "ordem": 50,
-  "fonte": "Polymarket (mercado de previsões)",
-  "url": "https://polymarket.com/event/another-fed-rate-hike-in-2026",
-  "publicadoEm": "2026-11-29T15:19:32-03:00",
-  "horaEstimada": true,
-  "coletadoEm": "2026-11-29T15:19:32-03:00",
-  "data": "2026-11-29",
-  "status": "nova",
-  "id": "2026-11-29-p1"
  }
 ]
