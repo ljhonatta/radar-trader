@@ -1,5 +1,712 @@
 [
  {
+  "titulo": "Governo anuncia pacote de R$ 100 bilhões para ajuste fiscal em 2027",
+  "resumo": "Pacote inclui limite dos gastos a 1,8%, corte de 30% nas emendas e aumento de tributos. Impacto estimado é de R$ 100,4 bilhões para reequilibrar as contas públicas.",
+  "fatos": [
+   "O pacote impacta as contas públicas em R$ 100,4 bilhões em 2027, com R$ 78,4 bi em contenção de despesas e R$ 22 bi em aumento de tributos.",
+   "Limite de crescimento real dos gastos cairá de 2,5% para 1,8% ao ano se a dívida pública subir.",
+   "Redução de 30% nas emendas parlamentares, fundo partidário e eleitoral.",
+   "Proposta prevê aumento da CSLL para bancos de 20% para 25%.",
+   "Tributação sobre Big Techs e inclusão da renda agrícola de pessoa física no IR da alta renda.",
+   "Redução de 30% das despesas administrativas, exceto saúde e educação.",
+   "Combate a fraudes nos benefícios, com economia estimada de R$ 16 bilhões em 2027.",
+   "Mudança no uso do Fundeb para permitir até 10% das complementações para alimentação e transporte escolar.",
+   "Meta do governo é estabilizar a dívida pública até 2030 com essas medidas.",
+   "O pacote será enviado ao Congresso via PEC e projeto de lei para aprovação."
+  ],
+  "explicacao": [
+   "No dia 7 de dezembro de 2026, o governo federal apresentou um pacote de medidas para conter o crescimento dos gastos públicos e aumentar a arrecadação. O objetivo é reequilibrar as contas diante de déficits sucessivos, com impacto estimado em R$ 100,4 bilhões para 2027.",
+   "Entre as propostas, destaca-se a redução do limite de crescimento real dos gastos públicos de 2,5% para 1,8% ao ano, caso a dívida continue crescendo. Também foram anunciados cortes de 30% nas emendas parlamentares, fundo partidário e eleitoral, além da elevação de impostos, como a CSLL para bancos e tributações sobre Big Techs.",
+   "O pacote prevê ainda redução de 30% em despesas administrativas, combate a fraudes em benefícios sociais e mudanças no uso de recursos do Fundeb, liberando parte para alimentação e transporte escolar. Essas medidas têm como meta estabilizar a dívida pública até 2030.",
+   "Para viabilizar as propostas, será enviada uma PEC ao Congresso que precisa ser aprovada em dois turnos na Câmara e no Senado com voto de 60% dos parlamentares, além de projetos de lei que requerem maioria simples. O governo negocia com líderes para aprovação ainda em 2026."
+  ],
+  "detalhes": [
+   "Anúncio feito em coletiva com ministros da Fazenda, Planejamento e futuro ministro da Fazenda em janeiro.",
+   "Limite de crescimento real dos gastos previsto para afetar o orçamento de 2027, com referência na dívida de 2025.",
+   "Emendas parlamentares previstas no orçamento de 2027 somam R$ 44,8 bilhões, valor maior que anos anteriores.",
+   "Reduções incisivas nas emendas visam liberar recursos para políticas públicas essenciais.",
+   "PEC precisa do apoio de 60% dos parlamentares em duas votações na Câmara e Senado.",
+   "Projeto de lei depende de maioria simples para aprovação com quórum mínimo.",
+   "Dívida pública tem crescido de forma contínua, pressiona juros e aumenta custo do endividamento."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Dario Durigan, ministro da Fazenda",
+    "oque": "Medidas garantirão estabilização da dívida pública até 2030."
+   },
+   {
+    "quem": "Bruno Moretti, ministro do Planejamento",
+    "oque": "Pacote propõe corte de 30% nas emendas, fundo eleitoral e medidas para redução de gastos."
+   },
+   {
+    "quem": "Luiz Carlos Trabuco, futuro ministro da Fazenda",
+    "oque": "Tempos difíceis exigem medidas complexas para equilíbrio fiscal."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "07/12/2026",
+    "oque": "Governo anuncia pacote de ajuste fiscal de R$ 100 bilhões para 2027."
+   },
+   {
+    "quando": "novembro/2026",
+    "oque": "Primeiro pacote fiscal foi aprovado pelo Congresso."
+   },
+   {
+    "quando": "2023",
+    "oque": "Arcabouço fiscal atual limita crescimento dos gastos em 2,5% ao ano."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Emendas Parlamentares",
+    "significado": "Recursos do orçamento que deputados e senadores destinam a estados e municípios."
+   },
+   {
+    "termo": "CSLL",
+    "significado": "Contribuição Social sobre o Lucro Líquido, tributo cobrado de empresas, incluindo bancos."
+   },
+   {
+    "termo": "PEC",
+    "significado": "Proposta de Emenda à Constituição, que altera regras constitucionais mediante votação."
+   }
+  ],
+  "pergunta": "Você acha que o limite menor para gastos públicos é suficiente para controlar a dívida?",
+  "tamanhoTexto": 17146,
+  "numeros": [
+   {
+    "valor": "100,4 bilhões",
+    "rotulo": "Impacto total estimado do pacote em 2027"
+   },
+   {
+    "valor": "78,4 bilhões",
+    "rotulo": "Economia estimada de contenção de despesas"
+   },
+   {
+    "valor": "22 bilhões",
+    "rotulo": "Incremento estimado na arrecadação por tributos"
+   },
+   {
+    "valor": "1,8%",
+    "rotulo": "Novo limite real anual para crescimento dos gastos"
+   },
+   {
+    "valor": "2,5%",
+    "rotulo": "Limite atual real anual para crescimento dos gastos"
+   },
+   {
+    "valor": "30%",
+    "rotulo": "Redução proposta nas emendas e fundos partidários"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "Limite do crescimento dos gastos",
+    "antes": "2,5% ao ano",
+    "depois": "1,8% ao ano se dívida subir"
+   },
+   {
+    "item": "Emendas parlamentares previstas",
+    "antes": "R$ 37,6 bilhões em 2024",
+    "depois": "R$ 44,8 bilhões em 2027"
+   },
+   {
+    "item": "Alíquota de CSLL para bancos",
+    "antes": "20%",
+    "depois": "25%"
+   }
+  ],
+  "destaque": "R$ 100,4 bilhões",
+  "porQueImporta": "Para quem investe, o controle das despesas públicas é crucial para evitar elevações excessivas da dívida e da taxa de juros, que impactam custos de financiamento e o ambiente econômico. O pacote mostra o esforço do governo para estabilizar a economia e pode influenciar o comportamento dos mercados financeiros.",
+  "impactoMercado": "A redução dos gastos limita o crescimento do endividamento e pode aliviar a pressão sobre juros futuros. A elevação de tributos específicos e o corte em emendas podem afetar setores públicos e privados, influenciando ativos ligados a bancos, infraestrutura e consumo. A estabilidade fiscal é importante para investidores em renda fixa e variável.",
+  "entenda": "O ajuste fiscal é um conjunto de medidas do governo para controlar gastos e aumentar receitas, de modo a equilibrar as contas públicas e conter o crescimento da dívida. Isso é fundamental para manter a confiança do mercado e evitar que a alta dívida pressione juros e inflação, prejudicando a economia.",
+  "observar": "Fique atento à tramitação da PEC e do projeto de lei no Congresso, especialmente nos dois turnos de votação na Câmara e no Senado, para ver se o pacote será aprovado em 2026 e como isso impactará as regras fiscais para 2027.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Empresários",
+   "CLT"
+  ],
+  "angulo": "Essa notícia explica o ajuste fiscal e seus principais pontos, ajudando seguidores a entenderem o impacto das decisões do governo nas finanças públicas e no mercado, além de mostrar o que aprender na faculdade de mercado financeiro.",
+  "gancho": "*Ajuste* fiscal e *dívida* em foco",
+  "ideias": [
+   "O que muda com o limite de gastos a 1,8%?",
+   "Como o corte nas emendas impacta o orçamento público?",
+   "Tributação em alta: bancos e Big Techs na mira do governo"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories",
+   "Reels"
+  ],
+  "categoria": "Política monetária",
+  "icone": "escudo",
+  "fonte": "G1 Economia",
+  "impacto": "alto",
+  "ordem": 1,
+  "status": "nova",
+  "coletadoEm": "2026-12-08T04:16:44-03:00",
+  "url": "https://g1.globo.com/economia/noticia/2026/12/07/governo-apresenta-propostas-para-limitar-gastos-cortar-emendas-e-aumentar-impostos-entenda.ghtml",
+  "publicadoEm": "2026-12-07T15:24:05-03:00",
+  "data": "2026-12-07",
+  "id": "2026-12-08-02"
+ },
+ {
+  "titulo": "Multinacionais superam bancos no financiamento da safra de soja de MT",
+  "resumo": "Multinacionais do agronegócio financiando 40,05% do custeio da safra soja 2026/27 em MT, acima dos bancos com 33,12%, aponta Imea.",
+  "fatos": [
+   "Multinacionais financiaram 40,05% da safra soja 2026/27 em Mato Grosso.",
+   "Sistema bancário financiou 33,12%, redução de 2,3 pontos percentuais.",
+   "Custeio total da safra estimado em R$ 56,43 bilhões.",
+   "Participação das multinacionais cresceu 9,31 pontos percentuais em relação a 2025/26.",
+   "Recursos próprios dos agricultores caíram para 17,26%, queda de mais de 6 pontos.",
+   "Uso de recursos de bancos federais caiu para 3,87%, queda de pouco mais de 1 ponto.",
+   "Custos de produção devem subir 3,43%, chegando a R$ 4.324,87 por hectare.",
+   "Defensivos agrícolas lideram alta de custos com aumento de 10,10%.",
+   "Multinacionais intensificaram análise de crédito e exigência de garantias no funding."
+  ],
+  "explicacao": [
+   "O Instituto Mato-grossense de Economia Agropecuária (Imea) divulgou que as multinacionais do agronegócio financiaram 40,05% do custeio da safra de soja 2026/27 em Mato Grosso. Este índice superou a participação do sistema bancário, que caiu para 33,12%.",
+   "Esse aumento no financiamento pelas multinacionais, que inclui tradings e empresas de insumos, ocorreu devido a um ambiente de crédito mais restrito pelos bancos, maior inadimplência e lucratividade apertada dos agricultores, motivando a busca por outras fontes.",
+   "Isso indica uma mudança no modelo de financiamento da soja em Mato Grosso, com maior presença de agentes privados e maior rigor nas garantias e na análise do risco, além do maior uso do sistema barter.",
+   "Para as próximas safras, espera-se que o papel das multinacionais continue importante, enquanto o sistema financeiro segue mais seletivo, e que os custos da produção variem com altas em defensivos e fertilizantes, conforme estudos do Imea."
+  ],
+  "detalhes": [
+   "Estudo feito pelo Instituto Mato-grossense de Economia Agropecuária (Imea).",
+   "Ciclo analisado é o da safra de soja 2026/27 em Mato Grosso.",
+   "Multinacionais incluem tradings de grãos, fertilizantes, pesticidas e sementes.",
+   "Sistema bancário realocou crédito para produtores com melhor perfil e garantias.",
+   "Maior uso do barter como mecanismo para estruturar financiamentos.",
+   "Queda histórica nos recursos próprios dos agricultures comparado à safra 2023/24.",
+   "Crescimento da participação das multinacionais é o maior desde 2008/09."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Imea",
+    "oque": "Ambiente de crédito restritivo permitiu multinacionais atender demanda não coberta por bancos."
+   },
+   {
+    "quem": "Imea",
+    "oque": "Multinacionais adotaram maior rigor na análise de tomadores e exigências de garantias."
+   },
+   {
+    "quem": "Imea",
+    "oque": "Realocação do crédito bancário foca em produtores de melhor perfil e maior governança."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "Safra 2025/26",
+    "oque": "Multinacionais participavam com 30% e bancos com 35,42% no custeio."
+   },
+   {
+    "quando": "Safra 2026/27",
+    "oque": "Multinacionais ampliam participação para 40,05%, bancos caem para 33,12%."
+   },
+   {
+    "quando": "2008/09",
+    "oque": "Multinacionais atingiram pico de 50% no financiamento da soja em MT."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Barter",
+    "significado": "Negócio que troca produtos pela mercadoria futura, comum no agronegócio."
+   },
+   {
+    "termo": "Custeio da safra",
+    "significado": "Financiamento para pagar custos de produção agrícola."
+   },
+   {
+    "termo": "Alienação fiduciária",
+    "significado": "Garantia em que imóvel é dado como garantia do pagamento."
+   }
+  ],
+  "pergunta": "Você já conhecia o papel das multinacionais no financiamento da soja em MT?",
+  "tamanhoTexto": 17616,
+  "numeros": [
+   {
+    "valor": "40,05%",
+    "rotulo": "Participação das multinacionais no custeio da soja 2026/27"
+   },
+   {
+    "valor": "33,12%",
+    "rotulo": "Participação do sistema bancário no custeio da soja 2026/27"
+   },
+   {
+    "valor": "R$ 56,43 bilhões",
+    "rotulo": "Custeio total estimado da safra soja 2026/27 em MT"
+   },
+   {
+    "valor": "9,31 pontos percentuais",
+    "rotulo": "Avanço das multinacionais no financiamento em relação ao ciclo anterior"
+   },
+   {
+    "valor": "17,26%",
+    "rotulo": "Uso de recursos próprios dos agricultores na safra 2026/27"
+   },
+   {
+    "valor": "3,43%",
+    "rotulo": "Aumento previsto nos custos totais de produção por hectare"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "Participação das multinacionais",
+    "antes": "30% na safra 2025/26",
+    "depois": "40,05% na safra 2026/27"
+   },
+   {
+    "item": "Participação do sistema bancário",
+    "antes": "35,42% na safra 2025/26",
+    "depois": "33,12% na safra 2026/27"
+   },
+   {
+    "item": "Uso de recursos próprios dos agricultores",
+    "antes": "mais de 23% na safra 2025/26",
+    "depois": "17,26% na safra 2026/27"
+   }
+  ],
+  "destaque": "40,05%",
+  "porQueImporta": "A mudança na fonte de financiamento reflete o impacto das condições de crédito mais restritas e aumenta a relevância das multinacionais no agronegócio. Para quem investe, entender essa dinâmica ajuda a avaliar riscos e oportunidades no setor da soja, especialmente em Mato Grosso, maior produtor nacional.",
+  "impactoMercado": "O avanço das multinacionais pode alterar o perfil de crédito e garantias no agronegócio, impactando títulos ligados ao setor, fundos de investimento e ações de empresas ligadas à cadeia da soja. A realocação bancária para produtores com melhor governança pode reduzir riscos financeiros do setor.",
+  "entenda": "O custeio da safra é o financiamento para pagar custos da produção, como insumos e serviços. Tradings e multinacionais vêm crescendo nesse papel diante de bancos mais cautelosos, oferecendo inclusive modalidades como barter, onde o produtor troca soja por insumos com crédito.",
+  "observar": "Acompanhe dados do Imea e as próximas safras para ver se a participação das multinacionais continua crescendo e como os custos e formas de financiamento evoluem.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Empresários"
+  ],
+  "angulo": "Explicar a mudança no financiamento do agronegócio mostra o impacto das condições de crédito no mercado e ajuda a entender melhor o financiamento agrícola para operar com mais informação e segurança.",
+  "gancho": "*Multinacionais* avançam no *financiamento* da soja",
+  "ideias": [
+   "Por que multinacionais financiam mais a safra de soja em MT?",
+   "Como a escassez de crédito muda o financiamento agrícola?",
+   "O que é barter e como ele ajuda os produtores de soja?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Empresas",
+  "icone": "moeda",
+  "fonte": "Money Times; Seu Dinheiro; Agência Brasil Economia",
+  "impacto": "medio",
+  "ordem": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-08T04:16:44-03:00",
+  "url": "https://www.moneytimes.com.br/multinacionais-superam-bancos-no-custeio-da-safra-de-soja-de-mt-aponta-imea-pads/",
+  "publicadoEm": "2026-12-07T16:10:11-03:00",
+  "data": "2026-12-07",
+  "id": "2026-12-08-03"
+ },
+ {
+  "titulo": "Ministro Durigan anuncia tributação de 5% em títulos isentos a partir de 2027",
+  "resumo": "Títulos financeiros hoje isentos serão taxados com 5% de IOF equivalentes a IR sobre novas aplicações a partir de 2027, informou o ministro da Fazenda, Dario Durigan.",
+  "fatos": [
+   "Data do anúncio: 7 de dezembro de 2026.",
+   "Tributação de 5% de IOF equivalente ao Imposto de Renda para novos títulos incentivados.",
+   "Títulos atingidos: LCI, LCA, CRI, CRA e outros isentos atualmente.",
+   "Medida valerá para novas aplicações a partir de 2027, não afetando o estoque existente.",
+   "Medida será implementada por decreto presidencial.",
+   "Objetivo principal: regular o mercado e melhorar gestão da dívida pública.",
+   "Estabilização da dívida prevista para 2030 pode ser antecipada com o novo pacote fiscal.",
+   "Recomendação da equipe econômica para indicações ao Banco Central ainda em 2026.",
+   "No ano anterior, aumento do IOF em diversos produtos gerou arrecadação recorde, mas enfrentou rejeição do Congresso."
+  ],
+  "explicacao": [
+   "O ministro da Fazenda, Dario Durigan, afirmou em 7 de dezembro de 2026 que os títulos financeiros atualmente isentos, como LCI, LCA, CRI e CRA, passarão a ser tributados a partir de 2027 por meio de um decreto presidencial.",
+   "A tributação consistirá em uma alíquota de IOF aplicada sobre o fluxo de novas aplicações, equivalente a uma carga de 5% de Imposto de Renda, preservando o estoque atual desses títulos, segundo Durigan e o ministro do Planejamento, Bruno Moretti.",
+   "O governo justifica a medida como uma forma de reduzir distorções regulatórias no mercado e melhorar a gestão da dívida pública, podendo antecipar a estabilização da dívida prevista para 2030.",
+   "Além disso, a equipe econômica reforçou a importância de preencher vagas no Banco Central em 2026 para reforçar a estabilidade da política econômica, no contexto do novo pacote de ajuste fiscal."
+  ],
+  "detalhes": [
+   "Quem: Ministro da Fazenda Dario Durigan, ministro do Planejamento Bruno Moretti e futuro ministro Luiz Carlos Trabuco.",
+   "Quando: Medida válida para os fluxos a partir de 2027.",
+   "Como: cobrança via IOF com decreto presidencial, alíquota equivalente a 5% de IR.",
+   "Por que: corrigir distorções regulatórias que impactam negativamente a emissão de títulos públicos do Tesouro.",
+   "Impacto: atinge investimentos em títulos incentivados que hoje são isentos.",
+   "Contexto: após rejeição do aumento do IOF pelo Congresso em 2025, o STF restabeleceu parte da tributação.",
+   "Complemento: importância de completar vagas no Banco Central para governança econômica."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Dario Durigan, ministro da Fazenda",
+    "oque": "A alíquota de IOF vai equivaler a 5% de Imposto de Renda e valerá para novos títulos a partir de 2027."
+   },
+   {
+    "quem": "Bruno Moretti, ministro do Planejamento",
+    "oque": "A medida não é arrecadatória, mas regulatória para corrigir distorções no mercado."
+   },
+   {
+    "quem": "Dario Durigan",
+    "oque": "Com essas medidas, podemos antecipar a estabilização da dívida nacional prevista para 2030."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "7 de dezembro de 2026",
+    "oque": "Ministro Durigan anuncia taxação de IOF em títulos isentos a partir de 2027."
+   },
+   {
+    "quando": "2025",
+    "oque": "Governo tentou aumentar IOF, mas Congresso derrubou o aumento."
+   },
+   {
+    "quando": "Julho de 2025",
+    "oque": "STF retomou parcialmente aumento do IOF decretado pelo presidente."
+   },
+   {
+    "quando": "Ano de 2026",
+    "oque": "Recomendações para preencher vagas abertas no Banco Central."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "IOF",
+    "significado": "Imposto sobre Operações Financeiras aplicado em certas transações."
+   },
+   {
+    "termo": "LCI",
+    "significado": "Letra de Crédito Imobiliário, investimento que apoia o setor imobiliário."
+   },
+   {
+    "termo": "LCA",
+    "significado": "Letra de Crédito do Agronegócio, investimento voltado para atividades agrícolas."
+   }
+  ],
+  "pergunta": "Como você avalia a taxação dos títulos hoje isentos a partir de 2027?",
+  "tamanhoTexto": 11842,
+  "numeros": [
+   {
+    "valor": "5%",
+    "rotulo": "Alíquota de IOF equivalente a Imposto de Renda"
+   },
+   {
+    "valor": "2027",
+    "rotulo": "Ano de início da nova tributação"
+   },
+   {
+    "valor": "2030",
+    "rotulo": "Ano previsto para estabilização da dívida que pode ser antecipado"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "Tributação de 5%",
+  "porQueImporta": "A tributação de 5% sobre novos títulos financeiros hoje isentos impacta diretamente investimentos populares como LCI e LCA, fundamentais no mercado de renda fixa. Para investidores e traders, entender essa mudança é crucial para estratégias fiscais e de diversificação, pois altera a atratividade desses produtos e o ambiente regulatório do setor.",
+  "impactoMercado": "Ao incidir tributo via IOF sobre títulos isentos, o governo busca ajustar o mercado financeiro, o que pode afetar a procura por esses títulos e a emissão de dívida pública. O ajuste reforça a coordenação entre política fiscal e monetária, podendo influenciar decisões sobre renda fixa e a percepção de risco dos ativos envolvidos.",
+  "entenda": "LCI (Letra de Crédito Imobiliário) e LCA (Letra de Crédito do Agronegócio) são investimentos isentos de IR que financiam setores imobiliário e agrícola, respectivamente. O IOF é um imposto cobrado pelo governo em operações financeiras; sua aplicação sobre novos títulos antes isentos significa que investidor pagará imposto sobre o rendimento obtido nesses produtos.",
+  "observar": "Fique atento ao decreto presidencial esperado para 2027 para detalhes sobre a alíquota e regras específicas. Também acompanhe indicadores do ajuste fiscal e nomeações no Banco Central, que podem influenciar o ritmo e impacto das medidas no mercado.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders"
+  ],
+  "angulo": "Esta notícia conecta a gestão da dívida pública com mudanças na tributação de investimentos populares, permitindo ao público entender como políticas fiscais influenciam decisões de investimento, algo abordado na Trader School Wendell Guimarães.",
+  "gancho": "*Taxa IOF* e *LCI*: impacto 2027",
+  "ideias": [
+   "O que muda com o IOF em LCI e LCA a partir de 2027?",
+   "Como a taxação de 5% em títulos isentos afeta seu investimento?",
+   "Pacote fiscal 2027: entenda a nova taxa sobre títulos financeiros"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Economia",
+  "icone": "seta",
+  "fonte": "Times Brasil; Estadão Economia; G1 Economia",
+  "impacto": "medio",
+  "ordem": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-08T04:16:44-03:00",
+  "url": "https://timesbrasil.com.br/brasil/titulos-isentos-terao-tributacao-de-5-sobre-novas-aplicacoes/",
+  "publicadoEm": "2026-12-07T21:53:20-03:00",
+  "data": "2026-12-07",
+  "id": "2026-12-08-04"
+ },
+ {
+  "titulo": "Ibovespa cai 9,5 mil pontos em cinco dias; Magalu recua 12,8%",
+  "resumo": "Ibovespa fechou a segunda com 168.862 pontos após quinta queda seguida. Magalu (MGLU3) teve queda de 12,8%, influenciada pelo cenário econômico e pacote fiscal.",
+  "fatos": [
+   "Ibovespa recuou 0,84% no dia 7 de dezembro, fechando aos 168.862 pontos.",
+   "O índice acumula cinco quedas consecutivas.",
+   "Desde o último pregão de novembro, o Ibovespa perdeu cerca de 9,5 mil pontos, ou 5,32%.",
+   "Magalu (MGLU3) teve queda de 12,8% no período.",
+   "O pacote fiscal anunciado tem impacto estimado de R$ 100 bilhões em 2027.",
+   "Dos R$ 100 bilhões, R$ 78 bilhões são cortes de despesas e R$ 22 bilhões, elevação de receitas.",
+   "Medidas incluem aumento da CSLL para bancos e cobrança de IOF em LCIs e LCAs.",
+   "O Boletim Focus prevê inflação mais alta e menor crescimento do PIB em 2027.",
+   "Investidores questionam aprovação das medidas no Congresso em meio ao recesso."
+  ],
+  "explicacao": [
+   "O Ibovespa abriu dezembro em baixa e acumulou queda de cerca de 9,5 mil pontos, perdendo 5,32% desde o último pregão de novembro, fechando em 168.862 pontos no dia 7, após recuo de 0,84%. Foi a quinta sessão consecutiva de queda do índice principal da B3.",
+   "A queda ocorre mesmo após o governo federal anunciar a segunda etapa do pacote fiscal, que prevê impacto de R$ 100 bilhões em 2027, com R$ 78 bilhões em redução de despesas e R$ 22 bilhões em aumento de receitas. Entre as medidas estão a elevação da CSLL sobre bancos e cobrança de IOF em investimentos financeiros.",
+   "Os investidores demonstram cautela diante da efetividade das medidas e das dificuldades para aprovação no Congresso antes do recesso parlamentar. O cenário econômico também piorou, com o Boletim Focus projetando inflação mais alta e crescimento menor do PIB para 2027.",
+   "Esse conjunto de fatores diminui o apetite pelo risco, refletido na queda do índice e na perda expressiva de ações como a Magalu, que despencou 12,8%. O ambiente indica expectativas difíceis para os mercados brasileiros no curto prazo."
+  ],
+  "detalhes": [
+   "O pacote fiscal divulgado é a segunda etapa do ajuste do governo federal.",
+   "O índice chegou a superar 172 mil pontos durante o pregão, mas reverteu a alta.",
+   "A CSLL é a Contribuição Social sobre o Lucro Líquido dos bancos.",
+   "O IOF é o Imposto sobre Operações Financeiras, aplicado em novos investimentos em LCIs e LCAs.",
+   "O recesso parlamentar afeta a aprovação das medidas no Congresso.",
+   "O Boletim Focus é um relatório mensal que compila expectativas econômicas oficiais.",
+   "A agência Suno oferece a campanha Eu Invisto para ajudar investidores a entender ativos recomendados."
+  ],
+  "declaracoes": [],
+  "cronologia": [
+   {
+    "quando": "7 de dezembro de 2023",
+    "oque": "Ibovespa cai 0,84% e fecha em 168.862 pontos"
+   },
+   {
+    "quando": "Último pregão de novembro de 2023",
+    "oque": "Ibovespa em alta antes da sequência de quedas"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Ibovespa",
+    "significado": "Índice que mede o desempenho das principais ações da Bolsa brasileira."
+   },
+   {
+    "termo": "CSLL",
+    "significado": "Contribuição Social sobre o Lucro Líquido, imposto pago por empresas."
+   },
+   {
+    "termo": "IOF",
+    "significado": "Imposto sobre Operações Financeiras, cobrado em algumas transações."
+   }
+  ],
+  "pergunta": "Você acha que o pacote fiscal vai melhorar o mercado em 2027?",
+  "tamanhoTexto": 1655,
+  "numeros": [
+   {
+    "valor": "168.862",
+    "rotulo": "fechamento do Ibovespa em 7 de dezembro"
+   },
+   {
+    "valor": "9.500",
+    "rotulo": "pontos perdidos pelo Ibovespa desde fim de novembro"
+   },
+   {
+    "valor": "5,32%",
+    "rotulo": "queda percentual do Ibovespa nesses dias"
+   },
+   {
+    "valor": "12,8%",
+    "rotulo": "queda da ação MGLU3 da Magalu no período"
+   },
+   {
+    "valor": "R$ 100 bilhões",
+    "rotulo": "impacto fiscal da segunda etapa do pacote governamental em 2027"
+   },
+   {
+    "valor": "R$ 78 bilhões",
+    "rotulo": "redução de despesas prevista no pacote"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "9,5 mil pontos",
+  "porQueImporta": "Esse movimento reflete a instabilidade do mercado diante de medidas fiscais que ainda geram dúvidas e de um cenário econômico mais desafiador, influenciando a confiança dos investidores e aumentando a volatilidade dos ativos brasileiros.",
+  "impactoMercado": "A queda do Ibovespa e de ações importantes sinaliza maior aversão ao risco, afetando especialmente o setor financeiro e varejista. Cenário fiscal e projeções econômicas influem na precificação de ativos e podem impactar operações no curto prazo.",
+  "entenda": "O Ibovespa é o principal índice da Bolsa brasileira, formado por ações mais negociadas. Quedas acumuladas indicam perda de valor do mercado. O pacote fiscal tenta ajustar as contas públicas e impacta setores via impostos, enquanto o Boletim Focus revela expectativas econômicas que ajudam investidores a planejar.",
+  "observar": "É importante acompanhar o desenrolar da aprovação do pacote fiscal no Congresso e os próximos boletins econômicos, que podem influenciar a recuperação ou persistência da volatilidade no mercado.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders"
+  ],
+  "angulo": "A notícia mostra como decisões fiscais e expectativas econômicas impactam o mercado financeiro brasileiro, incentivando a estudar fundamentos para operar com mais consciência e conhecer a faculdade de mercado financeiro.",
+  "gancho": "*Ibovespa* e *pacote fiscal*: queda expressiva",
+  "ideias": [
+   "Entenda por que o Ibovespa caiu 9,5 mil pontos em poucos dias",
+   "Como o pacote fiscal influencia o mercado financeiro brasileiro?",
+   "Magalu despenca: o que isso diz sobre a bolsa e os investidores?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories",
+   "Reels"
+  ],
+  "categoria": "Bolsa",
+  "icone": "queda",
+  "fonte": "Suno Notícias",
+  "impacto": "medio",
+  "ordem": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-08T04:16:44-03:00",
+  "url": "https://www.suno.com.br/noticias/ibovespa-hoje-7-dezembro-pacote-fiscal-magalu/",
+  "publicadoEm": "2026-12-07T18:45:14-03:00",
+  "data": "2026-12-07",
+  "id": "2026-12-08-05"
+ },
+ {
+  "titulo": "\"The White Lotus\" prepara temporada especial reunindo personagens antigos",
+  "resumo": "HBO avalia encerrar \"The White Lotus\" com sexta temporada all-star reunindo personagens de temporadas anteriores. Quarta temporada estreia no primeiro semestre de 2027.",
+  "fatos": [
+   "Quarta temporada de \"The White Lotus\" estreia primeiro semestre de 2027 na HBO",
+   "HBO estuda encerrar a série com uma sexta temporada especial all-star",
+   "Mike White já desenvolve a quinta temporada com tema ecoturismo",
+   "Personagens prováveis no all-star: Nicole e Olivia Mossbacher, Harper Spiller, Cameron Sullivan, Victoria Ratliff, Belinda Lindsey e Greg Hunt",
+   "Anúncio citado pelo chefe da HBO, Casey Bloys, em entrevista ao The Hollywood Reporter",
+   "Ainda não há local definido para a quinta temporada",
+   "A temporada especial deve reunir personagens das diferentes fases da série"
+  ],
+  "explicacao": [
+   "A série \"The White Lotus\" deve ganhar uma temporada especial de encerramento, chamada de all-star, que reunirá personagens das temporadas anteriores. A ideia foi citada por Casey Bloys, chefe da HBO, em entrevista ao The Hollywood Reporter.",
+   "Mike White, criador da série, já desenvolve a quinta temporada, que pode explorar o tema de ecoturismo, mas ainda não definiu o local para ambientar a nova história. A quarta temporada estreia na HBO no primeiro semestre de 2027.",
+   "Entre os personagens que podem retornar na temporada final estão Nicole e Olivia Mossbacher (primeira temporada), Harper Spiller e Cameron Sullivan (segunda), Victoria Ratliff (terceira), além dos recorrentes Belinda Lindsey e Greg Hunt.",
+   "Essa reunião especial pode marcar o encerramento da série, dando um desfecho ao reunir diversas histórias e personagens em formato conhecido como all-star, parecido com realities que juntam participantes já conhecidos."
+  ],
+  "detalhes": [
+   "Mike White é o criador da série The White Lotus",
+   "Casey Bloys é chefe da HBO, fonte da informação",
+   "Personagens citados são de todas as temporadas anteriores: 1 a 3",
+   "Temporada all-star tem formato de reunir participantes antigos",
+   "Quarta temporada prevista para 2027, antes da quinta e sexta",
+   "Série é produzida e exibida pela HBO",
+   "O tema ecoturismo pode ser foco da quinta temporada"
+  ],
+  "declaracoes": [
+   {
+    "quem": "Casey Bloys, chefe da HBO",
+    "oque": "Mike White considera uma temporada all-star reunindo personagens antigos"
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "7 de dezembro de 2026",
+    "oque": "Notícia sobre a possível temporada all-star é publicada"
+   },
+   {
+    "quando": "Primeiro semestre de 2027",
+    "oque": "Estreia prevista da quarta temporada"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "All-star",
+    "significado": "Temporada que reúne personagens ou participantes de diferentes edições anteriores"
+   },
+   {
+    "termo": "Ecoturismo",
+    "significado": "Viagem que destaca cuidados ambientais e experiências naturais"
+   }
+  ],
+  "pergunta": "Qual personagem de \"The White Lotus\" você quer ver de volta na temporada final?",
+  "tamanhoTexto": 2552,
+  "numeros": [
+   {
+    "valor": "sexta",
+    "rotulo": "provável temporada final da série"
+   },
+   {
+    "valor": "primeiro semestre de 2027",
+    "rotulo": "estreia da quarta temporada"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "temporada all-star reunindo",
+  "porQueImporta": "Esse formato all-star pode atrair atenção de fãs ao reunir histórias já conhecidas e gerar expectativa sobre o encerramento da série, impactando o engajamento do público e a estratégia da HBO para reforçar a marca da produção.",
+  "impactoMercado": "Por ser um conteúdo especial, pode aumentar audiência e assinaturas da HBO, além de gerar merchandising e publicidade ligados à série, mostrando como produções finais podem influenciar negócios de streaming e investimentos em conteúdo audiovisual.",
+  "entenda": "All-star é um formato que reúne participantes ou personagens já conhecidos em temporadas anteriores para um evento especial, aumentando interesse e conexão com o público fiel da série.",
+  "observar": "Fique atento ao lançamento da quarta temporada em 2027 e a anúncios oficiais sobre a localização e o tema da quinta temporada, além da confirmação da temporada especial final.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders"
+  ],
+  "angulo": "A notícia mostra como produtoras apostam em formatos especiais para manter o interesse na série, ajudando o público a entender estratégias de conteúdo que impactam indústria e mercado de streaming.",
+  "gancho": "*The White Lotus*: temporada all-star",
+  "ideias": [
+   "Conheça o formato all-star usado em 'The White Lotus'",
+   "Personagens que podem voltar na despedida da série",
+   "O que esperar da próxima temporada sobre ecoturismo"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Comportamento do investidor",
+  "icone": "globo",
+  "fonte": "Exame",
+  "impacto": "medio",
+  "ordem": 8,
+  "status": "nova",
+  "coletadoEm": "2026-12-08T04:16:44-03:00",
+  "url": "https://exame.com/pop/the-white-lotus-prepara-despedida-com-retorno-de-personagens-de-outras-temporadas/",
+  "publicadoEm": "2026-12-07T18:12:46-03:00",
+  "data": "2026-12-07",
+  "id": "2026-12-08-06"
+ },
+ {
+  "tipo": "sinal",
+  "slug": "bank-of-england-decision-in-december-2026",
+  "titulo": "Mercado de previsões vê 83.5% de chance de aumento de 25 bps pelo Banco da Inglaterra em dezembro",
+  "resumo": "Os apostadores estão confiantes de que o Banco da Inglaterra manterá a pressão sobre os juros para combater a inflação.",
+  "probs": [
+   {
+    "opcao": "aumento de 25 bps",
+    "prob": 83.5
+   },
+   {
+    "opcao": "sem alteração",
+    "prob": 16.0
+   },
+   {
+    "opcao": "redução de 50+ bps",
+    "prob": 0.1
+   },
+   {
+    "opcao": "redução de 25 bps",
+    "prob": 0.1
+   }
+  ],
+  "prazo": "2026-12-17",
+  "volume24h": "US$ 39 mil",
+  "fatos": [
+   "aumento de 25 bps: 83,5%",
+   "sem alteração: 16,0%",
+   "redução de 50+ bps: 0,1%",
+   "redução de 25 bps: 0,1%"
+  ],
+  "numeros": [
+   {
+    "valor": "83,5%",
+    "rotulo": "aumento de 25 bps"
+   },
+   {
+    "valor": "16,0%",
+    "rotulo": "sem alteração"
+   },
+   {
+    "valor": "0,1%",
+    "rotulo": "redução de 50+ bps"
+   },
+   {
+    "valor": "0,1%",
+    "rotulo": "redução de 25 bps"
+   }
+  ],
+  "destaque": "83,5%",
+  "gancho": "*Expectativas* globais de juros *em alta*",
+  "entenda": "Decisões sobre taxas de juros afetam a política monetária e podem influenciar a economia global, especialmente em um ambiente de inflação.",
+  "categoria": "Previsões",
+  "icone": "alvo",
+  "impacto": "medio",
+  "ordem": 50,
+  "fonte": "Polymarket (mercado de previsões)",
+  "url": "https://polymarket.com/event/bank-of-england-decision-in-december-2026",
+  "publicadoEm": "2026-12-08T04:16:44-03:00",
+  "horaEstimada": true,
+  "coletadoEm": "2026-12-08T04:16:44-03:00",
+  "data": "2026-12-08",
+  "status": "nova",
+  "id": "2026-12-08-p2"
+ },
+ {
   "titulo": "Ford enfrenta processos nos EUA por recall de 800 mil SUVs Bronco e Escape",
   "resumo": "Ford enfrenta duas ações coletivas nos EUA após recall de quase 800 mil Bronco Sport e Escape, por defeito que pode causar vazamento de monóxido de carbono, associado a duas mortes em 2026.",
   "fatos": [
@@ -7669,53 +8376,53 @@
  {
   "tipo": "sinal",
   "slug": "what-price-will-bitcoin-hit-in-december-2026",
-  "titulo": "Mercado de previsões vê 95.5% de chance de Bitcoin acima de 47,500 em dezembro.",
-  "resumo": "Expectativa elevada sugere crença no valor do Bitcoin em dezembro de 2026.",
+  "titulo": "Mercado de previsões vê 79.5% de chance de Bitcoin abaixo de 45.000 em dezembro",
+  "resumo": "Os apostadores estão apostando na probabilidade alta de que o Bitcoin se mantenha abaixo de 45.000 até dezembro de 2026.",
   "probs": [
    {
-    "opcao": "Acima de 47,500",
-    "prob": 95.5
+    "opcao": "abaixo de 45.000",
+    "prob": 79.5
    },
    {
-    "opcao": "Abaixo de 45,000",
-    "prob": 83.0
-   },
-   {
-    "opcao": "Acima de 50,000",
+    "opcao": "acima de 50.000",
     "prob": 75.5
    },
    {
-    "opcao": "Abaixo de 42,500",
-    "prob": 64.5
+    "opcao": "abaixo de 42.500",
+    "prob": 58.1
+   },
+   {
+    "opcao": "acima de 52.500",
+    "prob": 55.5
    }
   ],
   "prazo": "2027-01-01",
-  "volume24h": "US$ 502 mil",
+  "volume24h": "US$ 317 mil",
   "fatos": [
-   "Acima de 47,500: 95,5%",
-   "Abaixo de 45,000: 83,0%",
-   "Acima de 50,000: 75,5%",
-   "Abaixo de 42,500: 64,5%"
+   "abaixo de 45.000: 79,5%",
+   "acima de 50.000: 75,5%",
+   "abaixo de 42.500: 58,1%",
+   "acima de 52.500: 55,5%"
   ],
   "numeros": [
    {
-    "valor": "95,5%",
-    "rotulo": "Acima de 47,500"
-   },
-   {
-    "valor": "83,0%",
-    "rotulo": "Abaixo de 45,000"
+    "valor": "79,5%",
+    "rotulo": "abaixo de 45.000"
    },
    {
     "valor": "75,5%",
-    "rotulo": "Acima de 50,000"
+    "rotulo": "acima de 50.000"
    },
    {
-    "valor": "64,5%",
-    "rotulo": "Abaixo de 42,500"
+    "valor": "58,1%",
+    "rotulo": "abaixo de 42.500"
+   },
+   {
+    "valor": "55,5%",
+    "rotulo": "acima de 52.500"
    }
   ],
-  "destaque": "95,5%",
+  "destaque": "79,5%",
   "gancho": "*Futuro do Bitcoin* debate.",
   "entenda": "Os preços do Bitcoin são influenciados por fatores como demanda, segurança do mercado e mudanças na regulamentação.",
   "categoria": "Previsões",
@@ -7730,7 +8437,7 @@
   "data": "2026-12-02",
   "status": "atualizada",
   "id": "2026-12-02-p1",
-  "atualizadoEm": "2026-12-06T23:53:11-03:00"
+  "atualizadoEm": "2026-12-08T04:16:44-03:00"
  },
  {
   "titulo": "Ibovespa busca média de 200 dias; Bitcoin testa suporte decisivo",
