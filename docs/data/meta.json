@@ -1,15 +1,16 @@
 {
  "coleta": {
-  "ultimaColeta": "2026-12-08T04:16:44-03:00",
-  "novas": 6,
-  "atualizadas": 1,
+  "ultimaColeta": "2026-12-08T18:35:40-03:00",
+  "novas": 3,
+  "atualizadas": 0,
   "status": "ok",
-  "mensagem": "6 nova(s) e 1 atualizada(s): Ajuste fiscal e dívida em foco; Multinacionais avançam no financiamento da soja; Taxa IOF e LCI: impacto 2027.",
+  "mensagem": "3 nova(s): PEC do ajuste fiscal aprovada?; Soja sobe com chuvas no Brasil.",
   "falhas": [
-   "E-Investidor (HTTPError)"
+   "Google Notícias 'Copom Selic' (HTTPError)"
   ],
   "manual": false,
   "historico": [
+   "2026-12-08T18:35:40-03:00",
    "2026-12-08T04:16:44-03:00",
    "2026-12-08T01:38:36-03:00",
    "2026-12-07T20:19:41-03:00",
@@ -20,62 +21,61 @@
    "2026-12-05T19:28:15-03:00",
    "2026-12-05T15:26:11-03:00",
    "2026-12-05T00:04:48-03:00",
-   "2026-12-04T19:44:22-03:00",
-   "2026-12-04T15:24:32-03:00"
+   "2026-12-04T19:44:22-03:00"
   ],
   "modelo": "gpt-4o-mini",
   "modeloEscrita": "gpt-4.1-mini",
-  "textosCompletos": 9
+  "textosCompletos": 5
  },
  "placar": {
   "itens": [
    {
     "k": "IBOV",
     "nome": "Ibovespa",
-    "v": "168.867",
-    "var": "-0,83%"
+    "v": "167.726",
+    "var": "-0,68%"
    },
    {
     "k": "USD",
     "nome": "Dólar comercial",
-    "v": "R$ 5,68",
-    "var": "-0,14%"
+    "v": "R$ 5,73",
+    "var": "+0,63%"
    },
    {
     "k": "EUR",
     "nome": "Euro",
-    "v": "R$ 6,18",
-    "var": "-0,12%"
+    "v": "R$ 6,22",
+    "var": "+0,56%"
    },
    {
     "k": "BTC",
     "nome": "Bitcoin",
     "v": "US$ 47,5 mil",
-    "var": "-1,18%"
+    "var": "-0,31%"
    },
    {
     "k": "SPX",
     "nome": "S&P 500",
-    "v": "7.223",
-    "var": "-1,02%"
+    "v": "7.257",
+    "var": "+0,48%"
    },
    {
     "k": "NDX",
     "nome": "Nasdaq 100",
-    "v": "26.454",
-    "var": "-1,64%"
+    "v": "26.691",
+    "var": "+0,90%"
    },
    {
     "k": "BRENT",
     "nome": "Petróleo Brent",
-    "v": "US$ 87,39",
-    "var": "-1,58%"
+    "v": "US$ 88,30",
+    "var": "+0,71%"
    },
    {
     "k": "OURO",
     "nome": "Ouro",
-    "v": "US$ 3.803,50",
-    "var": "+0,53%"
+    "v": "US$ 3.783,80",
+    "var": "-0,03%"
    },
    {
     "k": "SELIC",
@@ -90,14 +90,14 @@
     "var": ""
    }
   ],
-  "obs": "Último fechamento",
-  "hora": "ter 4h",
+  "obs": "Fechamento",
+  "hora": "ter 18h",
   "data": "2026-12-08",
-  "atualizadoEm": "2026-12-08T04:16:44-03:00",
-  "ibov": "168.867",
-  "ibovVar": "-0,83%",
-  "dolar": "R$ 5,68",
-  "dolarVar": "-0,14%",
+  "atualizadoEm": "2026-12-08T18:35:40-03:00",
+  "ibov": "167.726",
+  "ibovVar": "-0,68%",
+  "dolar": "R$ 5,73",
+  "dolarVar": "+0,63%",
   "btc": "US$ 47,5 mil"
  }
 }
