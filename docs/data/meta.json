@@ -1,15 +1,16 @@
 {
  "coleta": {
-  "ultimaColeta": "2026-12-08T18:35:40-03:00",
-  "novas": 3,
+  "ultimaColeta": "2026-12-08T22:27:25-03:00",
+  "novas": 4,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "3 nova(s): PEC do ajuste fiscal aprovada?; Soja sobe com chuvas no Brasil.",
+  "mensagem": "4 nova(s): Dólar, Bolsa e novo Pacote Fiscal; Tributação e Ajuste Fiscal avançam; Dividendos constantes no RBRP11.",
   "falhas": [
-   "Google Notícias 'Copom Selic' (HTTPError)"
+   "E-Investidor (HTTPError)"
   ],
   "manual": false,
   "historico": [
+   "2026-12-08T22:27:25-03:00",
    "2026-12-08T18:35:40-03:00",
    "2026-12-08T04:16:44-03:00",
    "2026-12-08T01:38:36-03:00",
@@ -20,8 +21,7 @@
    "2026-12-05T23:44:57-03:00",
    "2026-12-05T19:28:15-03:00",
    "2026-12-05T15:26:11-03:00",
-   "2026-12-05T00:04:48-03:00",
-   "2026-12-04T19:44:22-03:00"
+   "2026-12-05T00:04:48-03:00"
   ],
   "modelo": "gpt-4o-mini",
   "modeloEscrita": "gpt-4.1-mini",
@@ -38,20 +38,20 @@
    {
     "k": "USD",
     "nome": "Dólar comercial",
-    "v": "R$ 5,73",
-    "var": "+0,63%"
+    "v": "R$ 5,71",
+    "var": "-0,02%"
    },
    {
     "k": "EUR",
     "nome": "Euro",
-    "v": "R$ 6,22",
-    "var": "+0,56%"
+    "v": "R$ 6,20",
+    "var": "-0,06%"
    },
    {
     "k": "BTC",
     "nome": "Bitcoin",
-    "v": "US$ 47,5 mil",
-    "var": "-0,31%"
+    "v": "US$ 47,4 mil",
+    "var": "+1,05%"
    },
    {
     "k": "SPX",
@@ -68,14 +68,14 @@
    {
     "k": "BRENT",
     "nome": "Petróleo Brent",
-    "v": "US$ 88,30",
-    "var": "+0,71%"
+    "v": "US$ 88,18",
+    "var": "+0,57%"
    },
    {
     "k": "OURO",
     "nome": "Ouro",
-    "v": "US$ 3.783,80",
-    "var": "-0,03%"
+    "v": "US$ 3.790,90",
+    "var": "+0,16%"
    },
    {
     "k": "SELIC",
@@ -91,13 +91,13 @@
    }
   ],
   "obs": "Fechamento",
-  "hora": "ter 18h",
+  "hora": "ter 22h",
   "data": "2026-12-08",
-  "atualizadoEm": "2026-12-08T18:35:40-03:00",
+  "atualizadoEm": "2026-12-08T22:27:25-03:00",
   "ibov": "167.726",
   "ibovVar": "-0,68%",
-  "dolar": "R$ 5,73",
-  "dolarVar": "+0,63%",
-  "btc": "US$ 47,5 mil"
+  "dolar": "R$ 5,71",
+  "dolarVar": "-0,02%",
+  "btc": "US$ 47,4 mil"
  }
 }

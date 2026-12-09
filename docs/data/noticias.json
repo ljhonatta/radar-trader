@@ -1,5 +1,455 @@
 [
  {
+  "titulo": "Dólar sobe a R$ 5,72 e Bolsa cai com reações ao pacote fiscal",
+  "resumo": "Na terça (8), dólar fechou a R$ 5,7245, após atingir R$ 5,80. Ibovespa caiu 0,68%, aos 167,7 mil pontos, menor nível desde novembro.",
+  "fatos": [
+   "Dólar fechou em alta de 0,53% a R$ 5,7245 em 8 de dezembro de 2026.",
+   "Moeda americana atingiu máxima intradia de R$ 5,80 no mesmo dia.",
+   "Ibovespa caiu 0,68%, aos 167.726 pontos, menor patamar desde 25 de novembro.",
+   "Pacote fiscal tem impacto estimado de R$ 100 bilhões em 2027 e depende de aprovação do Congresso.",
+   "Banco Central realizou leilões de linha, ofertando US$ 2 bilhões em liquidez cambial.",
+   "Petrolíferas PRIO avançaram 3%, Banco do Brasil subiu 6,98% em bolsa.",
+   "Construtoras TEND3 e MRVE3 lideraram perdas, com quedas próximas a 6%.",
+   "Expectativa para decisões do Fed e do Copom em 9 de dezembro.",
+   "Inflação projetada para 2027 foi revisada para cima pelo mercado, em 5,32%.",
+   "PIB para 2027 previsto em queda de 0,90% para 0,71%."
+  ],
+  "explicacao": [
+   "O dólar americano encerrou a sessão a R$ 5,7245, alta de 0,53%, atingindo máxima intradia de R$ 5,80 em meio a preocupações com o pacote fiscal anunciado na segunda-feira (7) pelo governo brasileiro.",
+   "O pacote prevê R$ 100 bilhões de impacto em 2027, com medidas de contenção de gastos e aumento de tributos, incluindo limites ao crescimento das despesas e revisão da tributação de setores como bancos e agronegócio, mas depende do Congresso.",
+   "O Ibovespa recuou 0,68%, a 167.726 pontos, reflexo da incerteza sobre a aprovação das propostas e expectativas para as decisões dos bancos centrais do Brasil e dos EUA na 'Super Quarta' (9/12).",
+   "Além disso, o petróleo Brent e WTI fecharam em alta, sustentados por tensões no Oriente Médio e maior demanda chinesa, enquanto as ações do Banco do Brasil subiram quase 7%, impulsionadas por rumores de mudança na presidência da instituição."
+  ],
+  "detalhes": [
+   "Pacote fiscal limita crescimento real das despesas públicas a 1,8% com alta da dívida.",
+   "Medidas incluem mudanças tributárias para bancos, agronegócio e big techs.",
+   "Banco do Brasil pode ter novo presidente, Rossano Maranhão, segundo rumores.",
+   "Leilões de linha são vendas de dólar com recompra futura para ampliar liquidez.",
+   "Petroleiro Brent fechou a US$ 90,75, WTI a US$ 82,29 por barril.",
+   "Super Quarta refere-se a decisões simultâneas de juros do Fed e do Copom.",
+   "Mercado teme resistência no Congresso para medidas que exigem PECs."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Lucas Xavier, head da mesa de renda variável da AW",
+    "oque": "O pacote fiscal não convenceu o mercado, pela priorização de aumento da arrecadação em vez de cortes mais profundos."
+   },
+   {
+    "quem": "Rafaela Vitória, economista-chefe do Banco Inter",
+    "oque": "O pacote pode ajudar em 2027, mas dúvidas persistem sobre o crescimento dos gastos no longo prazo."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "7 de dezembro de 2026",
+    "oque": "Governo anuncia pacote fiscal com medidas para conter gastos e aumentar receitas."
+   },
+   {
+    "quando": "8 de dezembro de 2026",
+    "oque": "Dólar sobe e Ibovespa cai reagindo ao pacote fiscal e expectativas para decisões monetárias."
+   },
+   {
+    "quando": "9 de dezembro de 2026",
+    "oque": "Fed e Copom anunciam decisões sobre taxas de juros na 'Super Quarta'."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Pacote Fiscal",
+    "significado": "Conjunto de medidas para equilibrar finanças públicas."
+   },
+   {
+    "termo": "Ibovespa",
+    "significado": "Principal índice da bolsa brasileira, mede ações mais negociadas."
+   },
+   {
+    "termo": "Leilão de linha",
+    "significado": "Venda temporária de dólares pelo Banco Central para liquidez."
+   }
+  ],
+  "pergunta": "Como você avalia o impacto do pacote fiscal no seu bolso e investimentos?",
+  "tamanhoTexto": 16710,
+  "numeros": [
+   {
+    "valor": "5,7245",
+    "rotulo": "cotação do dólar em reais no fechamento"
+   },
+   {
+    "valor": "0,53%",
+    "rotulo": "alta do dólar no dia 8/12/2026"
+   },
+   {
+    "valor": "167.726",
+    "rotulo": "pontos do Ibovespa na mínima desde 25/11"
+   },
+   {
+    "valor": "R$ 100 bilhões",
+    "rotulo": "estimativa de impacto do pacote fiscal em 2027"
+   },
+   {
+    "valor": "6,98%",
+    "rotulo": "alta das ações do Banco do Brasil (BBAS3)"
+   },
+   {
+    "valor": "0,68%",
+    "rotulo": "queda do Ibovespa no dia"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "R$ 5,7245",
+  "porQueImporta": "A valorização do dólar e a queda do Ibovespa refletem a reação imediata do mercado às incertezas fiscais do Brasil. O pacote anuncia medidas contundentes, mas a dúvida sobre sua aprovação e eficácia preocupa investidores, afetando a confiança e aumentando a volatilidade no câmbio e na bolsa.",
+  "impactoMercado": "Com juros elevados e dúvidas fiscais, o mercado financeiro se mantém cauteloso. A valorização do dólar pode pressionar importações, enquanto as expectativas para a 'Super Quarta' influenciam posições em renda fixa e variável. Setores como bancos e petróleo mostram dinamismo, enquanto construtoras enfrentam dificuldades.",
+  "entenda": "O pacote fiscal é um conjunto de medidas econômicas para controlar gasto público e melhorar finanças do governo, com limites aos gastos e ajustes tributários. O Ibovespa é o principal índice da bolsa brasileira, que cai ou sobe conforme a confiança dos investidores. A 'Super Quarta' é uma data em que bancos centrais anunciam juros, influenciando mercado global.",
+  "observar": "Fique de olho nas decisões do Copom e do Fed em 9 de dezembro, que devem influenciar juros, dólar e bolsa. Também acompanhe o andamento do pacote fiscal no Congresso e seus impactos no cenário financeiro.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders",
+   "CLT"
+  ],
+  "angulo": "Explicando o impacto de medidas fiscais e decisões de juros no comportamento do dólar e bolsa, aproximamos o público da análise prática do mercado, incentivando a busca por conhecimento na faculdade de mercado financeiro e day trade.",
+  "gancho": "*Dólar*, *Bolsa* e novo *Pacote Fiscal*",
+  "ideias": [
+   "Como o pacote fiscal afeta o dólar e a bolsa?",
+   "Entenda a 'Super Quarta' e suas decisões de juros",
+   "Setores que se destacaram na bolsa com o pacote fiscal"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "categoria": "Bolsa",
+  "icone": "seta",
+  "fonte": "Agência Brasil Economia; G1 Economia; BP Money",
+  "impacto": "alto",
+  "ordem": 1,
+  "status": "nova",
+  "coletadoEm": "2026-12-08T22:27:25-03:00",
+  "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-r-572-com-reacao-pacote-fiscal",
+  "publicadoEm": "2026-12-08T20:29:00-03:00",
+  "data": "2026-12-08",
+  "id": "2026-12-08-09"
+ },
+ {
+  "titulo": "Câmara aprova urgência para Cide de 5% sobre faturamento das big techs",
+  "resumo": "Projeto que cria Cide de 5% para big techs foi aprovado com urgência pela Câmara por 318 a 153 votos. Medidas incluem aumento da CSLL dos bancos e devem render R$ 18 bilhões em 2027.",
+  "fatos": [
+   "A urgência do projeto de lei foi aprovada por 318 votos a 153 na Câmara.",
+   "O projeto cria uma Cide de 5% sobre o faturamento das big techs.",
+   "Prevê aumento da CSLL dos bancos de 20% para 25%.",
+   "Inclui a renda agrícola da pessoa física na tributação mínima do IR.",
+   "As medidas devem render R$ 18 bilhões em 2027.",
+   "Relator é deputado Cláudio Cajado (PP-BA).",
+   "Segundo Cajado, o ajuste fiscal deve alcançar R$ 645 bilhões nos próximos quatro anos.",
+   "A proposta busca evitar cortes nos direitos da população vulnerável.",
+   "Plano de votação prevê análise do PL no plenário da Câmara em 9 de dezembro.",
+   "O governo apresentou o pacote fiscal em 7 de dezembro de 2026."
+  ],
+  "explicacao": [
+   "A Câmara dos Deputados aprovou, em 8 de dezembro de 2026, a urgência do projeto de lei que institui uma Contribuição de Intervenção no Domínio Econômico (Cide) de 5% sobre o faturamento das big techs. A votação teve 318 votos a favor e 153 contra, acelerando a análise no plenário sem passar por comissões.",
+   "Essa medida faz parte do pacote fiscal apresentado pelo governo em 7 de dezembro para ajustar as finanças públicas, incluindo também o aumento da alíquota da CSLL dos bancos de 20% para 25% e a inclusão da renda agrícola da pessoa física na tributação mínima do Imposto de Renda. O conjunto das propostas deve gerar R$ 18 bilhões em receitas para 2027.",
+   "O relator do projeto, deputado Cláudio Cajado (PP-BA), destaca que o Brasil está avançado em regulamentação das redes sociais e inteligência artificial, colocando o país em destaque para cobrar tributos das big techs. A proposta busca equilibrar as finanças públicas sem afetar direitos sociais, focando na ampliação da arrecadação em setores que contribuem pouco atualmente.",
+   "Agora, a expectativa é que o texto seja votado no plenário da Câmara no dia 9 de dezembro, enquanto o Senado votará a PEC do ajuste fiscal. A tramitação busca acelerar a aprovação diante da pressão para conter despesas públicas e preservar investimentos."
+  ],
+  "detalhes": [
+   "Quem: Governo federal e deputado Cláudio Cajado (PP-BA), relator do projeto.",
+   "Quanto: Cide de 5% sobre faturamento das big techs; aumento da CSLL para 25%.",
+   "Quando: Urgência aprovada em 8 de dezembro de 2026; votação esperada para 9 de dezembro.",
+   "Onde: Câmara dos Deputados, Brasília.",
+   "Como: Projeto integra pacote fiscal apresentado em 7 de dezembro com ajustes para dívida pública.",
+   "Comparação: CSLL dos bancos sobe de 20% para 25%.",
+   "Contexto: Movimento para ampliar arrecadação sem prejudicar direitos sociais."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Cláudio Cajado, deputado e relator do projeto",
+    "oque": "Defendeu que o Brasil está na vanguarda das discussões sobre redes sociais e IA e pode ser protagonista na cobrança das big techs."
+   },
+   {
+    "quem": "Cláudio Cajado, deputado e relator do projeto",
+    "oque": "Destacou que o ajuste fiscal não visa cortar direitos sociais, mas buscar outras formas de conter despesas e ampliar receitas."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "7 de dezembro de 2026",
+    "oque": "Governo apresentou a segunda rodada do pacote de ajuste fiscal."
+   },
+   {
+    "quando": "8 de dezembro de 2026",
+    "oque": "Câmara aprovou urgência do projeto de lei com 318 votos a 153."
+   },
+   {
+    "quando": "9 de dezembro de 2026",
+    "oque": "Expectativa de votação do projeto no plenário da Câmara."
+   },
+   {
+    "quando": "10 de dezembro de 2026",
+    "oque": "Previsão de votação da PEC no plenário da Câmara e apreciação do PL no Senado."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Cide",
+    "significado": "Contribuição para intervir no domínio econômico sobre faturamento."
+   },
+   {
+    "termo": "CSLL",
+    "significado": "Contribuição Social sobre o Lucro Líquido das empresas."
+   },
+   {
+    "termo": "PL",
+    "significado": "Projeto de lei em tramitação no Congresso."
+   }
+  ],
+  "pergunta": "Como você vê o impacto da nova Cide sobre as big techs no mercado brasileiro?",
+  "tamanhoTexto": 13100,
+  "numeros": [
+   {
+    "valor": "5%",
+    "rotulo": "Alíquota da Cide sobre faturamento das big techs"
+   },
+   {
+    "valor": "318 a 153 votos",
+    "rotulo": "Aprovação da urgência do projeto na Câmara"
+   },
+   {
+    "valor": "20% para 25%",
+    "rotulo": "Aumento da alíquota da CSLL dos bancos"
+   },
+   {
+    "valor": "R$ 18 bilhões",
+    "rotulo": "Arrecadação prevista para 2027 pelas medidas"
+   },
+   {
+    "valor": "R$ 645 bilhões",
+    "rotulo": "Valor projetado do ajuste fiscal para os próximos quatro anos"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "CSLL dos bancos",
+    "antes": "20%",
+    "depois": "25%"
+   }
+  ],
+  "destaque": "5% Cide sobre",
+  "porQueImporta": "A aprovação da urgência representa o avanço de uma medida que impacta diretamente a cobrança tributária sobre grandes empresas de tecnologia no Brasil. Para investidores e operadores, significa potenciais mudanças na estrutura de custos dessas empresas, que podem refletir em seus negócios e na dinâmica do setor digital.",
+  "impactoMercado": "A criação da Cide sobre as big techs pode modificar a tributação do setor digital, influenciando desde ações dessas empresas até investimentos e iniciativas no mercado tecnológico. O aumento da CSLL dos bancos intensifica a arrecadação do setor financeiro, que é relevante para o mercado de crédito e investimentos em renda fixa.",
+  "entenda": "A Cide é um tributo cobrado para intervir economicamente em determinados setores, aqui aplicada sobre o faturamento das big techs. A CSLL é um imposto sobre o lucro das empresas, cuja alíquota vai subir para bancos. Projetos como este afetam a arrecadação do governo para equilibrar as contas públicas.",
+  "observar": "Fique atento à votação do projeto no plenário da Câmara prevista para 9 de dezembro e à análise da PEC no Senado prevista para o dia 10, eventos que definirão os rumos do pacote de ajuste fiscal.",
+  "publico": [
+   "Iniciantes",
+   "Day traders",
+   "Investidores",
+   "Empresários"
+  ],
+  "angulo": "A notícia mostra como o mercado financeiro reage a mudanças tributárias que afetam setores chave como as big techs e bancos, despertando interesse em entender o funcionamento de impostos e política fiscal na economia brasileira.",
+  "gancho": "*Tributação* e *Ajuste Fiscal* avançam",
+  "ideias": [
+   "O que é a Cide e por que as big techs terão que pagar?",
+   "Como o aumento da CSLL impacta os bancos e o mercado financeiro",
+   "Como o pacote fiscal de 2027 busca equilibrar as contas públicas"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Política monetária",
+  "icone": "seta",
+  "fonte": "Valor Econômico",
+  "impacto": "medio",
+  "ordem": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-08T22:27:25-03:00",
+  "url": "https://valor.globo.com/politica/noticia/2026/12/08/camara-aprova-urgencia-para-projeto-de-lei-que-cria-cide-de-5percent-sobre-faturamento-de-big-techs.ghtml",
+  "publicadoEm": "2026-12-08T20:00:19-03:00",
+  "data": "2026-12-08",
+  "id": "2026-12-08-10"
+ },
+ {
+  "titulo": "RBRP11 mantém dividendos em R$0,35 por cota para dezembro",
+  "resumo": "O fundo imobiliário Pátria Properties (RBRP11) anunciou pagamento de R$0,35 por cota referentes a novembro. O crédito será em 14 de dezembro para cotistas até 7 de dezembro.",
+  "fatos": [
+   "Dividendos de R$0,35 por cota mantidos em novembro/2026",
+   "Pagamento em 14 de dezembro de 2026 para cotistas em 7/12/2026",
+   "Dividend yield mensal de 0,72% com cotação de R$48,72",
+   "Yield acumulado de 9,34% em 12 meses segundo Funds Explorer",
+   "Patrimônio líquido de R$954,9 milhões e valor patrimonial de R$78,40 por cota",
+   "Cotação de mercado em R$47,77 com desconto aproximado de 39%",
+   "Liquidez média diária de R$497,1 mil",
+   "Proventos são isentos de Imposto de Renda para pessoas físicas",
+   "Desde o IPO, dividendos distribuídos somam R$42,32 por cota"
+  ],
+  "explicacao": [
+   "O fundo imobiliário RBRP11 confirmou o pagamento de dividendos mensais de R$0,35 por cota, valor que se mantém constante nos últimos cinco anúncios. Esse montante refere-se ao resultado financeiro de novembro e será pago em 14 de dezembro.",
+   "O pagamento será efetuado aos investidores que possuíam cotas até o fechamento do pregão de 7 de dezembro de 2026, mantendo o padrão dos meses anteriores. Essa distribuição está alinhada com a política contínua do fundo em gerar renda regular para seus cotistas.",
+   "O dividend yield mensal baseado na cotação de R$48,72 é de 0,72%, enquanto no acumulado dos últimos 12 meses o rendimento alcança 9,34% segundo dados do Funds Explorer. Os dividendos são isentos de Imposto de Renda para pessoas físicas que cumpram os requisitos legais.",
+   "Atualmente, o patrimônio líquido do RBRP11 é de aproximadamente R$954,9 milhões, com valor patrimonial por cota de R$78,40. A cotação em mercado está em R$47,77, o que indica um desconto de cerca de 39% em relação ao valor patrimonial. A liquidez média diária gira em torno de R$497,1 mil."
+  ],
+  "detalhes": [
+   "Fundo imobiliário: Pátria Properties (RBRP11)",
+   "Valor do dividendo: R$0,35 por cota",
+   "Data do crédito: 14 de dezembro de 2026",
+   "Data limite para receber dividendos: fechamento do pregão em 7 de dezembro de 2026",
+   "Cotação base usada para calcular yield: R$48,72",
+   "Valor patrimonial por cota: R$78,40",
+   "Desconto do preço de mercado sobre o valor patrimonial: cerca de 39%"
+  ],
+  "declaracoes": [],
+  "cronologia": [
+   {
+    "quando": "7 de dezembro de 2026",
+    "oque": "Data limite para ter direito aos proventos do RBRP11"
+   },
+   {
+    "quando": "14 de dezembro de 2026",
+    "oque": "Pagamento dos dividendos referentes a novembro do RBRP11"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Dividend yield",
+    "significado": "Retorno percentual do dividendo em relação ao preço da cota"
+   },
+   {
+    "termo": "Fundo Imobiliário (FII)",
+    "significado": "Investimento coletivo em imóveis ou ativos imobiliários"
+   },
+   {
+    "termo": "Proventos",
+    "significado": "Valores pagos aos investidores, como dividendos"
+   }
+  ],
+  "pergunta": "Você acompanha os dividendos dos seus fundos imobiliários regularmente?",
+  "tamanhoTexto": 6251,
+  "numeros": [
+   {
+    "valor": "0,35",
+    "rotulo": "dividendos por cota em R$"
+   },
+   {
+    "valor": "0,72%",
+    "rotulo": "dividend yield mensal com cotação base"
+   },
+   {
+    "valor": "48,72",
+    "rotulo": "cotação do RBRP11 em R$ usada para cálculo"
+   },
+   {
+    "valor": "954.900.000",
+    "rotulo": "patrimônio líquido em R$"
+   },
+   {
+    "valor": "78,40",
+    "rotulo": "valor patrimonial por cota em R$"
+   },
+   {
+    "valor": "47,77",
+    "rotulo": "cotação do RBRP11 em R$"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "R$0,35 por cota",
+  "porQueImporta": "O anúncio de dividendos estável reforça a previsibilidade de renda dos fundos imobiliários para quem investe, um ponto-chave para planejamento financeiro. O desconto nas cotas também pode indicar oportunidades e riscos a serem analisados pelo investidor no contexto de mercado.",
+  "impactoMercado": "A manutenção dos proventos contribui para o interesse contínuo dos investidores em FIIs, impactando a liquidez e a demanda por cotas como as do RBRP11. Descontos patrimoniais podem atrair atenção para possíveis ajustes nos preços ou revisões de portfólio por gestores e investidores.",
+  "entenda": "Dividendos de fundos imobiliários são pagamentos periódicos do lucro distribuído aos cotistas, isentos de IR para pessoas físicas. O dividend yield é a relação entre o dividendo pago e o preço da cota, mostrando o retorno mensal sobre o investimento. Desconto patrimonial indica que a cota é negociada abaixo do valor contábil dos ativos do fundo.",
+  "observar": "Acompanhe datas limitantes e as próximas distribuições para avaliar renda futura e verificar atualizações no patrimônio e cotações, que influenciam o retorno e o valor de mercado do fundo.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Aposentados"
+  ],
+  "angulo": "Explicar os dividendos do RBRP11 ajuda a entender como fundos imobiliários geram renda constante, despertando interesse em aprender sobre investimentos e o mercado financeiro na faculdade.",
+  "gancho": "*Dividendos* constantes no RBRP11",
+  "ideias": [
+   "Como entender dividendos mensais do RBRP11",
+   "Por que o desconto patrimonial importa para investidores de FIIs?",
+   "Dividend yield e o que ele revela no RBRP11"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Dividendos",
+  "icone": "grafico",
+  "fonte": "Suno Notícias",
+  "impacto": "medio",
+  "ordem": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-08T22:27:25-03:00",
+  "url": "https://www.suno.com.br/noticias/dividendos-do-rbrp11-fundo-paga-dezembro/",
+  "publicadoEm": "2026-12-08T18:55:01-03:00",
+  "data": "2026-12-08",
+  "id": "2026-12-08-11"
+ },
+ {
+  "tipo": "sinal",
+  "slug": "what-price-will-ethereum-hit-december-7-13-2026",
+  "titulo": "Mercado de previsões vê 83.5% de chance do Ethereum cair abaixo de 1,400 em dezembro",
+  "resumo": "Apostadores esperam uma forte desvalorização do Ethereum.",
+  "probs": [
+   {
+    "opcao": "cair abaixo de 1,400",
+    "prob": 83.5
+   },
+   {
+    "opcao": "subir acima de 1,500",
+    "prob": 58.5
+   },
+   {
+    "opcao": "cair abaixo de 1,300",
+    "prob": 34.5
+   },
+   {
+    "opcao": "subir acima de 1,600",
+    "prob": 20.5
+   }
+  ],
+  "prazo": "2026-12-14",
+  "volume24h": "US$ 379 mil",
+  "fatos": [
+   "cair abaixo de 1,400: 83,5%",
+   "subir acima de 1,500: 58,5%",
+   "cair abaixo de 1,300: 34,5%",
+   "subir acima de 1,600: 20,5%"
+  ],
+  "numeros": [
+   {
+    "valor": "83,5%",
+    "rotulo": "cair abaixo de 1,400"
+   },
+   {
+    "valor": "58,5%",
+    "rotulo": "subir acima de 1,500"
+   },
+   {
+    "valor": "34,5%",
+    "rotulo": "cair abaixo de 1,300"
+   },
+   {
+    "valor": "20,5%",
+    "rotulo": "subir acima de 1,600"
+   }
+  ],
+  "destaque": "83,5%",
+  "gancho": "Esperada *queda acentuada do Ethereum*",
+  "entenda": "Os preços de criptomoedas como Ethereum podem ser voláteis, influenciados por especulação e eventos do setor.",
+  "categoria": "Previsões",
+  "icone": "alvo",
+  "impacto": "medio",
+  "ordem": 50,
+  "fonte": "Polymarket (mercado de previsões)",
+  "url": "https://polymarket.com/event/what-price-will-ethereum-hit-december-7-13-2026",
+  "publicadoEm": "2026-12-08T22:27:25-03:00",
+  "horaEstimada": true,
+  "coletadoEm": "2026-12-08T22:27:25-03:00",
+  "data": "2026-12-08",
+  "status": "nova",
+  "id": "2026-12-08-p4"
+ },
+ {
   "titulo": "Acordo para votar PEC do novo ajuste fiscal ainda nesta semana",
   "resumo": "Deputado Mauro Benevides confirma acordo para votar a PEC do ajuste fiscal no Senado e Câmara até sexta-feira (10). O pacote prevê corte de R$ 11 bilhões em emendas parlamentares e inclui ajuste para todos os Poderes.",
   "fatos": [
