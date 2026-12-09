@@ -1,15 +1,14 @@
 {
  "coleta": {
-  "ultimaColeta": "2026-12-08T22:27:25-03:00",
-  "novas": 4,
+  "ultimaColeta": "2026-12-09T03:08:31-03:00",
+  "novas": 5,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "4 nova(s): Dólar, Bolsa e novo Pacote Fiscal; Tributação e Ajuste Fiscal avançam; Dividendos constantes no RBRP11.",
-  "falhas": [
-   "E-Investidor (HTTPError)"
-  ],
+  "mensagem": "5 nova(s): Ajuste fiscal e emendas; PEC do Ajuste Fiscal; XP e as apostas para 2027.",
+  "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-09T03:08:31-03:00",
    "2026-12-08T22:27:25-03:00",
    "2026-12-08T18:35:40-03:00",
    "2026-12-08T04:16:44-03:00",
@@ -20,12 +19,11 @@
    "2026-12-06T15:17:43-03:00",
    "2026-12-05T23:44:57-03:00",
    "2026-12-05T19:28:15-03:00",
-   "2026-12-05T15:26:11-03:00",
-   "2026-12-05T00:04:48-03:00"
+   "2026-12-05T15:26:11-03:00"
   ],
   "modelo": "gpt-4o-mini",
   "modeloEscrita": "gpt-4.1-mini",
-  "textosCompletos": 5
+  "textosCompletos": 7
  },
  "placar": {
   "itens": [
@@ -50,8 +48,8 @@
    {
     "k": "BTC",
     "nome": "Bitcoin",
-    "v": "US$ 47,4 mil",
-    "var": "+1,05%"
+    "v": "US$ 47,5 mil",
+    "var": "-0,07%"
    },
    {
     "k": "SPX",
@@ -68,14 +66,14 @@
    {
     "k": "BRENT",
     "nome": "Petróleo Brent",
-    "v": "US$ 88,18",
-    "var": "+0,57%"
+    "v": "US$ 88,50",
+    "var": "+0,94%"
    },
    {
     "k": "OURO",
     "nome": "Ouro",
-    "v": "US$ 3.790,90",
-    "var": "+0,16%"
+    "v": "US$ 3.800,60",
+    "var": "+0,42%"
    },
    {
     "k": "SELIC",
@@ -90,14 +88,14 @@
     "var": ""
    }
   ],
-  "obs": "Fechamento",
-  "hora": "ter 22h",
-  "data": "2026-12-08",
-  "atualizadoEm": "2026-12-08T22:27:25-03:00",
+  "obs": "Último fechamento",
+  "hora": "qua 3h",
+  "data": "2026-12-09",
+  "atualizadoEm": "2026-12-09T03:08:31-03:00",
   "ibov": "167.726",
   "ibovVar": "-0,68%",
   "dolar": "R$ 5,71",
   "dolarVar": "-0,02%",
-  "btc": "US$ 47,4 mil"
+  "btc": "US$ 47,5 mil"
  }
 }
