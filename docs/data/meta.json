@@ -1,15 +1,14 @@
 {
  "coleta": {
-  "ultimaColeta": "2026-12-10T02:56:43-03:00",
-  "novas": 7,
+  "ultimaColeta": "2026-12-10T06:57:24-03:00",
+  "novas": 2,
   "atualizadas": 1,
   "status": "ok",
-  "mensagem": "7 nova(s) e 1 atualizada(s): Selic, Copom e juros 2027; Pré-sal e Fundo Privado; PEC e corte nas emendas.",
-  "falhas": [
-   "Google Notícias 'bitcoin ETF' (HTTPError)"
-  ],
+  "mensagem": "2 nova(s) e 1 atualizada(s): Alta do Fed e suas consequências.",
+  "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-10T06:57:24-03:00",
    "2026-12-10T02:56:43-03:00",
    "2026-12-09T21:23:08-03:00",
    "2026-12-09T03:08:31-03:00",
@@ -20,12 +19,11 @@
    "2026-12-07T20:19:41-03:00",
    "2026-12-06T23:53:11-03:00",
    "2026-12-06T19:28:49-03:00",
-   "2026-12-06T15:17:43-03:00",
-   "2026-12-05T23:44:57-03:00"
+   "2026-12-06T15:17:43-03:00"
   ],
   "modelo": "gpt-4o-mini",
   "modeloEscrita": "gpt-4.1-mini",
-  "textosCompletos": 9
+  "textosCompletos": 6
  },
  "placar": {
   "itens": [
@@ -39,19 +37,19 @@
     "k": "USD",
     "nome": "Dólar comercial",
     "v": "R$ 5,68",
-    "var": "-0,01%"
+    "var": "+0,03%"
    },
    {
     "k": "EUR",
     "nome": "Euro",
-    "v": "R$ 6,18",
-    "var": "-0,06%"
+    "v": "R$ 6,16",
+    "var": "-0,37%"
    },
    {
     "k": "BTC",
     "nome": "Bitcoin",
-    "v": "US$ 48,6 mil",
-    "var": "+2,31%"
+    "v": "US$ 47,8 mil",
+    "var": "-0,76%"
    },
    {
     "k": "SPX",
@@ -68,14 +66,14 @@
    {
     "k": "BRENT",
     "nome": "Petróleo Brent",
-    "v": "US$ 87,86",
-    "var": "-0,54%"
+    "v": "US$ 87,53",
+    "var": "-0,92%"
    },
    {
     "k": "OURO",
     "nome": "Ouro",
-    "v": "US$ 3.820,70",
-    "var": "+0,62%"
+    "v": "US$ 3.789,60",
+    "var": "-0,20%"
    },
    {
     "k": "SELIC",
@@ -90,14 +88,14 @@
     "var": ""
    }
   ],
-  "obs": "Último fechamento",
-  "hora": "qui 2h",
+  "obs": "Fechamento",
+  "hora": "qui 6h",
   "data": "2026-12-10",
-  "atualizadoEm": "2026-12-10T02:56:43-03:00",
+  "atualizadoEm": "2026-12-10T06:57:24-03:00",
   "ibov": "168.112",
   "ibovVar": "+0,23%",
   "dolar": "R$ 5,68",
-  "dolarVar": "-0,01%",
-  "btc": "US$ 48,6 mil"
+  "dolarVar": "+0,03%",
+  "btc": "US$ 47,8 mil"
  }
 }
