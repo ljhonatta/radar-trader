@@ -1,5 +1,1404 @@
 [
  {
+  "titulo": "Copom eleva projeção do IPCA para 3,6% em 2028 e mantém Selic em 13,75%",
+  "resumo": "O Copom do Banco Central revisou a projeção do IPCA no horizonte relevante para 3,6% e manteve a Selic em 13,75% ao ano. A decisão reflete pressões inflacionárias e cenário externo adverso, mantendo cautela na política monetária.",
+  "fatos": [
+   "Copom elevou projeção do IPCA para 3,6% no segundo trimestre de 2028",
+   "Inflação de preços administrados revisada de 3,9% para 4,0%",
+   "Inflação dos preços livres mantida em 3,4%",
+   "Taxa Selic mantida em 13,75% ao ano, segunda reunião consecutiva",
+   "Cenário externo adverso, com guerra no Oriente Médio, impacta decisões",
+   "Projeções do mercado para inflação em 2026 e 2027 subiram para 5,2% e 5,3%",
+   "Economia brasileira apresenta desaceleração e mercado de trabalho firme",
+   "Especialistas preveem possíveis cortes na Selic apenas no segundo semestre de 2027",
+   "Fiesp e Fiemg criticam manutenção dos juros altos, citando impacto negativo na produção e renda das famílias"
+  ],
+  "explicacao": [
+   "Nesta quarta-feira (9), o Comitê de Política Monetária (Copom) elevou a projeção da inflação medida pelo IPCA no horizonte relevante da política monetária, que será o segundo trimestre de 2028, de 3,5% para 3,6%. A inflação dos preços administrados também subiu de 3,9% para 4,0%, enquanto a inflação de preços livres se manteve em 3,4%.",
+   "A decisão de manter a taxa básica de juros, a Selic, em 13,75% ao ano na segunda reunião consecutiva, levou em conta o cenário externo difícil, principalmente pela guerra no Oriente Médio, além da desaceleração econômica interna e a persistente pressão inflacionária. O Banco Central avaliou que o mercado de trabalho segue firme, apesar da perda de dinamismo na atividade econômica.",
+   "O Copom indicou que a inflação cheia, que inclui todos os itens, está acelerando, o que justifica que o banco mantenha a política monetária rígida; porém, não há espaço para aumentar os juros no curto prazo. As projeções de mercado para a inflação em 2026 e 2027 foram revisadas para cima, aumentando as expectativas inflacionárias e incertezas fiscais.",
+   "Especialistas esperam que a Selic permaneça no nível atual durante todo o ano de 2027, com possibilidade de cortes gradativos somente no segundo semestre daquele ano, caso a inflação e a confiança fiscal melhorem. A manutenção dos juros altos atual mantém o controle inflacionário, mas também pode frear a atividade do país."
+  ],
+  "detalhes": [
+   "Projeção elevada refere-se ao horizonte relevante da política monetária, segundo trimestre de 2028",
+   "Manutenção da taxa Selic em 13,75% ocorre diante de pressões inflacionárias e incertezas fiscais",
+   "Decisão avaliou cenário externo, especialmente conflito no Oriente Médio, e o comportamento da economia local",
+   "Economistas destacam desaceleração da atividade econômica, mas resistência do mercado de trabalho",
+   "Projeções da inflação para 2026 e 2027 sofreram alta, refletindo impacto do dólar mais caro",
+   "Federação das Indústrias criticou os juros altos, afirmando que prejudicam famílias e investimentos",
+   "Expectativa geral é que cortes nos juros só iniciem se economia esfriar e cenário fiscal melhorar"
+  ],
+  "declaracoes": [
+   {
+    "quem": "Rafael Cardoso, economista-chefe do Daycoval",
+    "oque": "Banco Central reconheceu desaceleração econômica e aumentou projeções inflacionárias para 2027"
+   },
+   {
+    "quem": "Pedro Renault, executivo sênior da área de pesquisa econômica do",
+    "oque": "Choques de oferta, como a mudança da escala 6x1 para 5x2, foram considerados na decisão do Copom"
+   },
+   {
+    "quem": "Camilo Cavalcanti, gestor de portfólio da Oby Capital",
+    "oque": "Sinais de desaquecimento afastam a hipótese de elevação dos juros, ao mesmo tempo em que cortes no curto prazo são improváveis"
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "09/12/2026",
+    "oque": "Copom mantém Selic em 13,75% e eleva projeção do IPCA para 3,6% em 2028"
+   },
+   {
+    "quando": "Segundo trimestre de 2028",
+    "oque": "Horizonte relevante da política monetária para medir IPCA projetado em 3,6%"
+   },
+   {
+    "quando": "Ano de 2027",
+    "oque": "Mercado projeta Selic estável, com possível corte no segundo semestre"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "IPCA",
+    "significado": "Índice que mede a inflação oficial no Brasil"
+   },
+   {
+    "termo": "Selic",
+    "significado": "Taxa básica de juros usada para controlar a inflação"
+   },
+   {
+    "termo": "Preços administrados",
+    "significado": "Preços controlados pelo governo, como energia e combustíveis"
+   }
+  ],
+  "pergunta": "Você acha que a Selic deve começar a cair em 2027?",
+  "tamanhoTexto": 13774,
+  "numeros": [
+   {
+    "valor": "13,75%",
+    "rotulo": "Taxa básica de juros Selic mantida"
+   },
+   {
+    "valor": "3,6%",
+    "rotulo": "Projeção do IPCA para o segundo trimestre de 2028"
+   },
+   {
+    "valor": "3,4%",
+    "rotulo": "Inflação de preços livres mantida"
+   },
+   {
+    "valor": "4,0%",
+    "rotulo": "Inflação de preços administrados revisada"
+   },
+   {
+    "valor": "5,2% e 5,3%",
+    "rotulo": "Projeções do mercado para inflação em 2026 e 2027"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "Projeção do IPCA para 2028",
+    "antes": "3,5%",
+    "depois": "3,6%"
+   },
+   {
+    "item": "Inflação preços administrados",
+    "antes": "3,9%",
+    "depois": "4,0%"
+   }
+  ],
+  "destaque": "3,6% IPCA 2028",
+  "porQueImporta": "A elevação da projeção do IPCA indica que a inflação pode continuar pressionada no médio prazo, influenciando decisões de juros e investimentos. Para quem opera ou investe, entender essa dinâmica ajuda a avaliar os riscos e as expectativas do mercado diante do cenário econômico atual.",
+  "impactoMercado": "A manutenção da Selic elevada e a inflação projetada acima da meta podem influenciar setores sensíveis a crédito e consumo, além de gerar cautela em investimentos de renda fixa e variável, especialmente diante de incertezas fiscais e externas que impactam a economia brasileira.",
+  "entenda": "O IPCA é o índice oficial de inflação do Brasil, que mede a variação dos preços ao consumidor. O Copom usa essa inflação para definir a taxa Selic, que é o principal instrumento para controlar a inflação e influenciar a economia, afetando juros, crédito e investimentos.",
+  "observar": "Acompanhe as próximas reuniões do Copom e a divulgação da pesquisa Focus para monitorar ajustes nas projeções de inflação e juros. Fique atento também a notícias sobre a reforma tributária e a situação fiscal, que podem modificar o cenário econômico e as decisões do Banco Central.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders"
+  ],
+  "angulo": "Entender as decisões do Copom e as projeções de inflação ajuda investidores e interessados a conhecer os movimentos do mercado financeiro e a importância da política monetária no controle dos preços e dos juros.",
+  "gancho": "Copom e *inflação* máxima",
+  "ideias": [
+   "O que muda com o aumento da projeção do IPCA para 2028?",
+   "Por que o Copom manteve a Selic em 13,75% por enquanto?",
+   "Como a inflação afeta os seus investimentos e a economia?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories",
+   "Reels"
+  ],
+  "categoria": "Juros",
+  "icone": "seta",
+  "fonte": "Valor Econômico; Folha Mercado; InfoMoney",
+  "impacto": "alto",
+  "ordem": 1,
+  "status": "nova",
+  "coletadoEm": "2026-12-09T21:23:08-03:00",
+  "url": "https://valor.globo.com/financas/noticia/2026/12/09/copom-eleva-projeo-para-o-ipca-no-horizonte-relevante-de-35-pontos-percentuais-para-36.ghtml",
+  "publicadoEm": "2026-12-09T19:30:08-03:00",
+  "data": "2026-12-09",
+  "id": "2026-12-09-06"
+ },
+ {
+  "titulo": "Brasil cai para 3º lugar mundial em juros reais com Selic em 13,75%",
+  "resumo": "Com manutenção da Selic em 13,75% e alta da inflação prevista, juros reais caem a 7,91%, atrás de Turquia e Rússia. Levantamento do Portal MoneYou e Lev Intelligence mostra impacto sobre o ranking global.",
+  "fatos": [
+   "Selic mantida em 13,75% ao ano pelo Banco Central.",
+   "Projeção de inflação para os próximos 12 meses subiu para 5,52%.",
+   "Juros reais caíram de 9,49% para 7,91% ao ano no Brasil.",
+   "Turquia lidera no ranking de juros reais com 11,12%, seguida da Rússia com 8,56%.",
+   "Brasil passou do 2º para o 3º lugar em juros reais globais.",
+   "Taxa real brasileira está acima da Colômbia (7,31%) e Indonésia (4,87%).",
+   "Média real global é de 2,18% ao ano.",
+   "Taxa nominal brasileira está em 4º lugar, atrás de Turquia (36%), Argentina (29%) e Rússia (14%).",
+   "80,5% dos países mantiveram suas taxas de juros recentemente.",
+   "A inflação no Brasil é pressionada por fatores como preços dos alimentos e desafios fiscais."
+  ],
+  "explicacao": [
+   "O Banco Central manteve a taxa básica de juros, a Selic, em 13,75% ao ano, enquanto a inflação projetada para os próximos 12 meses subiu para 5,52%. Isso fez os juros reais do Brasil caírem para 7,91% ao ano, segundo estudo do Portal MoneYou e Lev Intelligence.",
+   "Com inflação mais alta e Selic estável, a diferença entre taxa nominal e inflação diminui, reduzindo o juro real. Turquia e Rússia, apesar de manterem juros nominais, tiveram queda na inflação projetada, elevando seus juros reais acima do brasileiro.",
+   "Na prática, o Brasil caiu do segundo para o terceiro lugar neste ranking, ficando atrás da Turquia (11,12%) e Rússia (8,56%), mas à frente de Colômbia e outros países. A média real global é muito inferior, na faixa de 2,18% ao ano.",
+   "Para o futuro, entidades industriais defendem que juros elevados por tanto tempo prejudicam a atividade produtiva. A retomada do crescimento sofre, e a inflação ajustada às dificuldades internacionais e fiscais seguirá guiando a política monetária."
+  ],
+  "detalhes": [
+   "Brasil manteve Selic em 13,75% ao ano na reunião do Copom em 9 de dezembro de 2026.",
+   "Inflação projetada no relatório Focus subiu de 4,99% (novembro) para 5,52% (dezembro).",
+   "Juros reais calculados subtraindo inflação projetada da taxa de juros DI para junho de 2027.",
+   "Turquia e Rússia mantiveram juros nominais mas reduziram inflação esperada.",
+   "Federações industriais do Rio e Minas criticam juros altos e pedem coordenação fiscal.",
+   "PIB do Brasil recuou 0,4% no terceiro trimestre de 2026, primeira queda desde 2021.",
+   "Taxa média do crédito livre às empresas subiu de 20,7% para 25,1% ao ano desde setembro de 2024."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Federação das Indústrias do Estado do Rio de Janeiro (Firjan)",
+    "oque": "Decisão de manter juros altos compromete investimento e retarda retomada econômica."
+   },
+   {
+    "quem": "Jonathas Goulart, economista-chefe da Firjan",
+    "oque": "Políticas para controlar gastos são essenciais para estabilizar dívida e reduzir juros."
+   },
+   {
+    "quem": "Federação das Indústrias do Estado de Minas Gerais (FIEMG)",
+    "oque": "É necessária coordenação fiscal e monetária para diminuir impacto dos juros na produção."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "9 de dezembro de 2026",
+    "oque": "Copom mantém Selic em 13,75% ao ano."
+   },
+   {
+    "quando": "novembro para dezembro de 2026",
+    "oque": "Projeção de inflação subiu de 4,99% para 5,52%."
+   },
+   {
+    "quando": "terceiro trimestre de 2026",
+    "oque": "PIB do Brasil caiu 0,4%, primeira queda desde 2021."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Selic",
+    "significado": "Taxa básica de juros da economia, usada pelo Banco Central para controlar inflação."
+   },
+   {
+    "termo": "Juros reais",
+    "significado": "Taxa de juros descontada a inflação esperada, mostra ganho efetivo."
+   },
+   {
+    "termo": "Inflação projetada",
+    "significado": "Previsão de aumento geral de preços para os próximos 12 meses."
+   }
+  ],
+  "pergunta": "Como você acha que a Selic elevada afeta seus investimentos?",
+  "tamanhoTexto": 10229,
+  "numeros": [
+   {
+    "valor": "13,75%",
+    "rotulo": "Taxa Selic anual mantida em 2026"
+   },
+   {
+    "valor": "7,91%",
+    "rotulo": "Taxa real de juros do Brasil em 2026"
+   },
+   {
+    "valor": "11,12%",
+    "rotulo": "Taxa real de juros da Turquia"
+   },
+   {
+    "valor": "8,56%",
+    "rotulo": "Taxa real de juros da Rússia"
+   },
+   {
+    "valor": "5,52%",
+    "rotulo": "Projeção inflação para 12 meses (dezembro de 2026)"
+   },
+   {
+    "valor": "-0,4%",
+    "rotulo": "Queda do PIB no 3º trimestre de 2026"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "Juros reais no Brasil",
+    "antes": "9,49%",
+    "depois": "7,91%"
+   },
+   {
+    "item": "Projeção de inflação para 12 meses",
+    "antes": "4,99%",
+    "depois": "5,52%"
+   },
+   {
+    "item": "Crescimento do PIB em 2027 (projeção Focus)",
+    "antes": "1,40%",
+    "depois": "0,71%"
+   },
+   {
+    "item": "Projeção IPCA 2027 (Focus)",
+    "antes": "4,30%",
+    "depois": "5,32%"
+   }
+  ],
+  "destaque": "7,91%",
+  "porQueImporta": "Juros reais elevados influenciam diretamente o custo do dinheiro e o retorno esperado dos investimentos no Brasil. Para quem opera ou investe, isso significa reflexos no mercado de crédito, Bolsa e renda fixa, afetando decisões de risco e oportunidades em cenários inflacionários e de política monetária.",
+  "impactoMercado": "Com juros reais elevados e Selic estável, setores sensíveis ao crédito, como indústria e varejo, enfrentam custos maiores. Isso impacta o apetite ao risco e pode influenciar a performance de ativos como ações de empresas com alavancagem e FIIs. O dólar também reage a incertezas fiscais e monetárias.",
+  "entenda": "Juros reais são a taxa nominal menos a inflação esperada, indicando o ganho efetivo que o investidor tem sobre o poder de compra. Quando a inflação sobe e a Selic não, o juro real cai, alterando o ranking global e o cenário econômico. O Copom define a Selic para controlar a inflação e incentivar a economia.",
+  "observar": "Acompanhe os próximos relatórios do Boletim Focus, reuniões do Copom e indicadores do PIB e inflação para entender possíveis mudanças na política monetária e seus efeitos no mercado.",
+  "publico": [
+   "Iniciantes",
+   "Day traders",
+   "Investidores",
+   "Empresários",
+   "CLT",
+   "Aposentados"
+  ],
+  "angulo": "Analisando o ranking global de juros e a inflação, mostramos como a política monetária influencia diretamente a economia real e as decisões de investimento, tornando essencial entender esses conceitos para operar com conhecimento.",
+  "gancho": "*Juros* e *Selic* no topo",
+  "ideias": [
+   "Entenda o ranking global dos juros reais e o Brasil",
+   "Por que a Selic alta preocupa a indústria e o mercado",
+   "Como a inflação projetada afeta o seu rendimento real"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Juros",
+  "icone": "seta",
+  "fonte": "Folha Mercado; InfoMoney; Valor Econômico",
+  "impacto": "alto",
+  "ordem": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-09T21:23:08-03:00",
+  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/brasil-cai-para-terceiro-lugar-em-ranking-global-de-juros-reais.shtml",
+  "publicadoEm": "2026-12-09T18:54:00-03:00",
+  "data": "2026-12-09",
+  "id": "2026-12-09-07"
+ },
+ {
+  "titulo": "Fundador da Petz se torna sócio da Leva Motors, montadora de motos elétricas",
+  "resumo": "Sergio Zimerman, fundador da Petz, adquiriu 8% da Leva Motors e pode chegar a 20%. A Leva projeta R$ 20 milhões em faturamento para 2026 e quer crescer no mercado de motos elétricas.",
+  "fatos": [
+   "Sergio Zimerman é fundador e presidente do conselho da Petz.",
+   "Ele comprou 8% da Leva Motors, com opção para chegar a 20%.",
+   "Leva Motors iniciou operações no fim de 2024.",
+   "Em 2026, Leva projeta faturamento próximo a R$ 20 milhões.",
+   "Leva Motors possui 15 concessionárias em 8 estados brasileiros.",
+   "Já vendeu mais de 1.200 veículos até agora.",
+   "A meta para 2027 é vender mais de 4.000 motos e faturar R$ 60 milhões.",
+   "Motos elétricas representavam menos de 2% do mercado brasileiro de duas rodas, segundo Fenabrave.",
+   "Gabriel Pilão é fundador da Leva Motors e filho do CEO da Orizon.",
+   "Modelos da Leva incluem ES1, EG1 e Vibe, com bateria removível e opções sem CNH."
+  ],
+  "explicacao": [
+   "Sergio Zimerman, fundador e presidente do conselho da Petz, investiu na Leva Motors, montadora brasileira de motos elétricas que iniciou operações no final de 2024 e se expandiu rapidamente pelo país. Ele comprou 8% da empresa, com opção para chegar a 20%.",
+   "A aproximação ocorreu após Zimerman conhecer a empresa no programa Shark Tank e avançar na confiança com os sócios Gabriel Pilão e Caio Fernandes. A decisão baseou-se na combinação entre bons sócios e um negócio promissor, segundo o próprio Zimerman.",
+   "A Leva Motors, que já possui 15 concessionárias em 8 estados e vendeu mais de 1.200 veículos, planeja faturar cerca de R$ 20 milhões em 2026. A meta para 2027 é vender mais de 4.000 motos e atingir R$ 60 milhões em receita.",
+   "No segmento das motos elétricas, que ainda pesa menos de 2% do mercado total de duas rodas no Brasil, a Leva busca consolidar sua marca para competir com gigantes como Yamaha e Honda, que focam em motores híbridos. A empresa oferece cinco modelos, incluindo motos com autonomia prática e opções sem necessidade de CNH."
+  ],
+  "detalhes": [
+   "Quem: Sergio Zimerman, fundador da Petz, investe na Leva Motors.",
+   "Quanto: compra inicial de 8% com potencial para 20% de participação.",
+   "Quando: Leva iniciou no final de 2024, investimento confirmado em 2026.",
+   "Onde: Leva atua em 8 estados com 15 concessionárias no Brasil.",
+   "Como: investimento para fortalecer governança e acelerar crescimento.",
+   "Comparação: Leva quer desbancar Yamaha e Honda no segmento elétrico.",
+   "Contexto: mercado de motos elétricas ainda pequeno, mas com forte potencial."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Sergio Zimerman, presidente do conselho da Petz",
+    "oque": "Prefiro bons sócios antes de um bom negócio; confio muito nos sócios da Leva."
+   },
+   {
+    "quem": "Sergio Zimerman",
+    "oque": "Moto elétrica é mais cara, mas valor é recuperado em menos de um ano com uso regular."
+   },
+   {
+    "quem": "Sergio Zimerman",
+    "oque": "Este negócio contribui para redução da poluição sonora e do ar nas cidades."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "Final de 2024",
+    "oque": "Leva Motors iniciou operações"
+   },
+   {
+    "quando": "2025",
+    "oque": "Zimerman conheceu Leva no programa Shark Tank"
+   },
+   {
+    "quando": "2026",
+    "oque": "Zimerman tornou-se sócio da Leva Motors"
+   },
+   {
+    "quando": "2026",
+    "oque": "Leva projeta R$ 20 milhões em faturamento"
+   },
+   {
+    "quando": "Fim de 2027",
+    "oque": "Meta da Leva é vender mais de 4.000 motos e faturar R$ 60 milhões"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Motos elétricas",
+    "significado": "Veículos de duas rodas movidos a eletricidade, com baterias recarregáveis."
+   },
+   {
+    "termo": "Shark Tank",
+    "significado": "Programa de TV em que empreendedores apresentam negócios para investidores."
+   },
+   {
+    "termo": "Faturamento",
+    "significado": "Receita total obtida pela venda de produtos ou serviços."
+   }
+  ],
+  "pergunta": "Você acredita que motos elétricas vão ganhar espaço no mercado brasileiro em breve?",
+  "tamanhoTexto": 6836,
+  "numeros": [
+   {
+    "valor": "8%",
+    "rotulo": "participação inicial adquirida por Zimerman"
+   },
+   {
+    "valor": "20%",
+    "rotulo": "participação máxima possível de Zimerman na empresa"
+   },
+   {
+    "valor": "R$ 20 milhões",
+    "rotulo": "faturamento projetado da Leva para 2026"
+   },
+   {
+    "valor": "15",
+    "rotulo": "número de concessionárias da Leva em 8 estados"
+   },
+   {
+    "valor": "1.200",
+    "rotulo": "veículos vendidos até agora pela Leva"
+   },
+   {
+    "valor": "4.000",
+    "rotulo": "meta de motos vendidas para 2027"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "8%",
+  "porQueImporta": "O investimento de Sergio Zimerman em motos elétricas marca a entrada de um empresário experiente em um setor em crescimento, reforçando a importância da inovação e sustentabilidade na mobilidade urbana. Isso mostra que o mercado de motos elétricas pode ser uma nova oportunidade para investidores atentos às mudanças de consumo e tecnologia.",
+  "impactoMercado": "A entrada do fundador da Petz pode acelerar o crescimento da Leva Motors, estimulando concorrência com marcas tradicionais e impulsionando o segmento de motos elétricas, que é ainda pequeno. Setores relacionados, como energia e mobilidade sustentável, poderão se beneficiar com mais investimentos e expansão do mercado.",
+  "entenda": "Motos elétricas são veículos que funcionam com baterias recarregáveis, diferentes das motos tradicionais a combustão. No Brasil, esse mercado ainda é pequeno, mas cresce devido a benefícios como menor custo de manutenção e impacto ambiental reduzido. Empresas como a Leva Motors buscam expandir essas opções para consumidores.",
+  "observar": "Fique atento para os resultados financeiros da Leva Motors em 2026 e 2027, além da expansão das concessionárias. Também acompanhe a evolução do mercado de motos elétricas no Brasil e as ações dos grandes fabricantes que hoje dominam o segmento de motos a combustão e híbridas.",
+  "publico": [
+   "Investidores",
+   "Iniciantes",
+   "Empresários",
+   "Day traders"
+  ],
+  "angulo": "Esta notícia traz um conteúdo real sobre investimento e inovação no mercado financeiro, mostrando como empreendedores experientes apostam em negócios sustentáveis e emergentes, fomentando o interesse por conhecimento no setor e as oportunidades na faculdade de mercado.",
+  "gancho": "*Petz* investe em *motos elétricas*",
+  "ideias": [
+   "Entenda o investimento do fundador da Petz em motos elétricas",
+   "Por que motos elétricas podem ser o futuro da mobilidade urbana",
+   "Como a Leva Motors cresce no mercado brasileiro de veículos elétricos"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "categoria": "Empresas",
+  "icone": "foguete",
+  "fonte": "Folha Mercado",
+  "impacto": "medio",
+  "ordem": 1,
+  "status": "nova",
+  "coletadoEm": "2026-12-09T21:23:08-03:00",
+  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/fundador-da-petz-vira-socio-de-empresa-de-motos-eletricas.shtml",
+  "publicadoEm": "2026-12-09T18:15:00-03:00",
+  "data": "2026-12-09",
+  "id": "2026-12-09-08"
+ },
+ {
+  "titulo": "Cosan vende 10% da Rumo à chinesa Cofco por R$ 3,42 bi",
+  "resumo": "Cosan firmou venda de 10% da Rumo à Cofco International Brasil por R$ 3,42 bilhões para reduzir dívidas e garantir sócio estratégico no setor ferroviário.",
+  "fatos": [
+   "Cosan vendeu 10% da Rumo à Cofco por R$ 3,42 bilhões.",
+   "A venda será feita em duas etapas, a primeira de 4,99% por R$ 1,67 bilhão à vista.",
+   "A segunda etapa de 5,01% depende de aprovação do Cade.",
+   "Cosan manterá 20,26% do capital da Rumo após a operação.",
+   "Preço da ação na primeira etapa foi R$ 18; na segunda, R$ 18,79.",
+   "Valor da segunda parcela será corrigido por 66% do CDI até transferência.",
+   "Cofco terá direito a indicar dois conselheiros na Rumo.",
+   "Cosan indicará seis dos 11 conselheiros, incluindo o presidente.",
+   "Comitê de neutralidade buscará evitar vantagens indevidas à Cofco.",
+   "A aprovação do Cade pode levar de seis a nove meses."
+  ],
+  "explicacao": [
+   "A Cosan anunciou em 9 de março a venda da sua participação de 10% na Rumo para a Cofco International Brasil por R$ 3,42 bilhões. A operação ocorrerá em duas etapas, com a segunda dependente da aprovação do Cade.",
+   "Essa venda faz parte da estratégia da Cosan de reduzir seu endividamento e também permite que a gigante chinesa Cofco, já cliente da Rumo, entre como sócia, ampliando potencialmente os negócios ferroviários.",
+   "Apesar da entrada do novo acionista, a Cosan manterá o controle acionário da Rumo com 20,26%. Foram criadas regras para evitar conflitos de interesse, incluindo o comitê de neutralidade para decisões envolvendo a Cofco.",
+   "O próximo passo é aguardar a aprovação do Cade para a segunda etapa da venda, prevista para ocorrer em seis a nove meses, consolidando a expansão da Cofco no setor brasileiro de logística e agricultura."
+  ],
+  "detalhes": [
+   "O acordo foi anunciado em 9 de março de 2022 pela Cosan.",
+   "Cofco é uma gigante chinesa no comércio de grãos e já cliente da Rumo.",
+   "A venda visa reduzir endividamento da Cosan e trazer um sócio estratégico.",
+   "Não haverá privilégios ou preços diferenciados para Cofco no transporte.",
+   "Cofco comprou fatia de 10% em duas etapas, totalizando R$ 3,42 bilhões.",
+   "Após a venda, Cosan terá voto majoritário e controle da Rumo.",
+   "A operação depende da aprovação do Cade, regulador antitruste."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Guilherme Penin, vice-presidente de estratégia da Cosan",
+    "oque": "Disse que a empresa já tem experiência para lidar com conflitos de interesse e continuará atuando bem."
+   },
+   {
+    "quem": "Executivos da Cosan",
+    "oque": "Garantiram que a entrada da Cofco não mudará o plano estratégico da Rumo."
+   },
+   {
+    "quem": "Representante da Cofco International",
+    "oque": "Afirmou que vê enorme potencial na Rumo e não pretende assumir o controle."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "9 de março de 2022",
+    "oque": "Anúncio da venda de 10% da Rumo para a Cofco."
+   },
+   {
+    "quando": "próximos 6 a 9 meses",
+    "oque": "Prazo estimado para aprovação da segunda etapa pelo Cade."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Cade",
+    "significado": "Órgão que fiscaliza concorrência e aprova grandes operações no Brasil."
+   },
+   {
+    "termo": "CDI",
+    "significado": "Taxa referência para investimentos e correção financeira no Brasil."
+   },
+   {
+    "termo": "Comitê de neutralidade",
+    "significado": "Grupo que evita conflitos de interesse em empresas com acionistas clientes."
+   }
+  ],
+  "pergunta": "Como a entrada da Cofco pode mudar a Rumo no longo prazo?",
+  "tamanhoTexto": 5778,
+  "numeros": [
+   {
+    "valor": "10%",
+    "rotulo": "Participação da Cosan vendida na Rumo"
+   },
+   {
+    "valor": "R$ 3,42 bilhões",
+    "rotulo": "Valor total da venda para Cofco"
+   },
+   {
+    "valor": "R$ 1,67 bilhão",
+    "rotulo": "Primeira parcela da venda (4,99%)"
+   },
+   {
+    "valor": "R$ 1,75 bilhão",
+    "rotulo": "Segunda parcela da venda (5,01%) estimada"
+   },
+   {
+    "valor": "20,26%",
+    "rotulo": "Participação da Cosan remanescente na Rumo"
+   },
+   {
+    "valor": "R$ 18,00",
+    "rotulo": "Preço por ação na primeira etapa"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "R$ 3,42 bilhões",
+  "porQueImporta": "Essa venda é importante pois mostra uma estratégia de redução de endividamento da Cosan enquanto atrai um sócio estratégico alinhado com os negócios agrícolas e logísticos, o que pode fortalecer a Rumo no transporte ferroviário brasileiro.",
+  "impactoMercado": "O negócio sinaliza maior integração entre o setor agrícola e a logística ferroviária, que deve afetar setores ligados ao transporte e exportação de commodities, além de possíveis impactos na governança da Rumo e no controle acionário do mercado de ferrovias.",
+  "entenda": "A Rumo é uma grande empresa de logística ferroviária no Brasil, e a Cosan é sua controladora. A venda de ações para a Cofco, empresa chinesa do agronegócio, representa a entrada de um parceiro estratégico que pode aumentar o volume de cargas, refletindo no desenvolvimento do setor e na movimentação dos mercados relacionados.",
+  "observar": "Acompanhe a aprovação da segunda etapa da venda pelo Cade, esperada em seis a nove meses, para entender os passos futuros na gestão e ações da Rumo.",
+  "publico": [
+   "Investidores",
+   "Empresários",
+   "Iniciantes"
+  ],
+  "angulo": "Entenda a complexa operação de venda e parceria no setor ferroviário agrícola, mostrando como decisões corporativas impactam o mercado e estreitam relações comerciais internacionais.",
+  "gancho": "*Cosan* vende participação Rumo",
+  "ideias": [
+   "Por que a Cosan vendeu ações da Rumo?",
+   "Quem é a Cofco e qual seu papel na Rumo?",
+   "Impactos da venda da Rumo no mercado brasileiro"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Empresas",
+  "icone": "seta",
+  "fonte": "G1 Economia",
+  "impacto": "medio",
+  "ordem": 1,
+  "status": "nova",
+  "coletadoEm": "2026-12-09T21:23:08-03:00",
+  "url": "https://g1.globo.com/economia/noticia/2026/12/09/cosan-vende-fatia-da-rumo-a-gigante-chinesa-por-r-342-bilhoes-entenda-o-negocio.ghtml",
+  "publicadoEm": "2026-12-09T17:21:46-03:00",
+  "data": "2026-12-09",
+  "id": "2026-12-09-09"
+ },
+ {
+  "titulo": "Emprego na indústria cai 0,5% e alcança menor nível em dois anos",
+  "resumo": "Emprego na indústria de transformação recuou 0,5% em outubro ante setembro, menor nível desde julho de 2024, segundo CNI.",
+  "fatos": [
+   "Emprego industrial caiu 0,5% em outubro frente a setembro de 2026.",
+   "Emprego atingiu menor nível desde julho de 2024.",
+   "Emprego recuou 1,3% em outubro de 2026 na comparação anual.",
+   "Queda acumulada de 1,1% no emprego desde agosto de 2026.",
+   "Massa salarial diminuiu 0,9% em outubro, segunda queda seguida.",
+   "Rendimento médio caiu 0,4% em outubro.",
+   "Utilização da capacidade instalada foi a 76,1%, recuo de 0,5 ponto percentual.",
+   "Faturamento da indústria caiu 1,3% em outubro.",
+   "Horas trabalhadas recuaram 0,2% em outubro."
+  ],
+  "explicacao": [
+   "O emprego na indústria de transformação caiu 0,5% em outubro, na comparação com setembro, chegando ao menor nível desde julho de 2024. Essa é a terceira queda consecutiva do indicador, que acumula uma retração de 1,1% desde agosto.",
+   "Essa redução ocorre devido ao enfraquecimento da atividade industrial, expectativa pessimista dos empresários e concorrência crescente com produtos importados em condições desleais, fatores que pressionam a produção nacional e causam acúmulo de estoques.",
+   "Além do emprego, outros indicadores industriais mostraram queda, como rendimento médio (-0,4%), massa salarial (-0,9%), horas trabalhadas (-0,2%) e utilização da capacidade instalada, que caiu para 76,1%. Isso indica desaceleração mais ampla no setor.",
+   "Nos próximos meses, o setor deverá continuar enfrentando desafios, já que a capacidade instalada e as condições econômicas sugerem ambiente difícil para recuperação rápida, salvo mudanças nas políticas industriais ou melhora nas expectativas empresariais."
+  ],
+  "detalhes": [
+   "Dados divulgados em 9 de novembro de 2026 pela Confederação Nacional da Indústria (CNI).",
+   "A queda do emprego ocorre no setor de indústria de transformação, importante para a economia.",
+   "Massa salarial recuou, mas acumula alta de 1% no acumulado de janeiro a outubro.",
+   "Rendimento médio caiu no mês, mas apresenta crescimento anual de 1,7%.",
+   "Utilização da capacidade instalada sofreu maior queda anual desde junho de 2020.",
+   "Fatores apontados para a queda incluem baixa atividade industrial e concorrência de importados.",
+   "Faturamento da indústria recuou pelo terceiro mês em quatro, acumulando alta anual de 0,5%."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Marcelo Azevedo, gerente de Análise Econômica da CNI",
+    "oque": "A perda de força no emprego industrial reflete baixa atividade e expectativas pessimistas no setor."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "outubro de 2026",
+    "oque": "Queda de 0,5% no emprego industrial frente a setembro."
+   },
+   {
+    "quando": "entre agosto e outubro de 2026",
+    "oque": "Emprego acumulou retração de 1,1% no setor industrial."
+   },
+   {
+    "quando": "janeiro a outubro de 2026",
+    "oque": "Massa salarial acumulou alta de 1%, rendimento médio cresceu 1,7%."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Utilização da Capacidade Instalada (UCI)",
+    "significado": "Percentual do parque fabril em operação no período avaliado."
+   },
+   {
+    "termo": "Massa salarial",
+    "significado": "Total pago em salários ao setor, incluindo remuneração e quantidade de trabalhadores."
+   },
+   {
+    "termo": "Faturamento da indústria",
+    "significado": "Receita total obtida pela indústria com vendas de produtos."
+   }
+  ],
+  "pergunta": "Como você acha que a queda no emprego industrial pode afetar sua carteira de investimentos?",
+  "tamanhoTexto": 3092,
+  "numeros": [
+   {
+    "valor": "0,5%",
+    "rotulo": "queda do emprego industrial em outubro frente a setembro"
+   },
+   {
+    "valor": "1,1%",
+    "rotulo": "retração acumulada do emprego de agosto a outubro de 2026"
+   },
+   {
+    "valor": "1,3%",
+    "rotulo": "queda do emprego industrial em outubro frente a outubro do ano anterior"
+   },
+   {
+    "valor": "0,4%",
+    "rotulo": "queda do rendimento médio em outubro"
+   },
+   {
+    "valor": "0,9%",
+    "rotulo": "queda da massa salarial em outubro"
+   },
+   {
+    "valor": "76,1%",
+    "rotulo": "utilização da capacidade instalada em outubro de 2026"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "Emprego na indústria",
+    "antes": "nível de julho de 2024",
+    "depois": "menor nível desde julho de 2024 em outubro de 2026"
+   },
+   {
+    "item": "Utilização da capacidade instalada",
+    "antes": "76,6% em setembro",
+    "depois": "76,1% em outubro"
+   }
+  ],
+  "destaque": "queda de 0,5%",
+  "porQueImporta": "O emprego industrial influencia diretamente no mercado de trabalho e na demanda por bens manufaturados, refletindo a saúde da economia real. A queda contínua indica fragilidade no setor produtivo, que afeta salários, consumo e investimentos, impactando investidores e trabalhadores.",
+  "impactoMercado": "A desaceleração industrial pode pressionar ações de empresas do setor, afetar setores ligados à produção e comércio, e influenciar a percepção sobre o desempenho econômico e políticas monetárias, com possíveis efeitos no câmbio e juros.",
+  "entenda": "Emprego na indústria mede quantos trabalhadores estão ativos no setor de transformação, importante para a economia. Queda indica menor atividade fabril, redução na produção e possível estagnação econômica, impactando salários e investimentos.",
+  "observar": "Acompanhar próximas divulgações da CNI, indicadores de emprego e produção industrial, além de dados econômicos e eventos que possam impactar a atividade do setor nos próximos meses.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Empresários",
+   "CLT"
+  ],
+  "angulo": "Entender a queda no emprego industrial ajuda a compreender o ciclo econômico e suas consequências para o mercado financeiro, incentivando a busca por conhecimento técnico e estratégico na faculdade de mercado financeiro.",
+  "gancho": "Emprego *Indústria* em Queda",
+  "ideias": [
+   "Queda do emprego na indústria: causas e efeitos",
+   "Como a produção industrial afeta o mercado de trabalho e investimentos",
+   "Indicadores industriais: entenda os números de outubro 2026"
+  ],
+  "formatos": [
+   "Carrossel"
+  ],
+  "categoria": "Economia",
+  "icone": "queda",
+  "fonte": "Agência Brasil Economia",
+  "impacto": "medio",
+  "ordem": 1,
+  "status": "nova",
+  "coletadoEm": "2026-12-09T21:23:08-03:00",
+  "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/emprego-na-industria-cai-05-e-atinge-menor-nivel-em-dois-anos",
+  "publicadoEm": "2026-12-09T17:58:00-03:00",
+  "data": "2026-12-09",
+  "id": "2026-12-09-10"
+ },
+ {
+  "titulo": "Montagem de carros com kits importados cresce e ameaça cadeia no Brasil",
+  "resumo": "Anfavea e Sindicato dos Metalúrgicos alertam que a montagem com kits importados, principalmente da China, destrói valor e empregos qualificados no setor automotivo brasileiro.",
+  "fatos": [
+   "O Brasil produziu 2,65 milhões de veículos de janeiro a novembro de 2026.",
+   "Houve crescimento de 7,7% na produção em relação a igual período de 2025.",
+   "169 mil veículos a mais foram montados com kits importados CKD e SKD.",
+   "Somente 21 mil unidades a mais foram de modelos com peças nacionais.",
+   "Cada automóvel usa entre 900 kg e 1 tonelada de aço e cerca de 140 kg de plástico.",
+   "Kits importados muitas vezes chegam com pintura e peças finalizadas.",
+   "A Anfavea e o Sindicato dos Metalúrgicos alertaram sobre riscos nesta quarta-feira, 9 de dezembro de 2026.",
+   "O presidente da Anfavea é Igor Calvet; o presidente do Sindicato dos Metalúrgicos do ABC é Wellington Damasceno."
+  ],
+  "explicacao": [
+   "Em 2026, o mercado automotivo brasileiro cresceu 7,7% até novembro, com 2,65 milhões de veículos produzidos. Porém, 169 mil desses veículos foram montados com kits importados CKD e SKD, vindos em partes desmontadas ou semi-montadas, que reduzem as etapas industriais locais.",
+   "O avanço dessas montagens diminui a necessidade de processos produtivos como soldagem, pintura e estamparia no Brasil, ameaçando empregos qualificados e fornecedores locais. As peças e materiais utilizados já vêm prontos, incluindo aço e plástico, trazendo perda de valor agregado para a indústria nacional.",
+   "Segundo dirigentes da Anfavea e do Sindicato dos Metalúrgicos do ABC, essa tendência pode comprometer a cadeia produtiva e o desenvolvimento tecnológico brasileiro, que demanda etapas industriais mais complexas para formar profissionais e preservar conhecimento.",
+   "Para combater esse cenário, a Anfavea vai passar a diferenciar em suas estatísticas 2027 entre veículos fabricados integralmente e os montados com kits importados, reforçando a defesa da produção local e buscando evitar que o modelo CKD se torne permanente no país."
+  ],
+  "detalhes": [
+   "CKD e SKD são sistemas que importam veículos desmontados ou semi-montados.",
+   "Maioria dos kits vem da China.",
+   "O crescimento da montagem com kits importados ameaça empregos qualificados, soldagem, estamparia e pintura.",
+   "A produção com fornecedores nacionais cresceu pouquíssimo, indicando desvalorização da cadeia local.",
+   "Algumas montadoras podem repensar investimentos corriqueiros pela vantagem tributária dos kits.",
+   "Anfavea quer que as estatísticas separarem montagem e fabricação em 2027 para maior transparência.",
+   "Preocupação é evitar que o Brasil se torne só um mercado de montagem, sem o desenvolvimento tecnológico."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Igor Calvet, presidente da Anfavea",
+    "oque": "O mercado cresceu em 2026 destruição valor da cadeia produtiva no Brasil."
+   },
+   {
+    "quem": "Wellington Damasceno, presidente do Sindicato dos Metalúrgicos do ABC",
+    "oque": "A montagem com kits pode deixar fora do país as etapas que mais agregam valor e tecnologia."
+   },
+   {
+    "quem": "Wellington Damasceno, presidente do Sindicato dos Metalúrgicos do ABC",
+    "oque": "Importações devem ter contrapartidas para manter tecnologia e conhecimento local."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "9 de dezembro de 2026",
+    "oque": "Anfavea e Sindicato alertam sobre avanço dos kits importados"
+   },
+   {
+    "quando": "Janeiro a novembro de 2026",
+    "oque": "Produção brasileira de veículos soma 2,65 milhões com alta de 7,7%"
+   },
+   {
+    "quando": "Ano de 2027",
+    "oque": "Anfavea separará estatísticas de montagem e fabricação nacional"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "CKD",
+    "significado": "Kit de montagem com veículos desmontados para montar localmente"
+   },
+   {
+    "termo": "SKD",
+    "significado": "Kit semi-desmontado para montagem parcial no país"
+   },
+   {
+    "termo": "Anfavea",
+    "significado": "Associação Nacional dos Fabricantes de Veículos Automotores"
+   }
+  ],
+  "pergunta": "Você acha que a montagem com kits importados prejudica a indústria brasileira?",
+  "tamanhoTexto": 6312,
+  "numeros": [
+   {
+    "valor": "2,65 milhões",
+    "rotulo": "Veículos produzidos no Brasil até novembro de 2026"
+   },
+   {
+    "valor": "7,7%",
+    "rotulo": "Crescimento da produção em 2026 vs 2025"
+   },
+   {
+    "valor": "169 mil",
+    "rotulo": "Veículos a mais montados com kits importados"
+   },
+   {
+    "valor": "21 mil",
+    "rotulo": "Veículos a mais produzidos com peças nacionais"
+   },
+   {
+    "valor": "900 kg a 1 tonelada",
+    "rotulo": "Quantidade de aço usada em um automóvel"
+   },
+   {
+    "valor": "140 kg",
+    "rotulo": "Quantidade de plástico usada em um automóvel"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "Produção de veículos com kits importados CKD e SKD",
+    "antes": "número menor antes de 2026",
+    "depois": "169 mil a mais em 2026 até novembro"
+   },
+   {
+    "item": "Produção com peças nacionais",
+    "antes": "número maior antes de 2026",
+    "depois": "aumento de apenas 21 mil unidades"
+   }
+  ],
+  "destaque": "169 mil veículos",
+  "porQueImporta": "Essa mudança sinaliza risco de perda de empregos qualificados e enfraquecimento da indústria local, afetando a geração de valor e tecnologia que sustentam o setor automotivo brasileiro e sua competitividade a longo prazo.",
+  "impactoMercado": "O avanço dos kits importados pode afetar fabricantes locais, fornecedores e empregos, pressionando setores industriais brasileiros e influenciando decisões de investimento e políticas públicas no setor automotivo.",
+  "entenda": "CKD e SKD são formas de montar veículos a partir de kits importados desmontados. Isso reduz o trabalho local e as etapas industriais feitas no Brasil, como soldagem e pintura, impactando empregos e a cadeia produtiva automotiva.",
+  "observar": "Acompanhe os dados de produção e estatísticas de 2027, que agora diferenciarão veículos montados com kits importados dos fabricados integralmente. Observe mudanças em políticas e tributações que podem influenciar investimentos no setor.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Empresários",
+   "CLT"
+  ],
+  "angulo": "Explique os impactos da montagem com kits no Brasil para quem quer entender o mercado automotivo e considerar os riscos na indústria e nos investimentos relacionados.",
+  "gancho": "*CKD* desafia indústria nacional",
+  "ideias": [
+   "O que são CKD e por que preocupam pela indústria",
+   "Entenda a ameaça dos kits importados para empregos automotivos",
+   "Como o crescimento com kits desmontados afeta a cadeia produtiva"
+  ],
+  "formatos": [
+   "Carrossel"
+  ],
+  "categoria": "Empresas",
+  "icone": "foguete",
+  "fonte": "G1 Economia",
+  "impacto": "medio",
+  "ordem": 1,
+  "status": "nova",
+  "coletadoEm": "2026-12-09T21:23:08-03:00",
+  "url": "https://g1.globo.com/carros/noticia/2026/12/09/anfavea-analise.ghtml",
+  "publicadoEm": "2026-12-09T15:57:20-03:00",
+  "data": "2026-12-09",
+  "id": "2026-12-09-11"
+ },
+ {
+  "titulo": "Lotomania sorteia concurso 3009 com prêmio estimado em R$ 1,7 milhão",
+  "resumo": "Concurso 3009 da Lotomania foi sorteado em 9/12 com 20 dezenas reveladas. Prêmio estimado foi de R$ 1.756.723,02.",
+  "fatos": [
+   "Concurso 3009 da Lotomania sorteado em 9/12/2026 em São Paulo",
+   "20 dezenas sorteadas: 66, 68, 00, 19, 12, 72, 02, 96, 50, 38, 30, 62, 14, 70, 65, 20, 11, 89, 56, 34",
+   "Prêmio estimado era de R$ 1.756.723,02",
+   "Jogo consiste em escolher 50 números de 00 a 99",
+   "Aposta mínima custa R$ 3,00",
+   "É possível jogar com Surpresinha, números escolhidos pelo sistema",
+   "Ganha prêmio quem acerta de 0 a 20 números conforme regras da Lotomania"
+  ],
+  "explicacao": [
+   "Na quarta-feira, 9 de dezembro de 2026, ocorreu o sorteio do concurso 3009 da Lotomania em São Paulo, momento esperado pelos apostadores que conferem as 20 dezenas sorteadas para conferir resultados.",
+   "O prêmio estimado para este concurso atingiu R$ 1.756.723,02, atraindo apostas de quem busca a sorte grande com a escolha de 50 números entre 100 disponíveis no jogo.",
+   "A Lotomania permite apostas com seleção manual ou via Surpresinha, onde o sistema escolhe os números. Os ganhadores podem acertar de zero até 20 números para receber prêmios conforme regras específicas.",
+   "Agora, os apostadores aguardam o resultado oficial para saber se tiveram sorte e continuar participando dos próximos concursos com apostas mínimas a partir de R$ 3,00."
+  ],
+  "detalhes": [
+   "Sorteio realizado em São Paulo",
+   "Data do sorteio: 9 de dezembro de 2026",
+   "20 dezenas são sorteadas por concurso",
+   "Prêmio estimado divulgado antes do sorteio",
+   "Cada aposta escolhe 50 números entre 100 disponíveis",
+   "Surpresinha é opção para escolha automática dos números",
+   "Premiação é distribuída entre vários acertos, inclusive nenhum número"
+  ],
+  "declaracoes": [],
+  "cronologia": [
+   {
+    "quando": "09/12/2026",
+    "oque": "Sorteio do concurso 3009 da Lotomania em São Paulo"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Surpresinha",
+    "significado": "Escolha automática de números pelo sistema no jogo"
+   },
+   {
+    "termo": "Aposta mínima",
+    "significado": "Valor mínimo para jogar em cada concurso"
+   }
+  ],
+  "pergunta": "Qual estratégia você usa para escolher seus números na Lotomania?",
+  "tamanhoTexto": 694,
+  "numeros": [
+   {
+    "valor": "1.756.723,02",
+    "rotulo": "Prêmio estimado em reais"
+   },
+   {
+    "valor": "20",
+    "rotulo": "Dezenas sorteadas no concurso"
+   },
+   {
+    "valor": "50",
+    "rotulo": "Números escolhidos por aposta"
+   },
+   {
+    "valor": "100",
+    "rotulo": "Números disponíveis para escolha"
+   },
+   {
+    "valor": "3,00",
+    "rotulo": "Custo mínimo da aposta em reais"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "R$ 1.756.723,02",
+  "porQueImporta": "Este sorteio e prêmio estimado mostram como loterias como a Lotomania movimentam apostadores, que buscam múltiplas combinações de números. Entender as regras e o funcionamento ajuda a planejar e participar de forma consciente sem falsas expectativas.",
+  "impactoMercado": "Embora a Lotomania seja uma modalidade de loteria, seu impacto direto no mercado financeiro é limitado. Porém, os movimentos do prêmio e a procura por apostas refletem comportamentos de consumo e entretenimento financeiro de pequenas apostas.",
+  "entenda": "A Lotomania é uma loteria em que se escolhem 50 números de 00 a 99. São sorteadas 20 dezenas e prêmios são pagos para acertos de zero até 20 números, com diferentes valores conforme a quantidade correta.",
+  "observar": "Fique atento aos próximos sorteios da Lotomania e ao resultado oficial para confirmar prêmios e planejar novas apostas conforme valorização do prêmio.",
+  "publico": [
+   "Iniciantes",
+   "Investidores"
+  ],
+  "angulo": "Explicamos de forma clara o sorteio e regras da Lotomania para que interessados entendam melhor como o mercado de loterias funciona e possam participar de forma informada.",
+  "gancho": "*Lotomania* prêmio e números",
+  "ideias": [
+   "Como funciona o jogo da Lotomania?",
+   "Dicas para entender os concursos da Lotomania",
+   "O que significa apostar com Surpresinha na Lotomania?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Produtos",
+  "icone": "moeda",
+  "fonte": "InfoMoney",
+  "impacto": "medio",
+  "ordem": 1,
+  "status": "nova",
+  "coletadoEm": "2026-12-09T21:23:08-03:00",
+  "url": "https://www.infomoney.com.br/consumo/lotomania-confira-o-resultado-do-concurso-3009-sorteado-nesta-quarta-feira-9/",
+  "publicadoEm": "2026-12-09T21:10:41-03:00",
+  "data": "2026-12-09",
+  "id": "2026-12-09-12"
+ },
+ {
+  "titulo": "Estudo da EQI alerta inflação acima de 6% se dólar chegar a R$ 6",
+  "resumo": "Segundo a EQI Research, a inflação pode superar 6% em 2027 se o dólar atingir R$ 6, devido a fatores internos que influenciam a desvalorização do real.",
+  "fatos": [
+   "Inflação em 2027 pode ultrapassar 6% se dólar chegar a R$ 6.",
+   "80% da desvalorização do real atribuída a fatores domésticos.",
+   "Desvalorização do real de 10% por risco-país eleva IPCA em 1,2 ponto percentual.",
+   "Valorização global do dólar de 10% eleva IPCA em 0,2 ponto percentual.",
+   "Dólar oscilou de R$ 5,04 para R$ 5,97 entre 23/10 e 23/11 de 2023.",
+   "CDS do Brasil passou de 120 para 181 pontos no mesmo período.",
+   "Em 27/11, dólar recuou para R$ 5,51 e CDS para cerca de 150 pontos.",
+   "Impacto adicional no IPCA em 12 meses estimado em 0,9 ponto percentual a R$ 5,51.",
+   "Projeção-base para IPCA 2027 é de 5,1% com dólar a R$ 5,40.",
+   "Estudo usa simulações entre 2006 e 2026 com sete variáveis econômicas."
+  ],
+  "explicacao": [
+   "A EQI Research divulgou que a inflação brasileira pode ultrapassar 6% em 2027 caso o dólar volte ao patamar de R$ 6. Esse estudo considera que cerca de 80% da recente desvalorização do real decorre de fatores internos ao Brasil, aumentando a pressão inflacionária.",
+   "O economista-chefe Stephan F. Kautz e Igor Cadilhac explicam que a origem do enfraquecimento do câmbio importa para o impacto da inflação: desvalorização por aumento do risco-país eleva o IPCA em 1,2 ponto percentual em 12 meses, enquanto o fortalecimento global do dólar eleva em 0,2.",
+   "Esse fenômeno ocorre porque a alta do dólar globalmente tende a reduzir os preços das commodities, amortecendo o impacto doméstico. Já a depreciação por fatores brasileiros não tem essa compensação, pois os preços dos alimentos e combustíveis sobem sem contrapeso externo.",
+   "Com o real se enfraquecendo de R$ 5,04 para quase R$ 6 entre outubro e novembro de 2023, e o risco país (CDS) aumentando, a EQI estuda cenários que indicam impacto inflacionário que pode variar de 0,3 a 1,1 ponto percentual. Essa pressão limita espaço para reduzir a Selic."
+  ],
+  "detalhes": [
+   "Estudo da EQI Research foi assinado por Stephan F. Kautz e Igor Cadilhac.",
+   "Movimento histórico mostra crise financeira de 2008 teve desvalorização alta, mas impacto inflacionário nulo.",
+   "Na crise de 2024, 52% da depreciação cambial foi por risco-país, com forte impacto inflacionário.",
+   "Desvalorização recente de 18,5% entre outubro e novembro tem impacto inflacionário maior por origem doméstica.",
+   "Pressão cambial em 2027 somará-se a riscos como El Niño, fim da escala 6×1 e reforma tributária.",
+   "Modelo da EQI adapta metodologia de Forbes, Hjortsoe e Nenova (2018) para calcular repasse cambial.",
+   "Estimativas usadas mais de 2 mil simulações com variáveis como câmbio, inflação e juros."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Stephan F. Kautz, economista-chefe da EQI Research",
+    "oque": "O impacto inflacionário depende da origem da desvalorização, que é maior quando causada por risco-país."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "23 de outubro a 23 de",
+    "oque": "Dólar subiu de R$ 5,04 para R$ 5,97 e CDS subiu de 120 para 181 pontos."
+   },
+   {
+    "quando": "27 de novembro de 2023",
+    "oque": "Dólar recuou para R$ 5,51 e CDS caiu para cerca de 150 pontos."
+   },
+   {
+    "quando": "2008",
+    "oque": "Crise financeira causou desvalorização de 40,9% com impacto inflacionário nulo."
+   },
+   {
+    "quando": "2024",
+    "oque": "Risco-país respondeu por 52% da desvalorização no câmbio."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "IPCA",
+    "significado": "Índice de Preços ao Consumidor Amplo, mede a inflação oficial do Brasil."
+   },
+   {
+    "termo": "CDS",
+    "significado": "Seguro de crédito que reflete a percepção de risco do país."
+   },
+   {
+    "termo": "Taxa Selic",
+    "significado": "Juros básicos da economia usados para controlar a inflação."
+   }
+  ],
+  "pergunta": "Você acha que o dólar continuará pressionando a inflação em 2027?",
+  "tamanhoTexto": 5438,
+  "numeros": [
+   {
+    "valor": "6%",
+    "rotulo": "Inflação que pode ser ultrapassada em 2027 se dólar for a R$ 6"
+   },
+   {
+    "valor": "80%",
+    "rotulo": "Fração da desvalorização do real atribuída a fatores internos"
+   },
+   {
+    "valor": "1,2 ponto percentual",
+    "rotulo": "Aumento do IPCA em 12 meses após desvalorização de 10% por risco-país"
+   },
+   {
+    "valor": "18,5%",
+    "rotulo": "Desvalorização do real entre 23/10 e 23/11 de 2023"
+   },
+   {
+    "valor": "181 pontos",
+    "rotulo": "Máximo do CDS Brasil no período de outubro a novembro de 2023"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "CDS Brasil",
+    "antes": "120 pontos em 23/10/2023",
+    "depois": "181 pontos em 23/11/2023"
+   },
+   {
+    "item": "Dólar (R$)",
+    "antes": "5,04 em 23/10/2023",
+    "depois": "5,97 em 23/11/2023"
+   }
+  ],
+  "destaque": "Inflação acima de",
+  "porQueImporta": "A inflação impacta diretamente o poder de compra e o rendimento dos investimentos. A alta do dólar causada por fatores internos, refletindo riscos domésticos, tende a pressionar os preços, complicando o cenário para investimentos e decisões financeiras no Brasil.",
+  "impactoMercado": "A pressão inflacionária e a desvalorização do real limitam o espaço para cortes da Selic, influenciando juros, câmbio e setores sensíveis, como commodities e consumo, afetando investidores que acompanham esses mercados.",
+  "entenda": "A inflação mede o aumento geral dos preços e o IPCA é o índice oficial usado no Brasil. O dólar influencia a inflação porque produtos importados ou commodities voltadas para o Brasil ficam mais caros com a moeda americana mais valorizada, especialmente se a desvalorização do real for causada por problemas internos.",
+  "observar": "Acompanhe o comportamento do dólar e do CDS, além dos relatórios do Copom e dados de inflação mensais, para entender os próximos impactos no mercado e na economia brasileira.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders",
+   "CLT",
+   "Aposentados"
+  ],
+  "angulo": "Explicar como a oscilação do dólar por fatores internos afeta a inflação e a taxa Selic, ajudando seguidores a entender riscos e cenários econômicos reais.",
+  "gancho": "*Dólar*, *Inflação* e Risco Doméstico",
+  "ideias": [
+   "Como o dólar a R$ 6 pode pressionar a inflação em 2027",
+   "Entenda o impacto do risco-país na inflação brasileira",
+   "Por que a desvalorização do real eleva preços e limita a Selic"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Inflação",
+  "icone": "grafico",
+  "fonte": "Livecoins (cripto)",
+  "impacto": "medio",
+  "ordem": 1,
+  "status": "nova",
+  "coletadoEm": "2026-12-09T21:23:08-03:00",
+  "url": "https://livecoins.com.br/dolar-a-r-6-pode-levar-inflacao-acima-de-6-em-2027-aponta-estudo-da-eqi-research/",
+  "publicadoEm": "2026-12-09T18:37:24-03:00",
+  "data": "2026-12-09",
+  "id": "2026-12-09-13"
+ },
+ {
+  "titulo": "Fed eleva juros e sinaliza mais altas em 2024 e 2025",
+  "resumo": "O Federal Reserve aumentou os juros para 4%-4,25% e prevê duas altas adicionais em 2024. Os índices de Wall Street fecharam estáveis após a decisão, refletindo incertezas sobre o ciclo de aperto monetário.",
+  "fatos": [
+   "Data da decisão: 9 de novembro de 2023",
+   "Aumento dos juros em 25 pontos-base para 4% a 4,25% ao ano",
+   "Previsão de inflação do Fed passou de 2,3% para 2,4%",
+   "Fed prevê duas novas altas nos juros em 2024",
+   "Fechamento dos índices em Wall Street: Dow Jones -0,01%, S&P 500 +0,01%, Nasdaq +0,16%",
+   "Presidente do Fed: Kevin Warsh",
+   "Declaração sobre independência do Fed em relação a Donald Trump",
+   "Mercado precifica alta de 50 pontos-base em juros já no primeiro trimestre de 2024"
+  ],
+  "explicacao": [
+   "Na quarta-feira, 9 de novembro de 2023, o Comitê Federal do Mercado Aberto (Fomc) do Federal Reserve elevou a taxa básica de juros em 0,25 ponto percentual, fixando-a entre 4% e 4,25%. A decisão foi unânime e esperada pelo mercado.",
+   "Além da alta imediata, o Fed divulgou seu Resumo de Projeções Econômicas, que incluiu a previsão de mais duas elevações nos juros para o próximo ano, aumentando a expectativa de inflação de 2,3% para 2,4%. Esse cenário reforça a continuidade do aperto monetário.",
+   "O presidente do Fed, Kevin Warsh, destacou que a economia dos EUA mantém crescimento forte, guiado pelo consumo e investimentos, mas a inflação ainda está alta e preocupa o banco central. A comunicação reforçou a independência do Fed frente ao governo americano.",
+   "Com essas informações, o mercado já precifica um aumento de 0,5 ponto percentual nos juros para o primeiro trimestre de 2024, indicando que o ciclo de alta pode se intensificar logo no início do ano."
+  ],
+  "detalhes": [
+   "O Fomc reúne-se para definir política monetária nos EUA e a decisão foi unânime na quarta-feira",
+   "O dot plot do Fed foi atualizado com a previsão de dois aumentos nos juros para 2024",
+   "Kevin Warsh citou que a economia americana mantém bom ritmo apesar da inflação elevada",
+   "Warsh ressaltou que não recebeu e-mails de Trump, confirmando independência do Fed",
+   "A reação do mercado foi de estabilidade, apesar da sinalização de mais aperto monetário",
+   "O aumento dos juros visa controlar a inflação considerada ainda alta pelo Fed",
+   "Investidores acompanharão as próximas decisões para avaliar o impacto no mercado global"
+  ],
+  "declaracoes": [
+   {
+    "quem": "Kevin Warsh, presidente do Federal Reserve",
+    "oque": "A inflação está excessivamente alta, mas o cenário econômico segue forte e o Fed age com independência."
+   },
+   {
+    "quem": "James Knightley, estrategista do ING",
+    "oque": "É difícil imaginar que o Fed não aumente os juros em janeiro, com uma possível segunda alta em março."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "9 de novembro de 2023",
+    "oque": "Fed eleva juros e divulga projeções com mais elevações previstas"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Federal Reserve (Fed)",
+    "significado": "Banco central dos EUA que define políticas monetárias, como juros."
+   },
+   {
+    "termo": "Taxa básica de juros",
+    "significado": "Juros definidos pelo banco central que influenciam toda a economia."
+   },
+   {
+    "termo": "Dot plot",
+    "significado": "Gráfico do Fed mostrando expectativas de juros para os próximos anos."
+   }
+  ],
+  "pergunta": "Como você acha que o aumento dos juros nos EUA impacta seus investimentos?",
+  "tamanhoTexto": 4351,
+  "numeros": [
+   {
+    "valor": "0,25%",
+    "rotulo": "Aumento na taxa de juros pelo Fed"
+   },
+   {
+    "valor": "4% a 4,25%",
+    "rotulo": "Faixa da nova taxa básica de juros"
+   },
+   {
+    "valor": "2,4%",
+    "rotulo": "Nova projeção de inflação do Fed para 2024"
+   },
+   {
+    "valor": "50 pontos-base",
+    "rotulo": "Possível alta nos juros no primeiro trimestre de 2024"
+   },
+   {
+    "valor": "50.735,17",
+    "rotulo": "Fechamento do Dow Jones"
+   },
+   {
+    "valor": "7.258,07",
+    "rotulo": "Fechamento do S&P 500"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "Mais duas altas",
+  "porQueImporta": "A decisão do Fed de continuar aumentando juros indica que a inflação ainda preocupa e o custo do dinheiro deve subir, afetando investimentos globais. Para quem opera ou investe, entender o cenário de juros nos EUA é essencial para avaliar riscos e oportunidades em ações, câmbio e renda fixa.",
+  "impactoMercado": "Com o Fed sinalizando mais aperto monetário, setores sensíveis a juros podem ter volatilidade, e ativos em dólar devem reagir. Isso impacta bolsas globais, commodities e moedas, exigindo atenção nas estratégias de investimento e proteção do portfólio.",
+  "entenda": "O Fed é o banco central dos EUA e define a taxa básica de juros para controlar inflação e estimular o crescimento. Quando ele aumenta os juros, o dinheiro fica mais caro, desestimulando gastos e ajudando a reduzir a alta de preços. Projeções indicam como será essa política no futuro próximo.",
+  "observar": "Fique atento às próximas reuniões do Fomc e divulgação de indicadores econômicos dos EUA, que podem confirmar ou alterar as expectativas de juros e impactar os mercados globais.",
+  "publico": [
+   "Iniciantes",
+   "Day traders",
+   "Investidores",
+   "Empresários"
+  ],
+  "angulo": "Explicamos a decisão do Fed com detalhes para que você entenda como a política de juros afeta decisões no mercado financeiro e conheça a importância de acompanhar essas notícias na faculdade Trader School.",
+  "gancho": "*Fed* endurece juros",
+  "ideias": [
+   "Como o Fed influencia os juros no mundo",
+   "Entenda o que é o dot plot do Fed",
+   "Impactos do aumento dos juros nos EUA no mercado brasileiro"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Juros",
+  "icone": "seta",
+  "fonte": "Money Times",
+  "impacto": "medio",
+  "ordem": 1,
+  "status": "nova",
+  "coletadoEm": "2026-12-09T21:23:08-03:00",
+  "url": "https://www.moneytimes.com.br/wall-street-9-12-26-lils/",
+  "publicadoEm": "2026-12-09T18:06:16-03:00",
+  "data": "2026-12-09",
+  "id": "2026-12-09-14"
+ },
+ {
+  "tipo": "sinal",
+  "slug": "fed-decision-in-march-2027",
+  "titulo": "Mercado de previsões vê 61,5% de chance de aumento de 25 bps no Fed",
+  "resumo": "Os apostadores estão precificando uma chance de 61,5% para um aumento na taxa de juros em março de 2027.",
+  "probs": [
+   {
+    "opcao": "Aumento de 25 bps",
+    "prob": 61.5
+   },
+   {
+    "opcao": "Sem alteração",
+    "prob": 34.5
+   },
+   {
+    "opcao": "Redução de 25 bps",
+    "prob": 3.0
+   },
+   {
+    "opcao": "Redução de 50+ bps",
+    "prob": 1.1
+   }
+  ],
+  "prazo": "2027-03-18",
+  "volume24h": "US$ 228 mil",
+  "fatos": [
+   "Aumento de 25 bps: 61,5%",
+   "Sem alteração: 34,5%",
+   "Redução de 25 bps: 3,0%",
+   "Redução de 50+ bps: 1,1%"
+  ],
+  "numeros": [
+   {
+    "valor": "61,5%",
+    "rotulo": "Aumento de 25 bps"
+   },
+   {
+    "valor": "34,5%",
+    "rotulo": "Sem alteração"
+   },
+   {
+    "valor": "3,0%",
+    "rotulo": "Redução de 25 bps"
+   },
+   {
+    "valor": "1,1%",
+    "rotulo": "Redução de 50+ bps"
+   }
+  ],
+  "destaque": "61,5%",
+  "gancho": "*Foco nas taxas* de juros!",
+  "entenda": "As decisões do Fed em relação aos juros influenciam a inflação e o crescimento econômico.",
+  "categoria": "Previsões",
+  "icone": "alvo",
+  "impacto": "medio",
+  "ordem": 50,
+  "fonte": "Polymarket (mercado de previsões)",
+  "url": "https://polymarket.com/event/fed-decision-in-march-2027",
+  "publicadoEm": "2026-12-09T21:23:08-03:00",
+  "horaEstimada": true,
+  "coletadoEm": "2026-12-09T21:23:08-03:00",
+  "data": "2026-12-09",
+  "status": "nova",
+  "id": "2026-12-09-p1"
+ },
+ {
+  "tipo": "sinal",
+  "slug": "fed-decisions-oct-jan",
+  "titulo": "Mercado de previsões vê 65,5% de chance de pausa, depois aumento no Fed",
+  "resumo": "Há uma expectativa de 65,5% que o Fed siga com uma pausa e depois hikes nos próximos meses.",
+  "probs": [
+   {
+    "opcao": "Pausa-Aumento-Aumento",
+    "prob": 65.5
+   },
+   {
+    "opcao": "Pausa-Aumento-Pausa",
+    "prob": 32.5
+   },
+   {
+    "opcao": "Outro",
+    "prob": 0.8
+   }
+  ],
+  "prazo": "2027-01-27",
+  "volume24h": "US$ 52 mil",
+  "fatos": [
+   "Pausa-Aumento-Aumento: 65,5%",
+   "Pausa-Aumento-Pausa: 32,5%",
+   "Outro: 0,8%"
+  ],
+  "numeros": [
+   {
+    "valor": "65,5%",
+    "rotulo": "Pausa-Aumento-Aumento"
+   },
+   {
+    "valor": "32,5%",
+    "rotulo": "Pausa-Aumento-Pausa"
+   },
+   {
+    "valor": "0,8%",
+    "rotulo": "Outro"
+   }
+  ],
+  "destaque": "65,5%",
+  "gancho": "*Expectativas de pausa* no Fed!",
+  "entenda": "Os movimentos do Fed são cruciais para os mercados financeiros, impactando juros e investimentos.",
+  "categoria": "Previsões",
+  "icone": "alvo",
+  "impacto": "medio",
+  "ordem": 50,
+  "fonte": "Polymarket (mercado de previsões)",
+  "url": "https://polymarket.com/event/fed-decisions-oct-jan",
+  "publicadoEm": "2026-12-09T21:23:08-03:00",
+  "horaEstimada": true,
+  "coletadoEm": "2026-12-09T21:23:08-03:00",
+  "data": "2026-12-09",
+  "status": "nova",
+  "id": "2026-12-09-p2"
+ },
+ {
+  "tipo": "sinal",
+  "slug": "what-price-will-bitcoin-hit-before-2027",
+  "titulo": "Mercado estima 53,5% de chance de Bitcoin a menos de 45.000 até 2027",
+  "resumo": "Os apostadores acreditam que há 53,5% de chance do preço do Bitcoin ficar abaixo de 45.000 até 2027.",
+  "probs": [
+   {
+    "opcao": "Abaixo de 45.000",
+    "prob": 53.5
+   },
+   {
+    "opcao": "Acima de 55.000",
+    "prob": 53.5
+   },
+   {
+    "opcao": "Abaixo de 40.000",
+    "prob": 23.7
+   },
+   {
+    "opcao": "Acima de 60.000",
+    "prob": 21.5
+   }
+  ],
+  "prazo": "2027-01-01",
+  "volume24h": "US$ 804 mil",
+  "fatos": [
+   "Abaixo de 45.000: 53,5%",
+   "Acima de 55.000: 53,5%",
+   "Abaixo de 40.000: 23,7%",
+   "Acima de 60.000: 21,5%"
+  ],
+  "numeros": [
+   {
+    "valor": "53,5%",
+    "rotulo": "Abaixo de 45.000"
+   },
+   {
+    "valor": "53,5%",
+    "rotulo": "Acima de 55.000"
+   },
+   {
+    "valor": "23,7%",
+    "rotulo": "Abaixo de 40.000"
+   },
+   {
+    "valor": "21,5%",
+    "rotulo": "Acima de 60.000"
+   }
+  ],
+  "destaque": "53,5%",
+  "gancho": "*Volatilidade do Bitcoin* em foco!",
+  "entenda": "Bitcoin é uma criptomoeda com grande variação de preço, influenciada por diversos fatores de mercado.",
+  "categoria": "Previsões",
+  "icone": "alvo",
+  "impacto": "medio",
+  "ordem": 50,
+  "fonte": "Polymarket (mercado de previsões)",
+  "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
+  "publicadoEm": "2026-12-09T21:23:08-03:00",
+  "horaEstimada": true,
+  "coletadoEm": "2026-12-09T21:23:08-03:00",
+  "data": "2026-12-09",
+  "status": "nova",
+  "id": "2026-12-09-p3"
+ },
+ {
   "titulo": "Senado prioriza pacote de ajuste fiscal com corte em emendas parlamentares",
   "resumo": "Senado deve votar nesta quarta o ajuste fiscal com corte previsto de R$ 10,8 bilhões em emendas para 2027. Proposta enfrenta negociações, liderada por Davi Alcolumbre e relator Camilo Santana.",
   "fatos": [
@@ -1384,41 +2783,41 @@
  {
   "tipo": "sinal",
   "slug": "swiss-national-bank-decision-in-december-2026",
-  "titulo": "Mercado de previsões vê 85.6% de chance de nenhuma mudança pelo Banco Nacional Suíço em dezembro",
-  "resumo": "É pouco provável que o Banco Nacional Suíço altere sua política monetária em dezembro, segundo os apostadores.",
+  "titulo": "Mercado vê 98,9% de chance de manutenção de juros pelo Banco Nacional Suíço",
+  "resumo": "A probabilidade de não haver alteração nas taxas pelo Banco Nacional Suíço em dezembro é de 98,9%.",
   "probs": [
    {
-    "opcao": "Sem mudança",
-    "prob": 85.6
+    "opcao": "Sem alteração",
+    "prob": 98.9
    },
    {
     "opcao": "Aumento de 25 bps",
-    "prob": 13.6
+    "prob": 1.1
    },
    {
     "opcao": "Aumento de 50+ bps",
     "prob": 0.1
    },
    {
-    "opcao": "Diminuição de 25 bps",
+    "opcao": "Redução de 25 bps",
     "prob": 0.1
    }
   ],
   "prazo": "2026-12-10",
-  "volume24h": "US$ 68 mil",
+  "volume24h": "US$ 41 mil",
   "fatos": [
-   "Sem mudança: 85,6%",
-   "Aumento de 25 bps: 13,6%",
+   "Sem alteração: 98,9%",
+   "Aumento de 25 bps: 1,1%",
    "Aumento de 50+ bps: 0,1%",
-   "Diminuição de 25 bps: 0,1%"
+   "Redução de 25 bps: 0,1%"
   ],
   "numeros": [
    {
-    "valor": "85,6%",
-    "rotulo": "Sem mudança"
+    "valor": "98,9%",
+    "rotulo": "Sem alteração"
    },
    {
-    "valor": "13,6%",
+    "valor": "1,1%",
     "rotulo": "Aumento de 25 bps"
    },
    {
@@ -1427,10 +2826,10 @@
    },
    {
     "valor": "0,1%",
-    "rotulo": "Diminuição de 25 bps"
+    "rotulo": "Redução de 25 bps"
    }
   ],
-  "destaque": "85,6%",
+  "destaque": "98,9%",
   "gancho": "*Estabilidade* esperada na Suíça",
   "entenda": "A decisão de juros do Banco Nacional Suíço pode influenciar a estabilidade econômica do país e as taxas de câmbio, afetando investimentos internacionais.",
   "categoria": "Previsões",
@@ -1443,8 +2842,9 @@
   "horaEstimada": true,
   "coletadoEm": "2026-12-08T18:35:40-03:00",
   "data": "2026-12-08",
-  "status": "nova",
-  "id": "2026-12-08-p3"
+  "status": "atualizada",
+  "id": "2026-12-08-p3",
+  "atualizadoEm": "2026-12-09T21:23:08-03:00"
  },
  {
   "titulo": "Governo anuncia pacote de R$ 100 bilhões para ajuste fiscal em 2027",
@@ -4521,53 +5921,53 @@
  {
   "tipo": "sinal",
   "slug": "fed-decision-in-january-20260729233815502",
-  "titulo": "Mercado de previsões vê 53,5% de chance de aumento de 25 bps pelo Fed em janeiro",
-  "resumo": "Expectativas de apostadores indicam possibilidade de aumento na próxima reunião, não uma previsão oficial.",
+  "titulo": "Mercado de previsões vê 67,5% de chance de aumento de 25 bps no Fed",
+  "resumo": "Os apostadores estimam que a probabilidade de um aumento de juros pelo Fed em janeiro é de 67,5%.",
   "probs": [
    {
     "opcao": "Aumento de 25 bps",
-    "prob": 53.5
+    "prob": 67.5
    },
    {
-    "opcao": "Sem mudança",
-    "prob": 40.5
-   },
-   {
-    "opcao": "Redução de 25 bps",
-    "prob": 1.7
+    "opcao": "Sem alteração",
+    "prob": 30.5
    },
    {
     "opcao": "Aumento de 50+ bps",
-    "prob": 1.5
+    "prob": 1.4
+   },
+   {
+    "opcao": "Redução de 25 bps",
+    "prob": 0.8
    }
   ],
   "prazo": "2027-01-28",
-  "volume24h": "US$ 71 mil",
+  "volume24h": "US$ 1,2 mi",
   "fatos": [
-   "Aumento de 25 bps: 53,5%",
-   "Sem mudança: 40,5%",
-   "Redução de 25 bps: 1,7%",
-   "Aumento de 50+ bps: 1,5%"
+   "Aumento de 25 bps: 67,5%",
+   "Sem alteração: 30,5%",
+   "Aumento de 50+ bps: 1,4%",
+   "Redução de 25 bps: 0,8%"
   ],
   "numeros": [
    {
-    "valor": "53,5%",
+    "valor": "67,5%",
     "rotulo": "Aumento de 25 bps"
    },
    {
-    "valor": "40,5%",
-    "rotulo": "Sem mudança"
+    "valor": "30,5%",
+    "rotulo": "Sem alteração"
    },
    {
-    "valor": "1,7%",
-    "rotulo": "Redução de 25 bps"
-   },
-   {
-    "valor": "1,5%",
+    "valor": "1,4%",
     "rotulo": "Aumento de 50+ bps"
+   },
+   {
+    "valor": "0,8%",
+    "rotulo": "Redução de 25 bps"
    }
   ],
-  "destaque": "53,5%",
+  "destaque": "67,5%",
   "gancho": "*O que esperar* em janeiro?",
   "entenda": "Decisões do Fed sobre taxas podem alterar a confiança do consumidor e o cenário econômico mais amplo.",
   "categoria": "Previsões",
@@ -4580,8 +5980,9 @@
   "horaEstimada": true,
   "coletadoEm": "2026-12-05T19:28:15-03:00",
   "data": "2026-12-05",
-  "status": "nova",
-  "id": "2026-12-05-p2"
+  "status": "atualizada",
+  "id": "2026-12-05-p2",
+  "atualizadoEm": "2026-12-09T21:23:08-03:00"
  },
  {
   "titulo": "Mercado cripto perde US$ 242 bi após alerta dos EUA sobre segurança digital",

@@ -1,13 +1,14 @@
 {
  "coleta": {
-  "ultimaColeta": "2026-12-09T03:08:31-03:00",
-  "novas": 5,
-  "atualizadas": 0,
+  "ultimaColeta": "2026-12-09T21:23:08-03:00",
+  "novas": 12,
+  "atualizadas": 2,
   "status": "ok",
-  "mensagem": "5 nova(s): Ajuste fiscal e emendas; PEC do Ajuste Fiscal; XP e as apostas para 2027.",
+  "mensagem": "12 nova(s) e 2 atualizada(s): Copom e inflação máxima; Juros e Selic no topo; Petz investe em motos elétricas.",
   "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-09T21:23:08-03:00",
    "2026-12-09T03:08:31-03:00",
    "2026-12-08T22:27:25-03:00",
    "2026-12-08T18:35:40-03:00",
@@ -18,62 +19,61 @@
    "2026-12-06T19:28:49-03:00",
    "2026-12-06T15:17:43-03:00",
    "2026-12-05T23:44:57-03:00",
-   "2026-12-05T19:28:15-03:00",
-   "2026-12-05T15:26:11-03:00"
+   "2026-12-05T19:28:15-03:00"
   ],
   "modelo": "gpt-4o-mini",
   "modeloEscrita": "gpt-4.1-mini",
-  "textosCompletos": 7
+  "textosCompletos": 12
  },
  "placar": {
   "itens": [
    {
     "k": "IBOV",
     "nome": "Ibovespa",
-    "v": "167.726",
-    "var": "-0,68%"
+    "v": "168.112",
+    "var": "+0,23%"
    },
    {
     "k": "USD",
     "nome": "Dólar comercial",
-    "v": "R$ 5,71",
-    "var": "-0,02%"
+    "v": "R$ 5,68",
+    "var": ""
    },
    {
     "k": "EUR",
     "nome": "Euro",
-    "v": "R$ 6,20",
+    "v": "R$ 6,18",
     "var": "-0,06%"
    },
    {
     "k": "BTC",
     "nome": "Bitcoin",
-    "v": "US$ 47,5 mil",
-    "var": "-0,07%"
+    "v": "US$ 50,1 mil",
+    "var": "+5,80%"
    },
    {
     "k": "SPX",
     "nome": "S&P 500",
-    "v": "7.257",
-    "var": "+0,48%"
+    "v": "7.258",
+    "var": "-1,93%"
    },
    {
     "k": "NDX",
     "nome": "Nasdaq 100",
-    "v": "26.691",
-    "var": "+0,90%"
+    "v": "26.852",
+    "var": "+0,60%"
    },
    {
     "k": "BRENT",
     "nome": "Petróleo Brent",
-    "v": "US$ 88,50",
-    "var": "+0,94%"
+    "v": "US$ 87,99",
+    "var": "-0,40%"
    },
    {
     "k": "OURO",
     "nome": "Ouro",
-    "v": "US$ 3.800,60",
-    "var": "+0,42%"
+    "v": "US$ 3.849,10",
+    "var": "+1,37%"
    },
    {
     "k": "SELIC",
@@ -88,14 +88,14 @@
     "var": ""
    }
   ],
-  "obs": "Último fechamento",
-  "hora": "qua 3h",
+  "obs": "Fechamento",
+  "hora": "qua 21h",
   "data": "2026-12-09",
-  "atualizadoEm": "2026-12-09T03:08:31-03:00",
-  "ibov": "167.726",
-  "ibovVar": "-0,68%",
-  "dolar": "R$ 5,71",
-  "dolarVar": "-0,02%",
-  "btc": "US$ 47,5 mil"
+  "atualizadoEm": "2026-12-09T21:23:08-03:00",
+  "ibov": "168.112",
+  "ibovVar": "+0,23%",
+  "dolar": "R$ 5,68",
+  "dolarVar": "",
+  "btc": "US$ 50,1 mil"
  }
 }
