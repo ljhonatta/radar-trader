@@ -1,5 +1,834 @@
 [
  {
+  "titulo": "Copom mantém Selic em 13,75% e sinaliza pausa até 2027",
+  "resumo": "O Banco Central manteve a taxa Selic em 13,75% ao ano na última reunião de 2026. Economistas projetam que os juros se mantenham nesse patamar até pelo menos meados de 2027 devido a desafios inflacionários e externos.",
+  "fatos": [
+   "Copom manteve a Selic em 13,75% ao ano em 9 de julho de 2026.",
+   "Decisão unânime dos sete membros do Comitê.",
+   "Foi a segunda reunião consecutiva sem mudança após cinco cortes iniciados em março.",
+   "Inflação projetada pelo BC para o segundo trimestre de 2028 subiu de 3,5% para 3,6%.",
+   "Banco Central projeta IPCA de 5,5% em 2026 e 5,1% em 2027, acima do teto da meta de 4,5%.",
+   "Mercado projeta inflação de 5,2% em 2026 e 5,3% em 2027.",
+   "Fed elevou juros em 0,25 ponto percentual para faixa entre 4% e 4,25% em decisão também unânime.",
+   "Copom enfatiza ‘serenidade e cautela’ diante do cenário interno e externo desafiador.",
+   "Gabriel Galípolo é presidente do Banco Central desde início de 2025.",
+   "Próxima reunião do Copom será em 26 e 27 de janeiro de 2027."
+  ],
+  "explicacao": [
+   "Em 9 de julho de 2026, o Comitê de Política Monetária (Copom) do Banco Central decidiu por unanimidade manter a taxa básica de juros, a Selic, em 13,75% ao ano. Esta foi a segunda reunião consecutiva sem alterações após cinco cortes seguidos iniciados em março.",
+   "O colegiado justificou a decisão pela inflação persistente acima do teto da meta, o cenário externo adverso, incluindo os conflitos no Oriente Médio que pressionam os preços do petróleo, e a volatilidade global causada pelas políticas monetárias duras nos países avançados. A atividade econômica brasileira desacelerou, sobretudo nos setores mais cíclicos.",
+   "Para o mercado, a Selic em patamar “substancialmente contracionista” e a desaceleração da economia indicam uma postura cautelosa. Analistas da XP e da Warren indicam que a taxa deve se manter estável até junho de 2027, quando o Copom pode iniciar um novo ciclo de cortes, dependendo da evolução dos choques de oferta e da inflação.",
+   "Agora, o Banco Central irá acompanhar cuidadosamente os próximos dados econômicos e a evolução das expectativas de inflação, cuja projeção para o segundo trimestre de 2028 foi elevada para 3,6%, além de monitorar os riscos fiscais do país para decidir os próximos passos da política monetária."
+  ],
+  "detalhes": [
+   "Quem: Copom do Banco Central, presidido por Gabriel Galípolo.",
+   "Quanto: Selic mantida em 13,75% ao ano.",
+   "Quando: Decisão em 9 de julho de 2026, última reunião do ano.",
+   "Onde: Brasília, reunião do Comitê de Política Monetária.",
+   "Como: Decisão unânime dos membros do Copom.",
+   "Contexto: Ciclo de cortes interrompido em novembro de 2025 após cinco reduções consecutivas.",
+   "Comparação: Projeção do IPCA para 2028 frente ao boletim anterior de novembro de 2025."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Caio Megale, economista-chefe da XP",
+    "oque": "Comunicado reforça postura de 'esperar para ver', sem sinalização clara de alta ou corte."
+   },
+   {
+    "quem": "Cláudio Ferraz, economista-chefe da Galapagos Capital",
+    "oque": "Comunicado valida cenário de manutenção e pausa estendida da Selic, próximos movimentos dependem dos dados."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "9 de julho de 2026",
+    "oque": "Copom mantém a Selic em 13,75% ao ano."
+   },
+   {
+    "quando": "26 a 27 de janeiro de",
+    "oque": "Próxima reunião do Copom para avaliar política monetária."
+   },
+   {
+    "quando": "Março a setembro de 2026",
+    "oque": "Copom promove cinco cortes consecutivos na Selic."
+   },
+   {
+    "quando": "Novembro de 2025",
+    "oque": "Interrupção do ciclo de baixos juros, Selic voltou a subir para 15%."
+   },
+   {
+    "quando": "2026/07",
+    "oque": "Fed eleva juros nos EUA pela segunda vez no ano."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Selic",
+    "significado": "Taxa básica de juros definida pelo Banco Central."
+   },
+   {
+    "termo": "Copom",
+    "significado": "Comitê que determina a política monetária e a taxa Selic."
+   },
+   {
+    "termo": "IPCA",
+    "significado": "Índice Nacional de Preços ao Consumidor Amplo, mede inflação."
+   }
+  ],
+  "pergunta": "Você acha que a Selic vai cair em 2027 ou continuará estável?",
+  "tamanhoTexto": 14562,
+  "numeros": [
+   {
+    "valor": "13,75%",
+    "rotulo": "Selic mantida pelo Copom ao ano"
+   },
+   {
+    "valor": "5,5%",
+    "rotulo": "Projeção de inflação para 2026 pelo BC"
+   },
+   {
+    "valor": "5,1%",
+    "rotulo": "Projeção de inflação para 2027 pelo BC"
+   },
+   {
+    "valor": "3,6%",
+    "rotulo": "Projeção do IPCA para segundo trimestre de 2028"
+   },
+   {
+    "valor": "0,25 ponto percentual",
+    "rotulo": "Alta da taxa de juros pelo Fed dos EUA em reunião recente"
+   },
+   {
+    "valor": "15%",
+    "rotulo": "Selic em início de 2026, maior em quase duas décadas"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "Projeção IPCA segundo trimestre 2028",
+    "antes": "3,5%",
+    "depois": "3,6%"
+   },
+   {
+    "item": "Projeção de inflação para 2027 no Focus",
+    "antes": "4,7%",
+    "depois": "5,1%"
+   }
+  ],
+  "destaque": "Selic em 13,75%",
+  "porQueImporta": "Manter a Selic alta reflete o compromisso do Banco Central em controlar a inflação mesmo diante da desaceleração econômica, impactando o custo do crédito e o retorno de investimentos, o que afeta diretamente as decisões de investidores e operadores no mercado financeiro.",
+  "impactoMercado": "A decisão de pausar a redução dos juros poderá manter a atratividade dos títulos de renda fixa atrelados à inflação e afetar segmentos sensíveis a crédito, como consumo e setores cíclicos, além de influenciar o câmbio e as expectativas para investimentos no Brasil.",
+  "entenda": "A Selic é a taxa básica de juros usada pelo Banco Central para controlar a inflação. Subir os juros tende a conter o consumo e a pressão inflacionária, enquanto reduzi-los estimula a economia. O Copom avalia dados para decidir a taxa, que impacta todos os empréstimos, financiamentos e investimentos do país.",
+  "observar": "Fique atento à próxima reunião do Copom em janeiro de 2027 e à divulgação da ata para observar sinais de mudança na política monetária, assim como aos dados de inflação e atividade econômica que podem influenciar a Selic.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders"
+  ],
+  "angulo": "Entenda como a decisão do Copom influencia a Selic e consequentemente o custo dos investimentos, mostrando a importância de acompanhar políticas monetárias para operar melhor no mercado financeiro.",
+  "gancho": "Selic, *Copom* e juros *2027*",
+  "ideias": [
+   "Por que a Selic está parada em 13,75%?",
+   "Como a inflação afeta a decisão do Copom?",
+   "O que esperar dos juros em 2027?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories",
+   "Reels"
+  ],
+  "categoria": "Juros",
+  "icone": "seta",
+  "fonte": "InvestNews; Suno Notícias; G1 Economia",
+  "impacto": "alto",
+  "ordem": 2,
+  "status": "nova",
+  "coletadoEm": "2026-12-10T02:56:43-03:00",
+  "url": "https://investnews.com.br/investimentos/copom-mantem-selic-em-1375-ao-ano/",
+  "publicadoEm": "2026-12-09T19:15:12-03:00",
+  "data": "2026-12-09",
+  "id": "2026-12-10-01"
+ },
+ {
+  "titulo": "Relator prevê repasse direto de leilões do pré-sal a fundo privado",
+  "resumo": "Senador Camilo Santana propõe que leilões do pré-sal financiem fundo privado sem passar pelo Orçamento. A medida amplia fontes do Fundo de Investimentos Estruturantes para ampliar investimentos.",
+  "fatos": [
+   "Relator da PEC do ajuste fiscal: senador Camilo Santana (PT-CE).",
+   "Empresas arrematantes do pré-sal devem repassar valores diretamente a fundo privado.",
+   "Fundo chama-se Fundo de Investimentos Estruturantes.",
+   "Medida elimina passagem dos recursos pelo Orçamento da União.",
+   "Anteriormente, fundo seria financiado só por aportes e rendimentos orçamentários.",
+   "Flexibilização permite uso da economia de gastos em outras despesas prioritárias além do fundo.",
+   "Pelo menos 50% da economia total deve ir para melhora do resultado primário enquanto dívida aumenta em relação ao PIB.",
+   "Fundo terá patrimônio próprio e será supervisionado pelo Tribunal de Contas da União.",
+   "Áreas contempladas incluem desenvolvimento tecnológico, infraestrutura, agricultura sustentável e segurança alimentar.",
+   "Fundo pode dar financiamentos não reembolsáveis, garantias, transferências a bancos públicos e pagar obrigações da União."
+  ],
+  "explicacao": [
+   "O senador Camilo Santana, relator da PEC do ajuste fiscal, incluiu no parecer a previsão de que empresas vencendo leilões do pré-sal repassem recursos diretamente ao fundo privado previsto pelo governo, sem passar pelo Orçamento da União.",
+   "Essa medida amplia as fontes de financiamento do Fundo de Investimentos Estruturantes, que inicialmente receberia apenas aportes orçamentários e rendimentos financeiros, para receber os recursos desses leilões também.",
+   "Além disso, o relator flexibilizou a destinação dos recursos economizados com contenção de gastos, permitindo que parte da economia possa ser usada para outras despesas prioritárias, mantendo a preferência pelo fundo e a exigência de destinar ao menos metade para melhora do resultado primário enquanto a dívida cresce.",
+   "O fundo terá patrimônio próprio, será fiscalizado pelo TCU, terá regras definidas por lei e financiará projetos prioritários em áreas como tecnologia, infraestrutura, sustentabilidade e segurança alimentar. O novo modelo visa ampliar e flexibilizar as fontes e o uso dos recursos do fundo para impulsionar investimentos estruturantes."
+  ],
+  "detalhes": [
+   "Quem: senador Camilo Santana, relator da PEC do ajuste fiscal.",
+   "O que: repasse direto de recursos de leilões do pré-sal para fundo privado, sem passar pelo Orçamento.",
+   "Por que: ampliar fontes de financiamento do fundo e flexibilizar uso da economia gerada por contenção de despesas.",
+   "Quando: parecer do relator divulgado em 9/12/2026.",
+   "Como: fundo terá patrimônio próprio, fiscalização do TCU, regras definidas por lei e poderá financiar vários setores estratégicos.",
+   "Comparação: modelo anterior limitava os recursos do fundo aos aportes do governo e rendimentos financeiros.",
+   "Contexto: proposta busca equilibrar ajuste fiscal e estímulo a investimentos estruturantes no país."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Senador Camilo Santana (PT-CE), relator da PEC do ajuste fiscal",
+    "oque": "Alterações visam ampliar fontes e flexibilizar uso dos recursos do Fundo de Investimentos Estruturantes."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "09/12/2026",
+    "oque": "Relator da PEC apresenta parecer com mudanças no financiamento do fundo"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "PEC (Proposta de Emenda à",
+    "significado": "Alteração formal na Constituição do Brasil."
+   },
+   {
+    "termo": "Orçamento da União",
+    "significado": "Planejamento anual das receitas e despesas do governo federal."
+   },
+   {
+    "termo": "Fundo de Investimentos Estruturantes",
+    "significado": "Fundo para financiar projetos estratégicos importantes no Brasil."
+   }
+  ],
+  "pergunta": "Como você vê o impacto do fundo privado para investimentos do pré-sal no Brasil?",
+  "tamanhoTexto": 3490,
+  "numeros": [
+   {
+    "valor": "50%",
+    "rotulo": "mínimo da economia para melhora do resultado primário enquanto dívida cresce"
+   },
+   {
+    "valor": "9/12/2026",
+    "rotulo": "data do parecer do relator da PEC"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "Fontes de recursos do fundo",
+    "antes": "aportes orçamentários e rendimentos financeiros",
+    "depois": "inclui repasses diretos de leilões do pré-sal"
+   }
+  ],
+  "destaque": "repasse direto de",
+  "porQueImporta": "A mudança permite ampliar e diversificar as fontes de financiamento do Fundo de Investimentos Estruturantes, vital para o impulso de projetos estratégicos no país. Para quem investe, entender esse fundo ajuda a captar como o governo planeja viabilizar investimentos cruciais sem aumentar gastos no orçamento público.",
+  "impactoMercado": "A proposta pode influenciar setores ligados a tecnologia, infraestrutura, energia e agricultura, considerados prioritários para aplicação dos recursos do fundo. A desvinculação do orçamento pode gerar mais agilidade nos investimentos, afetando expectativas sobre infraestrutura e inovação, o que interessa para investidores de fundos e empresas desses segmentos.",
+  "entenda": "O Fundo de Investimentos Estruturantes é um mecanismo que reunirá recursos para financiar grandes projetos em áreas estratégicas do país, como tecnologia e sustentabilidade. Ao receber diretamente dinheiro de leilões do pré-sal, ele terá mais recursos próprios, sem depender só do orçamento público, o que pode acelerar os investimentos no médio prazo.",
+  "observar": "Fique atento a futuras votações da PEC no Congresso e à regulamentação legal do fundo, que definirá governança e execução dos projetos.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Empresários"
+  ],
+  "angulo": "A notícia mostra como o governo planeja financiar investimentos estruturantes com novo modelo, despertando interesse para entender fundos públicos privados e o mercado fiscal.",
+  "gancho": "*Pré-sal* e *Fundo* Privado",
+  "ideias": [
+   "Entenda o novo fundo privado do pré-sal",
+   "Como o pré-sal financiará investimentos estruturantes",
+   "Impactos da PEC fiscal no mercado de investimentos"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Política monetária",
+  "icone": "escudo",
+  "fonte": "Valor Econômico",
+  "impacto": "medio",
+  "ordem": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-10T02:56:43-03:00",
+  "url": "https://valor.globo.com/politica/noticia/2026/12/09/relator-da-pec-fiscal-prev-repasse-direto-de-leiles-do-pr-sal-a-fundo-privado-de-investimentos.ghtml",
+  "publicadoEm": "2026-12-09T22:56:31-03:00",
+  "data": "2026-12-09",
+  "id": "2026-12-10-02"
+ },
+ {
+  "titulo": "Senado adia votação da PEC que prevê corte em emendas parlamentares",
+  "resumo": "Senado adiou para 10 de agosto a votação da PEC do ajuste fiscal, que prevê corte de emendas parlamentares. A proposta estima reduzir despesas em R$ 78,4 bilhões em 2027 para conter a dívida pública.",
+  "fatos": [
+   "A PEC faz parte do pacote de ajuste fiscal do governo Lula.",
+   "A votação foi adiada para quinta-feira, 10 de agosto.",
+   "Impacto previsto nas despesas é de R$ 78,4 bilhões em 2027.",
+   "No total, o impacto esperado até 2030 é de R$ 297,8 bilhões.",
+   "O relator Camilo Santana propôs reduzir o corte em emendas de 30% para 10%.",
+   "Emendas parlamentares podem ser cortadas se a dívida pública subir em relação ao PIB.",
+   "A proposta inclui gatilhos automáticos para controle de gastos.",
+   "Alcolumbre encerrou discussão em primeiro turno e suspendeu sessão.",
+   "Relatório permite financiamento eleitoral por doações de pessoas jurídicas.",
+   "Calendário especial de votação foi aprovado no Senado."
+  ],
+  "explicacao": [
+   "O Senado discutiu em 9 de agosto a Proposta de Emenda à Constituição (PEC) que integra o pacote de ajuste fiscal do governo. A PEC estabelece mecanismos, chamados gatilhos, que reduzem gastos públicos caso a dívida cresça em relação ao PIB. A votação foi adiada para 10 de agosto pelo presidente do Senado, Davi Alcolumbre.",
+   "O principal ponto da PEC é o corte nas emendas parlamentares, que são recursos direcionados por deputados e senadores para obras e serviços públicos. Inicialmente, a redução prevista era de 30%, mas o relator, senador Camilo Santana (PT-CE), propôs reduzir esse corte para 10%, buscando flexibilizar o texto conforme negociações no Congresso.",
+   "O impacto estimado dessa medida e de outras na PEC é de R$ 78,4 bilhões nas despesas em 2027 e R$ 297,8 bilhões até 2030. Essa contenção de gastos tem o objetivo de controlar o avanço da dívida pública, evitando descontrole fiscal e preservando o equilíbrio das contas públicas brasileiras.",
+   "Após a aprovação no Senado, a PEC seguirá para análise na Câmara dos Deputados. O governo e o Congresso continuam negociando o texto, principalmente sobre o percentual do corte das emendas parlamentares e outras medidas de ajuste, além da permissão para financiamento eleitoral por pessoas jurídicas incluída pelo relator."
+  ],
+  "detalhes": [
+   "Quem: Senado brasileiro e relator senador Camilo Santana (PT-CE).",
+   "Quanto: R$ 78,4 bilhões de impacto nas despesas em 2027.",
+   "Quando: discussão em 9 de agosto, votação adiada para 10 de agosto.",
+   "Como: corte de até 10% nas emendas parlamentares emitido por gatilhos que monitorem a dívida pública.",
+   "Onde: Senado Federal do Brasil.",
+   "Contexto: pacote fiscal do governo Lula para conter avanço da dívida pública e reequilibrar orçamento.",
+   "Comparação: corte de emendas reduzido de 30% para 10% pelo relator."
+  ],
+  "declaracoes": [
+   {
+    "quem": "senador Camilo Santana (PT-CE)",
+    "oque": "Propôs reduzir corte de 30% para 10% nas emendas em caso de alta da dívida."
+   },
+   {
+    "quem": "Camilo Santana (PT-CE)",
+    "oque": "Autorizou financiamento eleitoral por doações de pessoas jurídicas para ampliar fontes."
+   },
+   {
+    "quem": "Davi Alcolumbre (União-AP)",
+    "oque": "Anunciou adiamento da votação da PEC para quinta-feira."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "8 de agosto",
+    "oque": "Líder do governo Paulo Pimenta sinaliza negociação sobre redução de emendas."
+   },
+   {
+    "quando": "9 de agosto",
+    "oque": "Senado inicia discussão da PEC de ajuste fiscal."
+   },
+   {
+    "quando": "9 de agosto",
+    "oque": "Sessão é suspensa e votação adiada para 10 de agosto."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Emendas parlamentares",
+    "significado": "Recursos destinados por parlamentares para obras e serviços locais."
+   },
+   {
+    "termo": "PEC (Proposta de Emenda à",
+    "significado": "Alteração formal na Constituição Federal, que precisa ser aprovada pelo Congresso."
+   },
+   {
+    "termo": "Dívida pública",
+    "significado": "Total que o governo deve a credores internos e externos."
+   }
+  ],
+  "pergunta": "O que você acha do corte nas emendas para controlar gastos públicos?",
+  "tamanhoTexto": 4311,
+  "numeros": [
+   {
+    "valor": "78,4 bilhões",
+    "rotulo": "Impacto estimado nas despesas em 2027"
+   },
+   {
+    "valor": "297,8 bilhões",
+    "rotulo": "Impacto estimado nas despesas até 2030"
+   },
+   {
+    "valor": "30%",
+    "rotulo": "Corte inicial previsto para emendas parlamentares"
+   },
+   {
+    "valor": "10%",
+    "rotulo": "Corte proposto pelo relator para emendas parlamentares"
+   },
+   {
+    "valor": "52x23",
+    "rotulo": "Aprovação simbólica do calendário especial no Senado"
+   },
+   {
+    "valor": "10h do dia 10 de agosto",
+    "rotulo": "Horário da retomada da votação da PEC no Senado"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "Corte nas emendas parlamentares",
+    "antes": "30%",
+    "depois": "10%"
+   }
+  ],
+  "destaque": "R$ 78,4 bilhões",
+  "porQueImporta": "A PEC busca conter o crescimento da dívida pública brasileira, assegurando maior controle fiscal. Para quem investe, isso significa um ambiente macroeconômico mais estável e previsível, essencial para decisões financeiras e valores dos ativos no mercado.",
+  "impactoMercado": "A redução de gastos públicos e cortes nas emendas podem afetar especialmente setores ligados a obras e serviços públicos. O ajuste também influencia expectativas de juros e crédito ao reforçar a tentativa do governo em equilibrar as contas públicas.",
+  "entenda": "Emendas parlamentares são recursos que deputados e senadores destinam para ações em suas regiões, como saúde e infraestrutura. A PEC cria gatilhos, que, ao perceberem aumento da dívida, reduzem automaticamente esses recursos para garantir o controle dos gastos públicos.",
+  "observar": "Fique atento à retomada da votação no Senado no dia 10 de agosto. Após aprovação, a PEC irá para a Câmara. O andamento e o desfecho das negociações podem influenciar o impacto final nas emendas e nos gastos públicos.",
+  "publico": [
+   "Investidores",
+   "Iniciantes",
+   "Empresários"
+  ],
+  "angulo": "Entenda como decisões no Congresso sobre gastos públicos impactam a economia e o mercado financeiro. Conheça os mecanismos de ajuste fiscal para estar melhor preparado ao operar ou investir.",
+  "gancho": "*PEC* e *corte* nas emendas",
+  "ideias": [
+   "O que são emendas parlamentares e por que impactam o mercado?",
+   "Como a PEC do ajuste fiscal pode afetar os gastos públicos?",
+   "Por que o Senado adiou a votação da PEC e o que muda para você?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Política monetária",
+  "icone": "escudo",
+  "fonte": "G1 Economia",
+  "impacto": "medio",
+  "ordem": 6,
+  "status": "nova",
+  "coletadoEm": "2026-12-10T02:56:43-03:00",
+  "url": "https://g1.globo.com/politica/ao-vivo/senado-pec-ajuste-fical.ghtml",
+  "publicadoEm": "2026-12-10T01:11:44-03:00",
+  "data": "2026-12-10",
+  "id": "2026-12-10-03"
+ },
+ {
+  "titulo": "STF retoma julgamento da denúncia contra Juscelino Filho em 15 de dezembro",
+  "resumo": "Primeira Turma do STF vai decidir se denúncia contra ex-ministro Juscelino Filho vira ação penal. Ele é acusado de liderar esquema de desvio de R$ 5 milhões em emendas parlamentares.",
+  "fatos": [
+   "Julgamento do caso marcado para 15 de dezembro de 2026.",
+   "Denúncia apresentada pela PGR em abril de 2025.",
+   "Valor do suposto desvio estimado em R$ 5 milhões.",
+   "Esquema envolvia recursos da Codevasf no Maranhão.",
+   "Juscelino Filho é ex-ministro das Comunicações e deputado reeleito.",
+   "Pedido de destaque do ministro Cristiano Zanin interrompeu julgamento virtual em 22 de novembro de 2026.",
+   "Crimes atribuídos incluem corrupção ativa e peculato.",
+   "Antes da denúncia, Juscelino deixou o Ministério das Comunicações.",
+   "Obras alvo do esquema são de pavimentação em Vitorino Freire, Maranhão.",
+   "Defesa alega falta de acesso completo às provas e nulidade do processo."
+  ],
+  "explicacao": [
+   "A Primeira Turma do Supremo Tribunal Federal (STF) terá sessão presencial em 15 de dezembro para julgar o recebimento da denúncia contra Juscelino Filho, ex-ministro das Comunicações e deputado federal reeleito. A ação por desvio de emendas estava em julgamento virtual, suspenso por pedido de destaque em 22 de novembro.",
+   "A denúncia foi apresentada em abril de 2025 pela Procuradoria-Geral da República (PGR). Juscelino é acusado de chefiar um esquema de desvio de pelo menos R$ 5 milhões ligado à Companhia de Desenvolvimento dos Vales do São Francisco da Parnaíba (Codevasf) em obras no Maranhão, cidade governada pela irmã do ministro na época.",
+   "No julgamento, os ministros da Primeira Turma avaliarão apenas se existem indícios suficientes para abrir processo penal contra Juscelino, sem decidir o mérito da acusação. Anteriormente, o relator votou a favor do recebimento da denúncia por crimes como corrupção ativa, peculato, fraude licitatória e organização criminosa.",
+   "A defesa do ex-ministro nega as acusações, alegando atuação legítima e contestando a validade das provas, especialmente a quebra de sigilo telemático sem autorização judicial. O próximo passo será a retomada do julgamento presencial para definir a abertura da ação penal."
+  ],
+  "detalhes": [
+   "Juscelino Filho foi ministro no governo Lula antes de ser acusado.",
+   "A cidade de Vitorino Freire era administrada pela irmã do então ministro.",
+   "O julgamento estava em formato virtual antes do pedido de destaque.",
+   "Relator da Primeira Turma é o ministro que votou pelo recebimento da denúncia.",
+   "Denúncia envolve esquema criminoso que desviou emendas parlamentares.",
+   "Defesa acusa quebra ilegal de sigilo telemático sem autorização judicial.",
+   "Além de Juscelino, outras cinco pessoas também foram denunciadas."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Defesa de Juscelino Filho",
+    "oque": "Negou participação no esquema e questionou legalidade das provas."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "abril de 2025",
+    "oque": "PGR apresentou denúncia contra Juscelino Filho."
+   },
+   {
+    "quando": "22 de novembro de 2026",
+    "oque": "Pedido de destaque suspendeu julgamento virtual na Primeira Turma do STF."
+   },
+   {
+    "quando": "15 de dezembro de 2026",
+    "oque": "Julgamento presencial do recebimento da denúncia será retomado."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Denúncia",
+    "significado": "Acusação formal apresentada pela PGR contra alguém."
+   },
+   {
+    "termo": "Recebimento da denúncia",
+    "significado": "Decisão de aceitar a acusação para processo penal."
+   },
+   {
+    "termo": "Pedido de destaque",
+    "significado": "Requerimento para discutir caso em sessão presencial."
+   }
+  ],
+  "pergunta": "O que você acha do impacto político dessas denúncias no mercado?",
+  "tamanhoTexto": 2801,
+  "numeros": [
+   {
+    "valor": "R$ 5 milhões",
+    "rotulo": "valor estimado do desvio nas emendas"
+   },
+   {
+    "valor": "15 de dezembro de 2026",
+    "rotulo": "data da retomada do julgamento"
+   },
+   {
+    "valor": "abril de 2025",
+    "rotulo": "data da denúncia da PGR"
+   },
+   {
+    "valor": "22 de novembro de 2026",
+    "rotulo": "data do pedido de destaque que suspendeu julgamento virtual"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "R$ 5 milhões",
+  "porQueImporta": "Essa decisão é importante porque define se Juscelino Filho vai se tornar réu, o que pode afetar sua carreira política e a confiança em emendas parlamentares. Para investidores, envolve riscos reputacionais e possíveis impactos em projetos públicos financeiros relacionados.",
+  "impactoMercado": "O desdobramento do caso pode influenciar setores ligados a obras públicas e fundos que aplicam recursos em infraestrutura. A reputação dos políticos envolvidos afeta o ambiente de investimentos no Brasil, especialmente no mercado de projetos vinculados ao setor público.",
+  "entenda": "O STF analisa se há indícios suficientes para abrir um processo penal contra um político, o que significa transformá-lo em réu formalmente. Essa etapa é preliminar e não define culpabilidade, apenas a possibilidade de julgamento judicial do caso.",
+  "observar": "Fique atento ao julgamento em 15 de dezembro, que define abertura do processo penal. Acompanhe também possíveis desdobramentos na Justiça e reações políticas para entender consequências.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders"
+  ],
+  "angulo": "Entenda como decisões do STF sobre denúncias políticas interferem no mercado e na confiança dos investidores, relacionando política e finanças com linguagem acessível.",
+  "gancho": "*STF* e *corrupção* no mercado",
+  "ideias": [
+   "Como funciona o recebimento da denúncia no STF?",
+   "O que impactos políticos significam para investidores?",
+   "Entenda o caso Juscelino Filho e o mercado financeiro"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Política monetária",
+  "icone": "escudo",
+  "fonte": "Valor Econômico",
+  "impacto": "medio",
+  "ordem": 7,
+  "status": "nova",
+  "coletadoEm": "2026-12-10T02:56:43-03:00",
+  "url": "https://valor.globo.com/politica/noticia/2026/12/09/primeira-turma-do-stf-retomara-julgamento-de-denuncia-contra-juscelino-filho.ghtml",
+  "publicadoEm": "2026-12-09T21:53:21-03:00",
+  "data": "2026-12-09",
+  "id": "2026-12-10-04"
+ },
+ {
+  "titulo": "IFIX recua 0,71% e fecha abaixo de 3.550 pontos nesta quarta-feira",
+  "resumo": "O IFIX fechou em 3.544,28 pontos nesta quarta (9), queda de 0,71%, pressionado pelo BTG Pactual Agro Logística. O índice atingiu máxima de 3.574,23 no início do pregão e perdeu força ao longo do dia.",
+  "fatos": [
+   "IFIX fechou em 3.544,28 pontos na quarta-feira (9)",
+   "Queda de 0,71% ou 25,21 pontos em relação ao fechamento anterior",
+   "Máxima intradiária de 3.574,23 pontos no início do pregão",
+   "BTG Pactual Agro Logística (BTAL11) caiu 3,90%, fechando a R$ 75,50",
+   "Maxi Renda (MXRF11) teve 1,49 milhão de cotas negociadas e caiu 0,69%",
+   "Suno Energias Limpas (SNEL11) negociou 1,37 milhão de cotas e caiu 0,89%",
+   "Capitânia Securities II (CPTS11) recuou 1,02% com 1,06 milhão de cotas negociadas",
+   "Zagros Renda Imobiliária (GGRC11) caiu 0,74%, com quase 1 milhão de cotas negociadas",
+   "Kinea Securities (KNSC11) caiu 1,45% com 749,46 mil cotas negociadas",
+   "Índice recuperou parte das perdas, fechando 11,50 pontos acima da mínima do dia"
+  ],
+  "explicacao": [
+   "O IFIX, índice que representa fundos imobiliários negociados na B3, fechou a sessão da quarta-feira (9) em 3.544,28 pontos, com queda de 0,71% em relação ao pregão anterior. Logo na abertura, o índice chegou a 3.574,23 pontos, mas perdeu força durante o dia.",
+   "A principal causa da queda foi a forte desvalorização do fundo BTG Pactual Agro Logística (BTAL11), que recuou 3,90%, o maior impacto negativo na sessão. Outros fundos também registraram desvalorizações, como Maxi Renda, Suno Energias Limpas e Capitânia Securities II.",
+   "Esse movimento indica uma pressão vendedora nos fundos imobiliários nesse dia, o que levou o IFIX a recuar. O índice oscila conforme as variações nos preços das cotas dos fundos que o compõem, refletindo a percepção de risco e retorno dos investidores.",
+   "A carteira de fundos que compõe o IFIX para 2027 pode ser atualizada ainda hoje, o que pode influenciar a composição e o desempenho do índice nos próximos meses, tornando importante acompanhar as mudanças e recomendações dos analistas."
+  ],
+  "detalhes": [
+   "Data do pregão: quarta-feira, 9",
+   "Índice IFIX representa fundos imobiliários da B3",
+   "Abertura do IFIX em 3.570,07 pontos",
+   "Mínima do dia foi 3.532,78 pontos após as 16h",
+   "BTG Pactual Agro Logística foi o fundo com pior desempenho da sessão",
+   "Carteira do IFIX para 2027 pode ser divulgada ainda hoje à noite",
+   "Principais fundos negociados e seus volumes e variações"
+  ],
+  "declaracoes": [],
+  "cronologia": [
+   {
+    "quando": "9 de novembro",
+    "oque": "IFIX abre o pregão em 3.570,07 pontos"
+   },
+   {
+    "quando": "9 de novembro, início do pregão",
+    "oque": "IFIX atinge máxima de 3.574,23 pontos"
+   },
+   {
+    "quando": "9 de novembro, após as 16h",
+    "oque": "IFIX chega à mínima de 3.532,78 pontos"
+   },
+   {
+    "quando": "9 de novembro, final da sessão",
+    "oque": "IFIX fecha em 3.544,28 pontos"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "IFIX",
+    "significado": "Índice que representa fundos imobiliários negociados na B3"
+   },
+   {
+    "termo": "FII",
+    "significado": "Fundo de Investimento Imobiliário, que reúne investidores para aplicar em imóveis"
+   }
+  ],
+  "pergunta": "Você já investe em fundos imobiliários ou pretende começar?",
+  "tamanhoTexto": 2053,
+  "numeros": [
+   {
+    "valor": "3.544,28",
+    "rotulo": "Fechamento do IFIX na quarta-feira"
+   },
+   {
+    "valor": "-0,71%",
+    "rotulo": "Variação percentual do IFIX no dia"
+   },
+   {
+    "valor": "3.574,23",
+    "rotulo": "Máxima intradiária do IFIX"
+   },
+   {
+    "valor": "3.532,78",
+    "rotulo": "Mínima intradiária do IFIX"
+   },
+   {
+    "valor": "3,90%",
+    "rotulo": "Queda do BTG Pactual Agro Logística (BTAL11)"
+   },
+   {
+    "valor": "R$ 75,50",
+    "rotulo": "Preço de fechamento do BTAL11"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "0,71%",
+  "porQueImporta": "O desempenho do IFIX afeta investidores em fundos imobiliários, já que indica o movimento coletivo desses ativos no mercado. Entender quedas e altas ajuda a acompanhar riscos e oportunidades, além de antecipar mudanças na carteira oficial do índice para 2027.",
+  "impactoMercado": "Quedas em fundos imobiliários pressionam o IFIX e refletem maior cautela no setor, o que pode influenciar negociações, liquidez e decisão de investidores para ativos imobiliários listados na B3.",
+  "entenda": "O IFIX é um índice que acompanha os principais fundos imobiliários da bolsa brasileira. Ele varia conforme o preço das cotas desses fundos, mostrando a saúde e tendência desse segmento para investidores que aplicam em imóveis via mercado financeiro.",
+  "observar": "Fique atento à divulgação da carteira oficial do IFIX para 2027, prevista para hoje à noite, e acompanhe como isso pode alterar a composição e os rendimentos do índice.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders"
+  ],
+  "angulo": "Mostre o impacto das variações do IFIX para o investidor entender os movimentos do mercado de fundos imobiliários e a importância de acompanhar as atualizações da carteira oficial.",
+  "gancho": "*IFIX* cai e impacta fundos imobiliários",
+  "ideias": [
+   "O que move o IFIX? Entenda o que afeta o índice",
+   "Desempenho do BTG Pactual Agro Logística e efeito no IFIX",
+   "Como acompanhar o IFIX para melhorar sua estratégia de FIIs"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "FIIs",
+  "icone": "queda",
+  "fonte": "Suno Notícias",
+  "impacto": "medio",
+  "ordem": 9,
+  "status": "nova",
+  "coletadoEm": "2026-12-10T02:56:43-03:00",
+  "url": "https://www.suno.com.br/noticias/ifix-fecha-em-queda-perde-3550-pontos/",
+  "publicadoEm": "2026-12-09T18:43:48-03:00",
+  "data": "2026-12-09",
+  "id": "2026-12-10-05"
+ },
+ {
+  "titulo": "Dólar cai 0,70% e fica abaixo de R$ 5,70 com decisão do Fed",
+  "resumo": "O dólar fechou em R$ 5,6843 nesta quarta (9), em queda de 0,70%, enquanto o Ibovespa subiu 0,23%, sua primeira alta de dezembro. O Fed elevou juros em 0,25 ponto percentual, e o petróleo caiu com aumento de estoques nos EUA.",
+  "fatos": [
+   "Dólar fechou a R$ 5,6843 com queda de 0,70% na quarta (9).",
+   "Ibovespa subiu 0,23%, chegando a 168.112,33 pontos.",
+   "Fed elevou juros dos EUA em 0,25 ponto percentual para 4%-4,25%.",
+   "Projeções do Fed indicam mais altas de juros em 2027.",
+   "Copom manteve Selic em 13,75% ao ano, decisão pós-mercado.",
+   "Petóleo Brent caiu 1,16%, a US$ 89,70 o barril.",
+   "Petóleo WTI caiu 0,34%, a US$ 82,01 o barril.",
+   "Estoques de petróleo dos EUA subiram 2,4 milhões de barris.",
+   "Congresso aprovou urgência para projeto de aumento da arrecadação."
+  ],
+  "explicacao": [
+   "Nesta quarta-feira (9), o dólar comercial fechou em queda de 0,70%, cotado a R$ 5,6843, recuperando-se parcialmente após a mínima de R$ 5,6728. O Ibovespa subiu 0,23%, para 168.112,33 pontos, sua primeira alta do mês.",
+   "A queda do dólar ocorreu em meio à decisão do Federal Reserve (Fed) de aumentar a taxa básica dos EUA em 0,25 ponto percentual, para 4%-4,25% ao ano, como esperado, mas com projeções de novas elevações em 2027. No Brasil, o Copom manteve a Selic em 13,75%, decisão divulgada após o fechamento.",
+   "O mercado também acompanhou a aprovação no Congresso de medidas fiscais para conter despesas e aumentar arrecadação, além da alta nos estoques de petróleo dos EUA, que pressionou os preços do Brent e WTI para queda.",
+   "Esses eventos reforçam a influência das decisões internacionais e domésticas na variação do dólar, bolsa e commodities. Para os próximos dias, a atenção continuará voltada para a implementação das medidas fiscais e o impacto das decisões de política monetária no Brasil e no exterior."
+  ],
+  "detalhes": [
+   "Dólar atingiu mínima intradia de R$ 5,6728 às 11h54 antes de subir.",
+   "Ibovespa chegou a subir mais de 1% durante a tarde antes de cair.",
+   "Fed anunciou taxa básica de juros em intervalo entre 4% e 4,25%.",
+   "Mercado monitorou medidas fiscais discutidas no Congresso Nacional.",
+   "Petroleiros no Estreito de Ormuz e ataques no Oriente Médio impactam preço.",
+   "Volume financeiro da B3 somou R$ 27,45 bilhões na sessão.",
+   "Decisão do Copom sobre a Selic foi divulgada após o pregão."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Federal Reserve (Fed)",
+    "oque": "Elevou a taxa básica de juros dos EUA em 0,25 ponto percentual, indicando possíveis novos aumentos em 2027."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "9 de dezembro",
+    "oque": "Dólar fecha em queda e Ibovespa avança no Brasil."
+   },
+   {
+    "quando": "9 de dezembro (tarde)",
+    "oque": "Fed anuncia elevação da taxa básica de juros."
+   },
+   {
+    "quando": "9 de dezembro (após fechamento)",
+    "oque": "Copom mantém Selic em 13,75%."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Copom",
+    "significado": "Comitê que define a taxa básica de juros no Brasil"
+   },
+   {
+    "termo": "Fed",
+    "significado": "Federal Reserve, banco central dos Estados Unidos"
+   },
+   {
+    "termo": "Dólar DXY",
+    "significado": "Índice que mede o dólar contra seis moedas fortes"
+   }
+  ],
+  "pergunta": "Como você acha que a decisão do Fed afeta o dólar no Brasil?",
+  "tamanhoTexto": 4407,
+  "numeros": [
+   {
+    "valor": "5,6843",
+    "rotulo": "Cotação do dólar comercial no fechamento"
+   },
+   {
+    "valor": "-0,70%",
+    "rotulo": "Queda do dólar na quarta (9)"
+   },
+   {
+    "valor": "168.112,33",
+    "rotulo": "Pontos do Ibovespa ao final do dia"
+   },
+   {
+    "valor": "+0,23%",
+    "rotulo": "Alta do Ibovespa nesta quarta (9)"
+   },
+   {
+    "valor": "13,75%",
+    "rotulo": "Taxa Selic mantida pelo Copom"
+   },
+   {
+    "valor": "4% a 4,25%",
+    "rotulo": "Intervalo da nova taxa básica dos juros dos EUA"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "0,70% queda do",
+  "porQueImporta": "A queda do dólar influencia diretamente o custo de importações e a rentabilidade de investimentos em ativos internacionais. Além disso, decisões do Fed e do Copom afetam juros e risco no mercado, impactando estratégias de investidores e traders brasileiros.",
+  "impactoMercado": "A alta do Ibovespa mostra otimismo no mercado, enquanto a queda do petróleo pode afetar ações do setor. Movimentos nas taxas de juros nos EUA e Brasil influenciam câmbio e renda fixa, exigindo atenção para gestão de risco e posicionamento dos investidores.",
+  "entenda": "A taxa Selic é a taxa básica de juros do Brasil, usada pelo Copom para controlar inflação. O Federal Reserve é o banco central dos EUA e suas decisões sobre juros influenciam o dólar global. O Ibovespa é o principal índice da bolsa brasileira, refletindo o desempenho das maiores empresas.",
+  "observar": "Fique atento à próxima reunião do Copom para possível mudança na Selic, à continuidade das negociações fiscais no Congresso e aos dados dos estoques de petróleo que podem influenciar os preços e o dólar.",
+  "publico": [
+   "Iniciantes",
+   "Day traders",
+   "Investidores",
+   "Empresários",
+   "CLT"
+  ],
+  "angulo": "Explique os efeitos das decisões do Fed e do Copom sobre o câmbio e a bolsa, ajudando a entender como política monetária impacta o mercado, aproximando o público da faculdade de mercado financeiro.",
+  "gancho": "*Dólar* cai com *Fed* e *Copom*",
+  "ideias": [
+   "O que a alta dos juros do Fed significa para o Brasil?",
+   "Como a Selic impacta seus investimentos no dia a dia?",
+   "Ibovespa sobe na primeira alta de dezembro, saiba por quê"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Câmbio",
+  "icone": "moeda",
+  "fonte": "Agência Brasil Economia",
+  "impacto": "medio",
+  "ordem": 10,
+  "status": "nova",
+  "coletadoEm": "2026-12-10T02:56:43-03:00",
+  "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-070-e-fecha-abaixo-de-r-570-em-dia-de-copom",
+  "publicadoEm": "2026-12-09T19:58:00-03:00",
+  "data": "2026-12-09",
+  "id": "2026-12-10-06"
+ },
+ {
+  "tipo": "sinal",
+  "slug": "central-bank-of-chile-decision-in-december-2026",
+  "titulo": "Mercado de previsões vê 80.5% de chance de nenhuma alteração pelo Banco Central do Chile",
+  "resumo": "Os participantes do mercado acreditam que o Banco Central do Chile não mudará sua taxa de juros em dezembro de 2026.",
+  "probs": [
+   {
+    "opcao": "Sem alteração",
+    "prob": 80.5
+   },
+   {
+    "opcao": "Aumento de 25 bps",
+    "prob": 19.0
+   },
+   {
+    "opcao": "Aumento de 50+ bps",
+    "prob": 0.9
+   },
+   {
+    "opcao": "Redução de 50+ bps",
+    "prob": 0.1
+   }
+  ],
+  "prazo": "2026-12-15",
+  "volume24h": "US$ 34 mil",
+  "fatos": [
+   "Sem alteração: 80,5%",
+   "Aumento de 25 bps: 19,0%",
+   "Aumento de 50+ bps: 0,9%",
+   "Redução de 50+ bps: 0,1%"
+  ],
+  "numeros": [
+   {
+    "valor": "80,5%",
+    "rotulo": "Sem alteração"
+   },
+   {
+    "valor": "19,0%",
+    "rotulo": "Aumento de 25 bps"
+   },
+   {
+    "valor": "0,9%",
+    "rotulo": "Aumento de 50+ bps"
+   },
+   {
+    "valor": "0,1%",
+    "rotulo": "Redução de 50+ bps"
+   }
+  ],
+  "destaque": "80,5%",
+  "gancho": "*Expectativa estável* para o Chile",
+  "entenda": "As decisões de juros no Chile são vitais para as condições de crédito e o crescimento econômico do país.",
+  "categoria": "Previsões",
+  "icone": "alvo",
+  "impacto": "medio",
+  "ordem": 50,
+  "fonte": "Polymarket (mercado de previsões)",
+  "url": "https://polymarket.com/event/central-bank-of-chile-decision-in-december-2026",
+  "publicadoEm": "2026-12-10T02:56:43-03:00",
+  "horaEstimada": true,
+  "coletadoEm": "2026-12-10T02:56:43-03:00",
+  "data": "2026-12-10",
+  "status": "nova",
+  "id": "2026-12-10-p1"
+ },
+ {
   "titulo": "Copom eleva projeção do IPCA para 3,6% em 2028 e mantém Selic em 13,75%",
   "resumo": "O Copom do Banco Central revisou a projeção do IPCA no horizonte relevante para 3,6% e manteve a Selic em 13,75% ao ano. A decisão reflete pressões inflacionárias e cenário externo adverso, mantendo cautela na política monetária.",
   "fatos": [
@@ -3491,53 +4320,53 @@
  {
   "tipo": "sinal",
   "slug": "bank-of-england-decision-in-december-2026",
-  "titulo": "Mercado de previsões vê 83.5% de chance de aumento de 25 bps pelo Banco da Inglaterra em dezembro",
-  "resumo": "Os apostadores estão confiantes de que o Banco da Inglaterra manterá a pressão sobre os juros para combater a inflação.",
+  "titulo": "Mercado de previsões vê 95.5% de chance de aumento de 25 bps pelo Banco da Inglaterra",
+  "resumo": "As apostas indicam quase certeza sobre um aumento nas taxas de juros pelo Banco da Inglaterra na sua reunião de dezembro.",
   "probs": [
    {
-    "opcao": "aumento de 25 bps",
-    "prob": 83.5
+    "opcao": "Aumento de 25 bps",
+    "prob": 95.5
    },
    {
-    "opcao": "sem alteração",
-    "prob": 16.0
+    "opcao": "Sem alteração",
+    "prob": 4.0
    },
    {
-    "opcao": "redução de 50+ bps",
+    "opcao": "Redução de 50+ bps",
     "prob": 0.1
    },
    {
-    "opcao": "redução de 25 bps",
+    "opcao": "Redução de 25 bps",
     "prob": 0.1
    }
   ],
   "prazo": "2026-12-17",
-  "volume24h": "US$ 39 mil",
+  "volume24h": "US$ 30 mil",
   "fatos": [
-   "aumento de 25 bps: 83,5%",
-   "sem alteração: 16,0%",
-   "redução de 50+ bps: 0,1%",
-   "redução de 25 bps: 0,1%"
+   "Aumento de 25 bps: 95,5%",
+   "Sem alteração: 4,0%",
+   "Redução de 50+ bps: 0,1%",
+   "Redução de 25 bps: 0,1%"
   ],
   "numeros": [
    {
-    "valor": "83,5%",
-    "rotulo": "aumento de 25 bps"
+    "valor": "95,5%",
+    "rotulo": "Aumento de 25 bps"
    },
    {
-    "valor": "16,0%",
-    "rotulo": "sem alteração"
-   },
-   {
-    "valor": "0,1%",
-    "rotulo": "redução de 50+ bps"
+    "valor": "4,0%",
+    "rotulo": "Sem alteração"
    },
    {
     "valor": "0,1%",
-    "rotulo": "redução de 25 bps"
+    "rotulo": "Redução de 50+ bps"
+   },
+   {
+    "valor": "0,1%",
+    "rotulo": "Redução de 25 bps"
    }
   ],
-  "destaque": "83,5%",
+  "destaque": "95,5%",
   "gancho": "*Expectativas* globais de juros *em alta*",
   "entenda": "Decisões sobre taxas de juros afetam a política monetária e podem influenciar a economia global, especialmente em um ambiente de inflação.",
   "categoria": "Previsões",
@@ -3550,8 +4379,9 @@
   "horaEstimada": true,
   "coletadoEm": "2026-12-08T04:16:44-03:00",
   "data": "2026-12-08",
-  "status": "nova",
-  "id": "2026-12-08-p2"
+  "status": "atualizada",
+  "id": "2026-12-08-p2",
+  "atualizadoEm": "2026-12-10T02:56:43-03:00"
  },
  {
   "titulo": "Ford enfrenta processos nos EUA por recall de 800 mil SUVs Bronco e Escape",
@@ -7152,71 +7982,6 @@
   "id": "2026-12-05-09"
  },
  {
-  "tipo": "sinal",
-  "slug": "bank-of-canada-decision-in-december-20260908230600011",
-  "titulo": "Mercado de previsões vê 93.2% de chance de aumento de 25 bps pelo Banco do Canadá",
-  "resumo": "Expectativa predominante de aumento nas taxas de juros pelo Banco do Canadá no próximo encontro.",
-  "probs": [
-   {
-    "opcao": "aumento de 25 bps",
-    "prob": 93.2
-   },
-   {
-    "opcao": "sem mudança",
-    "prob": 6.8
-   },
-   {
-    "opcao": "aumento de 50+ bps",
-    "prob": 0.1
-   },
-   {
-    "opcao": "redução de 25 bps",
-    "prob": 0.1
-   }
-  ],
-  "prazo": "2026-12-09",
-  "volume24h": "US$ 51 mil",
-  "fatos": [
-   "aumento de 25 bps: 93,2%",
-   "sem mudança: 6,8%",
-   "aumento de 50+ bps: 0,1%",
-   "redução de 25 bps: 0,1%"
-  ],
-  "numeros": [
-   {
-    "valor": "93,2%",
-    "rotulo": "aumento de 25 bps"
-   },
-   {
-    "valor": "6,8%",
-    "rotulo": "sem mudança"
-   },
-   {
-    "valor": "0,1%",
-    "rotulo": "aumento de 50+ bps"
-   },
-   {
-    "valor": "0,1%",
-    "rotulo": "redução de 25 bps"
-   }
-  ],
-  "destaque": "93,2%",
-  "gancho": "*Pressão sobre a inflação* no Canadá",
-  "entenda": "Decisões de política monetária em outros países também podem impactar o mercado financeiro global e taxas de câmbio.",
-  "categoria": "Previsões",
-  "icone": "alvo",
-  "impacto": "medio",
-  "ordem": 50,
-  "fonte": "Polymarket (mercado de previsões)",
-  "url": "https://polymarket.com/event/bank-of-canada-decision-in-december-20260908230600011",
-  "publicadoEm": "2026-12-05T00:04:48-03:00",
-  "horaEstimada": true,
-  "coletadoEm": "2026-12-05T00:04:48-03:00",
-  "data": "2026-12-05",
-  "status": "nova",
-  "id": "2026-12-05-p1"
- },
- {
   "titulo": "Brasil estrutura mercado regulado de créditos de carbono com B3 e governo",
   "resumo": "B3, Ministério da Fazenda e CVM fecharam acordo para mapear infraestrutura do mercado brasileiro de carbono, buscando operacionalizar o registro e negociação de créditos até 2027.",
   "fatos": [
@@ -10382,522 +11147,5 @@
   "status": "atualizada",
   "id": "2026-12-03-p1",
   "atualizadoEm": "2026-12-03T18:10:36-03:00"
- },
- {
-  "titulo": "Arábia Saudita investiga frango brasileiro por suposto dumping",
-  "resumo": "Arábia Saudita abriu investigação antidumping contra frango congelado do Brasil e outros países. Brasil lidera importações sauditas, com 65,7% do total em 2025.",
-  "fatos": [
-   "Investigação aberta em 1º de dezembro de 2026 pela Autoridade Geral de Comércio Exterior da Arábia Saudita.",
-   "Brasil respondeu por 65,7% das importações sauditas de frango congelado em 2025.",
-   "Outros países investigados: França (10,6%), Rússia (13,6%) e Ucrânia (8,6%).",
-   "Arábia Saudita foi o segundo maior destino das exportações brasileiras de frango em volume entre janeiro e outubro de 2026.",
-   "Importação saudita do Brasil em 2026 somou 374,9 mil toneladas, com alta de 12,6%.",
-   "Investigação envolve frango inteiro, cortes, frango moído congelado e carga a granel.",
-   "O prazo da investigação é de 12 a 18 meses, com empresas exportadoras tendo 15 dias para registro.",
-   "Queixa foi feita pela Al-Watania Poultry e apoiada por cinco companhias sauditas.",
-   "ABPA contesta acusações e afirma que exportadores brasileiros não praticam dumping."
-  ],
-  "explicacao": [
-   "A Arábia Saudita iniciou em 1º de dezembro de 2026 uma investigação antidumping contra importações de frango congelado do Brasil, França, Rússia e Ucrânia, após queixa de produtoras locais que alegam prejuízo à indústria nacional.",
-   "O país acusa as importações de reduzir preços, vendas e empregos locais, causando impactos como estoques altos e capacidade produtiva ociosa. O Brasil é o maior fornecedor, representando 65,7% das compras sauditas de frango congelado em 2025.",
-   "A investigação, que deve durar até 18 meses, cobre frango inteiro e cortes congelados e pode resultar em aplicação de sobretaxas caso se confirme dumping e dano à indústria. Empresas exportadoras têm 15 dias para se registrar.",
-   "Enquanto isso, a Associação Brasileira de Proteína Animal (ABPA) afirma que os exportadores do país respeitam regras internacionais e acompanha o processo, apoiando o governo brasileiro nas negociações e defesa do setor."
-  ],
-  "detalhes": [
-   "Quem abriu a investigação: Autoridade Geral de Comércio Exterior da Arábia Saudita (GAFT).",
-   "Motivo: queixa do setor produtivo local sobre queda de preços e prejuízos causados pelas importações.",
-   "Produtos investigados: frango inteiro congelado, vários cortes congelados, frango moído e cargas a granel.",
-   "Período analisado para vendas internacionais: 1º de abril de 2025 a 31 de março de 2026.",
-   "Período para avaliar dano à indústria local: 1º de janeiro de 2022 a 31 de março de 2026.",
-   "Prazo para resposta das empresas exportadoras: 15 dias após o anúncio da investigação.",
-   "Possível consequência: aplicação de sobretaxas caso seja confirmado dumping e prejuízo à indústria local."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Henna Virkkunen, vice-presidente executiva da Comissão Europeia responsável pela área",
-    "oque": "Advertiu que fornecedores de IA devem impedir imagens falsas e que a Comissão da UE os responsabilizará se não agirem."
-   },
-   {
-    "quem": "Associação Brasileira de Proteína Animal (ABPA)",
-    "oque": "Disse que exportadores brasileiros não praticam dumping e respeitam integralmente as regras do comércio internacional."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "1º de dezembro de 2026",
-    "oque": "Arábia Saudita anunciou investigação antidumping contra importações de frango congelado."
-   },
-   {
-    "quando": "2 de dezembro de 2026",
-    "oque": "Início da proibição europeia a IA para imagens sem consentimento e pedido de respostas a Apple, Google e"
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "Dumping",
-    "significado": "Venda de produto abaixo do preço normal para ganhar mercado externo."
-   },
-   {
-    "termo": "Antidumping",
-    "significado": "Medidas e investigações para combater dumping e proteger indústrias locais."
-   },
-   {
-    "termo": "Frango congelado",
-    "significado": "Produto exportado, inclui aves inteiras e cortes congelados."
-   }
-  ],
-  "pergunta": "Você sabia que o Brasil lidera as exportações de frango para a Arábia Saudita?",
-  "tamanhoTexto": 13161,
-  "numeros": [
-   {
-    "valor": "65,7%",
-    "rotulo": "Participação do Brasil nas importações sauditas de frango congelado em 2025"
-   },
-   {
-    "valor": "374,9 mil toneladas",
-    "rotulo": "Volume exportado pelo Brasil para Arábia Saudita até outubro de 2026"
-   },
-   {
-    "valor": "12,6%",
-    "rotulo": "Crescimento do volume de exportação brasileira para Arábia Saudita em 2026"
-   },
-   {
-    "valor": "15 dias",
-    "rotulo": "Prazo para empresas se registrarem na investigação"
-   },
-   {
-    "valor": "12 a 18 meses",
-    "rotulo": "Duração prevista da investigação antidumping"
-   }
-  ],
-  "comparativo": [],
-  "destaque": "65,7% das importações",
-  "porQueImporta": "Essa investigação pode afetar diretamente as exportações brasileiras, um importante segmento do agronegócio. A possibilidade de sobretaxas pode impactar contratos, volumes e receitas das empresas exportadoras, além de provocar mudanças nas negociações comerciais internacionais.",
-  "impactoMercado": "Setores ligados ao agronegócio e exportação de proteína animal podem enfrentar incertezas. O jogo cambial, contratos futuros e cadeias produtivas podem ser influenciados pela decisão saudita. Investidores devem acompanhar essa questão para entender riscos e oportunidades no mercado brasileiro de carnes.",
-  "entenda": "Dumping é quando um país exporta produtos por preços abaixo do mercado local para ganhar mercado externo, o que pode prejudicar a indústria do país importador. Investigações antidumping averiguam essa prática e podem resultar em tarifas extras para proteger a indústria local.",
-  "observar": "Acompanhe o desenrolar da investigação até o prazo final de 18 meses. Observe posicionamentos do Ministério da Agricultura e da ABPA, além de possíveis anúncios de sobretaxas pela Arábia Saudita.",
-  "publico": [
-   "Investidores",
-   "Empresários",
-   "CLT"
-  ],
-  "angulo": "O tema aborda uma investigação que pode afetar as exportações brasileiras, mostrando como questões internacionais influenciam o mercado e a importância de conhecer regras globais para proteger seus investimentos.",
-  "gancho": "*Frango* em risco: investigação antidumping",
-  "ideias": [
-   "O que é dumping e por que o Brasil está na mira?",
-   "Impacto da investigação saudita no agronegócio brasileiro",
-   "Como funciona uma investigação antidumping passo a passo"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Economia",
-  "icone": "escudo",
-  "fonte": "G1 Economia; Exame",
-  "impacto": "alto",
-  "ordem": 1,
-  "status": "nova",
-  "coletadoEm": "2026-12-02T14:00:31-03:00",
-  "url": "https://g1.globo.com/tecnologia/noticia/2026/12/02/uniao-europeia-proibi-ia-que-cria-imagens-sexualizadas.ghtml",
-  "publicadoEm": "2026-12-02T13:02:00-03:00",
-  "data": "2026-12-02",
-  "id": "2026-12-02-04"
- },
- {
-  "titulo": "Trilogia BioShock chega ao Xbox Game Pass em dezembro de 2026",
-  "resumo": "Os três jogos da série BioShock estarão disponíveis no Xbox Game Pass em 10 de dezembro. A chegada coincide com o The Game Awards, aumentando rumores sobre BioShock 4.",
-  "fatos": [
-   "A trilogia BioShock chega ao Xbox Game Pass em 10 de dezembro de 2026.",
-   "Estará disponível para Game Pass Ultimate, Premium e PC Game Pass.",
-   "BioShock Remastered é o primeiro jogo da trilogia, ambientado na cidade subaquática de Rapture.",
-   "BioShock 2 Remastered inclui a campanha extra Minerva's Den.",
-   "BioShock Infinite: The Complete Edition traz a cidade flutuante Columbia e os episódios extras Burial at Sea.",
-   "A data coincide com o The Game Awards 2026, que ocorre também no dia 10 de dezembro.",
-   "A produtora Cloud Chamber trabalha em BioShock 4, anunciado em 2019 pela 2K.",
-   "Até 2 de dezembro, a participação de BioShock 4 no The Game Awards não foi confirmada."
-  ],
-  "explicacao": [
-   "A Microsoft anunciou que a trilogia BioShock será adicionada ao Xbox Game Pass em 10 de dezembro de 2026, para consoles e PC. O pacote inclui BioShock Remastered, BioShock 2 Remastered e BioShock Infinite: The Complete Edition.",
-   "A inclusão da trilogia no catálogo coincide com a data do The Game Awards 2026, o que tem alimentado especulações sobre um possível anúncio ou novidades sobre BioShock 4, cuja produção foi revelada pela 2K em 2019.",
-   "Os jogos da série são famosos por explorar temas como utopias distópicas e manipulação genética. O primeiro jogo, ambientado em Rapture, um ambiente subaquático, introduz poderes derivados da alteração de DNA.",
-   "A sequência reforça essa ambientação com a perspectiva do personagem Sujeito Delta, enquanto BioShock Infinite leva a história para uma cidade flutuante chamada Columbia, expandindo o universo da série."
-  ],
-  "detalhes": [
-   "A trilogia abrange ambientes subaquáticos e aéreos que exploram mundos distópicos.",
-   "BioShock 2 apresenta o personagem Sujeito Delta, um Big Daddy, com missão de encontrar uma Little Sister.",
-   "A edição completa de BioShock Infinite inclui conteúdo adicional que conecta para a cidade de Rapture.",
-   "O anúncio da adição ao catálogo ocorreu no Xbox Wire, site oficial da Microsoft.",
-   "A inclusão torna a franquia acessível para um público mais amplo via assinatura no console e PC.",
-   "Rumores sobre BioShock 4 foram reacendidos pela sincronia com o evento The Game Awards.",
-   "A produtora responsável por BioShock 4 é o estúdio Cloud Chamber, confirmado em 2019."
-  ],
-  "declaracoes": [],
-  "cronologia": [
-   {
-    "quando": "10 de dezembro de 2026",
-    "oque": "Chegada da trilogia BioShock ao Xbox Game Pass e The Game Awards"
-   },
-   {
-    "quando": "2019",
-    "oque": "Anúncio da produção de BioShock 4 pela 2K e Cloud Chamber"
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "Xbox Game Pass",
-    "significado": "Serviço de assinatura de jogos da Microsoft para console e PC."
-   },
-   {
-    "termo": "Remastered",
-    "significado": "Versão atualizada de um jogo antigo com melhorias gráficas e técnicas."
-   },
-   {
-    "termo": "The Game Awards",
-    "significado": "Evento anual que premia e anuncia novidades no mercado de jogos."
-   }
-  ],
-  "pergunta": "Você conhece a série BioShock ou pretende jogar a trilogia no Game Pass?",
-  "tamanhoTexto": 12917,
-  "numeros": [
-   {
-    "valor": "10 de dezembro de 2026",
-    "rotulo": "Data da chegada da trilogia no Xbox Game Pass"
-   },
-   {
-    "valor": "2019",
-    "rotulo": "Ano do anúncio de BioShock 4"
-   }
-  ],
-  "comparativo": [],
-  "destaque": "Trilogia BioShock no",
-  "porQueImporta": "A chegada da trilogia ao Xbox Game Pass torna esses clássicos acessíveis para jogadores novos e antigos, ampliando o público da franquia e preparando terreno para novidades da 2K, que anunciam maior movimentação no universo BioShock.",
-  "impactoMercado": "A inclusão da trilogia no Game Pass pode aumentar o interesse em jogos de alta qualidade no serviço da Microsoft, fortalecendo a base de assinantes e influenciando o mercado de games via assinatura, além de movimentar expectativas por BioShock 4.",
-  "entenda": "BioShock é uma série de jogos que se passa em universos fictícios com temáticas distópicas, onde o jogador enfrenta desafios usando poderes adquiridos pela modificação genética. O Xbox Game Pass é um serviço que oferece jogos via assinatura para consoles e PC.",
-  "observar": "Fique atento ao The Game Awards em 10 de dezembro para possíveis anúncios sobre BioShock 4 ou outras novidades da franquia pela Microsoft e 2K.",
-  "publico": [
-   "Iniciantes",
-   "Day traders",
-   "Investidores",
-   "Empresários",
-   "CLT",
-   "Aposentados"
-  ],
-  "angulo": "Explicar a chegada da trilogia BioShock ao Game Pass ajuda a entender estratégias de mercado digital e lançamentos, estimulando o interesse em gameplays e análises para quem quer dominar o mercado de jogos e investimentos relacionados.",
-  "gancho": "Xbox Game Pass recebe *BioShock*",
-  "ideias": [
-   "BioShock: trilogia completa no Xbox Game Pass",
-   "Por que BioShock no Xbox Game Pass é notícia para gamers",
-   "O que esperar de BioShock 4 após o anúncio do Game Pass"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Produtos",
-  "icone": "foguete",
-  "fonte": "Exame; Seu Dinheiro; InvestNews",
-  "impacto": "medio",
-  "ordem": 3,
-  "status": "nova",
-  "coletadoEm": "2026-12-02T14:00:31-03:00",
-  "url": "https://exame.com/pop/trilogia-bioshock-chega-ao-xbox-game-pass-em-dezembro-e-da-forca-a-rumores-de-bioshock-4/",
-  "publicadoEm": "2026-12-02T10:15:42-03:00",
-  "data": "2026-12-02",
-  "id": "2026-12-02-05"
- },
- {
-  "titulo": "Última temporada de Emily em Paris estreia em 24 de dezembro na Netflix",
-  "resumo": "Sexta temporada traz reencontro de Emily com Gabriel na Grécia, novo romance e mudança profissional. Temporada final terá 10 episódios e passagens pela França, Grécia e Mônaco.",
-  "fatos": [
-   "Trailer da última temporada de \"Emily em Paris\" foi divulgado em 2 de dezembro de 2026.",
-   "Estreia da sexta temporada está marcada para 24 de dezembro de 2026, com 10 episódios.",
-   "Locais da temporada incluem Paris, Grécia e Mônaco.",
-   "Gabriel (Lucas Bravo) reencontra Emily (Lily Collins) na Grécia, com potencial retomada do romance.",
-   "Novo personagem interpretado por Alexis Michalik aparece como possível interesse amoroso de Emily.",
-   "Emily pode sair da agência de Sylvie (Philippine Leroy-Beaulieu) na nova temporada.",
-   "Mindy (Ashley Park) retorna após noivado com Nicolas (Paul Forman) ser explorado na série.",
-   "Série foi criada por Darren Star e estreou em 2020."
-  ],
-  "explicacao": [
-   "A Netflix divulgou o trailer da última temporada de \"Emily em Paris\" em 2 de dezembro de 2026. A temporada estreia em 24 de dezembro, véspera de Natal, e tem 10 episódios que se passam em Paris, Grécia e Mônaco.",
-   "Na nova temporada, Emily reencontra Gabriel na Grécia após convite enviado por ele no fim da quinta temporada. O reencontro pode reacender o romance entre eles, mas surge um novo interesse amoroso para Emily, interpretado por Alexis Michalik.",
-   "O trailer indica também uma possível mudança profissional para Emily, com a decisão de deixar a agência de Sylvie. Isso ocorre após conflitos emocionais e profissionais que a protagonista enfrenta, levando-a a repensar seu futuro em Paris.",
-   "Além das tramas amorosas e profissionais, a temporada traz o retorno de Mindy, que estava noiva na última temporada. A série criada por Darren Star começou em 2020 e acompanha a vida de Emily, uma americana que troca Chicago por Paris para trabalhar em marketing."
-  ],
-  "detalhes": [
-   "Emily reencontra Gabriel após convite por cartão-postal enviado no fim da quinta temporada.",
-   "Viagem de Emily à Grécia ocorre junto com Mindy, que planeja curtir férias.",
-   "Gabriel faz aposta na roleta na prévia, simbolizando aposta no romance com Emily.",
-   "Conflitos profissionais levam Emily a possível pedido de demissão da agência de marketing.",
-   "Mindy aceitou pedido de casamento do noivo Nicolas em Veneza, mas Alfie ainda demonstra interesse.",
-   "Marcello, ex-namorado de Emily na quinta temporada, queria que ela trabalhasse na empresa da família, mas ela preferiu Paris.",
-   "Valor de benefícios do INSS para aposentadorias e pensões acima de R$ 1.621 em 2026 também foi divulgado no dia da notícia."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Netflix",
-    "oque": "Conflitos profissionais e emocionais fazem Emily repensar seu futuro em Paris."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "2 de dezembro de 2026",
-    "oque": "Trailer da sexta temporada de \"Emily em Paris\" é divulgado."
-   },
-   {
-    "quando": "24 de dezembro de 2026",
-    "oque": "Estreia da sexta e última temporada na Netflix."
-   },
-   {
-    "quando": "Fim da quinta temporada",
-    "oque": "Gabriel envia convite para Emily encontrá-lo na Grécia."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "Trailer",
-    "significado": "vídeo curto que mostra prévia dos episódios de uma série ou filme"
-   },
-   {
-    "termo": "Temporada",
-    "significado": "conjunto de episódios de uma série exibidos em sequência"
-   },
-   {
-    "termo": "Streaming",
-    "significado": "transmissão contínua de conteúdo pela internet"
-   }
-  ],
-  "pergunta": "Você acha que Emily deve voltar para Gabriel na Grécia?",
-  "tamanhoTexto": 6739,
-  "numeros": [
-   {
-    "valor": "10",
-    "rotulo": "número de episódios da última temporada"
-   },
-   {
-    "valor": "24 de dezembro de 2026",
-    "rotulo": "data de estreia da última temporada"
-   }
-  ],
-  "comparativo": [],
-  "destaque": "24 de dezembro",
-  "porQueImporta": "A estreia da última temporada de \"Emily em Paris\" atrai público que acompanha a série e traz à tona temas importantes para quem atua no mercado de entretenimento, como planejamento de conteúdo e estratégias de lançamento global em plataformas de streaming.",
-  "impactoMercado": "O lançamento da temporada final pode influenciar serviços de streaming, publicidade e campanhas de marketing digital, refletindo na produção de conteúdo audiovisual e no engajamento do público em plataformas globais.",
-  "entenda": "\"Emily em Paris\" é uma série que mostra desafios profissionais e pessoais da protagonista americana em Paris. A série combina romance e comédia em cenários internacionais, e sua última temporada traz conflitos que podem alterar a carreira e vida amorosa da personagem.",
-  "observar": "Fique de olho na estreia no dia 24 de dezembro e acompanhe o engajamento nas redes sociais para entender como lançamentos impactam mercados de mídia e entretenimento.",
-  "publico": [
-   "Iniciantes",
-   "Investidores"
-  ],
-  "angulo": "Acompanhar lançamentos de sucesso como \"Emily em Paris\" ajuda a entender estratégias de mercado e eventos que movimentam plataformas digitais, interessantes para quem quer entender tendências de conteúdo e mercado financeiro.",
-  "gancho": "*Emily em Paris*: temporada final",
-  "ideias": [
-   "Trailer da última temporada de Emily em Paris explicado",
-   "Novos romances e mudanças profissionais em Emily em Paris",
-   "Por que a sexta temporada de Emily em Paris é imperdível"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Comportamento do investidor",
-  "icone": "globo",
-  "fonte": "Exame; Exame Invest",
-  "impacto": "medio",
-  "ordem": 5,
-  "status": "nova",
-  "coletadoEm": "2026-12-02T14:00:31-03:00",
-  "url": "https://exame.com/pop/trailer-de-emily-em-paris-mostra-reencontro-e-novo-romance-na-ultima-temporada-assista/",
-  "publicadoEm": "2026-12-02T10:14:25-03:00",
-  "data": "2026-12-02",
-  "id": "2026-12-02-06"
- },
- {
-  "tipo": "sinal",
-  "slug": "how-many-fed-rate-cuts-in-2026",
-  "titulo": "Mercado acredita em 99.2% de chance de nenhuma redução das taxas em 2026",
-  "resumo": "Os apostadores estão muito confiantes de que não haverá cortes nas taxas de juros do Fed em 2026.",
-  "probs": [
-   {
-    "opcao": "0 (0 bps)",
-    "prob": 99.2
-   },
-   {
-    "opcao": "1 (25 bps)",
-    "prob": 0.1
-   },
-   {
-    "opcao": "2 (50 bps)",
-    "prob": 0.1
-   },
-   {
-    "opcao": "3 (75 bps)",
-    "prob": 0.1
-   }
-  ],
-  "prazo": "2027-01-01",
-  "volume24h": "US$ 45 mil",
-  "fatos": [
-   "0 (0 bps): 99,2%",
-   "1 (25 bps): 0,1%",
-   "2 (50 bps): 0,1%",
-   "3 (75 bps): 0,1%"
-  ],
-  "numeros": [
-   {
-    "valor": "99,2%",
-    "rotulo": "0 (0 bps)"
-   },
-   {
-    "valor": "0,1%",
-    "rotulo": "1 (25 bps)"
-   },
-   {
-    "valor": "0,1%",
-    "rotulo": "2 (50 bps)"
-   },
-   {
-    "valor": "0,1%",
-    "rotulo": "3 (75 bps)"
-   }
-  ],
-  "destaque": "99,2%",
-  "gancho": "*Sem cortes* à vista!",
-  "entenda": "Os cortes nas taxas de juros são geralmente usados para estimular a economia. A expectativa de nenhum corte sugere confiança na estabilidade econômica.",
-  "categoria": "Previsões",
-  "icone": "alvo",
-  "impacto": "medio",
-  "ordem": 50,
-  "fonte": "Polymarket (mercado de previsões)",
-  "url": "https://polymarket.com/event/how-many-fed-rate-cuts-in-2026",
-  "publicadoEm": "2026-12-02T14:00:31-03:00",
-  "horaEstimada": true,
-  "coletadoEm": "2026-12-02T14:00:31-03:00",
-  "data": "2026-12-02",
-  "status": "nova",
-  "id": "2026-12-02-p3"
- },
- {
-  "tipo": "sinal",
-  "slug": "fed-decisions-sepdec",
-  "titulo": "Mercado de previsões vê 98.4% de chance de 'Aumento–Pausa–Aumento' até dezembro",
-  "resumo": "Com base nas apostas, é altamente provável que o cenário de aumento e pausa do Fed ocorra até dezembro.",
-  "probs": [
-   {
-    "opcao": "Aumento–Pausa–Aumento",
-    "prob": 98.4
-   },
-   {
-    "opcao": "Aumento–Pausa–Pausa",
-    "prob": 1.0
-   },
-   {
-    "opcao": "Outro",
-    "prob": 0.5
-   }
-  ],
-  "prazo": "2026-12-09",
-  "volume24h": "US$ 26 mil",
-  "fatos": [
-   "Aumento–Pausa–Aumento: 98,4%",
-   "Aumento–Pausa–Pausa: 1,0%",
-   "Outro: 0,5%"
-  ],
-  "numeros": [
-   {
-    "valor": "98,4%",
-    "rotulo": "Aumento–Pausa–Aumento"
-   },
-   {
-    "valor": "1,0%",
-    "rotulo": "Aumento–Pausa–Pausa"
-   },
-   {
-    "valor": "0,5%",
-    "rotulo": "Outro"
-   }
-  ],
-  "destaque": "98,4%",
-  "gancho": "*Cenários futuros* em análise",
-  "entenda": "As decisões do Fed a cada trimestre impactam diretamente a política monetária e as expectativas econômicas.",
-  "categoria": "Previsões",
-  "icone": "alvo",
-  "impacto": "medio",
-  "ordem": 50,
-  "fonte": "Polymarket (mercado de previsões)",
-  "url": "https://polymarket.com/event/fed-decisions-sepdec",
-  "publicadoEm": "2026-12-02T10:16:42-03:00",
-  "horaEstimada": true,
-  "coletadoEm": "2026-12-02T10:16:42-03:00",
-  "data": "2026-12-02",
-  "status": "nova",
-  "id": "2026-12-02-p2"
- },
- {
-  "tipo": "sinal",
-  "slug": "what-price-will-bitcoin-hit-in-december-2026",
-  "titulo": "Mercado de previsões vê 79.5% de chance de Bitcoin abaixo de 45.000 em dezembro",
-  "resumo": "Os apostadores estão apostando na probabilidade alta de que o Bitcoin se mantenha abaixo de 45.000 até dezembro de 2026.",
-  "probs": [
-   {
-    "opcao": "abaixo de 45.000",
-    "prob": 79.5
-   },
-   {
-    "opcao": "acima de 50.000",
-    "prob": 75.5
-   },
-   {
-    "opcao": "abaixo de 42.500",
-    "prob": 58.1
-   },
-   {
-    "opcao": "acima de 52.500",
-    "prob": 55.5
-   }
-  ],
-  "prazo": "2027-01-01",
-  "volume24h": "US$ 317 mil",
-  "fatos": [
-   "abaixo de 45.000: 79,5%",
-   "acima de 50.000: 75,5%",
-   "abaixo de 42.500: 58,1%",
-   "acima de 52.500: 55,5%"
-  ],
-  "numeros": [
-   {
-    "valor": "79,5%",
-    "rotulo": "abaixo de 45.000"
-   },
-   {
-    "valor": "75,5%",
-    "rotulo": "acima de 50.000"
-   },
-   {
-    "valor": "58,1%",
-    "rotulo": "abaixo de 42.500"
-   },
-   {
-    "valor": "55,5%",
-    "rotulo": "acima de 52.500"
-   }
-  ],
-  "destaque": "79,5%",
-  "gancho": "*Futuro do Bitcoin* debate.",
-  "entenda": "Os preços do Bitcoin são influenciados por fatores como demanda, segurança do mercado e mudanças na regulamentação.",
-  "categoria": "Previsões",
-  "icone": "alvo",
-  "impacto": "medio",
-  "ordem": 50,
-  "fonte": "Polymarket (mercado de previsões)",
-  "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-in-december-2026",
-  "publicadoEm": "2026-12-02T04:17:31-03:00",
-  "horaEstimada": true,
-  "coletadoEm": "2026-12-02T04:17:31-03:00",
-  "data": "2026-12-02",
-  "status": "atualizada",
-  "id": "2026-12-02-p1",
-  "atualizadoEm": "2026-12-08T04:16:44-03:00"
  }
 ]

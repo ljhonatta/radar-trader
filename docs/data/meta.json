@@ -1,13 +1,16 @@
 {
  "coleta": {
-  "ultimaColeta": "2026-12-09T21:23:08-03:00",
-  "novas": 12,
-  "atualizadas": 2,
+  "ultimaColeta": "2026-12-10T02:56:43-03:00",
+  "novas": 7,
+  "atualizadas": 1,
   "status": "ok",
-  "mensagem": "12 nova(s) e 2 atualizada(s): Copom e inflação máxima; Juros e Selic no topo; Petz investe em motos elétricas.",
-  "falhas": [],
+  "mensagem": "7 nova(s) e 1 atualizada(s): Selic, Copom e juros 2027; Pré-sal e Fundo Privado; PEC e corte nas emendas.",
+  "falhas": [
+   "Google Notícias 'bitcoin ETF' (HTTPError)"
+  ],
   "manual": false,
   "historico": [
+   "2026-12-10T02:56:43-03:00",
    "2026-12-09T21:23:08-03:00",
    "2026-12-09T03:08:31-03:00",
    "2026-12-08T22:27:25-03:00",
@@ -18,12 +21,11 @@
    "2026-12-06T23:53:11-03:00",
    "2026-12-06T19:28:49-03:00",
    "2026-12-06T15:17:43-03:00",
-   "2026-12-05T23:44:57-03:00",
-   "2026-12-05T19:28:15-03:00"
+   "2026-12-05T23:44:57-03:00"
   ],
   "modelo": "gpt-4o-mini",
   "modeloEscrita": "gpt-4.1-mini",
-  "textosCompletos": 12
+  "textosCompletos": 9
  },
  "placar": {
   "itens": [
@@ -37,7 +39,7 @@
     "k": "USD",
     "nome": "Dólar comercial",
     "v": "R$ 5,68",
-    "var": ""
+    "var": "-0,01%"
    },
    {
     "k": "EUR",
@@ -48,14 +50,14 @@
    {
     "k": "BTC",
     "nome": "Bitcoin",
-    "v": "US$ 50,1 mil",
-    "var": "+5,80%"
+    "v": "US$ 48,6 mil",
+    "var": "+2,31%"
    },
    {
     "k": "SPX",
     "nome": "S&P 500",
     "v": "7.258",
-    "var": "-1,93%"
+    "var": "+0,01%"
    },
    {
     "k": "NDX",
@@ -66,14 +68,14 @@
    {
     "k": "BRENT",
     "nome": "Petróleo Brent",
-    "v": "US$ 87,99",
-    "var": "-0,40%"
+    "v": "US$ 87,86",
+    "var": "-0,54%"
    },
    {
     "k": "OURO",
     "nome": "Ouro",
-    "v": "US$ 3.849,10",
-    "var": "+1,37%"
+    "v": "US$ 3.820,70",
+    "var": "+0,62%"
    },
    {
     "k": "SELIC",
@@ -88,14 +90,14 @@
     "var": ""
    }
   ],
-  "obs": "Fechamento",
-  "hora": "qua 21h",
-  "data": "2026-12-09",
-  "atualizadoEm": "2026-12-09T21:23:08-03:00",
+  "obs": "Último fechamento",
+  "hora": "qui 2h",
+  "data": "2026-12-10",
+  "atualizadoEm": "2026-12-10T02:56:43-03:00",
   "ibov": "168.112",
   "ibovVar": "+0,23%",
   "dolar": "R$ 5,68",
-  "dolarVar": "",
-  "btc": "US$ 50,1 mil"
+  "dolarVar": "-0,01%",
+  "btc": "US$ 48,6 mil"
  }
 }
