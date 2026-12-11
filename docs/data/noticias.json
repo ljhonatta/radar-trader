@@ -1,5 +1,976 @@
 [
  {
+  "titulo": "Petróleo cai 5% após mudanças políticas nos EUA e Israel; AIE corta oferta 2027",
+  "resumo": "Preços do Brent recuaram para US$ 85,75 e WTI para US$ 77,73 com apostas em trégua no Oriente Médio. AIE reduziu projeção da oferta global em 1,3 milhão de barris/dia para 2027, citando riscos de segurança.",
+  "fatos": [
+   "Contratos futuros do Brent caíram quase 5%, para US$ 85,75 por barril em fevereiro.",
+   "O WTI recuou 5,1% nos contratos para janeiro, cotado a US$ 77,73.",
+   "Câmara dos EUA aprovou resolução contra ações militares não autorizadas contra o Irã em 10 de dezembro.",
+   "Gadi Eisenkot assumiu como primeiro-ministro de Israel, substituindo Netanyahu.",
+   "AIE cortou projeção de oferta para 2027 em 1,3 milhão de barris por dia, para 106,9 milhões bpd.",
+   "Oferta global caiu 2,3 milhões de barris por dia em novembro para 103,1 milhões de bpd.",
+   "Ataques recentes afetaram o Estreito de Ormuz e centros de transbordo em Emirados Árabes e Omã.",
+   "Demanda mundial de petróleo deve retrair 2,7 milhões bpd em 2026; recupera parcialmente 2,2 milhões bpd em 2027.",
+   "Taxas globais de frete para petroleiros em novembro ficaram cinco vezes acima da média de 2025."
+  ],
+  "explicacao": [
+   "Nesta sexta-feira (11), os preços internacionais do petróleo caíram cerca de 5%, com o Brent cotado em US$ 85,75 e o WTI americano a US$ 77,73. Essa queda ocorre após cinco semanas consecutivas de perdas, refletindo expectativas de desescalada do conflito entre EUA, Israel e Irã.",
+   "O movimento foi impulsionado por duas mudanças políticas importantes: a Câmara dos Representantes dos EUA aprovou uma resolução que limita ações militares contra o Irã sem autorização do Congresso; em Israel, Gadi Eisenkot assumiu o governo, substituindo Netanyahu e adotando postura mais pragmática frente ao Irã.",
+   "Por outro lado, a Agência Internacional de Energia (AIE) divulgou relatório cortando a previsão de produção global para 2027 em 1,3 milhão de barris por dia, devido a riscos de segurança crescentes, ataques em regiões estratégicas e incertezas na OPEP+. A oferta global já caiu 2,3 milhões de barris em novembro.",
+   "O cenário indica que, apesar do alívio geopolítico atual que pressiona os preços para baixo, as questões estruturais na oferta continuam a manter riscos para os preços no médio prazo, enquanto o mercado acompanha as próximas movimentações políticas e econômicas globais."
+  ],
+  "detalhes": [
+   "Queda nos preços sinaliza menor prêmio pelo risco geopolítico desde março.",
+   "Resolução da Câmara dos EUA não tem força de lei, mas indica desgaste político da guerra com o Irã.",
+   "Gadi Eisenkot é ex-chefe do Estado-Maior e tende a reduzir riscos de novos conflitos com Irã.",
+   "AIE cita incertezas na OPEP+ e ataques a embarcações para revisão mais pessimista da oferta.",
+   "O recuo do petróleo traz alívio contra pressões inflacionárias, mas pressiona ações de petroleiras no Ibovespa.",
+   "China reduziu importações de petróleo bruto em 14% nos 11 primeiros meses de 2026.",
+   "O Federal Reserve sinaliza manutenção dos juros altos, o que também pressiona preços do petróleo."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Martijn Rats, estrategista global de commodities do Morgan Stanley",
+    "oque": "Mercado de petróleo está fortemente influenciado por geopolítica no curto prazo, apesar da oferta abundante."
+   },
+   {
+    "quem": "Bjarne Schieldrop, analista-chefe de commodities do SEB",
+    "oque": "Tensão política reduziu o risco de ataques contra infraestrutura energética no Oriente Médio recentemente."
+   },
+   {
+    "quem": "Priyanka Sachdeva, chefe de análises de mercado da Phillip Nova",
+    "oque": "Mercado precifica possibilidade de paz, mas isso não garante fim imediato do conflito ou normalização."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "10 de dezembro de 2026",
+    "oque": "Câmara dos EUA aprova resolução limitando ações militares contra Irã."
+   },
+   {
+    "quando": "11 de dezembro de 2026",
+    "oque": "Gadi Eisenkot assume função de primeiro-ministro de Israel."
+   },
+   {
+    "quando": "11 de dezembro de 2026",
+    "oque": "AIE divulga relatório com redução na previsão de oferta para 2027."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Brent",
+    "significado": "Referência internacional de preço do petróleo, usada globalmente e pela Petrobras."
+   },
+   {
+    "termo": "WTI",
+    "significado": "West Texas Intermediate, referência do petróleo usado nos EUA."
+   },
+   {
+    "termo": "AIE",
+    "significado": "Agência Internacional de Energia, que monitora oferta e demanda global."
+   }
+  ],
+  "pergunta": "Como você acha que a política pode influenciar os preços do petróleo no curto prazo?",
+  "tamanhoTexto": 14646,
+  "numeros": [
+   {
+    "valor": "85,75",
+    "rotulo": "Preço do barril Brent em US$"
+   },
+   {
+    "valor": "77,73",
+    "rotulo": "Preço do barril WTI em US$"
+   },
+   {
+    "valor": "1,3 milhão",
+    "rotulo": "Redução na oferta projetada pela AIE em barris por dia para 2027"
+   },
+   {
+    "valor": "106,9 milhões",
+    "rotulo": "Previsão de produção global em barris por dia para 2027 segundo AIE"
+   },
+   {
+    "valor": "2,3 milhões",
+    "rotulo": "Queda de oferta global em barris por dia só em novembro"
+   },
+   {
+    "valor": "2,7 milhões",
+    "rotulo": "Redução da demanda mundial de petróleo em barris por dia para 2026"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "5% queda no",
+  "porQueImporta": "A queda de 5% no petróleo indica que a política pode impactar significativamente preços, mesmo com riscos estruturais da oferta. Investidores e operadores acompanham para ajustar exposição a commodities sensíveis à geopolítica e aos dados globais de oferta e demanda.",
+  "impactoMercado": "Menor preço do petróleo pode aliviar custos para setores ligados a energia, influenciar ações de petroleiras e reduzir pressões inflacionárias. No Brasil, deve reduzir defasagem dos combustíveis com o mercado internacional e afetar a Petrobras no Ibovespa.",
+  "entenda": "O petróleo é uma commodity muito sensível a conflitos geopolíticos, porque a oferta depende de regiões instáveis. Preço futuro reflete expectativas sobre oferta e demanda. AIE é agência que estima produção e consumo mundial, influenciando decisões no mercado.",
+  "observar": "Acompanhe as decisões políticas no Congresso dos EUA, o governo de Eisenkot em Israel e os próximos relatórios mensais da AIE que podem alterar expectativas de oferta e preço do petróleo.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders"
+  ],
+  "angulo": "Explique como eventos políticos globais afetam diretamente o preço do petróleo e a importância de estudar o mercado para entender riscos e oportunidades.",
+  "gancho": "*Petróleo* em queda com *geopolítica* e *AIE*",
+  "ideias": [
+   "Como a política nos EUA e Israel derrubou o preço do petróleo",
+   "Entenda por que a AIE cortou a oferta prevista de petróleo para 2027",
+   "Impactos da queda do petróleo para investidores e o mercado brasileiro"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "categoria": "Commodities",
+  "icone": "globo",
+  "fonte": "Times Brasil; InfoMoney; Folha Mercado",
+  "impacto": "alto",
+  "ordem": 1,
+  "status": "nova",
+  "coletadoEm": "2026-12-11T08:09:07-03:00",
+  "url": "https://timesbrasil.com.br/brasil/368624/",
+  "publicadoEm": "2026-12-11T06:40:34-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-11-05"
+ },
+ {
+  "titulo": "Investidores aguardam IPCA de novembro e discursos do Fed nesta sexta",
+  "resumo": "IBGE divulga IPCA de novembro com prévia de alta de 0,36%; Fed tem discursos hoje. Outros indicadores do IBGE e BC também saem hoje.",
+  "fatos": [
+   "IBGE divulga IPCA às 9h de 11/12/2026.",
+   "Mediana das estimativas aponta IPCA de 0,36% em novembro.",
+   "IPCA de outubro foi 0,14%; setembro 0,82%.",
+   "IPCA acumulado em 12 meses estimado em 4,81%.",
+   "INPC de novembro também sai às 9h pelo IBGE.",
+   "IBGE publica Sinapi de novembro com aumento de 0,29% em outubro.",
+   "Banco Central divulga IBC-Br de outubro com projeção de queda de 0,1%.",
+   "Discursos do Federal Reserve são esperados para sinais de política monetária.",
+   "Supremo começa julgamento sobre súmula vinculante para barrar pautas-bomba às 11h.",
+   "Confiança do empresário industrial caiu para 40,2 pontos em novembro."
+  ],
+  "explicacao": [
+   "O IBGE divulga nesta sexta-feira às 9h o IPCA de novembro. A mediana das estimativas aponta alta de 0,36%, representando uma aceleração em relação a outubro (0,14%), mas inferior a setembro (0,82%). No acumulado em 12 meses, a previsão é de 4,81%, ainda acima da meta anunciada para 2026.",
+   "Além do IPCA, o IBGE também apresenta o INPC e o Sinapi de novembro no mesmo horário, enquanto o Banco Central divulga o Índice de Atividade Econômica (IBC-Br) de outubro. No mundo externo, investidores observam os discursos de dirigentes do Federal Reserve para sinais sobre política monetária nos EUA.",
+   "A aceleração do IPCA sinaliza maior pressão inflacionária no curto prazo, mas ainda com níveis menos intensos que os picos do terceiro trimestre. A conjuntura econômica também reflete em indicadores como o IBC-Br, que deve trazer nova contração da atividade econômica em outubro segundo projeções.",
+   "O cenário pode influenciar as decisões do Banco Central e do mercado financeiro, com atenção aos próximos dados. No âmbito político, o Supremo Tribunal Federal inicia julgamento sobre pautas-bomba, tema que pode afetar fiscal e gastos públicos."
+  ],
+  "detalhes": [
+   "O IPCA apura a inflação oficial medida pelo IBGE para novembro.",
+   "A previsão do IPCA varia entre alta de 0,3% e 0,41% segundo consultorias.",
+   "O INPC acumula alta de 4,24% no ano até outubro.",
+   "O Sinapi registrou variação de 0,29% em outubro, com custo por metro quadrado acima de R$ 2.000.",
+   "O IBC-Br de outubro tem mediana de expectativa de queda de 0,1% segundo economistas.",
+   "O Icei, índice de confiança industrial, caiu seis pontos de outubro para 40,2 em novembro.",
+   "A agenda do presidente Lula não foi divulgada nesta sexta-feira."
+  ],
+  "declaracoes": [],
+  "cronologia": [
+   {
+    "quando": "11/12/2026 às 9h",
+    "oque": "IBGE divulga IPCA, INPC e Sinapi de novembro"
+   },
+   {
+    "quando": "11/12/2026 às 9h",
+    "oque": "Banco Central divulga IBC-Br de outubro"
+   },
+   {
+    "quando": "11/12/2026 às 11h",
+    "oque": "STF inicia julgamento sobre súmula vinculante contra pautas-bomba"
+   },
+   {
+    "quando": "11/12/2026 às 15h",
+    "oque": "Ministro da Fazenda participa de reunião extraordinária do CMN"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "IPCA",
+    "significado": "Índice oficial que mede a inflação ao consumidor no Brasil."
+   },
+   {
+    "termo": "INPC",
+    "significado": "Índice que mede a inflação para famílias de menor renda."
+   },
+   {
+    "termo": "Sinapi",
+    "significado": "Índice que acompanha custos da construção civil."
+   }
+  ],
+  "pergunta": "Como você avalia o impacto da inflação atual para seus investimentos?",
+  "tamanhoTexto": 7604,
+  "numeros": [
+   {
+    "valor": "0,36%",
+    "rotulo": "Projeção mediana do IPCA em novembro"
+   },
+   {
+    "valor": "0,14%",
+    "rotulo": "IPCA de outubro"
+   },
+   {
+    "valor": "0,82%",
+    "rotulo": "IPCA de setembro"
+   },
+   {
+    "valor": "4,81%",
+    "rotulo": "IPCA acumulado em 12 meses até novembro"
+   },
+   {
+    "valor": "4,24%",
+    "rotulo": "INPC acumulado no ano até outubro"
+   },
+   {
+    "valor": "0,29%",
+    "rotulo": "Variação do Sinapi em outubro"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "IPCA mensal",
+    "antes": "0,14% em outubro",
+    "depois": "0,36% em novembro (estimado)"
+   },
+   {
+    "item": "Confiança Empresarial (Icei)",
+    "antes": "46,2 em outubro",
+    "depois": "40,2 em novembro"
+   },
+   {
+    "item": "IBC-Br mensal",
+    "antes": "-0,2% em setembro",
+    "depois": "-0,1% em outubro (estimado)"
+   }
+  ],
+  "destaque": "0,36% IPCA novembro",
+  "porQueImporta": "O IPCA é o principal índice que mede a inflação oficial, influenciando expectativas econômicas, decisões de política monetária e o custo de vida dos brasileiros. Saber que a inflação está acelerando em novembro, mesmo que ainda abaixo dos picos do ano, ajuda investidores a entenderem o cenário de juros e riscos para o mercado.",
+  "impactoMercado": "A divulgação mostra preocupações com a inflação persistente, impactando a percepção sobre juros e custo do crédito. Setores ligados a consumo e construção podem reagir às variações desses índices. Além disso, as notícias do Fed e dados de atividade econômica afetam o câmbio, juros futuros e o ambiente de investimentos local e internacional.",
+  "entenda": "IPCA é o índice oficial que mede a alta dos preços para o consumidor final, refletindo a inflação no país. A elevação do IPCA mostra o aumento geral dos preços, usado pelo Banco Central para definir a taxa básica de juros (Selic) que afeta o custo de empréstimos e investimentos.",
+  "observar": "Fique atento à confirmação oficial do IPCA hoje às 9h e aos discursos do Fed, que podem indicar mudanças na política monetária americana e influenciar o mercado local. Também acompanhe o julgamento do STF e o IBC-Br para indicadores sobre a economia brasileira.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders"
+  ],
+  "angulo": "Explicar os indicadores econômicos de hoje ajuda o público a compreender como a inflação e os discursos do Fed influenciam o mercado financeiro, reforçando a importância de aprender sobre economia para investir com mais segurança.",
+  "gancho": "*IPCA* e *Fed* fazem mercado olhar hoje",
+  "ideias": [
+   "O que é o IPCA e por que importa para você",
+   "Como discursos do Fed impactam o mercado brasileiro",
+   "Indicadores econômicos que movimentam o mercado hoje"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "categoria": "Inflação",
+  "icone": "grafico",
+  "fonte": "Valor Econômico",
+  "impacto": "alto",
+  "ordem": 2,
+  "status": "nova",
+  "coletadoEm": "2026-12-11T08:09:07-03:00",
+  "url": "https://valor.globo.com/financas/noticia/2026/12/11/agenda-do-dia-ipca-e-destaque-da-sexta-feira.ghtml",
+  "publicadoEm": "2026-12-11T07:59:47-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-11-06"
+ },
+ {
+  "titulo": "Ibovespa se aproxima de suporte decisivo com dados do IPCA no radar",
+  "resumo": "Ibovespa caiu 1,51% e está próximo do suporte nos 164 mil pontos. Dólar futuro sobe 1,80%, enquanto Bitcoin futuro recua 5%.",
+  "fatos": [
+   "Ibovespa caiu 1,51% no último pregão, aos 165.566 pontos.",
+   "Suporte decisivo do Ibovespa está nos 164.042 pontos.",
+   "Dólar futuro (WDOF27) subiu 1,80%, fechando em 5.802 pontos.",
+   "Bitcoin futuro (BITZ26) teve queda de 5%, a 273.480 pontos.",
+   "Ibovespa acumula alta de 2,76% em 2026 após máxima de 209.713 pontos.",
+   "IFR do Ibovespa está em 37,19, sem indicativo forte de sobrecompra ou sobrevenda.",
+   "Dólar futuro opera acima das médias móveis de 9, 21 e 200 períodos.",
+   "Bitcoin futuro negocia abaixo das médias móveis e está em condição de sobrevenda com IFR de 25,34.",
+   "Indicadores importantes do dia são IPCA de novembro e IBC-Br de outubro.",
+   "Ibovespa pode buscar a região dos 160 mil pontos e abaixo em caso de rompimento do suporte."
+  ],
+  "explicacao": [
+   "Na última sessão de 10 de dezembro de 2026, o Ibovespa encerrou em baixa de 1,51%, aos 165.566 pontos, aproximando-se do suporte técnico decisivo nos 164.000 pontos e caminha para segunda semana seguida de queda.",
+   "O movimento ocorre com o mercado focado nos indicadores econômicos do dia 11, como o IPCA de novembro e o Índice de Atividade Econômica do Banco Central (IBC-Br) de outubro, que podem afetar a política monetária e o cenário cambial.",
+   "Tecnicamente, o Ibovespa está abaixo das médias móveis de 9, 21 e 200 períodos, sem sinais claros de sobrecompra ou sobrevenda, com o IFR em 37,19. O dólar futuro retomou alta de 1,80%, apoiado acima das médias móveis, enquanto o Bitcoin futuro segue em tendência de baixa, com queda de 5% e IFR indicando sobrevenda.",
+   "No curto prazo, o Ibovespa pode testar a região dos 164.042 pontos; se romper, pode buscar zonas entre 160 mil e 140 mil pontos. A recuperação dependerá da superação dos 170.225 pontos e resistências subsequentes. A atenção dos traders está nas reações aos dados econômicos e no comportamento do suporte."
+  ],
+  "detalhes": [
+   "Data da última sessão analisada: 10 de dezembro de 2026.",
+   "Principais indicadores em destaque: IPCA novembro (na manhã do dia 11/12) e IBC-Br outubro.",
+   "Ibovespa já caiu cerca de 21% desde seu auge em 2026, próximo ao período eleitoral.",
+   "Contratos futuros analisados: Ibovespa, dólar (WDOF27) e Bitcoin (BITZ26).",
+   "Este artigo traz análises técnicas diárias e de curto prazo, incluindo gráficos de 15 minutos.",
+   "Rodrigo Paz, analista técnico CNPI-T, conduz as análises técnicas citadas.",
+   "Dólar futuro está perto de superar resistência nos 5.823,5 pontos para continuar alta."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Rodrigo Paz, analista técnico CNPI-T",
+    "oque": "Destaca suporte do Ibovespa em 164.042 pontos como decisivo para repique ou queda maior."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "10/12/2026",
+    "oque": "Ibovespa encerrou em baixa de 1,51%, aos 165.566 pontos."
+   },
+   {
+    "quando": "11/12/2026, 9h",
+    "oque": "Divulgação do IPCA de novembro."
+   },
+   {
+    "quando": "11/12/2026",
+    "oque": "Divulgação do IBC-Br de outubro."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Suporte",
+    "significado": "Nível de preço onde o ativo tende a parar de cair."
+   },
+   {
+    "termo": "Resistência",
+    "significado": "Nível onde o preço pode encontrar dificuldade para subir."
+   },
+   {
+    "termo": "IFR (Índice de Força Relativa)",
+    "significado": "Indicador que mede velocidade e mudança dos movimentos de preço."
+   }
+  ],
+  "pergunta": "Você acha que o Ibovespa vai romper o suporte dos 164 mil pontos?",
+  "tamanhoTexto": 6035,
+  "numeros": [
+   {
+    "valor": "165.566",
+    "rotulo": "Fechamento Ibovespa em 10/12/2026"
+   },
+   {
+    "valor": "1,51%",
+    "rotulo": "Queda do Ibovespa no último pregão"
+   },
+   {
+    "valor": "164.042",
+    "rotulo": "Suporte decisivo do Ibovespa"
+   },
+   {
+    "valor": "5.802",
+    "rotulo": "Fechamento dólar futuro (WDOF27)"
+   },
+   {
+    "valor": "1,80%",
+    "rotulo": "Alta do dólar futuro no último pregão"
+   },
+   {
+    "valor": "273.480",
+    "rotulo": "Fechamento Bitcoin futuro (BITZ26)"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "165.566 pontos Ibovespa",
+  "porQueImporta": "A aproximação do Ibovespa a um suporte decisivo pode definir o rumo do índice nas próximas semanas, influenciando decisões de traders e investidores. Os dados do IPCA e IBC-Br podem alterar expectativas de juros e câmbio, impactando ativos e estratégias de mercado.",
+  "impactoMercado": "A volatilidade e o suporte nos 164 mil pontos no Ibovespa podem afetar ações de setores cíclicos. O dólar em alta pressiona importadores e exportadores. O recuo do Bitcoin reforça incertezas no mercado de criptoativos e pode refletir aversão a risco.",
+  "entenda": "Ibovespa é o principal índice da bolsa brasileira, refletindo a média ponderada das ações mais negociadas. Suporte é o nível onde há maior interesse de compra, dificultando quedas. Índices de força relativa (IFR) indicam zonas de compra/venda excessiva, ajudando a prever movimentos técnicos.",
+  "observar": "Acompanhe a divulgação do IPCA de novembro às 9h do dia 11/12 e o IBC-Br de outubro, além do comportamento do Ibovespa próximo aos 164 mil pontos e do dólar em suas resistências.",
+  "publico": [
+   "Iniciantes",
+   "Day traders",
+   "Investidores"
+  ],
+  "angulo": "Esta notícia ajuda a entender análise técnica e o impacto de indicadores econômicos no mercado, um passo importante para quem quer operar com mais conhecimento e segurança.",
+  "gancho": "Ibovespa *Suporte* e *IPCA* hoje",
+  "ideias": [
+   "O que é suporte no Ibovespa e por que importa?",
+   "Como o IPCA pode movimentar a bolsa hoje?",
+   "Dólar e Bitcoin: análise técnica para traders em 11/12"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Day trade",
+  "icone": "seta",
+  "fonte": "InfoMoney",
+  "impacto": "alto",
+  "ordem": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-11T08:09:07-03:00",
+  "url": "https://www.infomoney.com.br/mercados/mercados-day-trade-hoje-analistas-11122026/",
+  "publicadoEm": "2026-12-11T07:03:00-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-11-07"
+ },
+ {
+  "titulo": "Ibovespa e mercado atentos a IPCA, IBC-Br e discursos do Fed em 11/12",
+  "resumo": "Investidores focam no IPCA de novembro e IBC-Br de outubro, além dos discursos do Fed. O Banco Central mantêm Selic em 13,75% ao ano, influenciando expectativas econômicas.",
+  "fatos": [
+   "Banco Central manteve a Selic em 13,75% ao ano.",
+   "IPCA de outubro subiu 0,14%; acumulado em 12 meses é 4,63%.",
+   "IPCA-15 de novembro avançou 0,22%, abaixo do esperado.",
+   "IBC-Br de setembro recuou 0,20%.",
+   "Discurso de Austan Goolsbee marcado para 11h40 do dia 11.",
+   "Christopher Waller e Lisa Cook discursam às 16h do mesmo dia.",
+   "Ibovespa fechou em queda de 1,51%, aos 165.566,43 pontos na véspera.",
+   "Dólar comercial subiu 1,69%, valendo R$ 5,782 no dia anterior.",
+   "Bolsas asiáticas fecharam em alta na quinta-feira, Coreia subiu 1,71%.",
+   "Relatório da Agência Internacional de Energia sobre petróleo sai na sexta."
+  ],
+  "explicacao": [
+   "Nesta sexta-feira, 11 de dezembro de 2026, o mercado brasileiro destaca dois indicadores importantes: o IPCA de novembro e o IBC-Br de outubro. O Banco Central brasileiro recentemente manteve a taxa Selic em 13,75% ao ano, dando o tom para a análise desses dados.",
+   "O IPCA é o índice oficial de inflação no Brasil. Em outubro, ele teve alta de 0,14% e, nos últimos 12 meses, acumulou aumento de 4,63%. O IPCA-15, prévia do IPCA, subiu 0,22% em novembro, abaixo do esperado pelo mercado, apesar da alta nos preços dos alimentos.",
+   "O IBC-Br funciona como uma prévia do PIB e mostra o desempenho da economia. Em setembro de 2026, caiu 0,20%. Os dados de outubro são aguardados para entender melhor o impacto dos juros elevados sobre a atividade econômica.",
+   "Além do Brasil, os investidores internacionais acompanham os discursos de dirigentes do Federal Reserve (Fed), dos Estados Unidos, para entender os rumos da política monetária em 2027, após a decisão recente de juros nos EUA."
+  ],
+  "detalhes": [
+   "IPCA e IBC-Br divulgados às 9h do dia 11/12 pelo IBGE e Banco Central, respectivamente.",
+   "IPCA é usado para mensurar inflação oficial do Brasil.",
+   "IBC-Br é indicador prévio para o PIB brasileiro.",
+   "Discursos do Fed buscam sinais para política monetária de 2027.",
+   "No pregão anterior, Ibovespa caiu 1,51% e dólar subiu 1,69%.",
+   "Mercados internacionais influenciam cenário brasileiro, com alta na Ásia e queda em NY na véspera.",
+   "STF julga súmula vinculante sobre despesas públicas até 18 de dezembro."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Austan Goolsbee, dirigente do Federal Reserve",
+    "oque": "Seu discurso de 11h40 é esperado para dar sinais sobre política monetária em 2027."
+   },
+   {
+    "quem": "Axel Christensen, especialista em economia",
+    "oque": "Comenta que a entrada de capital estrangeiro depende de credibilidade fiscal e juros menores."
+   },
+   {
+    "quem": "David Beker, economista",
+    "oque": "Projeta crescimento do PIB de 0,3% e inflação de 5,2% em 2027, com risco de estagflação."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "11 de dezembro de 2026, às",
+    "oque": "Divulgação do IPCA de novembro e IBC-Br de outubro."
+   },
+   {
+    "quando": "11 de dezembro de 2026, 11h40",
+    "oque": "Discurso de Austan Goolsbee, dirigente do Fed."
+   },
+   {
+    "quando": "11 de dezembro de 2026, 16h",
+    "oque": "Discursos de Christopher Waller e Lisa Cook, dirigentes do Fed."
+   },
+   {
+    "quando": "9 de dezembro de 2026",
+    "oque": "Banco Central mantém a Selic em 13,75% ao ano."
+   },
+   {
+    "quando": "18 de dezembro de 2026",
+    "oque": "Previsão de término do julgamento da súmula vinculante no STF."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "IPCA",
+    "significado": "Índice oficial que mede a inflação no Brasil."
+   },
+   {
+    "termo": "IBC-Br",
+    "significado": "Indicador que funciona como prévia do PIB brasileiro."
+   },
+   {
+    "termo": "Selic",
+    "significado": "Taxa básica de juros da economia brasileira."
+   }
+  ],
+  "pergunta": "Como você acha que os juros altos impactam a bolsa e o consumo?",
+  "tamanhoTexto": 4727,
+  "numeros": [
+   {
+    "valor": "13,75%",
+    "rotulo": "taxa Selic mantida pelo Banco Central"
+   },
+   {
+    "valor": "0,14%",
+    "rotulo": "IPCA de outubro de 2026"
+   },
+   {
+    "valor": "4,63%",
+    "rotulo": "IPCA acumulado em 12 meses até outubro"
+   },
+   {
+    "valor": "0,22%",
+    "rotulo": "IPCA-15 de novembro de 2026"
+   },
+   {
+    "valor": "-0,20%",
+    "rotulo": "IBC-Br de setembro de 2026"
+   },
+   {
+    "valor": "1,51%",
+    "rotulo": "queda do Ibovespa em 10/12/2026"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "13,75% Selic mantida",
+  "porQueImporta": "Entender os dados do IPCA e IBC-Br é fundamental para investidores avaliarem os rumos da inflação e da economia brasileira, principalmente após a manutenção da taxa Selic. As sinalizações do Fed também influenciam o cenário global e as decisões de política monetária e investimentos.",
+  "impactoMercado": "A divulgação desses indicadores pode afetar a percepção de risco e retorno na bolsa, dólar e juros futuros. Riscos fiscais internos e decisões do Fed impactam a volatilidade e a atratividade de investimentos no Brasil, especialmente no momento de juros altos e desaceleração econômica.",
+  "entenda": "O IPCA mede a inflação oficial no Brasil, indicando aumento dos preços. O IBC-Br é uma prévia do PIB que mostra o desempenho da economia. A Selic é a taxa básica de juros, usada para controlar a inflação. Já o Fed decide os juros nos EUA, influenciando o mercado global e a economia brasileira.",
+  "observar": "Fique de olho na divulgação dos dados do IPCA e IBC-Br, nos discursos dos dirigentes do Fed nesta sexta e no julgamento da súmula vinculante pelo STF até dia 18, que podem influenciar o mercado.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders"
+  ],
+  "angulo": "Explicamos a relação entre inflação, atividade econômica e política monetária para ajudar você a entender o mercado real e a importância das decisões do Banco Central e Fed para seus investimentos.",
+  "gancho": "Mercado em foco: *IPCA*, *Selic* e *Fed*",
+  "ideias": [
+   "O que o IPCA diz sobre a inflação atual?",
+   "Como a Selic afeta sua carteira de ações?",
+   "Fed e Brasil: impactos da política monetária internacional"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Economia",
+  "icone": "grafico",
+  "fonte": "Exame Invest",
+  "impacto": "medio",
+  "ordem": 6,
+  "status": "nova",
+  "coletadoEm": "2026-12-11T08:09:07-03:00",
+  "url": "https://exame.com/invest/mercados/ibovespa-hoje-11-12-2026/",
+  "publicadoEm": "2026-12-11T02:03:05-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-11-08"
+ },
+ {
+  "titulo": "Economia do Reino Unido estagna em outubro devido à energia e juros altos",
+  "resumo": "Em outubro, a economia do Reino Unido não cresceu, afetada por energia cara e aumento nos custos de empréstimos. O setor de serviços sofreu mais impacto, refletindo uma estagnação após expansão no terceiro trimestre.",
+  "fatos": [
+   "Economia do Reino Unido estagnou em outubro de 2026.",
+   "Alta dos preços da energia influenciou negativamente a atividade econômica.",
+   "Aumento dos custos de empréstimos afetou principalmente o setor de serviços.",
+   "PIB cresceu 0,7% no terceiro trimestre de 2026, maior avanço desde 2024.",
+   "Exportações recuaram 0,3% no comparativo mensal, para 83,12 bilhões de libras.",
+   "Importações praticamente estáveis em 88,55 bilhões de libras.",
+   "Crescimento da produção industrial desacelerou de 3,1% para 1,8% na comparação anual.",
+   "Preços ao consumidor tiveram alta de 0,6% em outubro em base mensal.",
+   "Brent para fevereiro caiu 5%, para US$ 85,64 o barril.",
+   "Futuros do WTI caíram 5,2%, para US$ 82,89 o barril."
+  ],
+  "explicacao": [
+   "A economia do Reino Unido ficou estagnada em outubro de 2026, sem crescimento no Produto Interno Bruto. Essa desaceleração ocorreu em meio ao aumento dos preços da energia e à elevação dos custos de empréstimos, que impactaram principalmente o setor de serviços.",
+   "No terceiro trimestre de 2026, o PIB britânico havia avançado 0,7%, sua maior alta trimestral desde 2024, impulsionada por investimentos em inteligência artificial. No entanto, a pressão dos custos de energia e juros mais altos freou esse avanço no mês seguinte.",
+   "Essa estagnação indica que fatores como inflação de energia e maior custo do crédito estão pesando na atividade econômica, limitando o consumo e a produção, especialmente nos serviços que representam grande parte do PIB.",
+   "Para os próximos meses, será importante acompanhar a evolução dos preços ao consumidor e indicadores industriais, pois eles sinalizarão se a economia retoma o crescimento, permanece estagnada ou desacelera mais."
+  ],
+  "detalhes": [
+   "A estagnação ocorreu em outubro de 2026 no Reino Unido.",
+   "Setor de serviços foi o mais impactado pela alta da energia e juros.",
+   "PIB do terceiro trimestre mostrou expansão de 0,7%, inspirada em investimentos em IA.",
+   "Exportações e importações ficaram estáveis ou caíram ligeiramente na comparação mensal.",
+   "Produção industrial mostrou desaceleração significativa na comparação anual.",
+   "Inflação ao consumidor, medida mês a mês, apresentou alta de 0,6% em outubro.",
+   "Preços do petróleo Brent e WTI caíram mais de 5% no mercado futuro."
+  ],
+  "declaracoes": [],
+  "cronologia": [
+   {
+    "quando": "3º trimestre de 2026",
+    "oque": "PIB cresceu 0,7%, maior alta desde 2024"
+   },
+   {
+    "quando": "Outubro de 2026",
+    "oque": "Economia estagnada, alta energia e juros pesam"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "PIB",
+    "significado": "Valor total dos bens e serviços produzidos em um país"
+   },
+   {
+    "termo": "Setor de serviços",
+    "significado": "Atividades econômicas que não são indústria ou agricultura"
+   },
+   {
+    "termo": "Índice de preços ao consumidor",
+    "significado": "Mede a variação média dos preços pagos pelas famílias"
+   }
+  ],
+  "pergunta": "Como a alta da energia e juros altos podem afetar seus investimentos?",
+  "tamanhoTexto": 1409,
+  "numeros": [
+   {
+    "valor": "0,7%",
+    "rotulo": "Crescimento do PIB no 3º trimestre"
+   },
+   {
+    "valor": "0,3%",
+    "rotulo": "Queda mensal das exportações em outubro"
+   },
+   {
+    "valor": "83,12 bilhões de libras",
+    "rotulo": "Exportações do Reino Unido em outubro"
+   },
+   {
+    "valor": "88,55 bilhões de libras",
+    "rotulo": "Importações em outubro"
+   },
+   {
+    "valor": "1,8%",
+    "rotulo": "Crescimento anual da produção industrial"
+   },
+   {
+    "valor": "0,6%",
+    "rotulo": "Alta mensal do índice de preços ao consumidor"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "0% crescimento do",
+  "porQueImporta": "Entender que a estagnação da economia reflete pressões de custos com energia e juros altos ajuda investidores a avaliar riscos, ajustar expectativas e interpretar a saúde do setor de serviços, crucial para o mercado financeiro e decisões de investimento.",
+  "impactoMercado": "Setores como serviços podem sofrer desaceleração, o que afeta ações vinculadas a consumo e crédito. A inflação e queda nos preços do petróleo impactam moedas e políticas monetárias, tornando os investimentos mais sensíveis a esses indicadores.",
+  "entenda": "Estagnação econômica significa que o PIB ficou praticamente sem variação, mostrando equilíbrio entre setores crescendo e outros recuando. A alta da energia e juros mais caros encarecem produção e crédito, limitando o dinamismo da economia.",
+  "observar": "Fique atento aos próximos dados oficiais de PIB e inflação, além das cotações do petróleo e às decisões do Banco da Inglaterra para juros, pois indicam direção do mercado.",
+  "publico": [
+   "Investidores",
+   "Day traders",
+   "Iniciantes"
+  ],
+  "angulo": "Explicar como fatores reais como custo da energia e juros impactam economia ajuda a entender ciclos e preparar investidores para decisões com dados concretos.",
+  "gancho": "*Energia* e *juros* freiam Reino Unido",
+  "ideias": [
+   "Por que o PIB do Reino Unido parou de crescer em outubro?",
+   "Como a alta dos preços da energia afeta a economia britânica?",
+   "O impacto dos juros mais altos no setor de serviços do Reino Unido"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Economia",
+  "icone": "seta",
+  "fonte": "Valor Econômico",
+  "impacto": "medio",
+  "ordem": 7,
+  "status": "nova",
+  "coletadoEm": "2026-12-11T08:09:07-03:00",
+  "url": "https://valor.globo.com/mundo/noticia/2026/12/11/economia-do-reino-unido-estagna-em-outubro-com-alta-de-energia.ghtml",
+  "publicadoEm": "2026-12-11T06:08:19-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-11-09"
+ },
+ {
+  "titulo": "Idosos e crianças são mais vulneráveis à desidratação no verão",
+  "resumo": "Com o aumento das temperaturas no verão, idosos e crianças precisam redobrar cuidados com a hidratação. A desidratação pode causar desde sintomas leves até complicações graves nestes grupos mais vulneráveis.",
+  "fatos": [
+   "O risco de desidratação aumenta com o verão e as altas temperaturas.",
+   "Crianças apresentam maior proporção de água no corpo e mecanismos imaturos de controle térmico.",
+   "Idosos têm percepção de sede reduzida com o avanço da idade.",
+   "Sintomas comuns: sede intensa, boca seca, urina escura, cansaço, tontura, dor de cabeça.",
+   "Em crianças, sinais são menos lágrimas, olhos fundos, irritabilidade e menos fraldas molhadas.",
+   "Em idosos, confusão mental, sonolência e alterações de consciência indicam desidratação grave.",
+   "Soluções de reidratação oral podem ser necessárias em casos de diarreia, vômitos ou febre.",
+   "Orientação do Dr. Carlos Alberto Reyes Medina: atenção aos sinais e hidratação constante."
+  ],
+  "explicacao": [
+   "Com a chegada do verão e o aumento das temperaturas, a hidratação se torna um cuidado essencial. Crianças e idosos são mais vulneráveis à desidratação devido a características fisiológicas que dificultam o controle da temperatura corporal e do equilíbrio hídrico.",
+   "Nas crianças, a maior proporção de água no corpo e a imaturidade dos mecanismos de controle da temperatura aumentam o risco. Elas ainda dependem de adultos para ingerir líquidos e não conseguem sempre comunicar a sede, tornando o cuidado essencial.",
+   "Nos idosos, a percepção de sede diminui com a idade, aumentando a chance de não ingerirem líquidos suficientes. Além disso, o uso de medicamentos, doenças crônicas e limitações físicas agravam o risco de desidratação.",
+   "Prevenir a desidratação requer oferecer líquidos regularmente, mesmo sem sentir sede, evitar exposição ao sol em horários de pico e monitorar sintomas, especialmente em casos de febre, diarreia e vômitos, que exigem cuidados específicos."
+  ],
+  "detalhes": [
+   "Data da matéria: 11/12/2026.",
+   "Fonte da orientação médica: Dr. Carlos Alberto Reyes Medina, Diretor Médico da Carnot.",
+   "Hidratação deve ser oferecida regularmente, sem esperar a sede nos grupos de risco.",
+   "Ambientes ventilados e roupas leves ajudam a controlar a temperatura corporal.",
+   "Perda acelerada de líquidos ocorre com febre, diarreia e vômitos.",
+   "Idosos podem precisar criar rotina para consumo regular de líquidos.",
+   "Observação constante dos sinais de desidratação é crucial para prevenção."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Dr. Carlos Alberto Reyes Medina, Diretor Médico da Carnot",
+    "oque": "A prevenção depende da atenção aos sinais do corpo e de hábitos simples diários de hidratação."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "11/12/2026",
+    "oque": "Matéria alerta para cuidados especiais com a hidratação no verão"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Desidratação",
+    "significado": "Perda excessiva de líquidos que compromete o funcionamento do corpo."
+   },
+   {
+    "termo": "Sede",
+    "significado": "Sinal do corpo que indica necessidade de beber líquidos."
+   },
+   {
+    "termo": "Soluções de reidratação oral",
+    "significado": "Misturas de água e sais minerais usadas para repor líquidos e eletrólitos."
+   }
+  ],
+  "pergunta": "Você já tem uma rotina para garantir a hidratação dos idosos e crianças na sua casa?",
+  "tamanhoTexto": 4406,
+  "numeros": [
+   {
+    "valor": "11/12/2026",
+    "rotulo": "Data da publicação"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "Idosos e crianças",
+  "porQueImporta": "Entender que idosos e crianças têm maior risco de desidratação ajuda a prevenir problemas graves de saúde durante o verão, especialmente ao monitorar sinais e adotar hábitos de consumo regular de líquidos mesmo sem sede.",
+  "impactoMercado": "O aumento da conscientização sobre a desidratação pode influenciar a demanda por produtos de hidratação, como soluções específicas e bebidas isotônicas, e reforça a importância da saúde pública em ambientes com altas temperaturas.",
+  "entenda": "Desidratação acontece quando o corpo perde mais líquidos do que ingere, interrompendo o equilíbrio necessário para funções vitais. Crianças e idosos regulam pior a temperatura corporal e a sede, por isso precisam de cuidados especiais para evitar problemas.",
+  "observar": "Acompanhe dias de temperaturas elevadas e sintomas em crianças e idosos, e observe orientações médicas para casos de febre, vômito ou diarreia para evitar desidratação grave.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "CLT",
+   "Aposentados"
+  ],
+  "angulo": "Explica a importância de entender como o corpo reage ao calor e como a hidratação é uma prática fundamental para a saúde, estimulando o conhecimento prático para o dia a dia, valorizando o aprendizado contínuo na faculdade de mercado financeiro.",
+  "gancho": "*hidratação* no verão",
+  "ideias": [
+   "Por que crianças e idosos precisam beber água mesmo sem sede?",
+   "Sinais de desidratação que você deve observar no verão",
+   "Dicas práticas para evitar desidratação em dias quentes"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Comportamento do investidor",
+  "icone": "grafico",
+  "fonte": "Valor Econômico",
+  "impacto": "medio",
+  "ordem": 9,
+  "status": "nova",
+  "coletadoEm": "2026-12-11T08:09:07-03:00",
+  "url": "https://valor.globo.com/patrocinado/pressworks/noticia/2026/12/11/desidratacao-no-verao-por-que-idosos-e-criancas-precisam-de-atencao-especial-1.ghtml",
+  "publicadoEm": "2026-12-11T07:45:03-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-11-10"
+ },
+ {
+  "titulo": "Itaú avança para operar como banco próprio nos EUA com aval da FDIC",
+  "resumo": "O Itaú Unibanco recebeu aprovação da FDIC para o Itaú Bank, aproximando-se das licenças para atuação completa nos Estados Unidos.",
+  "fatos": [
+   "Itaú recebeu aprovação da FDIC para o Itaú Bank em 10/04/2024.",
+   "O Itaú Bank já tem aval condicional do OCC e do Banco Central do Brasil.",
+   "A aprovação do Federal Reserve ainda está pendente.",
+   "Itaú busca ser banco próprio nos EUA desde 2009, via operação orgânica.",
+   "Nubank tem aprovação condicional do OCC desde janeiro de 2024, com prazo de 18 meses.",
+   "BTG Pactual comprou o banco M.Y. Safra para atuar nos EUA, aprovado em junho de 2024.",
+   "BTG começou migração de clientes para o BTG Pactual Bank em outubro de 2024."
+  ],
+  "explicacao": [
+   "O Itaú Unibanco recebeu, em 10 de abril de 2024, a aprovação da Federal Deposit Insurance Corporation (FDIC), agência americana que garante os depósitos bancários, para seu banco nos EUA, denominado Itaú Bank.",
+   "Essa aprovação faz parte do processo regulatório que inclui também o aval condicional do Office of the Comptroller of the Currency (OCC) e do Banco Central do Brasil. Ainda falta o aval do Federal Reserve para o funcionamento pleno.",
+   "A liberação da FDIC representa para o Itaú não apenas um passo regulatório, mas a concretização de uma estratégia de longo prazo para ampliar sua atuação no mercado americano, tornando-se um dos poucos bancos estrangeiros a conseguir isso de forma orgânica desde 2009.",
+   "Com essa conquista, o Itaú se une a outros bancos brasileiros que buscam presença local nos EUA, como o Nubank, que ainda depende de aprovação definitiva, e o BTG Pactual, que adquiriu um banco no país para operar localmente."
+  ],
+  "detalhes": [
+   "Itaú escolheu 'Itaú Bank' como nome para sua operação americana.",
+   "A FDIC é responsável pela garantia dos depósitos nos EUA.",
+   "O OCC e o Banco Central do Brasil já deram aval condicional ao Itaú Bank.",
+   "Sem a aprovação do Federal Reserve, o banco não pode operar plenamente.",
+   "Itaú visa atuar organicamente, diferente do caminho do BTG, que comprou banco local.",
+   "Nubank utiliza parceria com Lead Bank para ofertar produtos antes da licença definitiva.",
+   "A aprovação da FDIC foi anunciada por comunicado na quinta-feira, 10 de abril de 2024."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Itaú Unibanco, comunicado oficial",
+    "oque": "A aprovação da FDIC é a concretização de uma visão estratégica de longo prazo no mercado americano."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "janeiro de 2024",
+    "oque": "Nubank recebe aprovação condicional do OCC para licença bancária nos EUA."
+   },
+   {
+    "quando": "junho de 2024",
+    "oque": "BTG Pactual compra o banco M.Y. Safra, aprovado pelo Federal Reserve."
+   },
+   {
+    "quando": "outubro de 2024",
+    "oque": "BTG inicia migração de clientes para BTG Pactual Bank nos EUA."
+   },
+   {
+    "quando": "10 de abril de 2024",
+    "oque": "Itaú recebe aprovação da FDIC para o Itaú Bank nos EUA."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "FDIC",
+    "significado": "Agência que garante depósitos bancários nos EUA"
+   },
+   {
+    "termo": "OCC",
+    "significado": "Órgão americano que regula bancos nacionais"
+   },
+   {
+    "termo": "Federal Reserve",
+    "significado": "Banco central dos Estados Unidos"
+   }
+  ],
+  "pergunta": "Como você vê a entrada do Itaú no mercado bancário dos EUA?",
+  "tamanhoTexto": 2203,
+  "numeros": [
+   {
+    "valor": "18 meses",
+    "rotulo": "prazo dado ao Nubank para abertura do banco nos EUA após aprovação do OCC"
+   },
+   {
+    "valor": "2009",
+    "rotulo": "último ano em que um banco estrangeiro criou operação bancária nos EUA organicamente"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "Aprovação da FDIC",
+  "porQueImporta": "A aprovação da FDIC é fundamental pois solidifica a entrada do Itaú no mercado bancário dos EUA, abrindo oportunidades de expansão e oferecendo produtos diretamente localizados, o que pode fortalecer a atuação global do banco e aumentar competitividade frente a outros bancos brasileiros.",
+  "impactoMercado": "Com a licença própria, o Itaú poderá operar nos EUA sem intermediários, impactando setores financeiros, comércio exterior e clientes internacionais. Isso sinaliza maior integração dos bancos brasileiros no exterior e pode influenciar pesquisas e investimentos nos mercados americano e brasileiro.",
+  "entenda": "A FDIC é o órgão que garante depósitos bancários nos EUA, assegurando clientes contra perdas. Conseguir sua aprovação significa que o banco pode oferecer contas com proteção federal, requisito essencial para operar e ganhar confiança no mercado americano.",
+  "observar": "Fique atento aos próximos passos regulatórios, especialmente a aprovação do Federal Reserve, que autorizaria o Itaú Bank a operar plenamente nos EUA, e acompanhe movimentos de concorrentes como Nubank e BTG Pactual.",
+  "publico": [
+   "Investidores",
+   "Iniciantes",
+   "Day traders"
+  ],
+  "angulo": "Mostre como bancos brasileiros buscam se consolidar globalmente, explicando as etapas regulatórias e o impacto de uma operação própria nos EUA, conectando ao interesse do público em entender estratégias financeiras internacionais.",
+  "gancho": "Itaú no *mercado* *EUA*",
+  "ideias": [
+   "Passos para o Itaú operar como banco nos EUA",
+   "O que significa aprovação da FDIC para o Itaú",
+   "Comparação: Itaú, Nubank e BTG no mercado americano"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Empresas",
+  "icone": "globo",
+  "fonte": "Bloomberg Línea",
+  "impacto": "medio",
+  "ordem": 10,
+  "status": "nova",
+  "coletadoEm": "2026-12-11T08:09:07-03:00",
+  "url": "https://www.bloomberglinea.com.br/2026/12/10/itau-recebe-aval-de-agencia-dos-eua-e-avanca-para-obter-licencas-bancarias-no-pais/",
+  "publicadoEm": "2026-12-10T20:20:37-03:00",
+  "data": "2026-12-10",
+  "id": "2026-12-11-11"
+ },
+ {
+  "titulo": "BTG Pactual e Vale promovem Brasil em casa no Fórum Econômico Mundial",
+  "resumo": "BTG Pactual, Vale e outras empresas terão a Brazil House em Davos para divulgar o Brasil no Fórum Econômico Mundial em janeiro.",
+  "fatos": [
+   "Brazil House estará na Promenade, principal rua de Davos.",
+   "Evento ocorre de 19 a 23 de janeiro de 2027.",
+   "Serão cerca de 650 convidados na Brazil House durante o Fórum.",
+   "Palestras abordarão sustentabilidade, educação, cibersegurança e IA.",
+   "Patrocinadores incluem BTG Pactual, Vale, Be8, Randoncorp e Cave Geisse.",
+   "2027 será a terceira edição da Brazil House.",
+   "Roberto Sallouti é CEO do BTG Pactual.",
+   "A primeira Brazil House foi inaugurada pelo BTG em 2026."
+  ],
+  "explicacao": [
+   "O banco BTG Pactual e a mineradora Vale estão entre as empresas que terão uma casa chamada Brazil House na principal rua de Davos, na Suíça, durante o Fórum Econômico Mundial, entre 19 e 23 de janeiro de 2027.",
+   "O objetivo do espaço é promover negócios, investimentos e cooperação internacional, recebendo aproximadamente 650 convidados ao longo do evento e oferecendo palestras sobre sustentabilidade, educação, cibersegurança e inteligência artificial.",
+   "A Brazil House foi inaugurada pelo BTG em 2026 e nesta terceira edição tem patrocínio da Vale, Be8 Energia Renováveis, Randoncorp e vinícola Cave Geisse, com foco em destacar oportunidades de investimento no Brasil.",
+   "Para 2027, o CEO do BTG Pactual, Roberto Sallouti, afirmou que o espaço receberá ainda mais convidados para debater temas que influenciam as decisões de investimento e apresentar as melhores oportunidades brasileiras."
+  ],
+  "detalhes": [
+   "Quem: BTG Pactual, Vale, Be8 Energia Renováveis, Randoncorp e Cave Geisse patrocinam a Brazil House.",
+   "Quando: 19 a 23 de janeiro de 2027 durante o Fórum Econômico Mundial.",
+   "Onde: Na Promenade, principal rua de Davos, Suíça.",
+   "Por que: Para divulgar o Brasil, promover negócios e cooperação internacional.",
+   "O que: Espaço com palestras sobre temas atuais para investidores.",
+   "Número de convidados: cerca de 650 recebem durante o evento.",
+   "Contexto: Brazil House já aconteceu em 2026 e cresce em número de convidados."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Roberto Sallouti, CEO do BTG Pactual",
+    "oque": "Em 2027, receberemos mais convidados para discutir temas importantes e mostrar oportunidades brasileiras."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "2026",
+    "oque": "Inauguração da primeira Brazil House pelo BTG Pactual."
+   },
+   {
+    "quando": "19 a 23 de janeiro de",
+    "oque": "Realização da terceira edição da Brazil House em Davos."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Fórum Econômico Mundial",
+    "significado": "Encontro anual que debate economia e política com líderes globais."
+   },
+   {
+    "termo": "Brazil House",
+    "significado": "Espaço em Davos para divulgar negócios e investimentos do Brasil."
+   },
+   {
+    "termo": "Patrocínio",
+    "significado": "Apoio financeiro de empresas para realização do evento."
+   }
+  ],
+  "pergunta": "Qual setor brasileiro você acha que pode atrair mais investimentos em 2027?",
+  "tamanhoTexto": 1588,
+  "numeros": [
+   {
+    "valor": "650",
+    "rotulo": "número de convidados na Brazil House"
+   },
+   {
+    "valor": "19 a 23 de janeiro de 2027",
+    "rotulo": "data do Fórum Econômico Mundial em Davos"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "650 convidados na",
+  "porQueImporta": "Esse evento importa para investidores porque reúne líderes e investidores globais para apresentar oportunidades e temas que impactam as decisões de investimento no Brasil, como sustentabilidade e tecnologia, ampliando a visibilidade de ativos brasileiros.",
+  "impactoMercado": "A Brazil House pode aumentar o interesse em investimentos brasileiros ao destacar setores estratégicos e promover parcerias internacionais, influenciando negócios em mercados ligados a energia renovável, mineração, tecnologia e educação.",
+  "entenda": "A Brazil House é um espaço cultural e de negócios montado em Davos para mostrar o potencial do Brasil durante o Fórum Econômico Mundial, atraindo investidores e debatendo temas que afetam o mercado global e as decisões de investimentos.",
+  "observar": "Acompanhe a Brazil House durante o Fórum entre 19 e 23 de janeiro para observar novas estratégias e oportunidades apresentadas para investimentos no Brasil.",
+  "publico": [
+   "Investidores",
+   "Empresários",
+   "Iniciantes"
+  ],
+  "angulo": "Conteúdo explica como grandes empresas brasileiras usam eventos globais para atrair investimentos, mostrando na prática o relacionamento entre mercado financeiro e economia real.",
+  "gancho": "Brasil em *Davos*: oportunidades & investimentos",
+  "ideias": [
+   "O que é a Brazil House e sua importância para o Brasil no mercado global",
+   "Quem são os patrocinadores da Brazil House no Fórum de Davos",
+   "Temas e oportunidades que serão debatidos na Brazil House em 2027"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Global",
+  "icone": "globo",
+  "fonte": "Folha Mercado",
+  "impacto": "medio",
+  "ordem": 13,
+  "status": "nova",
+  "coletadoEm": "2026-12-11T08:09:07-03:00",
+  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/btg-pactual-e-vale-terao-casa-em-davos-para-divulgar-brasil-no-forum-economico-mundial.shtml",
+  "publicadoEm": "2026-12-11T06:00:00-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-11-12"
+ },
+ {
   "titulo": "Dólar sobe 1,71% perto de R$ 5,80 com incertezas fiscais e juros EUA",
   "resumo": "O dólar fechou a R$ 5,782, com alta de 1,71%, enquanto o Ibovespa caiu 1,51%. A alta reflete a aversão ao risco frente ao pacote fiscal brasileiro e expectativa de juros mais altos nos EUA.",
   "fatos": [
@@ -5055,53 +6026,53 @@
  {
   "tipo": "sinal",
   "slug": "bank-of-england-decision-in-december-2026",
-  "titulo": "Mercado de previsões vê 83,5% de chance de aumento de 25 bps pelo Banco da Inglaterra em dezembro",
-  "resumo": "Apostadores mostram forte expectativa de aumento nas taxas de juros pelo Banco da Inglaterra em sua próxima reunião.",
+  "titulo": "Mercado de previsões vê 75% de chance de aumento de 25 bps pelo BoE.",
+  "resumo": "Investidores esperam que o Banco da Inglaterra aumente as taxas de juros na sua próxima reunião.",
   "probs": [
    {
-    "opcao": "aumento de 25 bps",
-    "prob": 83.5
+    "opcao": "Aumento de 25 bps",
+    "prob": 75.0
    },
    {
-    "opcao": "sem alteração",
-    "prob": 16.9
+    "opcao": "Sem mudança",
+    "prob": 24.3
    },
    {
-    "opcao": "redução de 50+ bps",
+    "opcao": "Redução de 50+ bps",
     "prob": 0.1
    },
    {
-    "opcao": "redução de 25 bps",
+    "opcao": "Redução de 25 bps",
     "prob": 0.1
    }
   ],
   "prazo": "2026-12-17",
-  "volume24h": "US$ 83 mil",
+  "volume24h": "US$ 125 mil",
   "fatos": [
-   "aumento de 25 bps: 83,5%",
-   "sem alteração: 16,9%",
-   "redução de 50+ bps: 0,1%",
-   "redução de 25 bps: 0,1%"
+   "Aumento de 25 bps: 75,0%",
+   "Sem mudança: 24,3%",
+   "Redução de 50+ bps: 0,1%",
+   "Redução de 25 bps: 0,1%"
   ],
   "numeros": [
    {
-    "valor": "83,5%",
-    "rotulo": "aumento de 25 bps"
+    "valor": "75,0%",
+    "rotulo": "Aumento de 25 bps"
    },
    {
-    "valor": "16,9%",
-    "rotulo": "sem alteração"
-   },
-   {
-    "valor": "0,1%",
-    "rotulo": "redução de 50+ bps"
+    "valor": "24,3%",
+    "rotulo": "Sem mudança"
    },
    {
     "valor": "0,1%",
-    "rotulo": "redução de 25 bps"
+    "rotulo": "Redução de 50+ bps"
+   },
+   {
+    "valor": "0,1%",
+    "rotulo": "Redução de 25 bps"
    }
   ],
-  "destaque": "83,5%",
+  "destaque": "75,0%",
   "gancho": "*Expectativas* globais de juros *em alta*",
   "entenda": "Decisões sobre taxas de juros afetam a política monetária e podem influenciar a economia global, especialmente em um ambiente de inflação.",
   "categoria": "Previsões",
@@ -5116,7 +6087,7 @@
   "data": "2026-12-08",
   "status": "atualizada",
   "id": "2026-12-08-p2",
-  "atualizadoEm": "2026-12-10T23:54:48-03:00"
+  "atualizadoEm": "2026-12-11T08:09:07-03:00"
  },
  {
   "titulo": "Ford enfrenta processos nos EUA por recall de 800 mil SUVs Bronco e Escape",

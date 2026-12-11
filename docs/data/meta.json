@@ -1,15 +1,16 @@
 {
  "coleta": {
-  "ultimaColeta": "2026-12-11T04:48:16-03:00",
-  "novas": 5,
-  "atualizadas": 0,
+  "ultimaColeta": "2026-12-11T08:09:07-03:00",
+  "novas": 8,
+  "atualizadas": 1,
   "status": "ok",
-  "mensagem": "5 nova(s): Dólar e Juros em alta; PEC e ajuste fiscal aprovados; IA facilita finanças em confecção.",
+  "mensagem": "8 nova(s) e 1 atualizada(s): Petróleo em queda com geopolítica e AIE; IPCA e Fed fazem mercado olhar hoje; Ibovespa Suporte e IPCA hoje.",
   "falhas": [
-   "Sem cotação confiável: Euro, Ouro"
+   "Sem cotação confiável: Euro, S&P 500"
   ],
   "manual": false,
   "historico": [
+   "2026-12-11T08:09:07-03:00",
    "2026-12-11T04:48:16-03:00",
    "2026-12-10T23:54:48-03:00",
    "2026-12-10T06:57:24-03:00",
@@ -20,12 +21,11 @@
    "2026-12-08T18:35:40-03:00",
    "2026-12-08T04:16:44-03:00",
    "2026-12-08T01:38:36-03:00",
-   "2026-12-07T20:19:41-03:00",
-   "2026-12-06T23:53:11-03:00"
+   "2026-12-07T20:19:41-03:00"
   ],
   "modelo": "gpt-4o-mini",
   "modeloEscrita": "gpt-4.1-mini",
-  "textosCompletos": 5
+  "textosCompletos": 12
  },
  "placar": {
   "itens": [
@@ -39,31 +39,31 @@
     "k": "USD",
     "nome": "Dólar comercial",
     "v": "R$ 5,78",
-    "var": "+0,03%"
+    "var": "-0,03%"
    },
    {
     "k": "BTC",
     "nome": "Bitcoin",
-    "v": "US$ 46,5 mil",
-    "var": "-4,17%"
-   },
-   {
-    "k": "SPX",
-    "nome": "S&P 500",
-    "v": "7.047",
-    "var": "-4,85%"
+    "v": "US$ 46,8 mil",
+    "var": "-2,31%"
    },
    {
     "k": "NDX",
     "nome": "Nasdaq 100",
     "v": "25.980",
-    "var": "-5,91%"
+    "var": "-3,25%"
    },
    {
     "k": "BRENT",
     "nome": "Petróleo Brent",
-    "v": "US$ 85,22",
-    "var": "-2,89%"
+    "v": "US$ 84,14",
+    "var": "-4,12%"
+   },
+   {
+    "k": "OURO",
+    "nome": "Ouro",
+    "v": "US$ 3.754,80",
+    "var": "-1,24%"
    },
    {
     "k": "SELIC",
@@ -78,14 +78,14 @@
     "var": ""
    }
   ],
-  "obs": "Último fechamento",
-  "hora": "sex 4h",
+  "obs": "Fechamento",
+  "hora": "sex 8h",
   "data": "2026-12-11",
-  "atualizadoEm": "2026-12-11T04:48:16-03:00",
+  "atualizadoEm": "2026-12-11T08:09:07-03:00",
   "ibov": "165.566",
   "ibovVar": "-1,51%",
   "dolar": "R$ 5,78",
-  "dolarVar": "+0,03%",
-  "btc": "US$ 46,5 mil"
+  "dolarVar": "-0,03%",
+  "btc": "US$ 46,8 mil"
  }
 }
