@@ -1,13 +1,16 @@
 {
  "coleta": {
-  "ultimaColeta": "2026-12-10T06:57:24-03:00",
-  "novas": 2,
-  "atualizadas": 1,
+  "ultimaColeta": "2026-12-10T23:54:48-03:00",
+  "novas": 0,
+  "atualizadas": 3,
   "status": "ok",
-  "mensagem": "2 nova(s) e 1 atualizada(s): Alta do Fed e suas consequências.",
-  "falhas": [],
+  "mensagem": "0 nova(s) e 3 atualizada(s)",
+  "falhas": [
+   "Sem cotação confiável: Ouro"
+  ],
   "manual": false,
   "historico": [
+   "2026-12-10T23:54:48-03:00",
    "2026-12-10T06:57:24-03:00",
    "2026-12-10T02:56:43-03:00",
    "2026-12-09T21:23:08-03:00",
@@ -18,62 +21,55 @@
    "2026-12-08T01:38:36-03:00",
    "2026-12-07T20:19:41-03:00",
    "2026-12-06T23:53:11-03:00",
-   "2026-12-06T19:28:49-03:00",
-   "2026-12-06T15:17:43-03:00"
+   "2026-12-06T19:28:49-03:00"
   ],
   "modelo": "gpt-4o-mini",
   "modeloEscrita": "gpt-4.1-mini",
-  "textosCompletos": 6
+  "textosCompletos": 5
  },
  "placar": {
   "itens": [
    {
     "k": "IBOV",
     "nome": "Ibovespa",
-    "v": "168.112",
-    "var": "+0,23%"
+    "v": "165.566",
+    "var": "-1,51%"
    },
    {
     "k": "USD",
     "nome": "Dólar comercial",
-    "v": "R$ 5,68",
-    "var": "+0,03%"
+    "v": "R$ 5,78",
+    "var": "+0,02%"
    },
    {
     "k": "EUR",
     "nome": "Euro",
-    "v": "R$ 6,16",
-    "var": "-0,37%"
+    "v": "R$ 6,23",
+    "var": "+0,19%"
    },
    {
     "k": "BTC",
     "nome": "Bitcoin",
-    "v": "US$ 47,8 mil",
-    "var": "-0,76%"
+    "v": "US$ 46,8 mil",
+    "var": "-4,32%"
    },
    {
     "k": "SPX",
     "nome": "S&P 500",
-    "v": "7.258",
-    "var": "+0,01%"
+    "v": "7.047",
+    "var": "-2,91%"
    },
    {
     "k": "NDX",
     "nome": "Nasdaq 100",
-    "v": "26.852",
-    "var": "+0,60%"
+    "v": "25.980",
+    "var": "-3,25%"
    },
    {
     "k": "BRENT",
     "nome": "Petróleo Brent",
-    "v": "US$ 87,53",
-    "var": "-0,92%"
-   },
-   {
-    "k": "OURO",
-    "nome": "Ouro",
-    "v": "US$ 3.789,60",
-    "var": "-0,20%"
+    "v": "US$ 86,84",
+    "var": "-1,05%"
    },
    {
     "k": "SELIC",
@@ -89,13 +85,13 @@
    }
   ],
   "obs": "Fechamento",
-  "hora": "qui 6h",
+  "hora": "qui 23h",
   "data": "2026-12-10",
-  "atualizadoEm": "2026-12-10T06:57:24-03:00",
-  "ibov": "168.112",
-  "ibovVar": "+0,23%",
-  "dolar": "R$ 5,68",
-  "dolarVar": "+0,03%",
-  "btc": "US$ 47,8 mil"
+  "atualizadoEm": "2026-12-10T23:54:48-03:00",
+  "ibov": "165.566",
+  "ibovVar": "-1,51%",
+  "dolar": "R$ 5,78",
+  "dolarVar": "+0,02%",
+  "btc": "US$ 46,8 mil"
  }
 }

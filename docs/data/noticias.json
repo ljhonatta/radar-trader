@@ -958,53 +958,53 @@
  {
   "tipo": "sinal",
   "slug": "central-bank-of-chile-decision-in-december-2026",
-  "titulo": "Mercado de previsões vê 80.5% de chance de nenhuma alteração pelo Banco Central do Chile",
-  "resumo": "Os participantes do mercado acreditam que o Banco Central do Chile não mudará sua taxa de juros em dezembro de 2026.",
+  "titulo": "Mercado de previsões vê 91,0% de chance de manutenção da taxa pelo Banco Central do Chile",
+  "resumo": "Apostadores indicam alta probabilidade de que o Banco Central do Chile mantenha as taxas de juros estáveis em sua próxima reunião.",
   "probs": [
    {
-    "opcao": "Sem alteração",
-    "prob": 80.5
+    "opcao": "sem alteração",
+    "prob": 91.0
    },
    {
-    "opcao": "Aumento de 25 bps",
-    "prob": 19.0
+    "opcao": "aumento de 25 bps",
+    "prob": 8.5
    },
    {
-    "opcao": "Aumento de 50+ bps",
-    "prob": 0.9
+    "opcao": "redução de 50+ bps",
+    "prob": 0.1
    },
    {
-    "opcao": "Redução de 50+ bps",
+    "opcao": "redução de 25 bps",
     "prob": 0.1
    }
   ],
   "prazo": "2026-12-15",
-  "volume24h": "US$ 34 mil",
+  "volume24h": "US$ 55 mil",
   "fatos": [
-   "Sem alteração: 80,5%",
-   "Aumento de 25 bps: 19,0%",
-   "Aumento de 50+ bps: 0,9%",
-   "Redução de 50+ bps: 0,1%"
+   "sem alteração: 91,0%",
+   "aumento de 25 bps: 8,5%",
+   "redução de 50+ bps: 0,1%",
+   "redução de 25 bps: 0,1%"
   ],
   "numeros": [
    {
-    "valor": "80,5%",
-    "rotulo": "Sem alteração"
+    "valor": "91,0%",
+    "rotulo": "sem alteração"
    },
    {
-    "valor": "19,0%",
-    "rotulo": "Aumento de 25 bps"
-   },
-   {
-    "valor": "0,9%",
-    "rotulo": "Aumento de 50+ bps"
+    "valor": "8,5%",
+    "rotulo": "aumento de 25 bps"
    },
    {
     "valor": "0,1%",
-    "rotulo": "Redução de 50+ bps"
+    "rotulo": "redução de 50+ bps"
+   },
+   {
+    "valor": "0,1%",
+    "rotulo": "redução de 25 bps"
    }
   ],
-  "destaque": "80,5%",
+  "destaque": "91,0%",
   "gancho": "*Expectativa estável* para o Chile",
   "entenda": "As decisões de juros no Chile são vitais para as condições de crédito e o crescimento econômico do país.",
   "categoria": "Previsões",
@@ -1017,8 +1017,9 @@
   "horaEstimada": true,
   "coletadoEm": "2026-12-10T02:56:43-03:00",
   "data": "2026-12-10",
-  "status": "nova",
-  "id": "2026-12-10-p1"
+  "status": "atualizada",
+  "id": "2026-12-10-p1",
+  "atualizadoEm": "2026-12-10T23:54:48-03:00"
  },
  {
   "titulo": "Copom eleva projeção do IPCA para 3,6% em 2028 e mantém Selic em 13,75%",
@@ -2357,53 +2358,53 @@
  {
   "tipo": "sinal",
   "slug": "what-price-will-bitcoin-hit-before-2027",
-  "titulo": "Mercado estima 53,5% de chance de Bitcoin a menos de 45.000 até 2027",
-  "resumo": "Os apostadores acreditam que há 53,5% de chance do preço do Bitcoin ficar abaixo de 45.000 até 2027.",
+  "titulo": "Mercado de previsões vê 81,5% de chance de Bitcoin abaixo de 45.000 até 2026",
+  "resumo": "Investidores apostam em uma forte probabilidade de que o Bitcoin fique abaixo do patamar de 45.000 dólares até o final de 2026.",
   "probs": [
    {
-    "opcao": "Abaixo de 45.000",
-    "prob": 53.5
+    "opcao": "↓ 45,000",
+    "prob": 81.5
    },
    {
-    "opcao": "Acima de 55.000",
-    "prob": 53.5
+    "opcao": "↓ 40,000",
+    "prob": 38.1
    },
    {
-    "opcao": "Abaixo de 40.000",
-    "prob": 23.7
+    "opcao": "↑ 55,000",
+    "prob": 28.5
    },
    {
-    "opcao": "Acima de 60.000",
-    "prob": 21.5
+    "opcao": "↓ 35,000",
+    "prob": 15.1
    }
   ],
   "prazo": "2027-01-01",
-  "volume24h": "US$ 804 mil",
+  "volume24h": "US$ 627 mil",
   "fatos": [
-   "Abaixo de 45.000: 53,5%",
-   "Acima de 55.000: 53,5%",
-   "Abaixo de 40.000: 23,7%",
-   "Acima de 60.000: 21,5%"
+   "↓ 45,000: 81,5%",
+   "↓ 40,000: 38,1%",
+   "↑ 55,000: 28,5%",
+   "↓ 35,000: 15,1%"
   ],
   "numeros": [
    {
-    "valor": "53,5%",
-    "rotulo": "Abaixo de 45.000"
+    "valor": "81,5%",
+    "rotulo": "↓ 45,000"
    },
    {
-    "valor": "53,5%",
-    "rotulo": "Acima de 55.000"
+    "valor": "38,1%",
+    "rotulo": "↓ 40,000"
    },
    {
-    "valor": "23,7%",
-    "rotulo": "Abaixo de 40.000"
+    "valor": "28,5%",
+    "rotulo": "↑ 55,000"
    },
    {
-    "valor": "21,5%",
-    "rotulo": "Acima de 60.000"
+    "valor": "15,1%",
+    "rotulo": "↓ 35,000"
    }
   ],
-  "destaque": "53,5%",
+  "destaque": "81,5%",
   "gancho": "*Volatilidade do Bitcoin* em foco!",
   "entenda": "Bitcoin é uma criptomoeda com grande variação de preço, influenciada por diversos fatores de mercado.",
   "categoria": "Previsões",
@@ -2416,8 +2417,9 @@
   "horaEstimada": true,
   "coletadoEm": "2026-12-09T21:23:08-03:00",
   "data": "2026-12-09",
-  "status": "nova",
-  "id": "2026-12-09-p3"
+  "status": "atualizada",
+  "id": "2026-12-09-p3",
+  "atualizadoEm": "2026-12-10T23:54:48-03:00"
  },
  {
   "titulo": "Senado prioriza pacote de ajuste fiscal com corte em emendas parlamentares",
@@ -4512,16 +4514,16 @@
  {
   "tipo": "sinal",
   "slug": "bank-of-england-decision-in-december-2026",
-  "titulo": "Mercado vê 89% de chance de aumento de 25 bps do Banco da Inglaterra em dezembro.",
-  "resumo": "Apostadores precificam probabilidades para a decisão do Banco da Inglaterra.",
+  "titulo": "Mercado de previsões vê 83,5% de chance de aumento de 25 bps pelo Banco da Inglaterra em dezembro",
+  "resumo": "Apostadores mostram forte expectativa de aumento nas taxas de juros pelo Banco da Inglaterra em sua próxima reunião.",
   "probs": [
    {
     "opcao": "aumento de 25 bps",
-    "prob": 89.0
+    "prob": 83.5
    },
    {
     "opcao": "sem alteração",
-    "prob": 10.3
+    "prob": 16.9
    },
    {
     "opcao": "redução de 50+ bps",
@@ -4533,20 +4535,20 @@
    }
   ],
   "prazo": "2026-12-17",
-  "volume24h": "US$ 38 mil",
+  "volume24h": "US$ 83 mil",
   "fatos": [
-   "aumento de 25 bps: 89,0%",
-   "sem alteração: 10,3%",
+   "aumento de 25 bps: 83,5%",
+   "sem alteração: 16,9%",
    "redução de 50+ bps: 0,1%",
    "redução de 25 bps: 0,1%"
   ],
   "numeros": [
    {
-    "valor": "89,0%",
+    "valor": "83,5%",
     "rotulo": "aumento de 25 bps"
    },
    {
-    "valor": "10,3%",
+    "valor": "16,9%",
     "rotulo": "sem alteração"
    },
    {
@@ -4558,7 +4560,7 @@
     "rotulo": "redução de 25 bps"
    }
   ],
-  "destaque": "89,0%",
+  "destaque": "83,5%",
   "gancho": "*Expectativas* globais de juros *em alta*",
   "entenda": "Decisões sobre taxas de juros afetam a política monetária e podem influenciar a economia global, especialmente em um ambiente de inflação.",
   "categoria": "Previsões",
@@ -4573,7 +4575,7 @@
   "data": "2026-12-08",
   "status": "atualizada",
   "id": "2026-12-08-p2",
-  "atualizadoEm": "2026-12-10T06:57:24-03:00"
+  "atualizadoEm": "2026-12-10T23:54:48-03:00"
  },
  {
   "titulo": "Ford enfrenta processos nos EUA por recall de 800 mil SUVs Bronco e Escape",
