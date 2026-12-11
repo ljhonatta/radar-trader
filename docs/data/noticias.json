@@ -1,5 +1,612 @@
 [
  {
+  "titulo": "Dólar sobe 1,71% perto de R$ 5,80 com incertezas fiscais e juros EUA",
+  "resumo": "O dólar fechou a R$ 5,782, com alta de 1,71%, enquanto o Ibovespa caiu 1,51%. A alta reflete a aversão ao risco frente ao pacote fiscal brasileiro e expectativa de juros mais altos nos EUA.",
+  "fatos": [
+   "Dólar comercial fechou em R$ 5,782, alta de 1,71% em 10 de novembro de 2022.",
+   "Ibovespa caiu 1,51%, fechando em 165.566,43 pontos no mesmo dia.",
+   "Fed elevou taxa de juros em 0,25 ponto percentual para 4,00%–4,25%.",
+   "Fed sinalizou possibilidade de novas elevações nos juros em 2027.",
+   "Senado aprovou PEC fiscal com cortes de emendas reduzidos de 30% para 10%.",
+   "Projeto de lei para ampliar arrecadação inclui tributação sobre grandes empresas de tecnologia e bancos.",
+   "Bolsas de Nova York caíram: Dow Jones -3,13%, S&P 500 -2,91%, Nasdaq -3,03%.",
+   "Petróleo Brent avançou 0,54% a US$ 90,18; WTI caiu 0,12% a US$ 81,91.",
+   "Volume negociado no Ibovespa foi de R$ 26,3 bilhões."
+  ],
+  "explicacao": [
+   "Nesta quinta-feira, 10 de novembro de 2022, o dólar comercial valorizou 1,71%, fechando a R$ 5,782, quase R$ 5,80, acompanhando o fortalecimento da moeda no mercado internacional após o Fed elevar os juros americanos para 4,00%–4,25%. O Ibovespa recuou 1,51%, fechando em 165.566 pontos.",
+   "A alta do dólar e a queda do Ibovespa foram impulsionadas pelas dúvidas sobre o pacote fiscal brasileiro, que passou por mudanças no Senado, reduzindo cortes em emendas parlamentares; e também pela perspectiva de juros americanos mais altos, com o Fed sinalizando novas elevações até 2027.",
+   "Esses fatores indicam menor atratividade dos investimentos brasileiros ante os dos EUA, trazendo incertezas para o mercado local e repercutindo em maior volatilidade na bolsa e na cotação do câmbio. Internacionais, as bolsas de Nova York recuaram mais de 2%, pressionadas por dados de inflação.",
+   "O pacote fiscal brasileiro segue para a Câmara dos Deputados, enquanto o BC mantém a Selic em 13,75% sem sinalizar passos futuros. O monitoramento do cenário global e doméstico continua fundamental para avaliar os efeitos no mercado financeiro."
+  ],
+  "detalhes": [
+   "Dia da alta do dólar e queda da bolsa: 10 de novembro de 2022.",
+   "Fed elevou juros pela última decisão em 0,25 ponto percentual, intervalo atual entre 4,00% e 4,25% ao ano.",
+   "PEC fiscal aprovada pelo Senado manteve gatilho fiscal e limite de despesas, mas com alterações que reduziram cortes.",
+   "Dólar chegou a R$ 5,783 durante o pregão, próximo da marca de R$ 5,80.",
+   "Dados de inflação dos EUA indicam pressão para política monetária restritiva.",
+   "Expectativa de Corte de despesas no Brasil reduzida em R$ 19 bilhões após alterações no Senado.",
+   "Os dados reforçam incertezas fiscais locais e elevam o custo dos investimentos brasileiros."
+  ],
+  "declaracoes": [
+   {
+    "quem": "James Knightley, economista-chefe do ING",
+    "oque": "Os mercados esperam aumentos de juros dos EUA em 2027, mas discordamos da intensidade."
+   },
+   {
+    "quem": "Rebecca Nossig, estrategista da Nomad",
+    "oque": "Juros mais altos nos EUA e incertezas fiscais locais aumentam saída de fluxo estrangeiro e impulsionam o dólar."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "10 de novembro de 2022",
+    "oque": "Fed eleva juros em 0,25 ponto percentual."
+   },
+   {
+    "quando": "10 de novembro de 2022",
+    "oque": "Senado aprova PEC fiscal com alterações."
+   },
+   {
+    "quando": "10 de novembro de 2022",
+    "oque": "Dólar sobe 1,71%, Ibovespa cai 1,51%."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "PEC",
+    "significado": "Proposta de Emenda à Constituição, altera regras fiscais e orçamento."
+   },
+   {
+    "termo": "Fed",
+    "significado": "Federal Reserve, banco central dos Estados Unidos."
+   },
+   {
+    "termo": "Selic",
+    "significado": "Taxa básica de juros do Brasil, fixa o custo do dinheiro."
+   }
+  ],
+  "pergunta": "Como você vê o impacto das incertezas fiscais no mercado financeiro?",
+  "tamanhoTexto": 11312,
+  "numeros": [
+   {
+    "valor": "1,71%",
+    "rotulo": "alta do dólar comercial no dia"
+   },
+   {
+    "valor": "R$ 5,782",
+    "rotulo": "cotação final do dólar comercial"
+   },
+   {
+    "valor": "13,75%",
+    "rotulo": "taxa Selic mantida pelo BC do Brasil"
+   },
+   {
+    "valor": "4,00% a 4,25%",
+    "rotulo": "nova taxa de juros do Fed após aumento"
+   },
+   {
+    "valor": "1,51%",
+    "rotulo": "queda do Ibovespa"
+   },
+   {
+    "valor": "30% para 10%",
+    "rotulo": "redução do corte em emendas parlamentares no pacote fiscal"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "corte em emendas parlamentares",
+    "antes": "30%",
+    "depois": "10%"
+   }
+  ],
+  "destaque": "1,71%",
+  "porQueImporta": "Essa alta do dólar e as dúvidas fiscais apontam para mais volatilidade e riscos nos investimentos brasileiros, com maior atenção exigida para decisões no mercado, especialmente quem opera com câmbio e ações do Brasil.",
+  "impactoMercado": "Setores como tecnologia e bancos podem ser afetados pelas medidas fiscais e pela alta dos juros, enquanto o dólar mais forte influencia exportações e importações, refletindo em maior custo para ativos e operações em moeda estrangeira.",
+  "entenda": "O dólar comercial reflete o valor da moeda americana no Brasil, influenciado por juros e riscos políticos. A Selic é a taxa básica de juros local, e o Fed representa o Banco Central dos EUA, que influencia o dólar globalmente.",
+  "observar": "Acompanhe a análise da PEC fiscal na Câmara dos Deputados e as próximas decisões do Fed sobre juros, já que podem influenciar o câmbio e a bolsa no curto prazo.",
+  "publico": [
+   "Iniciantes",
+   "Day traders",
+   "Investidores"
+  ],
+  "angulo": "Explique os efeitos práticos das decisões de juros e política fiscal no câmbio e bolsa, para aproximar o público das dinâmicas reais do mercado financeiro e incentivar formação profissional.",
+  "gancho": "*Dólar* e *Juros* em alta",
+  "ideias": [
+   "Entenda por que o dólar subiu perto de R$ 5,80",
+   "O que o aumento dos juros nos EUA significa para o Brasil?",
+   "Pacote fiscal: como afeta a bolsa e o dólar?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "categoria": "Câmbio",
+  "icone": "moeda",
+  "fonte": "Agência Brasil Economia; Tribuna do Paraná; Money Times",
+  "impacto": "alto",
+  "ordem": 1,
+  "status": "nova",
+  "coletadoEm": "2026-12-11T04:48:16-03:00",
+  "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-171-e-fecha-proximo-de-r-580-em-dia-de-aversao-ao-risco",
+  "publicadoEm": "2026-12-10T20:15:00-03:00",
+  "data": "2026-12-10",
+  "id": "2026-12-11-01"
+ },
+ {
+  "titulo": "Câmara aprova texto-base da PEC de ajuste fiscal com 356 votos favoráveis",
+  "resumo": "A Câmara dos Deputados aprovou o texto-base da PEC de ajuste fiscal com 356 votos a favor, 116 contra e 3 abstenções em 10/12/2026. Senado já havia aprovado o texto, que prevê cortes e gatilhos para conter despesas públicas.",
+  "fatos": [
+   "Aprovado na Câmara em 10/12/2026 com 356 votos favoráveis e 116 contrários.",
+   "Três parlamentares se abstiveram na votação do texto-base da PEC.",
+   "Senado aprovou o texto antes da Câmara, com 66 votos a favor e 8 contra.",
+   "Economia prevista caiu de R$ 78,4 bilhões para cerca de R$ 70 bilhões após negociações.",
+   "Corte nas emendas parlamentares reduzido para 10%, estimando economia de R$ 5,7 bilhões em 2027.",
+   "Mantido limite de crescimento real das despesas primárias em 1,8% enquanto dívida pública cresce em relação ao PIB.",
+   "Mudanças no financiamento privado de campanhas eleitorais retiraram limitação do texto.",
+   "Nesta PEC, estão previstas medidas associadas a gatilhos para controle da dívida pública.",
+   "O relator na Câmara é o deputado Mauro Benevides (União-CE).",
+   "Proposta segue para segundo turno na Câmara e sanção presidencial após aprovação final."
+  ],
+  "explicacao": [
+   "Na noite de 10 de dezembro de 2026, a Câmara dos Deputados aprovou em primeiro turno a PEC de ajuste fiscal do governo Lula, com 356 votos favoráveis, 116 contrários e 3 abstenções. O Senado havia aprovado a matéria mais cedo, também em dois turnos.",
+   "A PEC tem como foco principal medidas para reduzir despesas públicas, incluindo gatilhos automáticos acionados caso a dívida pública ultrapasse certos limites. O texto foi negociado para reduzir o impacto previsto inicialmente, saindo de uma economia estimada de R$ 78,4 bilhões para cerca de R$ 70 bilhões.",
+   "Entre as concessões feitas pelo governo durante as negociações, estão cortes menores nas emendas parlamentares, limitados a 10% em vez dos 30% propostos originalmente, e mudanças no financiamento de campanhas eleitorais e repasses a estados e municípios.",
+   "Agora, o texto segue para análise dos destaques na Câmara e precisa passar pelo segundo turno de votação. Alguns ajustes e supressões pontuais ainda são esperados, mas a PEC não deverá voltar ao Senado. Caso aprovadas, as medidas visam estabilizar as contas públicas até 2030."
+  ],
+  "detalhes": [
+   "O texto-base foi votado em primeiro turno pela Câmara dos Deputados no dia 10 de dezembro de 2026.",
+   "Antes da Câmara, o Senado aprovou o texto em dois turnos com votação majoritária favorável.",
+   "Redução das emendas parlamentares caiu de 30% para 10% após resistência no Congresso.",
+   "Limite de crescimento real das despesas primárias sujeitas ao arcabouço fiscal ficou em 1,8%.",
+   "Foi retirada a trava sobre repasses da União para estados e municípios prevista inicialmente.",
+   "Foram mantidas medidas para financiamento de campanhas eleitorais e cortes em fundos eleitorais.",
+   "O governo foi representado na negociação pelo ministro Bruno Moretti (Planejamento) e outros membros da equipe econômica."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Ministro Bruno Moretti (Planejamento e Orçamento)",
+    "oque": "Estimou perda de R$ 8 bilhões na economia prevista, que caiu de R$ 78,4 bilhões para cerca de R$ 70 bilhões."
+   },
+   {
+    "quem": "Deputado Mauro Benevides (União-CE), relator da PEC na Câmara",
+    "oque": "Explicou que as mudanças na PEC são supressivas e não farão o texto retornar ao Senado."
+   },
+   {
+    "quem": "Ministro Luiz Carlos Trabuco (futuro ministro da Fazenda)",
+    "oque": "Considerou as medidas robustas, mas não suficientes como solução definitiva para o ajuste fiscal."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "10/12/2026 à noite",
+    "oque": "Câmara aprova o texto-base da PEC de ajuste fiscal em primeiro turno."
+   },
+   {
+    "quando": "10/12/2026 mais cedo",
+    "oque": "Senado aprova a PEC em dois turnos com mudanças em cortes e educação."
+   },
+   {
+    "quando": "7/12/2026",
+    "oque": "Apresentação inicial da PEC na Câmara e início da negociação com Congresso."
+   },
+   {
+    "quando": "11/12/2026",
+    "oque": "Câmara deve analisar destaques e votar segundo turno da PEC."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "PEC (Proposta de Emenda à",
+    "significado": "Proposta para alterar a Constituição federal."
+   },
+   {
+    "termo": "Emendas parlamentares",
+    "significado": "Recursos destinados por deputados e senadores para obras e ações em suas bases."
+   },
+   {
+    "termo": "Gatilhos fiscais",
+    "significado": "Ações automáticas para limitar gastos se dívida pública aumentar."
+   }
+  ],
+  "pergunta": "Você acha que o ajuste fiscal aprovado vai melhorar as contas públicas do Brasil?",
+  "tamanhoTexto": 15875,
+  "numeros": [
+   {
+    "valor": "356",
+    "rotulo": "votos favoráveis na Câmara"
+   },
+   {
+    "valor": "116",
+    "rotulo": "votos contrários na Câmara"
+   },
+   {
+    "valor": "3",
+    "rotulo": "abstenções na Câmara"
+   },
+   {
+    "valor": "66",
+    "rotulo": "votos favoráveis no Senado"
+   },
+   {
+    "valor": "8",
+    "rotulo": "votos contra no Senado"
+   },
+   {
+    "valor": "R$ 78,4 bilhões",
+    "rotulo": "economia estimada inicialmente"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "Economia prevista com a PEC",
+    "antes": "R$ 78,4 bilhões",
+    "depois": "cerca de R$ 70 bilhões"
+   },
+   {
+    "item": "Redução das emendas parlamentares",
+    "antes": "30%",
+    "depois": "10%"
+   }
+  ],
+  "destaque": "356 votos pela",
+  "porQueImporta": "Essa aprovação indica o avanço do governo em medidas para ajustar as contas públicas e controlar o crescimento da dívida. Entender o impacto dessas negociações ajuda investidores e operadores a acompanhar o cenário fiscal, que influencia juros, moeda e investimentos públicos no país.",
+  "impactoMercado": "As medidas de contenção de gastos podem afetar setores dependentes de recursos públicos e influenciar a trajetória dos juros e do dólar. Investidores atentos podem observar como o ajuste fiscal pode alterar o ambiente econômico e a confiança do mercado em políticas de responsabilidade fiscal.",
+  "entenda": "Uma PEC é uma proposta para mudar a Constituição. Ajuste fiscal significa reduzir gastos ou aumentar receitas para equilibrar as contas do governo e evitar crescimento excessivo da dívida pública. Isso ajuda a manter a economia estável e a confiança dos investidores.",
+  "observar": "Acompanhe a sessão de destaques na Câmara marcada para 11/12/2026 e a votação do segundo turno. Também é importante ficar atento à sanção presidencial, que oficializa as mudanças no ajuste fiscal.",
+  "publico": [
+   "Investidores",
+   "Iniciantes",
+   "Day traders",
+   "CLT",
+   "Aposentados",
+   "Empresários"
+  ],
+  "angulo": "Essa notícia mostra como funciona a negociação e aprovação de medidas fiscais que impactam diretamente a economia. Entender o processo ajuda quem quer aprender a interpretar notícias do mercado financeiro e tomar decisões mais informadas, tema central na faculdade de",
+  "gancho": "*PEC* e *ajuste fiscal* aprovados",
+  "ideias": [
+   "O que é uma PEC e por que afeta o mercado?",
+   "Como o ajuste fiscal impacta sua carteira de investimentos?",
+   "Conheça os gatilhos fiscais da nova PEC aprovada"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Política monetária",
+  "icone": "alvo",
+  "fonte": "Folha Mercado; Valor Econômico; Valor Econômico",
+  "impacto": "alto",
+  "ordem": 2,
+  "status": "nova",
+  "coletadoEm": "2026-12-11T04:48:16-03:00",
+  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/veja-como-votou-cada-deputado-no-texto-base-da-pec-de-ajuste-fiscal.shtml",
+  "publicadoEm": "2026-12-11T01:00:00-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-11-02"
+ },
+ {
+  "titulo": "Empreendedora usa IA para organizar finanças e fatura até R$ 100 mil",
+  "resumo": "Elialida Maciel viu o faturamento de sua confecção crescer de R$ 20 mil para até R$ 100 mil mensais. Com ajuda da inteligência artificial, ela melhorou o controle financeiro e o cálculo dos custos de produção.",
+  "fatos": [
+   "Elialida Maciel é dona de confecção em São Bernardo do Campo (SP).",
+   "Faturamento cresceu de R$ 20 mil para até R$ 100 mil por mês em dois anos.",
+   "Negócio mudou de endereço duas vezes devido ao aumento dos pedidos.",
+   "Dificuldade em controlar despesas e separar gastos pessoais dos empresariais.",
+   "Utilizou ChatGPT para analisar extratos bancários e organizar gastos.",
+   "Especialista em IA auxiliou na implementação da ferramenta financeira.",
+   "Crescimento de 93% nas vendas entre agosto e outubro, segundo dados.",
+   "Ferramenta criou gráficos e tabelas para visualizar entradas e saídas.",
+   "ChatGPT foi programado para pedir esclarecimentos ao identificar despesas.",
+   "Agendamento semanal de lembretes para atualização das contas às segundas, 9h."
+  ],
+  "explicacao": [
+   "A empresária Elialida Maciel, de São Bernardo do Campo (SP), aumentou o faturamento de sua confecção de uniformes personalizados de R$ 20 mil para entre R$ 80 mil e R$ 100 mil por mês em dois anos. O crescimento exigiu melhor gestão financeira.",
+   "Ela enfrentava dificuldades para controlar despesas, separar gastos pessoais dos empresariais e calcular custos de produção. Para resolver, utilizou a inteligência artificial, com o ChatGPT, para analisar extratos bancários e organizar as movimentações.",
+   "Com ajuda de um especialista, criou ferramentas para acompanhar finanças e programou lembretes para atualização semanal dos registros, permitindo melhor controle e separação das categorias de gastos.",
+   "A ferramenta também ajudou a calcular os custos unitários das peças produzidas, possibilitando avaliar os materiais que impactam mais no orçamento, o que é fundamental para a definição de preços e rentabilidade."
+  ],
+  "detalhes": [
+   "Elialida aprendeu a costurar com a mãe e assumiu a confecção há nove anos.",
+   "O negócio enfrentou momentos difíceis com desemprego do marido e queda dos clientes.",
+   "Para sustentar a empresa, ela produziu pijamas, que se tornaram fonte principal.",
+   "Ela usava cartão de crédito pessoal para compras da empresa, dificultando controle.",
+   "ChatGPT separou movimentações em despesas pessoais, custos fixos, variáveis e gastos a confirmar.",
+   "Erro na interpretação do preço do tecido foi corrigido pela empreendedora durante análise.",
+   "Ferramenta funciona como simulador para avaliar o peso dos materiais nos custos."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Elialida Maciel, empreendedora",
+    "oque": "Precisava organizar finanças porque o faturamento cresceu rápido, mas a gestão não acompanhava."
+   },
+   {
+    "quem": "Fernando Moraes, especialista em inteligência artificial",
+    "oque": "A IA deve perguntar quando não tem informações claras para evitar erros na classificação."
+   },
+   {
+    "quem": "Elialida Maciel",
+    "oque": "Minha mãe me ensinou a costurar; aprendi a ter atenção aos detalhes."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "Há nove anos",
+    "oque": "Elialida assumiu a confecção após a mãe mudar de estado."
+   },
+   {
+    "quando": "Dois anos atrás",
+    "oque": "Faturamento mensal era cerca de R$ 20 mil."
+   },
+   {
+    "quando": "Entre agosto e outubro (ano atual",
+    "oque": "Vendas cresceram 93%, segundo análise da ferramenta."
+   },
+   {
+    "quando": "11/12/2026",
+    "oque": "Notícia publicada com dados sobre a experiência da empreendedora."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "ChatGPT",
+    "significado": "Assistente virtual que usa inteligência artificial para conversas e análises."
+   },
+   {
+    "termo": "Custos fixos",
+    "significado": "Despesas que ocorrem regularmente e não variam com a produção."
+   },
+   {
+    "termo": "Custos variáveis",
+    "significado": "Gastos que mudam conforme o volume de produção."
+   }
+  ],
+  "pergunta": "Você já usou alguma tecnologia para ajudar no controle das suas finanças?",
+  "tamanhoTexto": 12000,
+  "numeros": [
+   {
+    "valor": "R$ 100 mil",
+    "rotulo": "Faturamento mensal máximo recente"
+   },
+   {
+    "valor": "R$ 20 mil",
+    "rotulo": "Faturamento mensal há dois anos"
+   },
+   {
+    "valor": "93%",
+    "rotulo": "Crescimento das vendas entre agosto e outubro"
+   },
+   {
+    "valor": "R$ 189,91",
+    "rotulo": "Valor de despesa analisada e classificada com auxílio da IA"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "Faturamento mensal",
+    "antes": "R$ 20 mil",
+    "depois": "até R$ 100 mil"
+   }
+  ],
+  "destaque": "R$ 100 mil",
+  "porQueImporta": "O uso da inteligência artificial para controlar financeiramente pequenos negócios mostra como a tecnologia pode ajudar a organizar despesas, separar custos e melhorar a gestão. Isso facilita a tomada de decisões mais informadas sobre preços e investimentos, essencial para quem empreende.",
+  "impactoMercado": "Pequenas empresas usando IA para gestão podem melhorar suas finanças, reduzir erros e aumentar eficiência. Isso pode impactar setores como varejo e serviços, elevando a competitividade e, potencialmente, a formalização desses negócios no mercado.",
+  "entenda": "Inteligência artificial é uma tecnologia que simula a inteligência humana para realizar tarefas, como organizar finanças empresariais. Neste caso, o ChatGPT ajudou a classificar despesas, calcular custos e criar sistemas de controle financeiro, facilitando o dia a dia do empreendedor.",
+  "observar": "Acompanhe a evolução da inteligência artificial nas finanças das pequenas empresas e os próximos sistemas automatizados para gestão, que podem sair no prazo de meses ou anos.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Empresários",
+   "CLT"
+  ],
+  "angulo": "A notícia conecta o crescimento do pequeno negócio com o uso prático da IA para gestão financeira, mostrando como o aprendizado do mercado pode ser potencializado com tecnologia acessível.",
+  "gancho": "*IA* facilita finanças em confecção",
+  "ideias": [
+   "Como usar ChatGPT para organizar suas finanças empresariais",
+   "Crescimento rápido: desafios na gestão financeira de pequenos negócios",
+   "Inteligência artificial para calcular custos e separar despesas"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Comportamento do investidor",
+  "icone": "raio",
+  "fonte": "G1 Economia",
+  "impacto": "medio",
+  "ordem": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-11T04:48:16-03:00",
+  "url": "https://g1.globo.com/empreendedorismo/pegn/noticia/2026/12/11/dona-de-confeccao-que-fatura-ate-r-100-mil-por-mes-usa-inteligencia-artificial-para-organizar-as-financas.ghtml",
+  "publicadoEm": "2026-12-11T02:00:02-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-11-03"
+ },
+ {
+  "titulo": "Congresso aprova IR de 5% para novas LCIs, LCAs e títulos isentos a partir de 2027",
+  "resumo": "A partir de 1º de janeiro de 2027, novas emissões de LCIs, LCAs, CRIs, CRAs e LIGs terão IR de 5%. Títulos emitidos até dezembro de 2026 continuam isentos, enquanto LCDs e debêntures incentivadas ficam fora da cobrança.",
+  "fatos": [
+   "Imposto de 5% de IR para novas emissões a partir de 1º de janeiro de 2027.",
+   "Títulos emitidos e integralizados até 31 de dezembro de 2026 permanecem isentos.",
+   "Recipientes afetados: LCIs, LCAs, CRIs, CRAs e LIGs.",
+   "FIIs e Fiagros terão cobrança sobre rendimentos recebidos desses títulos emitidos após 2027.",
+   "LCDs e debêntures incentivadas continuam isentas.",
+   "Projeto aprovado entre 9 e 11 de dezembro de 2026, com votação final no Congresso na sexta-feira 11.",
+   "Imposto será retido na fonte com alíquota de 5%.",
+   "Projeto faz parte do pacote fiscal do governo.",
+   "Alterações feitas após Senado incluir FIIs e Fiagros na tributação."
+  ],
+  "explicacao": [
+   "O Congresso aprovou um projeto de lei que cria uma cobrança de 5% de Imposto de Renda para títulos de renda fixa que hoje são isentos, válida para novas emissões a partir de 1º de janeiro de 2027. Entre os papéis afetados estão LCIs, LCAs, CRIs, CRAs e LIGs.",
+   "A mudança faz parte de um pacote fiscal do governo. O texto aprovado detalha que o tributo atingirá pessoas físicas, com recolhimento retido na fonte. Títulos emitidos e integralizados até 31 de dezembro de 2026 continuam mantidos isentos, mesmo se vendidos depois.",
+   "Fundos imobiliários (FIIs) e Fiagros também terão tributação de 5% sobre os rendimentos que recebem desses títulos emitidos a partir de 2027, mas os rendimentos distribuídos aos cotistas pessoas físicas seguem isentos.",
+   "LCDs e debêntures incentivadas não serão tributadas. Com a aprovação, o projeto seguirá para sanção presidencial, e a nova regra entra em vigor no início de 2027, impactando a atratividade e captação desses títulos no mercado."
+  ],
+  "detalhes": [
+   "Condição para manter isenção: título precisa ser emitido e integralizado até 31/12/2026.",
+   "Emissão: criação e colocação de venda pelo banco ou empresa emissora.",
+   "Integralização: pagamento efetivo pelo investidor.",
+   "FIIs e Fiagros mantêm isenção dos rendimentos pagos aos cotistas, só o fundo paga IR.",
+   "Linha inicial previa cobrança por IOF, mas substituída por IR definido em lei.",
+   "Analistas esperam aumento na busca por títulos isentos até o fim de 2026.",
+   "Mudança pode levar emissores a elevar taxas para compensar imposto."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Mayara Rodrigues, analista de renda fixa da XP",
+    "oque": "Já trabalhamos com o cenário de tributação dos títulos isentos; é uma realidade inevitável."
+   },
+   {
+    "quem": "Raí Chicoli, estrategista-chefe da Monte Bravo",
+    "oque": "5% de imposto não é proibitivo, mas tende a reduzir a captação desses títulos."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "09/12/2026",
+    "oque": "Câmara aprovou projeto de cobrança de IR em títulos isentos."
+   },
+   {
+    "quando": "10/12/2026",
+    "oque": "Senado alterou texto, incluindo FIIs e Fiagros na tributação."
+   },
+   {
+    "quando": "11/12/2026",
+    "oque": "Congresso finalizou votação e projeto seguiu para sanção."
+   },
+   {
+    "quando": "01/01/2027",
+    "oque": "Entrada em vigor da cobrança de 5% de IR para novas emissões."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Integralização",
+    "significado": "Momento em que o investidor paga pela aplicação, confirmando o investimento."
+   },
+   {
+    "termo": "FIIs",
+    "significado": "Fundos que investem em imóveis e distribuem rendimentos a cotistas."
+   },
+   {
+    "termo": "Retido na fonte",
+    "significado": "Imposto descontado direta e automaticamente no momento do pagamento."
+   }
+  ],
+  "pergunta": "Você planeja aproveitar a isenção até o fim de 2026 ou já pensa nas novas regras?",
+  "tamanhoTexto": 4752,
+  "numeros": [
+   {
+    "valor": "5%",
+    "rotulo": "Alíquota de IR sobre rendimentos de novas emissões"
+   },
+   {
+    "valor": "31/12/2026",
+    "rotulo": "Data limite para emissão e integralização dos títulos isentos"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "5% de IR",
+  "porQueImporta": "Essa mudança altera o perfil dos títulos de renda fixa isentos, tradicionalmente usados pelos investidores para reduzir carga tributária. A tributação vai influenciar a escolha de produtos e suas taxas de retorno, impactando estratégias de investimento e renda fixa.",
+  "impactoMercado": "A cobrança tende a reduzir a atratividade dos títulos isentos, podendo levar emissores a aumentar taxas para compensar o imposto. Setores como bancos e agronegócio poderão rever volumes captados via esses papéis, e investidores buscar alternativas isentas ou com melhor retorno líquido.",
+  "entenda": "LCIs, LCAs, CRIs, CRAs e LIGs são títulos de renda fixa que hoje têm isenção de IR para pessoas físicas, tornando-os vantajosos para investidores. Com a nova regra, as novas emissões desses títulos pagarão 5% de imposto, mudando o cálculo dos rendimentos líquidos.",
+  "observar": "Fique atento à sanção presidencial e observe se haverá ajustes nas taxas de novos títulos. Acompanhe o desempenho dos títulos isentos emitidos até dezembro de 2026 e possíveis mudanças no mercado de fundos imobiliários pós-tributação.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders"
+  ],
+  "angulo": "A notícia explica com clareza a mudança tributária que influenciará decisões de investimento em renda fixa, mostrando como o mercado evolui e a importância de entender legislação para planejar aplicações, além de apresentar o conteúdo da Trader School como preparação",
+  "gancho": "*IR* em LCIs e LCAs: o que muda?",
+  "ideias": [
+   "Entenda a mudança no IR para LCIs e LCAs a partir de 2027",
+   "Como a nova tributação afeta seus investimentos em títulos isentos",
+   "FIIs e Fiagros terão novos impostos: saiba os impactos"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Renda fixa",
+  "icone": "escudo",
+  "fonte": "InfoMoney",
+  "impacto": "medio",
+  "ordem": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-11T04:48:16-03:00",
+  "url": "https://www.infomoney.com.br/onde-investir/fim-dos-isentos-como-ficam-lci-lca-e-outros-titulos-com-novo-ir-de-5/",
+  "publicadoEm": "2026-12-11T02:15:09-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-11-04"
+ },
+ {
+  "tipo": "sinal",
+  "slug": "ecb-interest-rates-december-2026",
+  "titulo": "Mercado vê 99.2% de chance de aumento de 25 bps do BCE em dezembro",
+  "resumo": "Alta expectativa de que o BCE ajuste suas taxas de juros para combater a inflação.",
+  "probs": [
+   {
+    "opcao": "Aumento de 25 bps",
+    "prob": 99.2
+   },
+   {
+    "opcao": "Sem alteração",
+    "prob": 0.6
+   },
+   {
+    "opcao": "Redução de 50+ bps",
+    "prob": 0.1
+   },
+   {
+    "opcao": "Redução de 25 bps",
+    "prob": 0.1
+   }
+  ],
+  "prazo": "2026-12-17",
+  "volume24h": "US$ 41 mil",
+  "fatos": [
+   "Aumento de 25 bps: 99,2%",
+   "Sem alteração: 0,6%",
+   "Redução de 50+ bps: 0,1%",
+   "Redução de 25 bps: 0,1%"
+  ],
+  "numeros": [
+   {
+    "valor": "99,2%",
+    "rotulo": "Aumento de 25 bps"
+   },
+   {
+    "valor": "0,6%",
+    "rotulo": "Sem alteração"
+   },
+   {
+    "valor": "0,1%",
+    "rotulo": "Redução de 50+ bps"
+   },
+   {
+    "valor": "0,1%",
+    "rotulo": "Redução de 25 bps"
+   }
+  ],
+  "destaque": "99,2%",
+  "gancho": "*Decisão* do BCE em foco",
+  "entenda": "Alterações nas taxas de juros do BCE podem influenciar a economia da zona do euro e os mercados financeiros globais.",
+  "categoria": "Previsões",
+  "icone": "alvo",
+  "impacto": "medio",
+  "ordem": 50,
+  "fonte": "Polymarket (mercado de previsões)",
+  "url": "https://polymarket.com/event/ecb-interest-rates-december-2026",
+  "publicadoEm": "2026-12-11T04:48:16-03:00",
+  "horaEstimada": true,
+  "coletadoEm": "2026-12-11T04:48:16-03:00",
+  "data": "2026-12-11",
+  "status": "nova",
+  "id": "2026-12-11-p1"
+ },
+ {
   "titulo": "Bolsas da Ásia sobem; futuros dos EUA recuam após alta do Fed",
   "resumo": "Na quinta (10/12/2026), o Fed elevou a taxa básica de juros, causando alta nas bolsas asiáticas e queda nos índices futuros dos EUA.",
   "fatos": [
@@ -3804,72 +4411,6 @@
   "id": "2026-12-08-08"
  },
  {
-  "tipo": "sinal",
-  "slug": "swiss-national-bank-decision-in-december-2026",
-  "titulo": "Mercado vê 98,9% de chance de manutenção de juros pelo Banco Nacional Suíço",
-  "resumo": "A probabilidade de não haver alteração nas taxas pelo Banco Nacional Suíço em dezembro é de 98,9%.",
-  "probs": [
-   {
-    "opcao": "Sem alteração",
-    "prob": 98.9
-   },
-   {
-    "opcao": "Aumento de 25 bps",
-    "prob": 1.1
-   },
-   {
-    "opcao": "Aumento de 50+ bps",
-    "prob": 0.1
-   },
-   {
-    "opcao": "Redução de 25 bps",
-    "prob": 0.1
-   }
-  ],
-  "prazo": "2026-12-10",
-  "volume24h": "US$ 41 mil",
-  "fatos": [
-   "Sem alteração: 98,9%",
-   "Aumento de 25 bps: 1,1%",
-   "Aumento de 50+ bps: 0,1%",
-   "Redução de 25 bps: 0,1%"
-  ],
-  "numeros": [
-   {
-    "valor": "98,9%",
-    "rotulo": "Sem alteração"
-   },
-   {
-    "valor": "1,1%",
-    "rotulo": "Aumento de 25 bps"
-   },
-   {
-    "valor": "0,1%",
-    "rotulo": "Aumento de 50+ bps"
-   },
-   {
-    "valor": "0,1%",
-    "rotulo": "Redução de 25 bps"
-   }
-  ],
-  "destaque": "98,9%",
-  "gancho": "*Estabilidade* esperada na Suíça",
-  "entenda": "A decisão de juros do Banco Nacional Suíço pode influenciar a estabilidade econômica do país e as taxas de câmbio, afetando investimentos internacionais.",
-  "categoria": "Previsões",
-  "icone": "alvo",
-  "impacto": "medio",
-  "ordem": 50,
-  "fonte": "Polymarket (mercado de previsões)",
-  "url": "https://polymarket.com/event/swiss-national-bank-decision-in-december-2026",
-  "publicadoEm": "2026-12-08T18:35:40-03:00",
-  "horaEstimada": true,
-  "coletadoEm": "2026-12-08T18:35:40-03:00",
-  "data": "2026-12-08",
-  "status": "atualizada",
-  "id": "2026-12-08-p3",
-  "atualizadoEm": "2026-12-09T21:23:08-03:00"
- },
- {
   "titulo": "Governo anuncia pacote de R$ 100 bilhões para ajuste fiscal em 2027",
   "resumo": "Pacote inclui limite dos gastos a 1,8%, corte de 30% nas emendas e aumento de tributos. Impacto estimado é de R$ 100,4 bilhões para reequilibrar as contas públicas.",
   "fatos": [
@@ -4690,53 +5231,6 @@
   "publicadoEm": "2026-12-07T20:11:57-03:00",
   "data": "2026-12-07",
   "id": "2026-12-08-01"
- },
- {
-  "tipo": "sinal",
-  "slug": "another-fed-rate-hike-in-2026",
-  "titulo": "Mercado de previsões vê 98.5% de chance de novo aumento de juros pelo Fed em 2026",
-  "resumo": "Expectativas elevadas de nova alta nas taxas de juros mostradas por apostadores no mercado.",
-  "probs": [
-   {
-    "opcao": "Sim",
-    "prob": 98.5
-   },
-   {
-    "opcao": "Não",
-    "prob": 1.5
-   }
-  ],
-  "prazo": "2026-12-10",
-  "volume24h": "US$ 277 mil",
-  "fatos": [
-   "Sim: 98,5%",
-   "Não: 1,5%"
-  ],
-  "numeros": [
-   {
-    "valor": "98,5%",
-    "rotulo": "Sim"
-   },
-   {
-    "valor": "1,5%",
-    "rotulo": "Não"
-   }
-  ],
-  "destaque": "98,5%",
-  "gancho": "*Novos aumentos* no horizonte",
-  "entenda": "Os aumentos nas taxas de juros pelo Fed são utilizados para controlar a inflação, impactando diversas áreas da economia e o investimento.",
-  "categoria": "Previsões",
-  "icone": "alvo",
-  "impacto": "medio",
-  "ordem": 50,
-  "fonte": "Polymarket (mercado de previsões)",
-  "url": "https://polymarket.com/event/another-fed-rate-hike-in-2026",
-  "publicadoEm": "2026-12-08T01:38:36-03:00",
-  "horaEstimada": true,
-  "coletadoEm": "2026-12-08T01:38:36-03:00",
-  "data": "2026-12-08",
-  "status": "nova",
-  "id": "2026-12-08-p1"
  },
  {
   "titulo": "Ações de bancos caem com proposta de aumento da CSLL para 25%",
@@ -5896,71 +6390,6 @@
   "publicadoEm": "2026-12-06T18:01:00-03:00",
   "data": "2026-12-06",
   "id": "2026-12-06-07"
- },
- {
-  "tipo": "sinal",
-  "slug": "fed-decision-in-december-20260729232808632",
-  "titulo": "Mercado de previsões vê 96.9% de chance de aumento de 25 bps pelo Fed em dezembro",
-  "resumo": "Apostadores acreditam fortemente em um aumento de juros em dezembro, refletindo inquietação com a inflação.",
-  "probs": [
-   {
-    "opcao": "Aumento de 25 bps",
-    "prob": 96.9
-   },
-   {
-    "opcao": "Sem mudança",
-    "prob": 1.7
-   },
-   {
-    "opcao": "Aumento de 50+ bps",
-    "prob": 1.1
-   },
-   {
-    "opcao": "Redução de 50+ bps",
-    "prob": 0.1
-   }
-  ],
-  "prazo": "2026-12-10",
-  "volume24h": "US$ 3,1 mi",
-  "fatos": [
-   "Aumento de 25 bps: 96,9%",
-   "Sem mudança: 1,7%",
-   "Aumento de 50+ bps: 1,1%",
-   "Redução de 50+ bps: 0,1%"
-  ],
-  "numeros": [
-   {
-    "valor": "96,9%",
-    "rotulo": "Aumento de 25 bps"
-   },
-   {
-    "valor": "1,7%",
-    "rotulo": "Sem mudança"
-   },
-   {
-    "valor": "1,1%",
-    "rotulo": "Aumento de 50+ bps"
-   },
-   {
-    "valor": "0,1%",
-    "rotulo": "Redução de 50+ bps"
-   }
-  ],
-  "destaque": "96,9%",
-  "gancho": "*Expectativa alta* sobre juros em dezembro",
-  "entenda": "A decisão do Fed pode afetar os mercados, como ações e criptomoedas, influenciando a economia e a liquidez.",
-  "categoria": "Previsões",
-  "icone": "alvo",
-  "impacto": "medio",
-  "ordem": 50,
-  "fonte": "Polymarket (mercado de previsões)",
-  "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632",
-  "publicadoEm": "2026-12-06T19:28:49-03:00",
-  "horaEstimada": true,
-  "coletadoEm": "2026-12-06T19:28:49-03:00",
-  "data": "2026-12-06",
-  "status": "nova",
-  "id": "2026-12-06-p1"
  },
  {
   "titulo": "Trump critica Fed e pede cortes agressivos nos juros dos EUA",
@@ -8771,145 +9200,6 @@
   "id": "2026-12-04-02"
  },
  {
-  "titulo": "Lula envia PEC com pacote fiscal de R$ 70 bilhões ao Congresso",
-  "resumo": "Proposta combina R$ 50 bilhões em cortes e R$ 20 bilhões em aumento de receitas, segundo equipe econômica.",
-  "fatos": [
-   "Pacote envolve até R$ 50 bilhões em cortes de gastos.",
-   "Inclui R$ 20 bilhões em propostas de aumento de receitas.",
-   "Proposta será enviada ao Congresso nesta sexta-feira.",
-   "Redução de 30% nas emendas parlamentares está prevista.",
-   "Pagamentos de precatórios devem chegar a R$ 100 bilhões em 2027.",
-   "Cerca de R$ 60 bilhões dos precatórios estão fora da meta fiscal.",
-   "Pacote complementa economia de R$ 60 bilhões prevista para 2027.",
-   "Luiz Carlos Trabuco assume Fazenda em 2024 e não participou da elaboração direta.",
-   "Equipe buscou medidas para limitar gastos em saúde e educação, mas sem sucesso.",
-   "Novo Congresso assume em fevereiro, cenário para aprovação das medidas."
-  ],
-  "explicacao": [
-   "O governo de Lula finalizou um segundo pacote de medidas fiscais que inclui até R$ 50 bilhões em cortes de gastos e R$ 20 bilhões em aumento de receitas. A proposta de emenda à Constituição será enviada ao Congresso nesta sexta-feira.",
-   "O pacote prevê redução de 30% nas emendas parlamentares, limitações a dotações de programas sociais, cortes em benefícios tributários e revisão dos pagamentos de precatórios que somam cerca de R$ 100 bilhões previstos para 2027.",
-   "Essas medidas complementam um pacote aprovado recentemente que tinha previsão de gerar economia de R$ 60 bilhões em 2027 e visam reforçar as contas públicas enquanto parte dos recursos economizados será destinada a investimentos públicos.",
-   "A ofensiva fiscal ocorre após eleição de Luiz Carlos Trabuco para o Ministério da Fazenda, considerado capaz de garantir apoio político no Congresso para aprovação das medidas, enfrentando resistências no novo mandato que começa em fevereiro."
-  ],
-  "detalhes": [
-   "Luiz Carlos Trabuco é presidente do Conselho do Bradesco e futuro ministro da Fazenda.",
-   "Pacote atual complementa outro aprovado que gera economia prevista para 2027.",
-   "Redução nas emendas parlamentares deve ajudar a controlar o orçamento público.",
-   "Revisão dos precatórios tenta melhorar o controle sobre essas despesas pressionadas.",
-   "Recursos economizados serão parcialmente destinados a investimentos públicos.",
-   "Equipe econômica tem divergências internas sobre limites a gastos obrigatórios.",
-   "Apoio político no Congresso pode aumentar por causa da nomeação de Trabuco."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Autoridade com conhecimento das discussões",
-    "oque": "Parte da economia dos cortes será destinada a investimentos públicos."
-   },
-   {
-    "quem": "Aliado do presidente Lula",
-    "oque": "Efeito Trabuco pode garantir votos até entre parlamentares de direita."
-   },
-   {
-    "quem": "Aliado do presidente Lula",
-    "oque": "Nomeações no governo criam incentivos para apoio político às medidas."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "sexta-feira (data da matéria)",
-    "oque": "Envio da PEC com pacote fiscal ao Congresso."
-   },
-   {
-    "quando": "2027",
-    "oque": "Precatórios devem alcançar R$ 100 bilhões, com R$ 60 bilhões fora da meta."
-   },
-   {
-    "quando": "fevereiro (próximo ano)",
-    "oque": "Posse do novo Congresso que avaliará as medidas."
-   },
-   {
-    "quando": "2024",
-    "oque": "Luiz Carlos Trabuco assumirá o Ministério da Fazenda."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "PEC",
-    "significado": "Proposta que altera regras da Constituição."
-   },
-   {
-    "termo": "Precatórios",
-    "significado": "Dívidas do governo reconhecidas e pagas via judicial."
-   },
-   {
-    "termo": "Emendas parlamentares",
-    "significado": "Recursos orçamentários indicados por deputados e senadores."
-   }
-  ],
-  "pergunta": "Você acha que o pacote fiscal de Lula terá apoio suficiente no Congresso?",
-  "tamanhoTexto": 3930,
-  "numeros": [
-   {
-    "valor": "70 bilhões",
-    "rotulo": "Total previsto no pacote fiscal (cortes e receitas)"
-   },
-   {
-    "valor": "50 bilhões",
-    "rotulo": "Cortes previstos no pacote fiscal"
-   },
-   {
-    "valor": "20 bilhões",
-    "rotulo": "Aumento previsto em receitas no pacote fiscal"
-   },
-   {
-    "valor": "30%",
-    "rotulo": "Redução prevista nas emendas parlamentares"
-   },
-   {
-    "valor": "100 bilhões",
-    "rotulo": "Pagamentos de precatórios estimados para 2027"
-   },
-   {
-    "valor": "60 bilhões",
-    "rotulo": "Economia prevista no pacote aprovado recentemente"
-   }
-  ],
-  "comparativo": [],
-  "destaque": "R$ 70 bilhões",
-  "porQueImporta": "Esse pacote fiscal é importante para quem investe porque mostra o esforço do governo em controlar gastos e aumentar receitas, o que pode reduzir o risco fiscal e ajudar na confiança do mercado para a dívida pública e investimentos.",
-  "impactoMercado": "Para o mercado, o plano pode influenciar títulos públicos, já que o controle das contas ajuda a reduzir o prêmio de risco. Também impacta setores sensíveis a cortes orçamentários e investimentos públicos, que poderão mudar de acordo com a destinação dos recursos.",
-  "entenda": "A PEC é uma emenda à Constituição que altera regras fiscais para ajudar a equilibrar as contas do governo. Cortes e aumento de receitas são medidas para reduzir despesas e aumentar ingresso de dinheiro público, buscando manter a estabilidade econômica.",
-  "observar": "Fique atento ao envio formal da PEC na sexta, às decisões do novo Congresso a partir de fevereiro e à transição da equipe econômica com Trabuco em 2024 para entender o andamento das medidas.",
-  "publico": [
-   "Investidores",
-   "Iniciantes",
-   "Day traders",
-   "Empresários"
-  ],
-  "angulo": "A notícia mostra como medidas fiscais concretas impactam o mercado e destacam a importância de conhecer o funcionamento do orçamento, políticas e o papel político na aprovação de reformas no Brasil.",
-  "gancho": "*Pacote fiscal* e *efeito Trabuco*",
-  "ideias": [
-   "O que é o pacote fiscal de Lula e por que importa?",
-   "Quem é Luiz Carlos Trabuco e seu papel no Ministério da Fazenda",
-   "Entenda o que são precatórios e como afetam as contas públicas"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Economia",
-  "icone": "seta",
-  "fonte": "InvestNews",
-  "impacto": "alto",
-  "ordem": 4,
-  "status": "nova",
-  "coletadoEm": "2026-12-04T15:24:32-03:00",
-  "url": "https://investnews.com.br/economia/novo-pacote-fiscal-de-lula-de-r-70-bilhoes-sera-primeiro-teste-do-efeito-trabuco/",
-  "publicadoEm": "2026-12-03T18:01:35-03:00",
-  "data": "2026-12-03",
-  "id": "2026-12-04-03"
- },
- {
   "titulo": "Christine Lagarde é eleita presidente do Fórum Econômico Mundial",
   "resumo": "Christine Lagarde, atual presidente do BCE, será a nova presidente do Fórum Econômico Mundial a partir de março. Ela deixará a presidência do BCE em fevereiro de 2027, sucedida pelo espanhol Pablo Hernández de Cos.",
   "fatos": [
@@ -9495,1851 +9785,5 @@
   "data": "2026-12-04",
   "status": "nova",
   "id": "2026-12-04-p1"
- },
- {
-  "titulo": "Dólar sobe 1,77% e fecha a R$ 5,6864 após freio de Lula em ajuste de gastos",
-  "resumo": "Dólar fechou em alta de 1,77%, a R$ 5,6864, após Lula travar discussões sobre contenção de gastos públicos, gerando desconfiança no mercado.",
-  "fatos": [
-   "Dólar subiu 1,77% em 3 de dezembro, encerrando a R$ 5,6864.",
-   "Lula teria barrado discussões para conter gastos de saúde e educação.",
-   "Ajuste fiscal inicial previa R$ 70 bilhões a R$ 80 bilhões em contenção.",
-   "Produção industrial caiu 0,2% em outubro, contra projeção de alta de 0,5%.",
-   "Índice DXY subiu 0,23%, aos 105,0650 pontos, refletindo dólar forte.",
-   "Reunião do Fed está marcada para 8 e 9 de dezembro, com expectativa de alta de juros.",
-   "Dólar futuro para janeiro avançava 1,37%, cotado a R$ 5,6990.",
-   "Ministros da Fazenda iniciaram transição, sem anunciar medidas fiscais.",
-   "No ano, dólar acumula alta de 3,46% frente ao real.",
-   "Mercado questiona quanto do ajuste fiscal será efetivamente realizado."
-  ],
-  "explicacao": [
-   "Nesta quinta-feira (3), o dólar encerrou o pregão com alta de 1,77%, cotado a R$ 5,6864. A valorização ocorreu após notícias de que o presidente Lula bloqueou debates sobre conter o crescimento dos gastos com saúde e educação no ajuste fiscal.",
-   "O ajuste fiscal inicial estimava um corte entre R$ 70 bilhões e R$ 80 bilhões, mas a interrupção das discussões gerou dúvidas sobre a efetividade do pacote fiscal na correção das contas públicas.",
-   "Além disso, o mercado doméstico também reagiu à queda de 0,2% na produção industrial de outubro, contrariando a expectativa de alta de 0,5%, indicando sinais de desaceleração econômica.",
-   "No exterior, a perspectiva de aumento dos juros pelo Federal Reserve nos dias 8 e 9 de dezembro sustentava o dólar global, aumentando a pressão sobre o real brasileiro."
-  ],
-  "detalhes": [
-   "Cotação do dólar no fechamento foi a maior desde 25 de novembro, quando R$ 5,7464.",
-   "Lula bloqueou discussões relativas ao arcabouço fiscal que controla despesas obrigatórias.",
-   "Produção industrial divulgada pelo IBGE confirmou retração econômica em outubro.",
-   "O mercado observa o payroll dos EUA, relatório de emprego previsto para 4 de dezembro.",
-   "Nova equipe econômica, liderada por Luiz Carlos Trabuco na Fazenda, está em transição.",
-   "Alta do dólar está associada tanto ao cenário externo quanto ao enfraquecimento do ajuste fiscal no Brasil.",
-   "O dólar global ganhou força diante da expectativa de aperto monetário pelo Fed."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Marcos Praça, diretor de análises da Zero Markets Brasil",
-    "oque": "O bloqueio das discussões enfraquece o otimismo gerado pela escolha de Trabuco para a Fazenda."
-   },
-   {
-    "quem": "Emerson Junior, head de câmbio e contas internacionais da Convexa",
-    "oque": "Se o payroll vier forte e o pacote fiscal for diluído, o mercado pode se estressar e o dólar subir."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "3 de dezembro",
-    "oque": "Dólar fecha em alta de 1,77%, cotado a R$ 5,6864."
-   },
-   {
-    "quando": "4 de dezembro (previsto)",
-    "oque": "Saída do relatório payroll dos EUA, indicador de emprego importante."
-   },
-   {
-    "quando": "8 e 9 de dezembro",
-    "oque": "Reunião do Federal Reserve para decidir sobre juros nos EUA."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "Ajuste Fiscal",
-    "significado": "Medidas para equilibrar contas públicas reduzindo gastos ou aumentando receitas."
-   },
-   {
-    "termo": "Índice DXY",
-    "significado": "Medida da força do dólar contra uma cesta de moedas internacionais."
-   },
-   {
-    "termo": "Payroll",
-    "significado": "Relatório mensal de empregos dos EUA, importante para política econômica."
-   }
-  ],
-  "pergunta": "Você acha que o governo vai avançar no ajuste fiscal em 2027?",
-  "tamanhoTexto": 8742,
-  "numeros": [
-   {
-    "valor": "1,77%",
-    "rotulo": "alta do dólar no dia 3 de dezembro"
-   },
-   {
-    "valor": "R$ 5,6864",
-    "rotulo": "cotação do dólar no fechamento do dia 3 de dezembro"
-   },
-   {
-    "valor": "R$ 70 a R$ 80 bilhões",
-    "rotulo": "estimativa inicial de ajuste fiscal para contenção de gastos"
-   },
-   {
-    "valor": "-0,2%",
-    "rotulo": "queda da produção industrial em outubro"
-   },
-   {
-    "valor": "0,5%",
-    "rotulo": "projeção de crescimento da produção industrial que não se concretizou"
-   },
-   {
-    "valor": "0,23%",
-    "rotulo": "alta do índice DXY que mede o dólar frente a moedas fortes"
-   }
-  ],
-  "comparativo": [],
-  "destaque": "1,77% de alta",
-  "porQueImporta": "A alta do dólar após o recuo do governo no ajuste fiscal sinaliza uma maior percepção de risco nas contas públicas brasileiras, impactando o sentimento dos investidores e a estabilidade do real, fatores cruciais para quem opera no câmbio e investe em ativos brasileiros.",
-  "impactoMercado": "O enfraquecimento do ajuste fiscal pode pressionar o real para baixo, elevar a volatilidade do mercado e afetar setores sensíveis ao câmbio. Também reforça a atenção sobre os juros futuros e as decisões do Banco Central e do Federal Reserve no cenário externo.",
-  "entenda": "O câmbio reflete a relação entre o dólar e o real, influenciado pela confiança no ajuste fiscal e pelas expectativas econômicas. Quando o governo não reduz os gastos como esperado, o mercado perde confiança, levando o dólar a subir. A produção industrial é um termômetro da economia interna, e sua queda indica desaquecimento.",
-  "observar": "Fique de olho no relatório de empregos dos EUA (payroll) nesta sexta-feira e na reunião do Federal Reserve no início de dezembro, que podem alterar a trajetória do dólar global e, consequentemente, do real.",
-  "publico": [
-   "Iniciantes",
-   "Day traders",
-   "Investidores"
-  ],
-  "angulo": "Entenda como as decisões do governo sobre gastos públicos influenciam o dólar e a economia, mostrando a importância de acompanhar o pacote fiscal para operar melhor no mercado financeiro.",
-  "gancho": "*Dólar* sobe com *ajuste fiscal* travado",
-  "ideias": [
-   "Por que o dólar subiu com o freio no ajuste fiscal?",
-   "O que o bloqueio de gastos de Lula significa para o real?",
-   "Como produção industrial impacta a moeda brasileira?"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Câmbio",
-  "icone": "moeda",
-  "fonte": "BP Money; InfoMoney; Money Times",
-  "impacto": "alto",
-  "ordem": 1,
-  "status": "nova",
-  "coletadoEm": "2026-12-03T18:10:36-03:00",
-  "url": "https://bpmoney.com.br/mercado/cambio/dolar-sobe-177-r-56864-recuo-lula-ajuste-gastos/",
-  "publicadoEm": "2026-12-03T17:57:08-03:00",
-  "data": "2026-12-03",
-  "id": "2026-12-03-09"
- },
- {
-  "titulo": "Câmara aprova PL que regula big techs no Brasil e fortalece Cade",
-  "resumo": "Projeto aprovado na Câmara dá ao Cade poder para fiscalizar grandes techs. Proposta segue para Senado e pode reduzir preços em setores brasileiros.",
-  "fatos": [
-   "PL aprovado em 3 de dezembro de 2026 pela Câmara dos Deputados.",
-   "311 votos a favor e 160 contrários na votação.",
-   "Projeto cria superintendência no Cade para regular big techs.",
-   "Empresas com faturamento anual acima de R$ 5 bilhões no Brasil ou R$ 50 bilhões globalmente podem ser fiscalizadas.",
-   "Projeto cita Google, Meta, Microsoft, Uber, iFood, 99 e Amazon entre as big techs alvo.",
-   "Governo estima impacto de redução de preços entre R$ 15,3 bilhões e R$ 50,6 bilhões.",
-   "Regulação busca evitar monopólios e controlar atividade sistêmica no mercado digital.",
-   "Texto não trata de moderação de conteúdo nem regulação setorial.",
-   "Projeto segue agora para análise do Senado.",
-   "Empresas e setores como bancos e indústria não serão afetados pela regulação."
-  ],
-  "explicacao": [
-   "No dia 3 de dezembro de 2026, a Câmara dos Deputados aprovou, por 311 votos a favor e 160 contra, o projeto de lei que regula os mercados digitais no Brasil, com foco nas grandes empresas de tecnologia chamadas big techs.",
-   "O PL concede ao Conselho Administrativo de Defesa Econômica (Cade) a autoridade para regulamentar e fiscalizar essas empresas, impondo regras antes que monopólios se consolidem, com base em um modelo semelhante ao adotado pela União Europeia.",
-   "Essa regulação pretende garantir maior concorrência e transparência, prevenindo práticas que possam limitar a escolha dos consumidores e aumentar os preços. O governo estima que a iniciativa pode gerar redução de até R$ 50,6 bilhões nos custos de vários setores econômicos.",
-   "Agora, o texto segue para análise no Senado Federal, com expectativa de aprovação ainda neste ano. A legislação prevê critérios claros para enquadrar empresas relevantes e mecanismos flexíveis para acompanhar a rápida evolução do mercado digital."
-  ],
-  "detalhes": [
-   "O relator do projeto é o deputado Aliel Machado (PV-PR).",
-   "Sessão de votação teve possibilidade de voto virtual, gerando críticas.",
-   "Regulamentação segue modelo do Digital Markets Act da União Europeia.",
-   "Superintendência do Cade para plataformas será indicada pelo presidente Lula, com aprovação do Senado.",
-   "Critérios cumulativos para enquadramento incluem poder de mercado, efeitos de rede e controle de dados relevantes.",
-   "Empresas podem requerer revisão do enquadramento após um ano diante de mudanças de mercado.",
-   "Medidas impostas deverão ser proporcionais e restritas ao serviço ou produto identificado no processo."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Deputado Aliel Machado, relator do projeto",
-    "oque": "Esperamos que o Senado analise o projeto o mais rápido possível para proteção da concorrência."
-   },
-   {
-    "quem": "Camila Alves, conselheira do Cade",
-    "oque": "A aprovação constitui etapa fundamental para atualizar a defesa da concorrência contra o rápido mercado digital."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "3 de dezembro de 2026",
-    "oque": "Projeto dos mercados digitais aprovado pela Câmara dos Deputados."
-   },
-   {
-    "quando": "Ano de 2026",
-    "oque": "Projeto foi negociado, com sucessivas alterações, para vencer resistência das big techs."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "Big techs",
-    "significado": "Grandes empresas de tecnologia com alta influência nos mercados digitais."
-   },
-   {
-    "termo": "Cade",
-    "significado": "Conselho Administrativo de Defesa Econômica, órgão que regula concorrência no Brasil."
-   },
-   {
-    "termo": "Enquadramento",
-    "significado": "Processo de identificar empresa com posição relevante para aplicação de regras específicas."
-   }
-  ],
-  "pergunta": "Como você vê o impacto da regulação das big techs no seu dia a dia e investimentos?",
-  "tamanhoTexto": 16967,
-  "numeros": [
-   {
-    "valor": "311 votos",
-    "rotulo": "Votos de aprovação do projeto na Câmara"
-   },
-   {
-    "valor": "160 votos",
-    "rotulo": "Votos contrários à aprovação"
-   },
-   {
-    "valor": "R$ 5 bilhões",
-    "rotulo": "Faturamento mínimo nacional para fiscalização pelo Cade"
-   },
-   {
-    "valor": "R$ 50 bilhões",
-    "rotulo": "Faturamento global para fiscalização pelo Cade"
-   },
-   {
-    "valor": "R$ 15,3 bi a R$ 50,6 bi",
-    "rotulo": "Estimativa da redução de preços no Brasil"
-   },
-   {
-    "valor": "6",
-    "rotulo": "Número de características cumulativas para enquadramento"
-   }
-  ],
-  "comparativo": [],
-  "destaque": "311 votos pela",
-  "porQueImporta": "Esse projeto é fundamental para investidores e operadores porque define regras claras para as big techs, protegendo a concorrência e prevenindo monopólios que impactam preços e inovação, o que pode afetar setores variados e a economia digital no Brasil.",
-  "impactoMercado": "Com a nova regulação, o Cade terá instrumentos para evitar práticas anticompetitivas das maiores empresas digitais. Isso pode beneficiar setores que dependem desses serviços, influenciar avaliação de riscos regulatórios e ajustar estratégias de investimento em tecnologia e dados.",
-  "entenda": "Big techs são empresas de tecnologia com grande porte e influência no mercado digital. O Cade é o órgão que fiscaliza a concorrência no Brasil. O projeto estabelece regras para que o Cade intervenha antes que essas empresas prejudiquem a competição, mantendo mercados abertos e dinâmicos.",
-  "observar": "Fique atento à tramitação do projeto no Senado, que determinará prazos e eventuais adaptações; também acompanhe atualizações sobre a indicação da superintendência do Cade responsável pela fiscalização digital.",
-  "publico": [
-   "Iniciantes",
-   "Investidores",
-   "Day traders",
-   "Empresários"
-  ],
-  "angulo": "Esta notícia abre espaço para entender como regulação e concorrência afetam o mercado digital e prepara o investidor para acompanhar políticas que influenciam grandes empresas e o ambiente de negócios.",
-  "gancho": "PL das *Big Techs* aprovado",
-  "ideias": [
-   "O que muda com a regulação das big techs?",
-   "Como o Cade vai fiscalizar grandes empresas digitais?",
-   "Impactos do PL dos mercados digitais para investidores"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Política monetária",
-  "icone": "cadeado",
-  "fonte": "Folha Mercado; Valor Econômico; Times Brasil",
-  "impacto": "medio",
-  "ordem": 2,
-  "status": "nova",
-  "coletadoEm": "2026-12-03T18:10:36-03:00",
-  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/camara-aprova-projeto-dos-mercados-digitais-para-regular-big-techs.shtml",
-  "publicadoEm": "2026-12-03T17:00:00-03:00",
-  "data": "2026-12-03",
-  "id": "2026-12-03-10"
- },
- {
-  "titulo": "BofA recomenda compra da Smart Fit e aumenta preço-alvo para R$ 30",
-  "resumo": "Bank of America eleva recomendação para compra das ações da Smart Fit e projeta valorização de até 40%. Novo preço-alvo subiu de R$ 25 para R$ 30 devido ao avanço do TotalPass e recuperação no México.",
-  "fatos": [
-   "O BofA elevou a recomendação para compra em 3 de março.",
-   "Preço-alvo da SMFT3 passou de R$ 25 para R$ 30.",
-   "Potencial de valorização estimado de até 40%.",
-   "Mais de 50% da receita da Smart Fit vem de fora do Brasil.",
-   "TotalPass ganha escala e aproxima rentabilidade das assinaturas tradicionais.",
-   "Operações no México mostram sinais de recuperação.",
-   "Recuperação no México é apoiada por ajustes de preços, custos e quadro de funcionários.",
-   "Apenas em 3 de março houve a revisão da recomendação pelo BofA.",
-   "A Smart Fit enfrenta concorrência e pode crescer com dificuldades de franqueados menores."
-  ],
-  "explicacao": [
-   "Nesta quinta-feira (3), o Bank of America (BofA) mudou a recomendação das ações da Smart Fit (SMFT3) de neutra para compra, elevando o preço-alvo de R$ 25 para R$ 30. Isso indica um potencial de valorização de até 40% em relação ao último fechamento.",
-   "Essa revisão está ligada ao avanço do TotalPass, plataforma que oferece acesso a academias via benefícios corporativos, cuja margem de rentabilidade está aumentando com maior escala e ajustes na política de preços. Além disso, as operações no México mostram sinais de recuperação após um período de retração.",
-   "Mais da metade da receita da Smart Fit vem do exterior, especialmente do México, onde ajustes operacionais e nos custos reverteram a queda das operações. A combinação de moedas fortes e melhora do consumo nos países onde atua pode favorecer os resultados futuros.",
-   "O BofA ainda aponta que o valuation da Smart Fit pode se tornar mais atraente que o de seus concorrentes e vê espaço para a empresa expandir sua participação diante das dificuldades enfrentadas por franqueados menores no setor. A expectativa é que os resultados da companhia se fortaleçam nos próximos anos."
-  ],
-  "detalhes": [
-   "O BofA publicou a revisão na quinta-feira, 3 de março.",
-   "SMFT3 é o ticker das ações da Smart Fit na bolsa.",
-   "TotalPass é um serviço de benefícios corporativos para academias.",
-   "A receita internacional representa mais de metade do total da empresa.",
-   "Recuperação no México veio após uma fase de retração na operação no país.",
-   "O preço-alvo anterior era de R$ 25, atualizado para R$ 30 pelo BofA.",
-   "O banco enxerga maior atração no valuation frente aos concorrentes."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Bank of America",
-    "oque": "Mudou recomendação da Smart Fit para compra, destacando avanço do TotalPass e recuperação no México."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "3 de março de 2024",
-    "oque": "BofA eleva recomendação da Smart Fit para compra e aumenta preço-alvo para R$ 30."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "Preço-alvo",
-    "significado": "Valor esperado para a ação segundo análises financeiras."
-   },
-   {
-    "termo": "Valuation",
-    "significado": "Avaliação do valor da empresa no mercado."
-   },
-   {
-    "termo": "TotalPass",
-    "significado": "Plataforma de benefícios corporativos para academias."
-   }
-  ],
-  "pergunta": "Você já conhece o serviço TotalPass e como ele impacta a Smart Fit?",
-  "tamanhoTexto": 4355,
-  "numeros": [
-   {
-    "valor": "R$ 30",
-    "rotulo": "novo preço-alvo para SMFT3"
-   },
-   {
-    "valor": "R$ 25",
-    "rotulo": "preço-alvo anterior para SMFT3"
-   },
-   {
-    "valor": "40%",
-    "rotulo": "potencial de valorização estimado pelo BofA"
-   },
-   {
-    "valor": "50%",
-    "rotulo": "porcentagem da receita da Smart Fit vinda do exterior"
-   },
-   {
-    "valor": "3 de março de 2024",
-    "rotulo": "data da revisão da recomendação pelo BofA"
-   }
-  ],
-  "comparativo": [
-   {
-    "item": "Preço-alvo da SMFT3",
-    "antes": "R$ 25",
-    "depois": "R$ 30"
-   },
-   {
-    "item": "Recomendação do BofA para SMFT3",
-    "antes": "neutra",
-    "depois": "compra"
-   }
-  ],
-  "destaque": "R$ 30 e",
-  "porQueImporta": "Essa atualização do BofA sinaliza a visão positiva sobre os resultados futuros da Smart Fit, especialmente pela internacionalização da receita e pelo crescimento do TotalPass, fatores que impactam diretamente o valuation e a atratividade da ação no mercado.",
-  "impactoMercado": "A alta recomendação pode aumentar o interesse dos investidores em SMFT3, especialmente aqueles focados em ações de varejo e saúde. A expectativa de crescimento internacional e melhora da rentabilidade pode influenciar setores ligados a benefícios corporativos e serviços fitness.",
-  "entenda": "A recomendação de compra indica que o banco acredita em potencial de valorização da ação. O preço-alvo é o valor que se espera que a ação atinja com base em análises. TotalPass é um serviço que oferece academias para empresas, diversificando a receita da Smart Fit.",
-  "observar": "Fique atento a balanços trimestrais da Smart Fit e notícias sobre a expansão internacional, principalmente no México, que podem confirmar ou alterar as perspectivas do BofA.",
-  "publico": [
-   "Investidores",
-   "Iniciantes",
-   "Day traders"
-  ],
-  "angulo": "Esta notícia mostra como análises detalhadas, como a do BofA, ajudam investidores e alunos a entenderem o impacto de operações internacionais e novas plataformas no valor de ações, fundamentando decisões educadas no mercado.",
-  "gancho": "*Smart Fit* com potencial de alta",
-  "ideias": [
-   "Por que o BofA recomenda compra da Smart Fit?",
-   "Como o TotalPass ajuda a Smart Fit a crescer?",
-   "Recuperação no México impulsiona ações da Smart Fit"
-  ],
-  "formatos": [
-   "Carrossel"
-  ],
-  "categoria": "Empresas",
-  "icone": "seta",
-  "fonte": "BP Money",
-  "impacto": "medio",
-  "ordem": 3,
-  "status": "nova",
-  "coletadoEm": "2026-12-03T18:10:36-03:00",
-  "url": "https://bpmoney.com.br/negocios/empresas-na-bolsa/bofa-eleva-smart-fit-smft3-compra-potencial-40-valorizacao/",
-  "publicadoEm": "2026-12-03T17:52:14-03:00",
-  "data": "2026-12-03",
-  "id": "2026-12-03-11"
- },
- {
-  "titulo": "Moody's corta nota do Banco do Brasil, mas mantém rating final estável",
-  "resumo": "Moody's rebaixou a BCA do Banco do Brasil de Ba1 para Ba2 e manteve o rating final em Ba1. Agência destaca a possível ajuda do governo como suporte ao banco estatal.",
-  "fatos": [
-   "Moody's rebaixou a nota BCA do Banco do Brasil de Ba1 para Ba2.",
-   "O rating final do banco permaneceu em Ba1, com perspectiva estável.",
-   "A decisão foi anunciada em relatório divulgado em 3 de novembro.",
-   "A nota BCA avalia a saúde financeira sem considerar ajuda externa.",
-   "O banco estatal distribuiu parte maior dos lucros a acionistas recentemente.",
-   "Indicadores de capitalização do Banco do Brasil estão abaixo dos bancos privados.",
-   "Moody's acredita em alta probabilidade de socorro do governo brasileiro.",
-   "A classificação de título emitido por subsidiária no exterior caiu de B1 para B2.",
-   "Classificações para depósitos, dívidas seniores e operações financeiras foram mantidas.",
-   "Perspectiva estável indica expectativa de continuidade do suporte governamental e estabilidade no curto prazo."
-  ],
-  "explicacao": [
-   "A Moody's Ratings anunciou no dia 3 de novembro o corte da Baseline Credit Assessment (BCA) do Banco do Brasil, de Ba1 para Ba2, que mede a capacidade do banco de enfrentar dificuldades sozinhos. Contudo, o rating final do banco ficou estável em Ba1.",
-   "O rebaixamento da BCA foi resultado de análise dos recentes resultados trimestrais, que indicaram menor capacidade do banco para absorver perdas. A distribuição maior de lucros a acionistas enfraqueceu sua base de capital, e indicadores de capitalização ficaram abaixo de bancos privados brasileiros.",
-   "Apesar da piora na capacidade individual do banco, a Moody's mantém o rating final por considerar que a União daria suporte em uma eventual crise, devido ao papel estratégico do Banco do Brasil no sistema financeiro e na economia nacional.",
-   "Além disso, a agência rebaixou a classificação de um título de capital emitido por uma subsidiária do Banco no exterior, mas manteve classificações para depósitos e dívidas seniores estabelecendo perspectiva estável no curto prazo."
-  ],
-  "detalhes": [
-   "A Moody's divulgou a análise em 3 de novembro.",
-   "BCA é uma nota que avalia o banco sem apoio externo.",
-   "Rating final incorporou risco de intervenção do governo federal.",
-   "Banco do Brasil é controlado pela União e tem papel importante no sistema financeiro.",
-   "Parte maior dos lucros foi distribuída aos acionistas, reduzindo capital interno.",
-   "Subsidiária no exterior viu título de capital rebaixado de B1 para B2.",
-   "Manteve classificação Ba1 para depósitos e dívidas seniores com perspectiva estável."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Moody's Ratings",
-    "oque": "Apesar do rebaixamento da BCA, mantém rating final por alta probabilidade de apoio governamental."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "3 de novembro de 2022",
-    "oque": "Moody's divulgou corte da BCA e manutenção do rating final do Banco do Brasil."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "Baseline Credit Assessment (BCA)",
-    "significado": "Avaliação da saúde financeira sem considerar ajuda externa."
-   },
-   {
-    "termo": "Rating",
-    "significado": "Classificação que indica risco de crédito de uma empresa ou banco."
-   },
-   {
-    "termo": "Rating final",
-    "significado": "Nota que considera suporte externo, como do governo."
-   }
-  ],
-  "pergunta": "Você sabia que o governo pode influenciar a nota de um banco estatal?",
-  "tamanhoTexto": 7482,
-  "numeros": [
-   {
-    "valor": "Ba1 para Ba2",
-    "rotulo": "Rebaixamento da BCA do Banco do Brasil"
-   },
-   {
-    "valor": "Ba1",
-    "rotulo": "Rating final do Banco do Brasil mantido"
-   },
-   {
-    "valor": "B1 para B2",
-    "rotulo": "Rebaixamento de título emitido por subsidiária no exterior"
-   }
-  ],
-  "comparativo": [
-   {
-    "item": "BCA do Banco do Brasil",
-    "antes": "Ba1",
-    "depois": "Ba2"
-   },
-   {
-    "item": "Classificação título subsidiária BB no exterior",
-    "antes": "B1",
-    "depois": "B2"
-   }
-  ],
-  "destaque": "Rebaixamento da BCA",
-  "porQueImporta": "A avaliação da Moody's reflete a saúde financeira do Banco do Brasil sem assistência externa. Para quem investe ou opera, entender esse rebaixamento ajuda a avaliar os riscos próprios do banco versus o impacto do suporte governamental, fator crucial num banco estatal.",
-  "impactoMercado": "A manutenção do rating final estável sinaliza confiança no suporte estatal, o que pode preservar a percepção de risco e influência no custo de captação do Banco do Brasil. Isso afeta setores de crédito, títulos emitidos pelo banco e a estabilidade do sistema financeiro.",
-  "entenda": "A Baseline Credit Assessment (BCA) é a nota que mede a capacidade de um banco enfrentar dificuldades sozinho, sem ajuda externa. Já o rating final considera a probabilidade de suporte do governo, essencial para bancos estatais como o Banco do Brasil.",
-  "observar": "Fique de olho nas próximas divulgações trimestrais do Banco do Brasil e novos relatórios da Moody's, que podem atualizar a avaliação da saúde financeira e da perspectiva de crédito.",
-  "publico": [
-   "Iniciantes",
-   "Investidores",
-   "Day traders"
-  ],
-  "angulo": "Desmistifica o rating de bancos estatais, mostrando como o apoio do governo pode proteger contra rebaixamentos, conectando conceitos básicos do mercado à análise profissional.",
-  "gancho": "*rating* do Banco do Brasil",
-  "ideias": [
-   "O que é Baseline Credit Assessment e por que ela caiu no Banco do Brasil?",
-   "Como o governo atua como escudo para bancos estatais?",
-   "Entenda por que o rating final do Banco do Brasil não caiu mesmo com rebaixamento da BCA"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Empresas",
-  "icone": "escudo",
-  "fonte": "Seu Dinheiro",
-  "impacto": "medio",
-  "ordem": 4,
-  "status": "nova",
-  "coletadoEm": "2026-12-03T18:10:36-03:00",
-  "url": "https://www.seudinheiro.com/2026/empresas/banco-do-brasil-bbas3-sofre-corte-pela-moodys-que-ve-possibilidade-de-apoio-do-governo-como-escudo-contra-rebaixamento-mlim/",
-  "publicadoEm": "2026-12-03T18:00:26-03:00",
-  "data": "2026-12-03",
-  "id": "2026-12-03-12"
- },
- {
-  "titulo": "Petróleo cai mais de 2% com expectativa de aumento da oferta global",
-  "resumo": "WTI fechou a US$ 84,36 com queda de 3,02%. Produção dos EUA bate recorde e supera riscos do Oriente Médio.",
-  "fatos": [
-   "Petróleo WTI para janeiro fechou em US$ 84,36, queda de 3,02% (US$ 2,63).",
-   "Petróleo Brent para fevereiro caiu 2,51%, fechando a US$ 92,94.",
-   "Produção dos EUA atingiu recorde de alta pela sexta semana consecutiva.",
-   "Estoque de petróleo dos EUA aumentou na semana passada.",
-   "Fluxos no Estreito de Ormuz caíram para 53% dos níveis pré-guerra até 1º dezembro.",
-   "Ataques a navios no Estreito de Ormuz em novembro estiveram próximos do recorde de outubro.",
-   "Petroleiro explodiu ao atingir mina marítima no Estreito de Ormuz nesta quinta.",
-   "Arábia Saudita sofre ataques constantes da milícia Houthi no Iêmen.",
-   "Coalizão liderada pela Arábia Saudita derrubou míssil lançado contra Riad nesta quinta."
-  ],
-  "explicacao": [
-   "O petróleo fechou em queda nesta quinta (3), com o WTI caindo 3,02% para US$ 84,36 e o Brent 2,51% a US$ 92,94 o barril, mesmo diante dos ataques no Oriente Médio.",
-   "O recuo reflete a produção norte-americana, que atingiu recorde de alta pela sexta semana seguida, aumentando a oferta global e os estoques nos EUA.",
-   "O Banco de América prevê que, se o conflito no Irã terminar, a oferta global aumentará em 2027, levando os mercados de petróleo a um superávit até o final do ano.",
-   "Apesar dos riscos, com ataques a navios e mísseis no Oriente Médio, a oferta dos EUA e outros produtores internacionais sobrepujaram o impacto negativo no curto prazo."
-  ],
-  "detalhes": [
-   "Produto negociado na Nymex (WTI) e ICE (Brent), mercados importantes de petróleo.",
-   "Produção recorde dos EUA reforça participação global em meio à guerra do Irã.",
-   "Estreito de Ormuz é rota estratégica para o transporte de petróleo no Oriente Médio.",
-   "Conflitos e ataques à infraestrutura aumentam riscos da oferta no médio prazo.",
-   "Produtores internacionais podem impulsionar oferta e levar a excedente até 2027.",
-   "Dados do Departamento de Energia dos EUA foram divulgados em 2 de dezembro.",
-   "Banco de América e Kpler foram fontes citadas para análises do mercado global."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Bank of America",
-    "oque": "Guerra no Irã elevou participação dos EUA na oferta global, mas risco persiste."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "3 de dezembro",
-    "oque": "Fechamento com queda do petróleo WTI e Brent."
-   },
-   {
-    "quando": "2 de dezembro",
-    "oque": "DOE divulgou recorde semanal na produção dos EUA."
-   },
-   {
-    "quando": "1º de dezembro",
-    "oque": "Fluxos no Estreito de Ormuz medidos em 53% dos níveis pré-guerra."
-   },
-   {
-    "quando": "novembro",
-    "oque": "Ataques a navios no Estreito de Ormuz perto do recorde histórico."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "WTI",
-    "significado": "referência de preço do petróleo nos EUA"
-   },
-   {
-    "termo": "Brent",
-    "significado": "referência global do preço do petróleo"
-   },
-   {
-    "termo": "Estreito de Ormuz",
-    "significado": "passagem estratégica para transporte de petróleo no Oriente Médio"
-   }
-  ],
-  "pergunta": "Como você avalia o impacto dos conflitos no Oriente Médio no preço do petróleo?",
-  "tamanhoTexto": 4049,
-  "numeros": [
-   {
-    "valor": "3,02%",
-    "rotulo": "queda do WTI em 3/12"
-   },
-   {
-    "valor": "US$ 84,36",
-    "rotulo": "preço do barril WTI em 3/12"
-   },
-   {
-    "valor": "2,51%",
-    "rotulo": "queda do Brent em 3/12"
-   },
-   {
-    "valor": "US$ 92,94",
-    "rotulo": "preço do barril Brent em 3/12"
-   },
-   {
-    "valor": "53%",
-    "rotulo": "fluxo no Estreito de Ormuz vs. pré-guerra"
-   },
-   {
-    "valor": "6",
-    "rotulo": "semanas consecutivas de recorde na produção EUA"
-   }
-  ],
-  "comparativo": [
-   {
-    "item": "fluxo de petróleo no Estreito de Ormuz",
-    "antes": "100% (pré-guerra)",
-    "depois": "53% (semana até 1º de dezembro)"
-   }
-  ],
-  "destaque": "queda de 3,02%",
-  "porQueImporta": "Para quem investe em petróleo, a alta da produção dos EUA reduz preços, mesmo com riscos geopolíticos, mostrando como oferta global pode alterar o mercado rapidamente.",
-  "impactoMercado": "A maior oferta pode pressionar preços para baixo, afetando setores ligados a energia e moderação dos preços dos combustíveis, além de influenciar ações e contratos futuros no mercado financeiro.",
-  "entenda": "WTI e Brent são principais referências internacionais do preço do petróleo, que varia por oferta, demanda e riscos políticos, como conflitos no Oriente Médio que podem ameaçar a produção e transporte.",
-  "observar": "Fique atento aos próximos dados semanais da produção dos EUA e eventuais desdobramentos do conflito no Irã, que podem influenciar os preços do petróleo.",
-  "publico": [
-   "Iniciantes",
-   "Investidores",
-   "Day traders"
-  ],
-  "angulo": "Explique como o conflito no Oriente Médio e a produção dos EUA impactam o preço do petróleo, mostrando a importância de entender oferta e demanda no mercado.",
-  "gancho": "*Petróleo* cai com oferta global",
-  "ideias": [
-   "Por que o petróleo caiu apesar dos ataques no Oriente Médio?",
-   "Como a produção recorde dos EUA influencia o mercado de petróleo?",
-   "Entenda os riscos geopolíticos que mexem com o preço do petróleo"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Commodities",
-  "icone": "grafico",
-  "fonte": "Money Times",
-  "impacto": "medio",
-  "ordem": 6,
-  "status": "nova",
-  "coletadoEm": "2026-12-03T18:10:36-03:00",
-  "url": "https://www.moneytimes.com.br/petroleo-fecha-em-queda-com-expectativa-de-aumento-da-oferta-global-davs/",
-  "publicadoEm": "2026-12-03T17:50:01-03:00",
-  "data": "2026-12-03",
-  "id": "2026-12-03-13"
- },
- {
-  "titulo": "Governo avalia taxar big techs no novo pacote fiscal de 2026",
-  "resumo": "O governo planeja incluir a taxação das big techs no pacote fiscal de final de 2026. O texto será apresentado e relatado no Congresso pelo senador Camilo Santana (PT-CE).",
-  "fatos": [
-   "Governo planeja taxar big techs no pacote fiscal de 2026.",
-   "Proposta será apresentada por senador da base governista.",
-   "Senador Camilo Santana (PT-CE) será o relator do texto.",
-   "Camilo Santana é cotado para chefia da Casa Civil no 4º mandato de Lula.",
-   "Divergências entre Ministério da Fazenda e Planejamento marcaram elaboração do pacote.",
-   "Tramitação do pacote deve começar pelo Senado.",
-   "Decisão ocorre em contexto de ajuste fiscal e cenário econômico desafiador."
-  ],
-  "explicacao": [
-   "No final de 2026, o governo brasileiro avalia integrar a taxação das grandes empresas de tecnologia (big techs) ao novo pacote de ajuste fiscal em negociação. A medida busca ampliar a arrecadação de receitas em um momento de desafios econômicos.",
-   "A proposta deve ser encaminhada ao Congresso por um senador da base governista e será relatada pelo senador Camilo Santana (PT-CE), que está cotado para assumir a Casa Civil no quarto mandato do presidente Lula.",
-   "Essa movimentação ocorre num contexto de divergências internas entre os ministérios da Fazenda e do Planejamento sobre a profundidade do ajuste fiscal. O foco é garantir maior equilíbrio nas contas públicas diante do cenário econômico adverso.",
-   "A tramitação do pacote fiscal iniciará pelo Senado, ressaltando a importância política e estratégica da medida para os próximos passos da gestão econômica do país."
-  ],
-  "detalhes": [
-   "Quem: Governo federal do Brasil e senador Camilo Santana (PT-CE).",
-   "Quanto: Inclui taxação de 'big techs', valor não especificado.",
-   "Quando: Medida deve ser negociada e enviada ao Congresso no final de 2026.",
-   "Onde: Apresentação e tramitação devem ocorrer no Congresso Nacional, começando pelo Senado.",
-   "Como: Por meio de projeto de lei apresentado por senador da base governista, relatado por Camilo Santana.",
-   "Contexto: Ajuste fiscal em meio a divergências entre os ministérios da Fazenda e Planejamento.",
-   "Ligação política: Camilo Santana cotado para a Casa Civil no próximo governo Lula."
-  ],
-  "declaracoes": [],
-  "cronologia": [
-   {
-    "quando": "final de 2026",
-    "oque": "Governo pretende apresentar novo pacote de ajuste fiscal com taxação às big techs"
-   },
-   {
-    "quando": "03/12/2026",
-    "oque": "Notícia divulgada pelo Valor Econômico sobre negociações fiscais"
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "Big techs",
-    "significado": "Grandes empresas de tecnologia com atuação global importante."
-   },
-   {
-    "termo": "Ajuste fiscal",
-    "significado": "Medidas para equilibrar despesas e receitas do governo."
-   },
-   {
-    "termo": "Relator",
-    "significado": "Senador responsável por analisar e opinar sobre um projeto."
-   }
-  ],
-  "pergunta": "Você acha que a taxação das big techs trará impactos positivos para o país?",
-  "tamanhoTexto": 1828,
-  "numeros": [
-   {
-    "valor": "4",
-    "rotulo": "mandato de Lula em que Camilo Santana pode assumir Casa Civil"
-   }
-  ],
-  "comparativo": [],
-  "destaque": "taxação das big",
-  "porQueImporta": "A inclusão da taxação das big techs no pacote fiscal é relevante porque essas empresas possuem grande presença econômica e digital, podendo gerar receita significativa para o governo. Para o investidor, indica mudanças na tributação e um ambiente regulatório em evolução, que pode afetar setores ligados à inovação e tecnologia.",
-  "impactoMercado": "A medida deve chamar atenção do mercado financeiro para a política fiscal do governo e possível pressão sobre ações de tecnologia. Setores que dependem de tecnologia ou serviços digitais podem sentir efeitos indiretos, enquanto o ajuste fiscal tenta equilibrar as contas públicas em meio a desafios econômicos.",
-  "entenda": "Big techs são grandes empresas de tecnologia que dominam serviços digitais e internet globalmente. Taxar essas empresas significa criar leis para que paguem impostos específicos, buscando maior arrecadação para o governo, o que pode impactar preços e estratégias dessas empresas no Brasil.",
-  "observar": "Fique atento à tramitação do pacote no Senado e à nomeação de Camilo Santana para Casa Civil, que podem indicar a direção das políticas econômicas.",
-  "publico": [
-   "Investidores",
-   "Iniciantes",
-   "Day traders"
-  ],
-  "angulo": "Essa notícia conecta a política fiscal com grandes empresas de tecnologia, oferecendo conteúdo para quem quer entender como decisões governamentais afetam o mercado e a economia digital.",
-  "gancho": "*Big techs* no pacote fiscal",
-  "ideias": [
-   "O que significa taxar as big techs?",
-   "Como a nova taxação pode afetar o mercado financeiro?",
-   "Quem é Camilo Santana e qual seu papel no pacote fiscal?"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Política monetária",
-  "icone": "escudo",
-  "fonte": "Valor Econômico",
-  "impacto": "medio",
-  "ordem": 10,
-  "status": "nova",
-  "coletadoEm": "2026-12-03T18:10:36-03:00",
-  "url": "https://valor.globo.com/brasil/noticia/2026/12/03/governo-avalia-incluir-taxacao-das-big-techs-no-novo-pacote-fiscal.ghtml",
-  "publicadoEm": "2026-12-03T17:31:29-03:00",
-  "data": "2026-12-03",
-  "id": "2026-12-03-14"
- },
- {
-  "titulo": "Surpresas na inflação prolongam pressão sobre preços e afastam meta, diz Itaú",
-  "resumo": "Relatório do Itaú indica que surpresas frequentes na inflação brasileira desde a pandemia afastam as expectativas da meta oficial, dificultando a ancoragem e sustentando pressões inflacionárias.",
-  "fatos": [
-   "Relatório do Itaú revela que surpresas do IPCA afastam expectativa da meta.",
-   "Luciana Rabelo é economista do Itaú Unibanco e autora do estudo.",
-   "Surpresas consecutivas de inflação, somando 50 pontos-base, elevam em até 6 pontos-base a divergência das expectativas para dois anos.",
-   "O efeito das surpresas é mais pronunciado em períodos de maior desancoragem das expectativas.",
-   "Expectativas para três anos são menos sensíveis a surpresas do que para dois anos.",
-   "Banco Central deve manter cautela e perseverança na política monetária para recuperar ancoragem.",
-   "Inflação brasileira tem surpreendido para cima com frequência desde a pandemia.",
-   "A inflação afeta negociação de preços de produtos e reajustes salariais.",
-   "Estudo mostra maior sensibilidade das expectativas em momentos de menor confiança na convergência à meta."
-  ],
-  "explicacao": [
-   "O Itaú Unibanco divulgou um estudo mostrando que as frequentes surpresas na inflação brasileira, desde a pandemia, têm afastado as expectativas da meta do Banco Central, segundo levantamento obtido pela Folha de S.Paulo em 12/03/2026.",
-   "Isso ocorre porque resultados do IPCA maiores ou menores que o esperado influenciam diretamente as projeções futuras dos economistas, que por sua vez impactam a formação de preços e reajustes salariais, propiciando a persistência da inflação.",
-   "Quando as expectativas ficam acima da meta, a inflação tende a ser repassada aos preços, tornando a inflação mais persistente e ampliando a divergência entre as projeções, especialmente em horizontes de até dois anos.",
-   "Para recuperar a ancoragem inflacionária, é necessária uma convergência consistente da inflação à meta, percebida pelo mercado como permanente, o que reforça o papel cauteloso do Banco Central na condução da política monetária."
-  ],
-  "detalhes": [
-   "O IPCA é o índice oficial de inflação do Brasil medido mensalmente.",
-   "Expectativas de inflação são projeções feitas por economistas para o futuro.",
-   "O Banco Central brasileiro possui meta oficial de inflação para controlar preços.",
-   "A pesquisa do Itaú foi exclusiva para a Folha e publicada em 12/03/2026.",
-   "Surpresas inflacionárias referem-se a desvios dos resultados esperados no IPCA.",
-   "O estudo considera horizontes de projeção entre dois e três anos.",
-   "A pesquisa destaca que as expectativas são mais afetadas quando distantes da meta."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Luciana Rabelo, economista do Itaú Unibanco",
-    "oque": "Inflação acima da meta tende a ser repassada aos preços, tornando a inflação mais persistente"
-   },
-   {
-    "quem": "Luciana Rabelo, economista do Itaú Unibanco",
-    "oque": "Expectativas ficam mais sensíveis pois novas surpresas indicam inflação mais persistente, não choque pontual"
-   },
-   {
-    "quem": "Luciana Rabelo, economista do Itaú Unibanco",
-    "oque": "É necessário que inflação convirja para a meta de forma consistente e percebida como duradoura"
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "Desde a pandemia",
-    "oque": "Inflação brasileira tem apresentado surpresas para cima frequentes"
-   },
-   {
-    "quando": "12/03/2026",
-    "oque": "Itaú divulga relatório sobre surpresas inflacionárias e expectativas"
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "IPCA",
-    "significado": "Índice oficial que mede a inflação ao consumidor no Brasil"
-   },
-   {
-    "termo": "Expectativas de inflação",
-    "significado": "Projeções de economistas e mercado sobre inflação futura"
-   },
-   {
-    "termo": "Meta de inflação",
-    "significado": "Objetivo oficial do Banco Central para controlar a alta de preços"
-   }
-  ],
-  "pergunta": "Como você acha que a inflação persistente afeta a sua estratégia de investimento?",
-  "tamanhoTexto": 19398,
-  "numeros": [
-   {
-    "valor": "50 pontos-base",
-    "rotulo": "Desvio total das 3 surpresas consecutivas no IPCA"
-   },
-   {
-    "valor": "6 pontos-base",
-    "rotulo": "Impacto do desvio nas expectativas de inflação para 2 anos distantes da meta"
-   },
-   {
-    "valor": "2 pontos-base",
-    "rotulo": "Impacto do desvio nas expectativas para 2 anos próximas da meta"
-   },
-   {
-    "valor": "4 pontos-base",
-    "rotulo": "Desvio médio nas projeções para 3 anos em ambiente de desancoragem"
-   }
-  ],
-  "comparativo": [],
-  "destaque": "Surpresas inflacionárias afastam",
-  "porQueImporta": "Entender como surpresas na inflação afetam as expectativas ajuda investidores e traders a compreenderem porque a inflação pode se tornar persistente, influenciando a política monetária e a estabilidade dos preços no país.",
-  "impactoMercado": "Esse cenário de inflação acima da meta pode levar a uma política monetária mais rigorosa, pressionando juros e afetando setores sensíveis a crédito, além de influenciar a percepção sobre a economia e o mercado de renda variável e renda fixa.",
-  "entenda": "Expectativas de inflação são projeções que influenciam a economia: se os agentes esperam alta da inflação, ajustam preços e salários, o que pode causar uma inflação persistente. O Banco Central usa a meta de inflação para guiar suas decisões e manter a estabilidade dos preços.",
-  "observar": "Fique atento aos próximos dados do IPCA mensais, influências nos indicadores de expectativa, e anúncios do Banco Central sobre política monetária para avaliar movimentos futuros no mercado.",
-  "publico": [
-   "Iniciantes",
-   "Investidores",
-   "Day traders"
-  ],
-  "angulo": "A notícia explica como surpresas frequentes na inflação dificultam alcançar as metas oficiais, um conceito fundamental para entender a dinâmica dos preços e a política monetária no Brasil — tema central da faculdade de mercado financeiro do Trader School Wendell",
-  "gancho": "*Inflação* em foco: expectativas e preços",
-  "ideias": [
-   "Por que surpresas na inflação dificultam a meta do Banco Central?",
-   "Entenda o efeito das expectativas de inflação na formação de preços",
-   "Como o Banco Central reage a uma inflação persistente no Brasil"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Inflação",
-  "icone": "seta",
-  "fonte": "Folha Mercado; Exame Invest; Exame Invest",
-  "impacto": "alto",
-  "ordem": 2,
-  "status": "nova",
-  "coletadoEm": "2026-12-03T14:29:43-03:00",
-  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/surpresas-na-inflacao-afastam-expectativas-da-meta-e-prolongam-pressao-sobre-os-precos-diz-itau.shtml",
-  "publicadoEm": "2026-12-03T13:00:00-03:00",
-  "data": "2026-12-03",
-  "id": "2026-12-03-06"
- },
- {
-  "titulo": "Ex-ministro Paulo Guedes investigado por ligação com OnilX em operação policial",
-  "resumo": "Paulo Guedes participou de eventos da OnilX, empresa alvo da Operação Iznop por suspeita de fraudes com criptomoedas. Guedes é investigado e sua consultoria recebeu R$ 10,8 milhões em contrato.",
-  "fatos": [
-   "Paulo Guedes participou de eventos da OnilX, empresa investigada pela Polícia Federal.",
-   "A operação que investigou a OnilX se chama Operação Iznop.",
-   "Suspeita de lavagem de dinheiro, fraudes com criptomoedas e captação irregular de investidores.",
-   "Contrato de R$ 10,8 milhões entre empresa de Guedes e OnilX.",
-   "Vídeo com 1,3 mil visualizações no YouTube mostra Guedes falando sobre digitalização do dinheiro.",
-   "Bloqueio cautelar de até R$ 75,9 mil em ativos da OnilX determinado pela Justiça.",
-   "Investidores tentaram sacar recursos desde maio deste ano, sem sucesso em muitos casos.",
-   "Fundador da OnilX, Fábio Lino de Almeida, preso pela Polícia Federal.",
-   "Advogado afirma que associação de Guedes elevou a confiança dos investidores.",
-   "Produtos de investimentos da OnilX vinculados a criptomoedas não tinham autorização da CVM."
-  ],
-  "explicacao": [
-   "O ex-ministro da Economia, Paulo Guedes, participou de imersões com clientes da OnilX, empresa envolvida na Operação Iznop, que investiga suspeitas de lavagem de dinheiro e fraudes vinculadas a criptomoedas.",
-   "A Polícia Federal mira irregularidades como captação ilegal de recursos e oferta sem autorização da Comissão de Valores Mobiliários (CVM). Guedes é um dos investigados e sua empresa assinou contrato de R$ 10,8 milhões.",
-   "O vídeo encontrado mostra Paulo Guedes falando sobre a evolução do dinheiro para o digital, fortalecendo a confiança dos investidores, segundo o advogado dos lesados, que cita isso como fator decisivo para aportes milionários.",
-   "Com bloqueios judiciais de contas e ordem de bloqueio cautelar de até R$ 75,9 mil em ativos, a OnilX enfrenta dificuldades para ressarcir investidores, enquanto a investigação se aprofunda e aguarda desdobramentos judiciais."
-  ],
-  "detalhes": [
-   "Paulo Guedes, ex-ministro da Economia, esteve em eventos de imersão com clientes da OnilX.",
-   "A OnilX foi alvo da Operação Iznop pela Polícia Federal por suspeita de crimes financeiros.",
-   "Contrato firmado entre a consultoria de Guedes e a OnilX totalizou R$ 10,8 milhões.",
-   "Vídeo do evento foi publicado há cerca de um ano e contém discurso de Guedes sobre moeda digital.",
-   "Pedidos de saque dos investidores começaram a ter problemas já em maio de 2026.",
-   "A Justiça bloqueou R$ 75,9 mil em ativos da OnilX para garantir ressarcimento.",
-   "Defesa do fundador da OnilX alegou impedimentos judiciais para devolução do dinheiro."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Assessoria da PG&A, consultoria de Paulo Guedes",
-    "oque": "Prestamos serviços legais e com rigorosa governança; acusações contra PG&A são insustentáveis."
-   },
-   {
-    "quem": "Samuel Ebel Braga Ramos, advogado de investidores",
-    "oque": "Vídeo de Guedes foi usado em ações judiciais; associação aumentou confiança dos investidores."
-   },
-   {
-    "quem": "Defesa do fundador da OnilX, Fábio Lino de Almeida",
-    "oque": "Empresário pretendia ressarcir investidores, mas bloqueios judiciais impediram devoluções."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "maio de 2026",
-    "oque": "Clientes começaram a registrar pedidos de saque sem sucesso."
-   },
-   {
-    "quando": "1º de junho de 2026",
-    "oque": "Deflagrada a Operação Iznop e prisão do fundador da OnilX."
-   },
-   {
-    "quando": "25 de junho de 2026",
-    "oque": "Justiça determina bloqueio cautelar de até R$ 75,9 mil dos ativos da OnilX."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "OnilX",
-    "significado": "Empresa investigada por suspeitas de fraudes financeiras com criptomoedas"
-   },
-   {
-    "termo": "Operação Iznop",
-    "significado": "Investigação da Polícia Federal sobre lavagem de dinheiro e fraudes"
-   },
-   {
-    "termo": "CVM",
-    "significado": "Autoridade que regula o mercado de valores mobiliários no Brasil"
-   }
-  ],
-  "pergunta": "Você já pesquisou a idoneidade de empresas antes de investir em criptomoedas?",
-  "tamanhoTexto": 6719,
-  "numeros": [
-   {
-    "valor": "R$ 10,8 milhões",
-    "rotulo": "Contrato entre empresa de Guedes e OnilX"
-   },
-   {
-    "valor": "1,3 mil",
-    "rotulo": "Visualizações do vídeo de Guedes no YouTube"
-   },
-   {
-    "valor": "R$ 75,9 mil",
-    "rotulo": "Bloqueio cautelar em ativos da OnilX"
-   }
-  ],
-  "comparativo": [],
-  "destaque": "R$ 10,8 milhões",
-  "porQueImporta": "A relação de Paulo Guedes com a OnilX, empresa investigada por fraudes com criptomoedas, pode impactar a confiança dos investidores no mercado de ativos digitais, especialmente diante de suspeitas de ilegalidade e bloqueios judiciais. Entender esse caso ajuda a evitar decisões baseadas em confiança indevida.",
-  "impactoMercado": "A investigação e bloqueios relacionados à OnilX podem gerar mais cautela nos investimentos em produtos ligados a criptomoedas e startups financeiras. A participação de figuras públicas como Guedes pode influenciar setores regulados e afeta a percepção de risco em investimentos digitais no Brasil.",
-  "entenda": "Criptomoedas são ativos digitais usados para compras e investimentos, mas sua oferta deve seguir regras da CVM para proteger investidores. Fraudes e captação irregular podem causar bloqueios judiciais e prejuízos. Entender essas regras ajuda a tomar decisões mais seguras no mercado financeiro.",
-  "observar": "Acompanhe as próximas decisões judiciais sobre a OnilX e eventuais desdobramentos da Operação Iznop, além de ações da CVM e da PF para observar efeitos no mercado de criptomoedas e investimentos digitais.",
-  "publico": [
-   "Investidores",
-   "Iniciantes"
-  ],
-  "angulo": "A notícia sobre Paulo Guedes e OnilX é uma oportunidade para entender riscos legais e financeiros em investimentos digitais, ressaltando a importância da análise profunda para proteger seu capital, tema central na formação oferecida pela Trader School Wendell Guimarães.",
-  "gancho": "*Criptomoedas* e *investimentos*: risco real",
-  "ideias": [
-   "Por que a ligação de Paulo Guedes com OnilX preocupa investidores?",
-   "Entenda a Operação Iznop e seus impactos no mercado de criptomoedas",
-   "Como identificar riscos em ofertas de investimentos digitais"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Cripto",
-  "icone": "cadeado",
-  "fonte": "Folha Mercado",
-  "impacto": "medio",
-  "ordem": 4,
-  "status": "nova",
-  "coletadoEm": "2026-12-03T14:29:43-03:00",
-  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/paulo-guedes-participava-de-imersoes-com-clientes-da-onilx-veja-video.shtml",
-  "publicadoEm": "2026-12-03T11:21:00-03:00",
-  "data": "2026-12-03",
-  "id": "2026-12-03-07"
- },
- {
-  "titulo": "Santander destaca maior risco tarifário da MBRF frente à JBS na Arábia Saudita",
-  "resumo": "Santander avalia que MBRF tem maior exposição tarifária na Arábia Saudita, mas presença local reduz impacto. JBS tem menor exposição e firmou joint venture para ampliar atuação no Oriente Médio.",
-  "fatos": [
-   "Investigação antidumping iniciada em 1º de dezembro pela Arábia Saudita.",
-   "Denúncia feita pela Al Watania Poultry, maior produtora local.",
-   "Preços do frango brasileiro exportado ficaram 20% acima dos preços domésticos entre abril/2025 e março/2026.",
-   "MBRF dobrou teto de fornecimento para a SALIC de 300 mil para 600 mil toneladas anuais.",
-   "MBRF adquiriu 26% da produtora saudita Addoha em 2025.",
-   "JBS firmou joint venture com Oman Food Capital (Nitaj) com investimento de US$ 150 milhões.",
-   "Joint venture da JBS visa produção de 300 mil toneladas de carne por ano e geração de mais de 5 mil empregos diretos.",
-   "Exportadores devem registrar-se até 16 de dezembro de 2026 para investigação antidumping.",
-   "Decisão preliminar poderá sair em 30 de janeiro de 2027; final em até dezembro de 2027.",
-   "Santander mantém recomendação outperform para MBRF e neutra para JBS."
-  ],
-  "explicacao": [
-   "A Arábia Saudita iniciou, em 1º de dezembro, investigação antidumping contra importações de frango do Brasil, França, Rússia e Ucrânia, após denúncia da Al Watania Poultry e outras empresas locais. O objetivo é apurar supostas práticas de preços abaixo do mercado interno que prejudicam produtores nacionais.",
-   "O banco Santander analisou os dados e concluiu que, apesar da MBRF ter maior exposição ao mercado saudita, o risco de aplicação de tarifas antidumping é limitado. Isso ocorre porque o preço do frango exportado pelo Brasil ficou em média 20% acima do praticado internamente no período investigado, e a MBRF possui operações e parcerias locais que amenizam possíveis impactos.",
-   "A MBRF ampliou seu acordo com a Saudi Agricultural and Livestock Investment Company (SALIC), dobrando o teto anual de fornecimento de frango para 600 mil toneladas, cerca de 27% das vendas de aves da empresa em 2025. Além disso, adquiriu 26% da produtora saudita Addoha, que planeja dobrar capacidade até 2030. Já a JBS tem menor exposição e firmou joint venture no Omã, ampliando sua presença no Oriente Médio com",
-   "O cronograma da investigação prevê registro dos exportadores até dezembro de 2026, com possíveis medidas provisórias em janeiro de 2027 e decisão final até dezembro de 2027. O Santander vê o parecer preliminar como catalisador para as ações das exportadoras e mantém recomendação outperform para MBRF e neutra para JBS."
-  ],
-  "detalhes": [
-   "Investigação antidumping visa frango congelado do Brasil, França, Rússia e Ucrânia.",
-   "MBRF tem maior exposição ao mercado saudita, mas compensada por presença local.",
-   "A MBRF promoveu crescimento da capacidade de fornecimento para a SALIC em 2025.",
-   "JBS ampliou presença em Omã, com operação para carnes bovina, ovina e de frango.",
-   "MBRF possui participação na produtora Addoha, focada em expansão até 2030.",
-   "Denúncia às autoridades contou com apoio de cinco empresas sauditas.",
-   "Produção local da MBRF pode reduzir impactos de tarifas antidumping."
-  ],
-  "declaracoes": [
-   {
-    "quem": "analistas Laura Hirata e Guilherme Palhares, Santander",
-    "oque": "Risco de dumping é limitado, pois preços do frango exportado ficam acima dos praticados internamente."
-   },
-   {
-    "quem": "Wesley Batista, membro do Conselho de Administração da JBS",
-    "oque": "Confiante em construir em Omã um hub de produção de proteína para toda a região."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "1º de dezembro de 2026",
-    "oque": "Início da investigação antidumping pela Arábia Saudita."
-   },
-   {
-    "quando": "16 de dezembro de 2026",
-    "oque": "Prazo para registro dos exportadores interessados na investigação."
-   },
-   {
-    "quando": "30 de janeiro de 2027",
-    "oque": "Possível anúncio das primeiras medidas provisórias da investigação."
-   },
-   {
-    "quando": "dezembro de 2027",
-    "oque": "Previsão de decisão final da investigação antidumping."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "Antidumping",
-    "significado": "Tarifa para proteger indústria local contra preços excessivamente baixos no mercado externo."
-   },
-   {
-    "termo": "Dumping",
-    "significado": "Venda de produto abaixo do preço normal para ganhar mercado."
-   },
-   {
-    "termo": "Teto contratual",
-    "significado": "Limite máximo acordado para fornecimento, não garantia de vendas."
-   }
-  ],
-  "pergunta": "Como você vê o impacto das tarifas antidumping sobre as exportadoras brasileiras?",
-  "tamanhoTexto": 15803,
-  "numeros": [
-   {
-    "valor": "20%",
-    "rotulo": "prêmio médio do preço do frango exportado sobre o mercado doméstico"
-   },
-   {
-    "valor": "600 mil toneladas",
-    "rotulo": "teto anual de fornecimento da MBRF para a SALIC em 2025"
-   },
-   {
-    "valor": "27%",
-    "rotulo": "parte das vendas globais de aves da MBRF equivalente ao teto do acordo com a SALIC"
-   },
-   {
-    "valor": "26%",
-    "rotulo": "participação da MBRF na produtora saudita Addoha"
-   },
-   {
-    "valor": "67 mil toneladas",
-    "rotulo": "capacidade anual estimada da Addoha em 2025"
-   },
-   {
-    "valor": "300 mil toneladas",
-    "rotulo": "capacidade anual prevista para produção de carnes no projeto da JBS em Omã"
-   }
-  ],
-  "comparativo": [],
-  "destaque": "20% acima do",
-  "porQueImporta": "Para quem opera ou investe no setor de proteínas, entender o risco tarifário é essencial. A investigação antidumping na Arábia Saudita pode afetar receitas e estratégias da MBRF e JBS, impactando preços e negociações internacionais, além de revelar como operações locais atenuam riscos comerciais.",
-  "impactoMercado": "A potencial imposição de tarifas pode influenciar as ações das exportadoras de frango e carne, especialmente a MBRF com maior exposição. Operações locais e joint ventures, como a de JBS em Omã, evidenciam estratégias para diversificação e mitigação de riscos regulatórios e comerciais no exterior.",
-  "entenda": "Antidumping é uma medida protecionista que países adotam para evitar venda de produtos estrangeiros a preços abaixo do mercado, prejudicando a indústria local. Investigações ocorrem quando há suspeitas de prejuízo à produção interna, podendo resultar em tarifas que encarecem o produto importado.",
-  "observar": "Fique atento aos prazos da investigação antidumping, como registro até 16/12/2026 e possíveis medidas provisórias em janeiro de 2027, que podem trazer novidades para as exportadoras brasileiras no mercado saudita.",
-  "publico": [
-   "Iniciantes",
-   "Investidores",
-   "Empresários",
-   "Day traders"
-  ],
-  "angulo": "Esta notícia explica de forma clara e detalhada o impacto de medidas comerciais internacionais sobre empresas brasileiras, mostrando a importância das estratégias de presença local. Ideal para quem quer entender riscos no mercado de proteínas e como investir com análise",
-  "gancho": "*MBRF* e *JBS*: riscos em foco",
-  "ideias": [
-   "Entenda o risco antidumping contra a MBRF e JBS",
-   "Como a MBRF reduz impacto de tarifas na Arábia Saudita",
-   "JBS investe no Oriente Médio para ampliar atuação global"
-  ],
-  "formatos": [
-   "Carrossel"
-  ],
-  "categoria": "Empresas",
-  "icone": "cadeado",
-  "fonte": "BP Money; Money Times",
-  "impacto": "medio",
-  "ordem": 5,
-  "status": "nova",
-  "coletadoEm": "2026-12-03T14:29:43-03:00",
-  "url": "https://bpmoney.com.br/mercado/mbrf-tem-maior-risco-tarifario-que-jbs-diz-santander/",
-  "publicadoEm": "2026-12-03T12:38:41-03:00",
-  "data": "2026-12-03",
-  "id": "2026-12-03-08"
- },
- {
-  "tipo": "sinal",
-  "slug": "largest-company-end-of-december-2026",
-  "titulo": "Mercado vê 94.5% de chance da Apple ser a maior empresa",
-  "resumo": "Os apostadores acreditam que a Apple continuará sendo a maior empresa até o fim de dezembro de 2026.",
-  "probs": [
-   {
-    "opcao": "Apple",
-    "prob": 94.5
-   },
-   {
-    "opcao": "NVIDIA",
-    "prob": 4.7
-   },
-   {
-    "opcao": "Alphabet",
-    "prob": 0.5
-   },
-   {
-    "opcao": "Microsoft",
-    "prob": 0.2
-   }
-  ],
-  "prazo": "2027-01-01",
-  "volume24h": "US$ 130 mil",
-  "fatos": [
-   "Apple: 94,5%",
-   "NVIDIA: 4,7%",
-   "Alphabet: 0,5%",
-   "Microsoft: 0,2%"
-  ],
-  "numeros": [
-   {
-    "valor": "94,5%",
-    "rotulo": "Apple"
-   },
-   {
-    "valor": "4,7%",
-    "rotulo": "NVIDIA"
-   },
-   {
-    "valor": "0,5%",
-    "rotulo": "Alphabet"
-   },
-   {
-    "valor": "0,2%",
-    "rotulo": "Microsoft"
-   }
-  ],
-  "destaque": "94,5%",
-  "gancho": "*Apple no topo* do mercado",
-  "entenda": "O desempenho de grandes empresas reflete a saúde econômica, impactando investidores e a confiança do mercado.",
-  "categoria": "Previsões",
-  "icone": "alvo",
-  "impacto": "medio",
-  "ordem": 50,
-  "fonte": "Polymarket (mercado de previsões)",
-  "url": "https://polymarket.com/event/largest-company-end-of-december-2026",
-  "publicadoEm": "2026-12-03T14:29:43-03:00",
-  "horaEstimada": true,
-  "coletadoEm": "2026-12-03T14:29:43-03:00",
-  "data": "2026-12-03",
-  "status": "nova",
-  "id": "2026-12-03-p3"
- },
- {
-  "titulo": "Dólar abre com foco na produção industrial do Brasil e dados de emprego dos EUA",
-  "resumo": "Nesta quinta (3), dólar acompanha produção industrial brasileira e relatório de emprego americano, que impactam expectativas sobre juros nos EUA.",
-  "fatos": [
-   "Dólar abriu com foco na produção industrial brasileira e dados de emprego dos EUA em 3 de dezembro.",
-   "Produção industrial no Brasil teve queda de 0,8% em setembro e indicativo de avanço de 0,5% em outubro.",
-   "PIB do Brasil sofreu retração no terceiro trimestre, afetando contexto econômico nacional.",
-   "Relatório payroll dos EUA e pedidos de seguro-desemprego foram divulgados nesta quinta-feira.",
-   "Índices PMI Composto e de Serviços do Brasil e EUA foram publicados, indicando contração no Brasil e expansão nos EUA.",
-   "PEC da Segurança Pública foi promulgada no Congresso Nacional com participação do presidente Lula.",
-   "Alertas de empresas como OpenAI, Google e Microsoft aumentaram preocupações sobre segurança digital.",
-   "Ibovespa abriu às 10h, refletindo os dados econômicos do Brasil e os sinais internacionais.",
-   "Futuro ministro da Fazenda brasileiro, Luiz Carlos Trabuco, reafirmou compromisso com responsabilidade fiscal.",
-   "Notícias da Nvidia e debates sobre inteligência artificial mexeram com o mercado de tecnologia."
-  ],
-  "explicacao": [
-   "Nesta quinta-feira, 3 de dezembro, o dólar inicia as negociações com atenção voltada à divulgação da produção industrial do Brasil referente a outubro e aos dados de emprego dos Estados Unidos, que influenciam o mercado global.",
-   "A produção industrial brasileira teve retração nos meses recentes, com expectativa de alta de 0,5% em outubro após queda de 0,8% em setembro. Já nos EUA, o payroll e outros indicadores do mercado de trabalho são acompanhados como termômetros da saúde econômica e da política monetária do Federal Reserve.",
-   "Esses indicadores sinalizam para investidores a situação da economia doméstica e internacional, auxiliando na calibragem das apostas sobre a trajetória futura das taxas de juros americanas e no ajuste das estratégias de investimento.",
-   "Para os próximos dias, o mercado seguirá atento à divulgação do Índice de Gerentes de Compra (PMI) dos EUA, reuniões do Fed e os sinais vindos do Brasil, como a promulgação da PEC da Segurança Pública e discussões fiscais relevantes."
-  ],
-  "detalhes": [
-   "A produção industrial brasileira é divulgada pelo IBGE às 9h, com expectativa de 0,5% de alta em outubro.",
-   "O relatório payroll dos EUA, principal dado de emprego, foi divulgado às 10h30 para indicar a força do mercado de trabalho.",
-   "O PMI de Serviços do Brasil para outubro marcou 44,5 pontos, sinalizando contração da economia local.",
-   "O PMI Composto dos EUA mostrou expansão, com valores acima de 50 pontos, indicando atividade econômica positiva.",
-   "PEC da Segurança Pública foi promulgada no Congresso Nacional em sessão solene com o presidente Lula.",
-   "Empresas como OpenAI e Google alertaram sobre riscos de inteligência artificial para segurança de dados e criptomoedas.",
-   "Luiz Carlos Trabuco destacou a importância da responsabilidade fiscal para crescimento sustentável do Brasil."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Luiz Carlos Trabuco, futuro ministro da Fazenda",
-    "oque": "Defendeu a responsabilidade fiscal como essencial para crescimento sustentável e que o Brasil não começará do zero na gestão fiscal."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "3 de dezembro",
-    "oque": "Dólar abre com foco na produção industrial brasileira e dados do mercado de trabalho dos EUA."
-   },
-   {
-    "quando": "horário das 9h",
-    "oque": "Divulgação da produção industrial de outubro pelo IBGE no Brasil."
-   },
-   {
-    "quando": "horário das 10h30",
-    "oque": "Divulgação do payroll e pedidos de seguro-desemprego nos Estados Unidos."
-   },
-   {
-    "quando": "primeiros dias de dezembro",
-    "oque": "Promulgação da PEC da Segurança Pública no Congresso Nacional."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "Payroll",
-    "significado": "Relatório mensal de emprego que mostra criação de vagas nos EUA."
-   },
-   {
-    "termo": "PMI",
-    "significado": "Índice que mede o desempenho da indústria e serviços de forma mensal."
-   },
-   {
-    "termo": "Federal Reserve (Fed)",
-    "significado": "Banco central dos EUA que define política monetária e juros."
-   }
-  ],
-  "pergunta": "Como você usa dados econômicos para ajustar suas operações financeiras?",
-  "tamanhoTexto": 16356,
-  "numeros": [
-   {
-    "valor": "0,5%",
-    "rotulo": "expectativa de alta mensal da produção industrial brasileira em outubro"
-   },
-   {
-    "valor": "-0,8%",
-    "rotulo": "queda da produção industrial brasileira em setembro"
-   },
-   {
-    "valor": "44,5 pontos",
-    "rotulo": "PMI de Serviços do Brasil em outubro, indicando contração"
-   },
-   {
-    "valor": "54,6 pontos",
-    "rotulo": "PMI Composto preliminar dos EUA em novembro, sinalizando expansão"
-   },
-   {
-    "valor": "1,15%",
-    "rotulo": "recado do Ibovespa no dia da notícia, retração na sessão"
-   }
-  ],
-  "comparativo": [
-   {
-    "item": "Produção Industrial do Brasil",
-    "antes": "-0,8% em setembro 2026",
-    "depois": "estimativa +0,5% em outubro 2026"
-   }
-  ],
-  "destaque": "Produção industrial brasileira",
-  "porQueImporta": "A produção industrial e dados de emprego são indicadores fundamentais para entender a situação econômica do Brasil e dos EUA, impactando as decisões do Federal Reserve sobre juros, o que influencia diretamente ativos financeiros globais e a cotação do dólar.",
-  "impactoMercado": "Esses dados podem alterar expectativas sobre elevação ou manutenção das taxas de juros nos EUA, afetando moeda, bolsa e commodities. No Brasil, confirmam momento de cautela na Bolsa e desafios para setores industriais e de consumo.",
-  "entenda": "O payroll é o relatório mensal de empregos dos EUA, usado para medir saúde do mercado de trabalho. PMI são índices que avaliam a atividade econômica: acima de 50 indicam expansão, abaixo, contração. Essas métricas guiam investidores nas decisões sobre juros e investimentos.",
-  "observar": "Acompanhe as próximas reuniões do Federal Reserve e novas divulgações de PIB, inflação e produção industrial no Brasil, pois esses dados continuarão movimentando câmbio, ações e operações de day trade.",
-  "publico": [
-   "Iniciantes",
-   "Investidores",
-   "Day traders",
-   "CLT"
-  ],
-  "angulo": "Ensinar a interpretar indicadores econômicos reais que impactam dólar e bolsa, mostrando que conhecimento é chave para estratégias no mercado financeiro, reforçando a importância da Faculdade de Mercado Financeiro Wendell Guimarães.",
-  "gancho": "*Dólar*, produção e emprego hoje",
-  "ideias": [
-   "O que faz o dólar subir ou cair? Entenda!",
-   "Produção industrial do Brasil em outubro: o que você deve saber",
-   "Payroll e política de juros: por que investidores ficam atentos"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Câmbio",
-  "icone": "moeda",
-  "fonte": "G1 Economia; InfoMoney; BP Money",
-  "impacto": "alto",
-  "ordem": 1,
-  "status": "nova",
-  "coletadoEm": "2026-12-03T09:04:22-03:00",
-  "url": "https://g1.globo.com/economia/noticia/2026/12/03/dolar-ibovespa.ghtml",
-  "publicadoEm": "2026-12-03T09:00:01-03:00",
-  "data": "2026-12-03",
-  "id": "2026-12-03-01"
- },
- {
-  "titulo": "Bitcoin cai mais de 10% após alerta da NSA sobre segurança quântica",
-  "resumo": "Bitcoin caiu mais de 10% após alerta da NSA sobre risco da computação quântica afetar criptografia. Em 24h, mercado perdeu US$ 115 bilhões, segundo CoinGecko.",
-  "fatos": [
-   "Bitcoin caiu mais de 10% em 24 horas na quinta-feira, 3/12/2026.",
-   "Preço do bitcoin caiu para cerca de US$ 53 mil, menor em mais de 2 anos.",
-   "Ethereum foi negociado a US$ 1.526,01 no mesmo dia.",
-   "Mercado de criptomoedas perdeu US$ 115 bilhões em valor em 24h.",
-   "NSA dos EUA recomendou acelerar transição para criptografia pós-quântica.",
-   "Glassnode estima que 30,2% dos bitcoins emitidos têm chaves públicas expostas.",
-   "ETF HASH11 reduziu peso do bitcoin e aumentou exposição a altcoins em rebalanceamento.",
-   "ETFs americanos de bitcoin tiveram retiradas líquidas de US$ 4,18 bilhões em 10 dias até pausa recente.",
-   "Elon Musk afirmou que 'Seu BTC está seguro (por enquanto)'.",
-   "Coinbase criou conselho para avaliar ameaças quânticas às criptomoedas."
-  ],
-  "explicacao": [
-   "Na quinta-feira, 3 de dezembro de 2026, os preços das criptomoedas despencaram, com o bitcoin caindo mais de 10% em 24 horas, chegando a aproximadamente US$ 53 mil, o menor preço em mais de dois anos. O ethereum também caiu para cerca de US$ 1.526,01.",
-   "O movimento foi provocado por um comunicado da Agência de Segurança Nacional dos EUA (NSA), que pediu acelerar a transição para criptografia resistente à computação quântica. A preocupação é que computadores quânticos possam futuramente quebrar a segurança dos sistemas atuais.",
-   "Apesar do alerta não citar diretamente o bitcoin, ele aumentou o medo entre investidores, gerando uma perda de US$ 115 bilhões em valor de mercado nas 24 horas seguintes, equivalente ao valor de uma grande empresa como a Petrobras.",
-   "Especialistas como Adam Back e Elon Musk pediram calma, destacando que a ameaça não é nova e que há erros de interpretação. Empresas do setor já trabalham em soluções para proteger as blockchains da computação quântica."
-  ],
-  "detalhes": [
-   "Data do alerta e impacto: comunicado da NSA em 2/12/2026, queda registrada em 3/12/2026.",
-   "Perda histórica de US$ 115 bilhões em valor nas 24 horas após alerta, conforme CoinGecko.",
-   "Bitcoin e ethereum como principais referências do mercado de criptomoedas, ambos em queda significativa.",
-   "Explicação técnica: computadores quânticos podem descobrir chaves privadas a partir das públicas.",
-   "Parte relevante dos bitcoins antigos, inclusive moedas atribuídas a Satoshi Nakamoto, está vulnerável.",
-   "Resposta do mercado: fundos de ETF registrados vendas líquidas de bilhões, mas com leve retomada recente.",
-   "Setor tech e segurança já investem em soluções pós-quânticas para proteger blockchains."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Adam Back, CEO da Blockstream",
-    "oque": "Alertou que a ameaça não é nova e houve erro ao associar IA à lista da NSA."
-   },
-   {
-    "quem": "Elon Musk, CEO da Tesla e SpaceX",
-    "oque": "Disse que o bitcoin está seguro por enquanto."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "2/12/2026",
-    "oque": "NSA emite alerta para acelerar transição à criptografia pós-quântica."
-   },
-   {
-    "quando": "3/12/2026",
-    "oque": "Mercado de criptomoedas despenca, bitcoin cai mais de 10%."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "Computação quântica",
-    "significado": "Tecnologia que usa princípios da física quântica para processar informação muito rapidamente."
-   },
-   {
-    "termo": "Chave pública",
-    "significado": "Endereço visível para receber criptomoedas, sem poder movimentá-las."
-   },
-   {
-    "termo": "Chave privada",
-    "significado": "Senha secreta que permite o controle e movimentação das criptomoedas."
-   }
-  ],
-  "pergunta": "Você acha que a computação quântica vai mudar a segurança das criptomoedas?",
-  "tamanhoTexto": 7470,
-  "numeros": [
-   {
-    "valor": "10%",
-    "rotulo": "queda do bitcoin em 24 horas"
-   },
-   {
-    "valor": "US$ 115 bilhões",
-    "rotulo": "valor perdido no mercado cripto em 24 horas"
-   },
-   {
-    "valor": "US$ 53 mil",
-    "rotulo": "preço do bitcoin após queda"
-   },
-   {
-    "valor": "US$ 1.526,01",
-    "rotulo": "preço do ethereum no mesmo período"
-   },
-   {
-    "valor": "30,2%",
-    "rotulo": "percentual de bitcoins com chaves públicas expostas na blockchain"
-   },
-   {
-    "valor": "6,04 milhões",
-    "rotulo": "bitcoins com chaves públicas expostas"
-   }
-  ],
-  "comparativo": [],
-  "destaque": "US$ 115 bilhões",
-  "porQueImporta": "Essa notícia mostra o impacto direto que mudanças em segurança tecnológica, especialmente em criptografia, podem ter no valor dos criptoativos. Investidores e operadores precisam entender o risco crescente da computação quântica para proteger suas posições.",
-  "impactoMercado": "A queda expressiva afeta preços e pode influenciar maior saída de investidores dos criptoativos mais tradicionais, beneficiando altcoins e impulsionando ETFs a rebalancear carteiras. A insegurança sobre tecnologia quântica pode mudar estratégias do setor e demanda por soluções de segurança.",
-  "entenda": "A criptografia garante a segurança das transações e fundos dos criptoativos via chaves públicas e privadas. Computadores quânticos podem, no futuro, decifrar essas chaves privadas a partir das públicas, ameaçando a segurança das moedas digitais exploradas hoje.",
-  "observar": "Acompanhe dados futuros sobre avanços na criptografia pós-quântica e próximos comunicados da NSA, além do rebalanceamento trimestral do HASH11 e movimentações em ETFs americanos.",
-  "publico": [
-   "Iniciantes",
-   "Day traders",
-   "Investidores"
-  ],
-  "angulo": "Explicamos o impacto do alerta da NSA sobre segurança quântica nas criptomoedas para quem quer entender riscos e oportunidades no mercado digital, mostrando a estreia das pesquisas em criptografia avançada.",
-  "gancho": "*Bitcoin* e *Computação Quântica* em queda",
-  "ideias": [
-   "Como a computação quântica ameaça o Bitcoin?",
-   "Por que o mercado cripto caiu após alerta da NSA?",
-   "O que investidores devem saber sobre criptografia pós-quântica"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories",
-   "Reels"
-  ],
-  "categoria": "Cripto",
-  "icone": "moeda",
-  "fonte": "Valor Econômico; InvestNews",
-  "impacto": "alto",
-  "ordem": 3,
-  "status": "nova",
-  "coletadoEm": "2026-12-03T09:04:22-03:00",
-  "url": "https://valor.globo.com/financas/criptomoedas/noticia/2026/12/03/ft-bitcoin-despenca-aps-alerta-da-nsa-suscitar-temores-sobre-a-segurana-de-criptoativos.ghtml",
-  "publicadoEm": "2026-12-03T08:40:33-03:00",
-  "data": "2026-12-03",
-  "id": "2026-12-03-02"
- },
- {
-  "titulo": "Setor de franquias cresce 8,8% e fatura R$ 83,3 bi no 3º trimestre",
-  "resumo": "No terceiro trimestre de 2026, o franchising brasileiro faturou R$ 83,3 bilhões, alta de 8,8%. O setor chegou a 210.281 operações, 10.129 a mais que em 2025.",
-  "fatos": [
-   "Faturamento no 3º trimestre de 2026: R$ 83,3 bilhões, alta de 8,8%.",
-   "Número de operações no setor: 210.281, aumento de 10.129 unidades em 12 meses.",
-   "Faturamento acumulado de janeiro a setembro: R$ 232,3 bilhões, crescimento de 9,4%.",
-   "Movimentação nos últimos 12 meses: R$ 321,6 bilhões, alta de 9,6%.",
-   "Setores com maiores crescimentos: Limpeza e Conservação (+15,5%), Entretenimento e Lazer (+13,9%), Alimentação – Food Services (+11,2%).",
-   "Emprego direto nas franquias: cerca de 1,84 milhão de pessoas.",
-   "Taxa de desemprego no país em 5,2%, impactando custo do serviço doméstico.",
-   "Previsão da ABF para crescimento do setor em 2026: entre 8% e 10%.",
-   "Aumento da seletividade para expansão das franquias, com foco em tecnologia e sustentabilidade financeira."
-  ],
-  "explicacao": [
-   "O setor de franquias no Brasil faturou R$ 83,3 bilhões no terceiro trimestre de 2026, um crescimento de 8,8% em relação ao mesmo período do ano anterior, segundo a Associação Brasileira de Franchising (ABF). O número de operações também cresceu, chegando a 210.281 unidades, 10.129 a mais que em 2025.",
-   "O aumento de faturamento e unidades ocorre num cenário de manutenção do consumo das famílias, impulsionado por emprego e renda, além da isenção do Imposto de Renda para quem recebe até R$ 5 mil mensais. Porém, o consumidor está mais atento a preços e custo-benefício diante do endividamento e dos juros elevados.",
-   "Setores como Limpeza e Conservação, Entretenimento e Lazer e Alimentação lideraram o crescimento, mostrando a capacidade do franchising de se adaptar às mudanças econômicas. Limpeza, especialmente lavanderias self-service, cresceu 15,5%, enquanto entretenimento e alimentação avançaram 13,9% e 11,2%, respectivamente.",
-   "A ABF projeta que o setor continuará em expansão no último trimestre do ano, impulsionado por Black Friday, Natal e 13º salário, com expectativa de crescimento anual em torno de 8% a 10%. O foco nas operações deve ser maior eficiência e rentabilidade para sustentar o crescimento."
-  ],
-  "detalhes": [
-   "A pesquisa foi divulgada pela Associação Brasileira de Franchising (ABF) em 3 de outubro de 2026.",
-   "Lavanderias self-service e serviços de limpeza cresceram pela busca por alternativas mais econômicas ao serviço doméstico.",
-   "Entretenimento e lazer cresceram devido à expansão de espaços e eventos em shoppings.",
-   "Alimentação – Food Services beneficiou-se do aumento do delivery e promoções em marketplaces.",
-   "O cenário de juros elevados e desaceleração econômica exige maior eficiência e uso de tecnologia no franchising.",
-   "O quarto trimestre deve ser impulsionado pelo consumo de Black Friday, Natal e pagamento do décimo terceiro salário.",
-   "O endividamento e o custo do crédito tornam o consumidor mais cauteloso nas escolhas de consumo."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Tom Moreira Leite, presidente da ABF",
-    "oque": "O franchising cresce acima da inflação e demonstra resiliência, mas precisa de políticas fiscais equilibradas para ampliar investimentos."
-   },
-   {
-    "quem": "Tom Moreira Leite, presidente da ABF",
-    "oque": "Redes buscam tecnologia e eficiência para sustentar crescimento e melhorar experiência e rentabilidade dos franqueados."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "3 de outubro de 2026",
-    "oque": "Divulgação da Pesquisa Trimestral de Desempenho do Franchising pela ABF."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "Franchising",
-    "significado": "Negócio que licencia marca para operação por terceiros."
-   },
-   {
-    "termo": "Faturamento",
-    "significado": "Total de receitas geradas em vendas."
-   },
-   {
-    "termo": "Black Friday",
-    "significado": "Promoção anual que impulsiona vendas no varejo."
-   }
-  ],
-  "pergunta": "Você já considerou investir em franquias para diversificar seus negócios?",
-  "tamanhoTexto": 12465,
-  "numeros": [
-   {
-    "valor": "83,3 bilhões",
-    "rotulo": "Faturamento do setor no 3º trimestre de 2026"
-   },
-   {
-    "valor": "8,8%",
-    "rotulo": "Crescimento do faturamento no 3º trimestre na comparação anual"
-   },
-   {
-    "valor": "210.281",
-    "rotulo": "Número total de operações em funcionamento no trimestre"
-   },
-   {
-    "valor": "10.129",
-    "rotulo": "Aumento no número de franquias em 12 meses"
-   },
-   {
-    "valor": "1,84 milhão",
-    "rotulo": "Empregos diretos gerados pelas franquias"
-   },
-   {
-    "valor": "15,5%",
-    "rotulo": "Crescimento do setor de Limpeza e Conservação"
-   }
-  ],
-  "comparativo": [],
-  "destaque": "R$ 83,3 bilhões",
-  "porQueImporta": "O crescimento do setor de franquias indica que este segmento é resiliente, mesmo em contextos de juros altos e economia desacelerada. Para quem investe ou opera no mercado, entender que franquias diversificadas e adaptáveis podem oferecer oportunidades de negócios mais estáveis é fundamental.",
-  "impactoMercado": "Um setor de franquias pujante contribui para geração de empregos e dinamismo econômico, influenciando consumo, crédito e investimentos. Atender às demandas dos consumidores e focar na rentabilidade das operações pode atrair investidores e fortalecer cadeias produtivas.",
-  "entenda": "Franchising é um modelo de negócio onde uma marca (franqueadora) licencia sua operação a terceiros (franqueados), que exploram localmente a marca, produtos e serviços. O crescimento do setor reflete aumento no número de unidades e faturamento, indicando expansão e maior inserção no mercado.",
-  "observar": "Fique atento aos dados do quarto trimestre, especialmente vendas da Black Friday e Natal, além das novas pesquisas da ABF para acompanhar o desempenho e tendências do setor de franquias.",
-  "publico": [
-   "Investidores",
-   "Empresários",
-   "Iniciantes",
-   "Day traders"
-  ],
-  "angulo": "Conteúdo que explica o crescimento real e setores mais fortes em franquias ajuda a entender oportunidades, riscos e estratégias do mercado, conectando com quem quer aprender a operar ou empreender de forma consciente.",
-  "gancho": "*Franquias* faturam alto em 2026",
-  "ideias": [
-   "Setores de franquias que mais cresceram em 2026",
-   "O que faz as franquias resistirem à crise econômica",
-   "Como expansions seletivas moldam o futuro do franchising"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Empresas",
-  "icone": "foguete",
-  "fonte": "Seu Dinheiro; InvestNews",
-  "impacto": "medio",
-  "ordem": 4,
-  "status": "nova",
-  "coletadoEm": "2026-12-03T09:04:22-03:00",
-  "url": "https://www.seudinheiro.com/2026/seu-negocio/setor-de-franquias-fatura-r-833-bilhoes-no-3o-trimestre-alta-de-88-veja-os-setores-que-mais-cresceram-cbcb/",
-  "publicadoEm": "2026-12-03T07:10:00-03:00",
-  "data": "2026-12-03",
-  "id": "2026-12-03-03"
- },
- {
-  "titulo": "Engie contrata 300 MW em leilão para baterias de energia até 2028",
-  "resumo": "Engie Brasil Energia teve dois projetos aprovados em leilão para armazenamento em baterias, somando 300 MW e R$ 263,7 milhões anuais.",
-  "fatos": [
-   "Leilão realizado em 2 de dezembro de 2026",
-   "Dois projetos aprovados: Juazeiro e Campo Largo",
-   "Capacidade total contratada: 300 MW",
-   "Receita fixa anual total: R$ 263,7 milhões",
-   "Projeto Juazeiro: 120 MW, receita anual de R$ 99,4 milhões, investimento de R$ 774,4 milhões",
-   "Projeto Campo Largo: 180 MW, receita anual de R$ 164,3 milhões, investimento de R$ 1,17 bilhão",
-   "Contratos vigorarão por 15 anos a partir de agosto de 2028",
-   "Localização dos projetos: municípios Juazeiro e Sento Sé, Bahia",
-   "Projetos somam armazenamento em baterias integrados a ativos eólicos e solares"
-  ],
-  "explicacao": [
-   "No leilão de reserva de capacidade para armazenamento em baterias realizado em 2 de dezembro, a Engie Brasil Energia obteve dois contratos no produto potência armazenamento 2028 A.",
-   "Os projetos Juazeiro e Campo Largo, ambos localizados na Bahia, juntos somam 300 MW de capacidade contratada e receita fixa anual prevista de R$ 263,7 milhões. O início do fornecimento está previsto para agosto de 2028, com contratos de 15 anos.",
-   "Esses empreendimentos estão integrados com os ativos de geração eólica e solar da empresa, permitindo maior eficiência operacional e sinergias, além de reforçar o compromisso da Engie na transição energética.",
-   "Agora a empresa terá 15 anos de receita previsível e ampliará sua capacidade de armazenamento, importante para garantir estabilidade e suporte à geração renovável crescente no Brasil, impactando o mercado de energia renovável e investimentos."
-  ],
-  "detalhes": [
-   "Quem: Engie Brasil Energia",
-   "Quanto: 300 MW em capacidade contratada, R$ 263,7 milhões anuais de receita fixa",
-   "Quando: contratos iniciam em 1º de agosto de 2028 com duração de 15 anos",
-   "Onde: projetos em Juazeiro e Sento Sé, Bahia",
-   "Como: projetos integrados a geração eólica e solar já existentes da empresa",
-   "Comparação: investimento de referência total superior a R$ 1,94 bilhão",
-   "Contexto: leilão de reserva de capacidade para armazenamento em baterias, reforçando a transição energética"
-  ],
-  "declaracoes": [
-   {
-    "quem": "Engie Brasil Energia",
-    "oque": "Projetos geram sinergias e eficiência operacional, ampliando receita previsível e reforçando a transição energética"
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "2 de dezembro de 2026",
-    "oque": "Leilão de reserva de capacidade para armazenamento em baterias"
-   },
-   {
-    "quando": "1º de agosto de 2028",
-    "oque": "Início do fornecimento de potência dos projetos contratados"
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "Potência armazenamento",
-    "significado": "Capacidade de armazenar energia para fornecer quando necessário"
-   },
-   {
-    "termo": "Leilão de reserva de capacidade",
-    "significado": "Processo para garantir energia disponível no futuro, por contratos longos"
-   }
-  ],
-  "pergunta": "Você sabia da importância do armazenamento de energia para o setor elétrico?",
-  "tamanhoTexto": 2563,
-  "numeros": [
-   {
-    "valor": "300",
-    "rotulo": "Capacidade contratada em megawatts (MW)"
-   },
-   {
-    "valor": "R$ 263,7 milhões",
-    "rotulo": "Receita fixa anual dos contratos"
-   },
-   {
-    "valor": "120",
-    "rotulo": "MW do projeto Juazeiro"
-   },
-   {
-    "valor": "R$ 99,4 milhões",
-    "rotulo": "Receita anual do projeto Juazeiro"
-   },
-   {
-    "valor": "R$ 774,4 milhões",
-    "rotulo": "Investimento estimado para Juazeiro"
-   },
-   {
-    "valor": "180",
-    "rotulo": "MW do projeto Campo Largo"
-   }
-  ],
-  "comparativo": [],
-  "destaque": "300 MW contratados",
-  "porQueImporta": "A contratação de 300 MW em armazenamento de energia garante estabilidade para fontes renováveis, fundamental para operadores e investidores que acompanham o avanço da transição energética e a modernização do setor elétrico brasileiro.",
-  "impactoMercado": "Esses contratos reforçam a atuação da Engie na energia renovável e sinalizam maior demanda por armazenamento, o que pode estimular investimentos e desenvolvimento de tecnologias no mercado de energia limpa e infraestrutura de baterias.",
-  "entenda": "Armazenamento em baterias é a reserva de energia gerada, permitindo equilibrar oferta e demanda. No Brasil, essa tecnologia é crucial para integrar fontes como vento e sol, que são intermitentes, melhorando a confiabilidade do sistema.",
-  "observar": "Fique atento ao início dos contratos em agosto de 2028 e ao desenvolvimento dos projetos para acompanhar a evolução do armazenamento no setor de energia renovável.",
-  "publico": [
-   "Iniciantes",
-   "Investidores",
-   "Day traders"
-  ],
-  "angulo": "Explicar como investimentos em tecnologia de baterias impactam a oferta de energia renovável e a estabilidade do mercado, mostrando oportunidades para entender o setor elétrico brasileiro.",
-  "gancho": "*Energia* Renovável e Armazenamento",
-  "ideias": [
-   "Como funcionam os contratos de armazenamento em baterias?",
-   "Leilão de 300 MW para baterias: o que muda no setor elétrico?",
-   "Engie investe pesado em energia limpa com novas baterias"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Commodities",
-  "icone": "foguete",
-  "fonte": "Valor Econômico",
-  "impacto": "medio",
-  "ordem": 5,
-  "status": "nova",
-  "coletadoEm": "2026-12-03T09:04:22-03:00",
-  "url": "https://valor.globo.com/empresas/noticia/2026/12/03/engie-arremata-contratos-em-leilao-de-baterias-de-energia-com-capacidade-de-300-mw.ghtml",
-  "publicadoEm": "2026-12-03T08:41:42-03:00",
-  "data": "2026-12-03",
-  "id": "2026-12-03-04"
- },
- {
-  "titulo": "Vibra Energia anunciada distribuição de R$ 1,05 bi em dividendos para 2027",
-  "resumo": "Vibra Energia (VBBR3) vai pagar R$ 1,05 bilhão em dividendos, divididos em duas parcelas de R$ 525 milhões em 2027. Cada ação terá repasse estimado de R$ 0,8775, com pagamento nos dias 15 de março e 15 de junho.",
-  "fatos": [
-   "A Vibra Energia vai distribuir R$ 1,05 bilhão em dividendos.",
-   "O valor estimado por ação é de R$ 0,87750536190.",
-   "Os pagamentos serão divididos em duas parcelas iguais de R$ 525 milhões.",
-   "A primeira parcela será paga em 15 de março de 2027.",
-   "A segunda parcela será paga em 15 de junho de 2027.",
-   "Acionistas precisam estar registrados até 30 de dezembro de 2026 para receber os dividendos.",
-   "O valor por ação pode mudar conforme negociações de ações em tesouraria.",
-   "O pagamento exclui as ações que estão em tesouraria da companhia."
-  ],
-  "explicacao": [
-   "A Vibra Energia comunicou a distribuição de R$ 1,05 bilhão em dividendos aos acionistas, com valor estimado de R$ 0,87750536190 por ação, excluindo as em tesouraria. O pagamento foi dividido em duas parcelas iguais de R$ 525 milhões.",
-   "Essa divisão em duas etapas visa organizar a liquidez da empresa e facilitar o repasse dos valores, com pagamentos programados para 15 de março e 15 de junho de 2027. Os dividendos se aplicam aos acionistas registrados até o fechamento do pregão em 30 de dezembro de 2026.",
-   "O valor por ação é uma projeção que pode variar dependendo das negociações envolvendo ações em tesouraria, o que pode impactar o montante individual recebido por cada investidor.",
-   "Para receber o pagamento, é fundamental que o investidor detenha as ações até a data de registro estipulada. A distribuição reforça a prática da empresa em remunerar seus acionistas, influenciando o interesse e a percepção no mercado acionário."
-  ],
-  "detalhes": [
-   "Quem: Vibra Energia (VBBR3), empresa listada na bolsa.",
-   "Quanto: R$ 1,05 bilhão no total, R$ 0,8775 por ação.",
-   "Quando: pagamentos em 15/03/2027 e 15/06/2027.",
-   "Registro: base acionária final é do pregão de 30/12/2026.",
-   "Como: duas parcelas iguais de R$ 525 milhões.",
-   "Projeção: valor por ação pode variar por ações em tesouraria.",
-   "Contexto: prática comum de distribuição de dividendos para remunerar acionistas."
-  ],
-  "declaracoes": [],
-  "cronologia": [
-   {
-    "quando": "30 de dezembro de 2026",
-    "oque": "Data limite para registro dos acionistas que terão direito aos dividendos."
-   },
-   {
-    "quando": "15 de março de 2027",
-    "oque": "Pagamento da primeira parcela de dividendos de R$ 525 milhões."
-   },
-   {
-    "quando": "15 de junho de 2027",
-    "oque": "Pagamento da segunda parcela de dividendos de R$ 525 milhões."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "Dividendos",
-    "significado": "Pagamento de parte dos lucros de uma empresa aos seus acionistas."
-   },
-   {
-    "termo": "Ações em tesouraria",
-    "significado": "Ações compradas pela própria empresa e não consideradas no cálculo de dividendos."
-   },
-   {
-    "termo": "Data-com",
-    "significado": "Data limite para estar registrado para receber dividendos."
-   }
-  ],
-  "pergunta": "Você costuma acompanhar e planejar seus investimentos considerando datas de dividendos?",
-  "tamanhoTexto": 2977,
-  "numeros": [
-   {
-    "valor": "R$ 1,05 bilhão",
-    "rotulo": "Total a ser distribuído em dividendos"
-   },
-   {
-    "valor": "R$ 0,87750536190",
-    "rotulo": "Dividendo estimado por ação"
-   },
-   {
-    "valor": "R$ 525 milhões",
-    "rotulo": "Valor de cada parcela de dividendos"
-   },
-   {
-    "valor": "30 de dezembro de 2026",
-    "rotulo": "Data para definição dos acionistas com direito"
-   },
-   {
-    "valor": "15 de março e 15 de junho de 2027",
-    "rotulo": "Datas de pagamento das parcelas"
-   }
-  ],
-  "comparativo": [],
-  "destaque": "R$ 1,05 bi",
-  "porQueImporta": "A distribuição de dividendos é um indicador importante para investidores porque demonstra a capacidade da empresa em gerar retorno e remunerar seus acionistas, influenciando decisões de investimento e a atratividade das ações no mercado.",
-  "impactoMercado": "Pagamentos previstos podem impactar a liquidez e o interesse dos investidores na Vibra Energia, especialmente para quem busca rendimentos via dividendos, além de influenciar o movimento das ações da empresa nas datas de registro e pagamento.",
-  "entenda": "Dividendos são pagamentos feitos por empresas aos seus acionistas, representando parte dos lucros ou reservas. Para receber, o investidor deve estar registrado na data estipulada, chamada data-com, e o valor distribuído pode ser pago em parcelas.",
-  "observar": "Fique atento ao fechamento do pregão em 30 de dezembro de 2026 para garantir o direito aos dividendos e acompanhe as datas de pagamento de 15 de março e 15 de junho de 2027 para entender o impacto no fluxo de caixa.",
-  "publico": [
-   "Investidores",
-   "Iniciantes"
-  ],
-  "angulo": "A notícia mostra como empresas remuneram acionistas, reforçando a importância de entender dividendos para quem deseja construir renda ou iniciar no mercado financeiro, que é tema central da faculdade de mercado financeiro.",
-  "gancho": "*Dividendos* da Vibra Energia",
-  "ideias": [
-   "Como funcionam os dividendos e datas importantes",
-   "Entenda o impacto dos dividendos no investimento em ações",
-   "Vibra Energia: o que esperar da distribuição em 2027"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Dividendos",
-  "icone": "moeda",
-  "fonte": "BP Money",
-  "impacto": "medio",
-  "ordem": 6,
-  "status": "nova",
-  "coletadoEm": "2026-12-03T09:04:22-03:00",
-  "url": "https://bpmoney.com.br/negocios/empresas-na-bolsa/vibra-energia-vbbr3-dividendos-105-bilhao-duas-parcelas/",
-  "publicadoEm": "2026-12-03T08:30:00-03:00",
-  "data": "2026-12-03",
-  "id": "2026-12-03-05"
- },
- {
-  "tipo": "sinal",
-  "slug": "what-price-will-ethereum-hit-before-2027",
-  "titulo": "Mercado de previsões vê 30.5% de chance de Ethereum abaixo de 1,250 antes de 2027",
-  "resumo": "Expectativa de baixa no preço do Ethereum, com apostadores considerando um cenário pessimista para a cripto.",
-  "probs": [
-   {
-    "opcao": "Abaixo de 1,250",
-    "prob": 30.5
-   },
-   {
-    "opcao": "Abaixo de 1,000",
-    "prob": 12.1
-   },
-   {
-    "opcao": "Abaixo de 800",
-    "prob": 5.0
-   },
-   {
-    "opcao": "Abaixo de 700",
-    "prob": 3.5
-   }
-  ],
-  "prazo": "2027-01-01",
-  "volume24h": "US$ 429 mil",
-  "fatos": [
-   "Abaixo de 1,250: 30,5%",
-   "Abaixo de 1,000: 12,1%",
-   "Abaixo de 800: 5,0%",
-   "Abaixo de 700: 3,5%"
-  ],
-  "numeros": [
-   {
-    "valor": "30,5%",
-    "rotulo": "Abaixo de 1,250"
-   },
-   {
-    "valor": "12,1%",
-    "rotulo": "Abaixo de 1,000"
-   },
-   {
-    "valor": "5,0%",
-    "rotulo": "Abaixo de 800"
-   },
-   {
-    "valor": "3,5%",
-    "rotulo": "Abaixo de 700"
-   }
-  ],
-  "destaque": "30,5%",
-  "gancho": "Ethereum abaixo de *$1,500* é esperado",
-  "entenda": "O Ethereum, assim como o Bitcoin, enfrenta flutuações que refletem as expectativas do mercado em relação à sua adoção e tecnologia subjacente.",
-  "categoria": "Previsões",
-  "icone": "alvo",
-  "impacto": "medio",
-  "ordem": 50,
-  "fonte": "Polymarket (mercado de previsões)",
-  "url": "https://polymarket.com/event/what-price-will-ethereum-hit-before-2027",
-  "publicadoEm": "2026-12-03T09:04:22-03:00",
-  "horaEstimada": true,
-  "coletadoEm": "2026-12-03T09:04:22-03:00",
-  "data": "2026-12-03",
-  "status": "atualizada",
-  "id": "2026-12-03-p1",
-  "atualizadoEm": "2026-12-03T18:10:36-03:00"
  }
 ]
