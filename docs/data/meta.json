@@ -1,15 +1,16 @@
 {
  "coleta": {
-  "ultimaColeta": "2026-12-11T08:09:07-03:00",
-  "novas": 8,
-  "atualizadas": 1,
+  "ultimaColeta": "2026-12-11T23:53:04-03:00",
+  "novas": 21,
+  "atualizadas": 3,
   "status": "ok",
-  "mensagem": "8 nova(s) e 1 atualizada(s): Petróleo em queda com geopolítica e AIE; IPCA e Fed fazem mercado olhar hoje; Ibovespa Suporte e IPCA hoje.",
+  "mensagem": "21 nova(s) e 3 atualizada(s): Dólar cai e sobe na semana; Tarifa Hora Certa e energia; Recall Volvo: R$ 4.600 por mês.",
   "falhas": [
-   "Sem cotação confiável: Euro, S&P 500"
+   "Sem cotação confiável: S&P 500"
   ],
   "manual": false,
   "historico": [
+   "2026-12-11T23:53:04-03:00",
    "2026-12-11T08:09:07-03:00",
    "2026-12-11T04:48:16-03:00",
    "2026-12-10T23:54:48-03:00",
@@ -20,50 +21,55 @@
    "2026-12-08T22:27:25-03:00",
    "2026-12-08T18:35:40-03:00",
    "2026-12-08T04:16:44-03:00",
-   "2026-12-08T01:38:36-03:00",
-   "2026-12-07T20:19:41-03:00"
+   "2026-12-08T01:38:36-03:00"
   ],
   "modelo": "gpt-4o-mini",
   "modeloEscrita": "gpt-4.1-mini",
-  "textosCompletos": 12
+  "textosCompletos": 21
  },
  "placar": {
   "itens": [
    {
     "k": "IBOV",
     "nome": "Ibovespa",
-    "v": "165.566",
-    "var": "-1,51%"
+    "v": "165.174",
+    "var": "-0,24%"
    },
    {
     "k": "USD",
     "nome": "Dólar comercial",
-    "v": "R$ 5,78",
-    "var": "-0,03%"
+    "v": "R$ 5,75",
+    "var": "-0,55%"
+   },
+   {
+    "k": "EUR",
+    "nome": "Euro",
+    "v": "R$ 6,20",
+    "var": "-0,25%"
    },
    {
     "k": "BTC",
     "nome": "Bitcoin",
-    "v": "US$ 46,8 mil",
-    "var": "-2,31%"
+    "v": "US$ 47,4 mil",
+    "var": "+1,41%"
    },
    {
     "k": "NDX",
     "nome": "Nasdaq 100",
-    "v": "25.980",
-    "var": "-3,25%"
+    "v": "26.313",
+    "var": "+1,28%"
    },
    {
     "k": "BRENT",
     "nome": "Petróleo Brent",
-    "v": "US$ 84,14",
-    "var": "-4,12%"
+    "v": "US$ 82,74",
+    "var": "-6,16%"
    },
    {
     "k": "OURO",
     "nome": "Ouro",
-    "v": "US$ 3.754,80",
-    "var": "-1,24%"
+    "v": "US$ 3.753,40",
+    "var": "+0,20%"
    },
    {
     "k": "SELIC",
@@ -74,18 +80,18 @@
    {
     "k": "IPCA",
     "nome": "IPCA 12 meses",
-    "v": "4,63%",
+    "v": "4,82%",
     "var": ""
    }
   ],
   "obs": "Fechamento",
-  "hora": "sex 8h",
+  "hora": "sex 23h",
   "data": "2026-12-11",
-  "atualizadoEm": "2026-12-11T08:09:07-03:00",
-  "ibov": "165.566",
-  "ibovVar": "-1,51%",
-  "dolar": "R$ 5,78",
-  "dolarVar": "-0,03%",
-  "btc": "US$ 46,8 mil"
+  "atualizadoEm": "2026-12-11T23:53:04-03:00",
+  "ibov": "165.174",
+  "ibovVar": "-0,24%",
+  "dolar": "R$ 5,75",
+  "dolarVar": "-0,55%",
+  "btc": "US$ 47,4 mil"
  }
 }

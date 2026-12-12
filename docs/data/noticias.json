@@ -1,5 +1,2512 @@
 [
  {
+  "titulo": "Dólar cai para R$ 5,75, mas fecha semana com alta de 0,74%",
+  "resumo": "Dólar fechou em queda nesta sexta-feira (11), a R$ 5,75, com recuo de 0,54%. Apesar disso, acumulou alta semanal de 0,74%, influenciado por ajuste fiscal aprovado no Brasil e cenário externo.",
+  "fatos": [
+   "Dólar fechou sexta (11) em R$ 5,75, queda de 0,54%.",
+   "Dólar acumulou alta de 0,74% na semana.",
+   "Ibovespa fechou aos 165.174,38 pontos, recuo de 0,24% no dia e perda de 3% na semana.",
+   "Ações da Petrobras caíram cerca de 4% na sexta-feira.",
+   "Petróleo Brent caiu 6%, para US$ 84,77 por barril.",
+   "Petróleo WTI fechou a US$ 77,20, queda de 5,75%.",
+   "Inflação oficial (IPCA) ficou em 0,36% em novembro.",
+   "PEC que limita despesas públicas foi promulgada no Brasil.",
+   "Resolução nos EUA limita ações militares no Irã sem autorização do Congresso."
+  ],
+  "explicacao": [
+   "Na sexta-feira (11), o dólar comercial encerrou o dia em queda de 0,54%, cotado a R$ 5,75. Isso aconteceu enquanto a moeda norte-americana enfraquecia no exterior e o Congresso brasileiro aprovava um pacote de ajuste fiscal.",
+   "A queda do dólar no pregão foi acompanhada por movimentos do mercado internacional, como a redução dos rendimentos dos títulos do Tesouro dos EUA e a desvalorização da moeda americana. A aprovação da PEC que limita despesas públicas no Brasil também deu suporte ao real.",
+   "Apesar do recuo do dólar na sexta, a moeda acumulou alta de 0,74% durante a semana e valorização de 3,28% em dezembro. A bolsa brasileira (Ibovespa) fechou em leve baixa, pressionada pelas ações da Petrobras, que caíram com o recuo dos preços do petróleo.",
+   "O cenário externo inclui a queda do petróleo Brent em cerca de 6%, efeito de menor tensão no Oriente Médio após desdobramentos políticos nos EUA e a formação do novo governo israelense. Esses fatores influenciam os mercados e podem influenciar negociações futuras."
+  ],
+  "detalhes": [
+   "Dólar variou no pregão entre R$ 5,723 e R$ 5,759.",
+   "Pacote fiscal brasileiro inclui PEC de limite de despesas e projeto de aumento da arrecadação.",
+   "Ibovespa registra queda anual de 7,39% em dezembro, mas alta de 2,51% no ano.",
+   "Redução das tensões no Oriente Médio influenciou queda do petróleo.",
+   "Dow Jones teve queda de 0,31%, S&P 500 subiu 0,28% e Nasdaq avançou 1,09%.",
+   "Medida aprovada na Câmara dos EUA restringe ofensivas militares contra o Irã.",
+   "Queda do rendimento dos títulos do Tesouro americano ajudou na queda do dólar."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Agência Brasil Economia",
+    "oque": "Reporte a queda do dólar com suporte do ajuste fiscal e cenário internacional."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "11 de dezembro de 2020",
+    "oque": "Dólar fechou em queda, bolsa em leve baixa, petróleo em forte queda."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Ibovespa",
+    "significado": "Índice que reúne principais ações da B3."
+   },
+   {
+    "termo": "PEC",
+    "significado": "Proposta de Emenda Constitucional para mudanças na lei."
+   },
+   {
+    "termo": "IPCA",
+    "significado": "Índice oficial que mede a inflação no Brasil."
+   }
+  ],
+  "pergunta": "Como você enxerga a influência do pacote fiscal na cotação do dólar?",
+  "tamanhoTexto": 3162,
+  "numeros": [
+   {
+    "valor": "0,54%",
+    "rotulo": "queda diária do dólar em 11/12"
+   },
+   {
+    "valor": "0,74%",
+    "rotulo": "alta semanal acumulada do dólar"
+   },
+   {
+    "valor": "3,28%",
+    "rotulo": "alta acumulada do dólar em dezembro"
+   },
+   {
+    "valor": "165.174,38",
+    "rotulo": "pontos do Ibovespa em 11/12"
+   },
+   {
+    "valor": "-0,24%",
+    "rotulo": "variação do Ibovespa na sexta-feira"
+   },
+   {
+    "valor": "4%",
+    "rotulo": "queda das ações da Petrobras no pregão"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "Dólar em R$",
+  "porQueImporta": "A movimentação do dólar e a aprovação do pacote fiscal impactam o custo de importações, títulos públicos e o sentimento do mercado sobre a economia brasileira, influenciando decisões de investidores e traders.",
+  "impactoMercado": "A queda do dólar no dia pode reduzir pressões inflacionárias importadas, enquanto o recuo do petróleo afeta ações de energia, especialmente Petrobras, e o cenário político externo influencia riscos geopolíticos.",
+  "entenda": "O dólar comercial é a cotação usada em transações de comércio exterior. O Ibovespa é o principal índice da Bolsa brasileira e reflete o desempenho das ações mais negociadas. O pacote fiscal busca controlar gastos públicos para melhorar a confiança do mercado.",
+  "observar": "Acompanhe próximos dados de inflação, votações legislativas sobre economia e movimentações geopolíticas no Oriente Médio para entender impactos futuros no dólar e bolsa.",
+  "publico": [
+   "Iniciantes",
+   "Day traders",
+   "Investidores"
+  ],
+  "angulo": "Explicamos como o câmbio e a política fiscal afetam o mercado financeiro e por que acompanhar essas notícias ajuda a entender oportunidades e riscos.",
+  "gancho": "*Dólar* cai e sobe na semana",
+  "ideias": [
+   "Por que o dólar caiu nesta sexta mas fechou a semana em alta?",
+   "Como o pacote fiscal influencia no preço do dólar e na bolsa?",
+   "Impactos da queda do petróleo e das ações da Petrobras no mercado"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Câmbio",
+  "icone": "moeda",
+  "fonte": "Agência Brasil Economia",
+  "impacto": "alto",
+  "ordem": 1,
+  "status": "nova",
+  "coletadoEm": "2026-12-11T23:53:04-03:00",
+  "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-575-nesta-sexta-feira-mas-sobe-074-na-semana",
+  "publicadoEm": "2026-12-11T19:49:00-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-11-13"
+ },
+ {
+  "titulo": "Aneel aprova Tarifa Hora Certa para 5,7 milhões de consumidores",
+  "resumo": "A Aneel aprovou a Tarifa Hora Certa, que varía preço da energia por horário. A mudança gradual começa em 2028 e atinge quem consome mais de 500 kWh/mês.",
+  "fatos": [
+   "A Tarifa Hora Certa foi aprovada em 11/11/2026 pela Aneel.",
+   "Cerca de 5,7 milhões de unidades consumidoras serão afetadas inicialmente.",
+   "Consumidores que usam mais de 500 kWh/mês serão enquadrados automaticamente.",
+   "A implantação começa em abril de 2028 para consumidores acima de 1.800 kWh por mês.",
+   "Em abril de 2029, migram consumidores com consumo acima de 1.000 kWh/mês.",
+   "Somente em abril de 2031 entram consumidores com consumo de 500 kWh/mês.",
+   "Clientes podem optar por sair da Tarifa Hora Certa por até 3 anos e usar a Tarifa Plana Temporária.",
+   "Novas estações de recarga elétrica e clientes com geração distribuída MMGD terão tarifa horária automática e definitiva.",
+   "Consumidores GD1 conectados até janeiro de 2023 terão prazo até 2045 para a Tarifa Plana Temporária.",
+   "A tarifa divide o dia útil em ponta, intermediário e fora de ponta, com preços diferentes."
+  ],
+  "explicacao": [
+   "A Aneel aprovou em 11 de novembro de 2026 a Tarifa Hora Certa, um novo modelo tarifário que cobra preços diferentes conforme o horário do dia, afetando cerca de 5,7 milhões de unidades consumidoras brasileiras.",
+   "O modelo responde à necessidade de modernização do sistema energético, buscando incentivar consumidores a transferir o consumo para períodos de menor custo, como o pico solar, quando a geração de energia é mais barata.",
+   "Essa tarifa diferirá dos preços atuais, fixos independentemente do horário, e impactará principalmente consumidores residenciais intensivos e comerciais com consumo maior que 500 kWh mensais.",
+   "A implantação será gradual a partir de 2028, com etapas para consumidores de diferentes faixas de consumo, e inclui regras especiais para clientes com geração distribuída e estações de recarga elétrica."
+  ],
+  "detalhes": [
+   "A nova tarifa substitui a tarifa branca, que é vigente desde 2018 mas teve baixo uso.",
+   "O objetivo é deslocar o consumo para horários com menor custo, principalmente durante o dia, aproveitando o pico solar.",
+   "O modelo beneficiará a gestão da energia no Brasil, reduzindo custos de geração térmica no período noturno.",
+   "Consumidores residenciais usam em média 170 kWh/mês, logo o modelo afeta mais comércios e residências maiores.",
+   "O consumidor pode sair da tarifa horária, mas sem retornar à tarifa comum, ficando em uma modalidade temporária mais cara.",
+   "A presidente da Absolar destaca que a tarifa pode estimular investimentos em baterias, dependendo da diferença de preços entre horários.",
+   "A nova modalidade ajuda a mitigar o curtailment, que são cortes obrigatórios na geração renovável."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Barbara Rubim, presidente do conselho da Absolar",
+    "oque": "A tarifa pode estimular investimentos em baterias se os preços entre horários forem suficientes."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "11 de novembro de 2026",
+    "oque": "Aneel aprova a Tarifa Hora Certa"
+   },
+   {
+    "quando": "Abril de 2028",
+    "oque": "Migrar consumidores com consumo acima de 1.800 kWh para o novo modelo"
+   },
+   {
+    "quando": "Abril de 2029",
+    "oque": "Migrar consumidores com consumo acima de 1.000 kWh"
+   },
+   {
+    "quando": "Abril de 2031",
+    "oque": "Migrar consumidores com consumo a partir de 500 kWh"
+   },
+   {
+    "quando": "Até 2045",
+    "oque": "Consumidores GD1 têm prazo para ficar na Tarifa Plana Temporária"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Tarifa Hora Certa",
+    "significado": "Cobrança de preço de energia variável conforme horário do dia."
+   },
+   {
+    "termo": "Curtailment",
+    "significado": "Cortes obrigatórios na geração de energia renovável para ajuste do sistema."
+   },
+   {
+    "termo": "MMGD",
+    "significado": "Micro e Minigeração Distribuída, geração própria de energia."
+   }
+  ],
+  "pergunta": "Como você planeja usar energia nos horários com preços diferentes da Tarifa Hora Certa?",
+  "tamanhoTexto": 4999,
+  "numeros": [
+   {
+    "valor": "5,7 milhões",
+    "rotulo": "Número de unidades consumidoras afetadas"
+   },
+   {
+    "valor": "500 kWh/mês",
+    "rotulo": "Consumo mínimo para enquadramento inicial automático"
+   },
+   {
+    "valor": "1.800 kWh/mês",
+    "rotulo": "Consumo para migração em abril de 2028"
+   },
+   {
+    "valor": "1.000 kWh/mês",
+    "rotulo": "Consumo para migração em abril de 2029"
+   },
+   {
+    "valor": "170 kWh/mês",
+    "rotulo": "Consumo médio residencial atual"
+   },
+   {
+    "valor": "3 anos",
+    "rotulo": "Tempo para opção de saída da Tarifa Hora Certa"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "5,7 milhões de",
+  "porQueImporta": "A Tarifa Hora Certa incentiva consumidores a distribuir o consumo em horários de menor custo, podendo reduzir despesas na conta de luz e ajudar o sistema elétrico a operar com mais eficiência e menor custo, o que é importante para investimentos e planejamento financeiro.",
+  "impactoMercado": "Setores com consumo intenso de energia, como comércio e indústria, podem ajustar operações para horários mais baratos, afetando demanda e geração. Investimentos em baterias para armazenamento devem crescer, assim como a atenção para geração distribuída e veículos elétricos.",
+  "entenda": "A Tarifa Hora Certa é uma cobrança pela energia que varia segundo o horário de consumo, incentivando usar energia quando está mais barata, como durante o dia. Isso ajuda o sistema elétrico a funcionar melhor e evita custos altos de geração em horários de pico.",
+  "observar": "A implantação da nova tarifa será gradual entre 2028 e 2031, com prazos distintos para consumidores conforme consumo mensal. Também vale acompanhar regras para clientes com geração distribuída e impactos na adoção de baterias e energia solar.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Empresários",
+   "CLT"
+  ],
+  "angulo": "A novidade da Tarifa Hora Certa ensina sobre como o preço da energia varia e o impacto disso no consumo e na conta, mostrando como o conhecimento do mercado energético pode ajudar no planejamento financeiro e de negócios.",
+  "gancho": "*Tarifa Hora Certa* e energia",
+  "ideias": [
+   "O que é a Tarifa Hora Certa e como funciona?",
+   "Quem será afetado pela nova tarifa da Aneel?",
+   "Impactos da Tarifa Hora Certa para consumidores e negócios"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Economia",
+  "icone": "raio",
+  "fonte": "Folha Mercado",
+  "impacto": "alto",
+  "ordem": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-11T23:53:04-03:00",
+  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/economia-sustentavel/2026/12/aneel-aprova-nova-tarifa-que-varia-preco-conforme-horario-do-dia-e-deve-atingir-57-milhoes-de-clientes.shtml",
+  "publicadoEm": "2026-12-11T18:36:00-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-11-14"
+ },
+ {
+  "titulo": "Justiça obriga Volvo a pagar R$ 4.600 mensais por recall não concluído",
+  "resumo": "A Justiça do Rio determinou que a Volvo pague R$ 4.600 mensais por EX30 em recall. Medida vale até a troca do módulo da bateria, diante do risco de incêndio.",
+  "fatos": [
+   "Decisão judicial foi dada em 11 de novembro de 2026.",
+   "Volvo deve pagar R$ 4.600 mensais por cada EX30 não reparado.",
+   "Recall ocorreu por risco de superaquecimento e incêndio nas baterias.",
+   "5.039 veículos ainda aguardam reparo.",
+   "91% dos casos têm atrasos por fatores logísticos e alfandegários.",
+   "Multa prevista de R$ 1.500 por dia e por carro em caso de descumprimento.",
+   "Volvo deve fornecer carro reserva ou reembolsar aluguel.",
+   "Dinheiro será depositado em conta judicial até o fim do processo.",
+   "Limitação de recarga restringe bateria a 70%.",
+   "Juiz responsável é Victor Agustin Jaccoud Diz Torres."
+  ],
+  "explicacao": [
+   "A Justiça do Rio de Janeiro decidiu que a Volvo Car Brasil deve pagar R$ 4.600 por mês para cada veículo elétrico EX30 que ainda aguarda reparo após recall. A ação foi determinada em 11 de novembro de 2026.",
+   "O recall foi feito pela montadora devido ao risco de superaquecimento e incêndio nas baterias dos veículos. Dos 5.039 carros pendentes, 91% enfrentam atrasos por fatores logísticos, como demora na chegada de peças e liberação alfandegária.",
+   "Além do pagamento mensal, a decisão exige que a Volvo forneça carro reserva equivalente ou reembolse o aluguel de veículos, e prevê multa diária de R$ 1.500 por carro em caso de descumprimento. O valor é depositado em conta judicial e só será liberado ao final do processo.",
+   "A montadora recorre da decisão e reforça compromisso em concluir o recall e garantir a segurança dos consumidores, que atualmente enfrentam limitação na recarga da bateria a 70% de sua capacidade enquanto aguardam reparo."
+  ],
+  "detalhes": [
+   "Quem: Volvo Car Brasil e consumidores do veículo elétrico EX30.",
+   "Quanto: R$ 4.600 mensais por veículo não reparado; multa diária de R$ 1.500 por carro.",
+   "Quando: decisão judicial em 11/11/2026; recall iniciado há 11 meses, com expectativa de até 8 meses adicionais.",
+   "Onde: Justiça do Rio de Janeiro, 6ª Vara Empresarial da Comarca da Capital.",
+   "Como: pagamento em conta judicial; fornecimento de carro reserva ou reembolso para aluguel.",
+   "Contexto: recall por baterias com risco de superaquecimento e incêndio.",
+   "Comparação: decisão reconsiderou sentença anterior mais branda do mesmo juiz."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Volvo Car Brasil",
+    "oque": "A decisão é liminar e não definitiva; avalia medidas legais e reforça compromisso com segurança e recall."
+   },
+   {
+    "quem": "Juiz Victor Agustin Jaccoud Diz Torres",
+    "oque": "Considerou insuficientes as medidas da Volvo para garantir a segurança dos consumidores durante o recall."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "Há 11 meses",
+    "oque": "Início da comunicação e campanha do recall."
+   },
+   {
+    "quando": "11 de novembro de 2026",
+    "oque": "Decisão judicial determina pagamento mensal pela Volvo."
+   },
+   {
+    "quando": "Próximos 8 meses",
+    "oque": "Prazo estimado para conclusão do reparo para os últimos veículos."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Recall",
+    "significado": "Chamada do fabricante para conserto de defeito em produtos vendidos."
+   },
+   {
+    "termo": "Conta judicial",
+    "significado": "Conta controlada pela Justiça para depósito de valores enquanto processo tramita."
+   },
+   {
+    "termo": "Liminar",
+    "significado": "Decisão provisória que pode ser revista posteriormente."
+   }
+  ],
+  "pergunta": "Você já teve um recall no seu carro? Como foi a experiência?",
+  "tamanhoTexto": 6567,
+  "numeros": [
+   {
+    "valor": "R$ 4.600",
+    "rotulo": "Valor mensal pago por veículo não reparado"
+   },
+   {
+    "valor": "5.039",
+    "rotulo": "Número de veículos ainda aguardando reparo"
+   },
+   {
+    "valor": "91%",
+    "rotulo": "Veículos sujeitos a atrasos logísticos no reparo"
+   },
+   {
+    "valor": "R$ 1.500",
+    "rotulo": "Multa diária por carro em caso de descumprimento"
+   },
+   {
+    "valor": "70%",
+    "rotulo": "Limite atual para recarga das baterias durante o recall"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "R$ 4.600 mensais",
+  "porQueImporta": "O caso mostra como falhas em recalls podem gerar custos significativos para fabricantes e impactos para consumidores, alertando investidores sobre riscos operacionais e reputacionais no setor automotivo, sobretudo em veículos elétricos.",
+  "impactoMercado": "A decisão pode pressionar montadoras a acelerar reparos para evitar multas e custos adicionais. Setores ligados a veículos elétricos, recalls e fornecedores logísticos podem ser afetados, influenciando avaliações dos riscos operacionais e estratégias jurídicas das empresas.",
+  "entenda": "Recall é o procedimento para corrigir defeitos importantes em veículos vendidos, garantindo segurança do consumidor. Nesses casos, medidas como reparo, carro reserva e indenização podem ser determinadas judicialmente para proteger os usuários e forçar a fabricante a cumprir o protocolo.",
+  "observar": "Acompanhe possíveis recursos da Volvo, novas decisões judiciais e o cronograma do recall nos próximos meses para avaliar impactos e desdobramentos.",
+  "publico": [
+   "Investidores",
+   "Iniciantes",
+   "CLT"
+  ],
+  "angulo": "Entenda o impacto de recalls demorados e decisões judiciais no setor automotivo, para quem quer operar consciente sobre riscos e proteção do consumidor.",
+  "gancho": "*Recall* Volvo: R$ 4.600 por mês",
+  "ideias": [
+   "Como funciona um recall e seus impactos financeiros",
+   "Decisão judicial penaliza Volvo em recall de baterias",
+   "Entenda o risco dos veículos elétricos e a proteção legal"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Empresas",
+  "icone": "cadeado",
+  "fonte": "Folha Mercado",
+  "impacto": "medio",
+  "ordem": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-11T23:53:04-03:00",
+  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/justica-determina-que-volvo-pague-r-4600-mensais-por-carro-nao-reparado-em-recall-de-baterias.shtml",
+  "publicadoEm": "2026-12-11T19:43:00-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-11-15"
+ },
+ {
+  "titulo": "Aumento no repasse do Sistema S pode fechar 80 unidades do Sesc e Senac",
+  "resumo": "CNC alerta que elevação da taxa do Sistema S de 3,5% para 7% no pacote fiscal pode fechar 54 unidades do Sesc e 26 do Senac, com prejuízo anual bilionário.",
+  "fatos": [
+   "Taxa do Sistema S aumenta de 3,5% para 7%",
+   "Podem fechar 54 unidades do Sesc e 26 do Senac",
+   "Perda anual estimada de R$ 367,1 milhões para o Sesc",
+   "Perda anual estimada de R$ 212,3 milhões para o Senac",
+   "Projeto aprovado pelo Congresso em 10/11/2026",
+   "Recursos vão para o Fundaf, que paga servidores da Receita",
+   "CNC alega aumento inviabiliza serviços e investimentos",
+   "Novo imposto atinge big techs e títulos de renda fixa",
+   "CSLL dos bancos sobe de 20% para 25%",
+   "Relator no Senado limitou créditos tributários para bancos rurais"
+  ],
+  "explicacao": [
+   "A Confederação Nacional do Comércio (CNC) informou que a taxa de remuneração do governo sobre o Sistema S, atualmente em 3,5%, será elevada para 7%. Essa mudança, prevista no pacote de ajuste fiscal aprovado pelo Congresso, impactaria severamente o Sesc e o Senac.",
+   "Esse aumento de repasse geraria uma perda anual estimada em R$ 367,1 milhões para o Sesc e R$ 212,3 milhões para o Senac, segundo a CNC. A entidade associou isso à possível paralisação de 54 unidades do Sesc e 26 escolas do Senac, prejudicando a oferta de serviços e investimentos.",
+   "A medida pretende reforçar as finanças do governo, mas o dinheiro arrecadado pelo Sistema S será destinado ao Fundaf para financiar a Receita Federal, não para o caixa geral. A CNC critica a alteração por considerar que desvia a finalidade da contribuição sem comprovar aumento dos custos administrativos.",
+   "Com a pressão em torno da medida, a CNC estuda formas de reação ao projeto. Paralelamente, o pacote prevê outras mudanças tributárias, como nova contribuição para big techs e aumento da CSLL dos bancos. O impacto dessas medidas deve ser acompanhado de perto pelo mercado e setores afetados."
+  ],
+  "detalhes": [
+   "O aumento do repasse é parte do pacote de ajuste fiscal enviado pelo governo Lula para melhorar as contas públicas.",
+   "O Sistema S é composto por entidades como Sesc e Senac, que oferecem serviços de bens e turismo, além de educação profissional.",
+   "A CNC afirma que o repasse atual é uma remuneração pelo serviço de arrecadação feito pela Receita Federal.",
+   "Se aprovado, a perda financeira comprometerá a manutenção e expansão da rede do Sistema S.",
+   "Além do aumento da alíquota, o projeto cria tributos para setores como tecnologia e investimentos financeiros atualmente isentos.",
+   "A mudança provocou críticas por falta de justificativa do aumento dos custos pela Receita Federal.",
+   "O pacote agora aguarda sanção presidencial para entrar em vigor."
+  ],
+  "declaracoes": [
+   {
+    "quem": "CNC (Confederação Nacional do Comércio de Bens, Serviços e Turismo)",
+    "oque": "Avalia que o ajuste fiscal não deve comprometer uma rede privada de atendimento consolidada há décadas."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "10/11/2026",
+    "oque": "Projeto de aumento do repasse do Sistema S aprovado pelo Congresso"
+   },
+   {
+    "quando": "Antes de 10/11/2026",
+    "oque": "Taxa de remuneração do Sistema S era 3,5%"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Sistema S",
+    "significado": "Conjunto de entidades que oferecem serviços de formação e lazer para o comércio."
+   },
+   {
+    "termo": "CSLL",
+    "significado": "Contribuição Social sobre o Lucro Líquido, tributo cobrado de empresas e bancos."
+   },
+   {
+    "termo": "Fundaf",
+    "significado": "Fundo que financia atividades e salários da Receita Federal."
+   }
+  ],
+  "pergunta": "Você acha que esse aumento pode afetar o acesso aos serviços do Sistema S?",
+  "tamanhoTexto": 6551,
+  "numeros": [
+   {
+    "valor": "3,5% para 7%",
+    "rotulo": "Aumento da taxa de remuneração do Sistema S"
+   },
+   {
+    "valor": "54",
+    "rotulo": "Unidades do Sesc que podem fechar"
+   },
+   {
+    "valor": "26",
+    "rotulo": "Escolas do Senac que podem fechar"
+   },
+   {
+    "valor": "R$ 367,1 milhões",
+    "rotulo": "Perda anual estimada do Sesc"
+   },
+   {
+    "valor": "R$ 212,3 milhões",
+    "rotulo": "Perda anual estimada do Senac"
+   },
+   {
+    "valor": "20% para 25%",
+    "rotulo": "Aumento da CSLL dos bancos"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "Taxa de remuneração do Sistema S",
+    "antes": "3,5%",
+    "depois": "7%"
+   },
+   {
+    "item": "CSLL dos bancos",
+    "antes": "20%",
+    "depois": "25%"
+   }
+  ],
+  "destaque": "7% taxa Sistema",
+  "porQueImporta": "Esse aumento na taxa de repasse do Sistema S impacta diretamente entidades que prestam serviços sociais e educacionais importantes para o comércio, como o Sesc e o Senac. Para quem investe ou opera, significa mudanças na estrutura do setor de serviços com possível redução da oferta e impacto em empregos.",
+  "impactoMercado": "O pacote de ajuste com aumento de tributos e o redirecionamento de recursos afetará setores como bancos, fundos imobiliários e tecnologia, além do comércio. Isso pode alterar expectativas sobre liquidez, custo de capital e ambiente regulatório para investidores e traders.",
+  "entenda": "O Sistema S é uma rede de entidades financiadas por contribuições das empresas para oferecer serviços de capacitação e suporte social ao comércio. A taxa de remuneração paga ao governo pela Receita Federal é um percentual desse valor utilizado para cobrir custos administrativos do recolhimento.",
+  "observar": "Acompanhe a sanção presidencial do projeto e possíveis movimentos da CNC ou do Congresso para alterar ou ajustar a medida. Observe também os impactos relacionados à nova tributação para bancos, big techs e fundos de investimento.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders",
+   "Empresários",
+   "CLT"
+  ],
+  "angulo": "Esta notícia mostra como decisões fiscais complexas impactam serviços essenciais e setores financeiros. Explicar isso ajuda o público a entender o porquê das mudanças no mercado, conectando política, economia e investimentos, alinhado à proposta da faculdade de mercado financeiro.",
+  "gancho": "*Sistema S* e *pacote fiscal*",
+  "ideias": [
+   "Impactos do aumento do repasse do Sistema S no comércio",
+   "Como o pacote fiscal pode afetar Sesc, Senac e investidores",
+   "Tributação e mercado: entenda o pacote fiscal e o Sistema S"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Economia",
+  "icone": "cadeado",
+  "fonte": "Folha Mercado",
+  "impacto": "medio",
+  "ordem": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-11T23:53:04-03:00",
+  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/comercio-diz-que-alta-de-repasse-do-sistema-s-em-pacote-fiscal-pode-fechar-80-unidades-de-sesc-e-senac.shtml",
+  "publicadoEm": "2026-12-11T23:00:00-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-11-16"
+ },
+ {
+  "titulo": "Pacote fiscal aprovado dá fôlego, mas exige ajustes de Trabuco em 2027",
+  "resumo": "Pacote fiscal aprovado reduz corte em emendas para R$ 5,7 bi e dá fôlego ao governo Lula 4, segundo especialistas. Futuro ministro Luiz Carlos Trabuco precisará sinalizar ajustes adicionais para o mercado a partir de 2027.",
+  "fatos": [
+   "Corte em emendas parlamentares foi reduzido para R$ 5,7 bilhões, cerca de 10%",
+   "Proposta original previa corte de 30% nas emendas parlamentares",
+   "PEC modificada reduziu a economia de R$ 78,4 bilhões para R$ 66 bilhões em 2027",
+   "Futuro ministro da Fazenda é Luiz Carlos Trabuco",
+   "100% da economia com medidas será destinada à melhora do resultado fiscal",
+   "Dívida projetada em 88% do PIB para 2027, ante 83,2% em 2023",
+   "Limite para gastos públicos cresce até 1,8% acima da inflação enquanto dívida sobe",
+   "Corte de 30% em despesas administrativas, exceto em saúde e educação",
+   "Contribuição sobre lucro de bancos subiu de 20% para 25%",
+   "Taxa de 5% sobre receita de big techs foi introduzida"
+  ],
+  "explicacao": [
+   "O pacote fiscal aprovado pelo Congresso, mesmo reduzido, deu um fôlego ao governo Lula 4, com um corte nas emendas parlamentares fixado em R$ 5,7 bilhões, menor que o previsto inicialmente. A PEC modificada fez o impacto financeiro cair de R$ 78,4 bilhões para R$ 66 bilhões em 2027.",
+   "Especialistas afirmam que embora o pacote contenha medidas importantes, como controle de despesas com BPC e restrição ao crescimento dos gastos públicos acima da inflação, ele não ataca de forma estrutural o ajuste fiscal e precisará de complemento.",
+   "O futuro ministro da Fazenda, Luiz Carlos Trabuco, terá o desafio de formar sua equipe rapidamente e apresentar sinais mais claros ao mercado sobre a continuidade do ajuste, diante da complexidade política e econômica e da ausência de uma solução imediata.",
+   "O Congresso rejeitou manobras como o uso de receitas do pré-sal fora das regras fiscais e alinhou que 100% da economia das medidas aprovadas será usada para melhorar o resultado fiscal, o que foi bem recebido pelo mercado, indicando avanços apesar das limitações."
+  ],
+  "detalhes": [
+   "O pacote foi aprovado em 12 de novembro de 2026, no Congresso Nacional",
+   "O economista José Roberto Mendonça de Barros considera os pacotes insuficientes, mas valiosos para o ajuste",
+   "Manoel Pires destaca o avanço nas medidas, mas alerta para excesso de gatilhos que podem prejudicar expectativas",
+   "Jeferson Bittencourt ressalta que o governo contribui de forma tímida para o ajuste fiscal estrutural",
+   "Tiago Sbardelotto aponta que a votação teve perdas, como o corte menor nas emendas e retirada de recursos do Fundeb",
+   "Senador Rogério Marinho negociou o direcionamento total da economia com as medidas para a melhora fiscal",
+   "A PEC não permite usar receitas do pré-sal para fundo de investimentos fora das regras fiscais"
+  ],
+  "declaracoes": [
+   {
+    "quem": "José Roberto Mendonça de Barros, economista e ex-secretário de Política",
+    "oque": "Pacotes não são suficientes, mas dizer que não têm valor é radical e incorreto."
+   },
+   {
+    "quem": "Manoel Pires, pesquisador do Ibre-FGV e ex-secretário de Política Econômica",
+    "oque": "Mercado reage mal por esperar uma bala de prata; medidas avançam, mesmo que aos poucos."
+   },
+   {
+    "quem": "Jeferson Bittencourt, economista-chefe de macroeconomia da ASA e ex-secretário do",
+    "oque": "PEC não ataca fundo despesas do Executivo e governo precisa apresentar medidas adicionais."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "12/11/2026",
+    "oque": "Congresso aprova pacote fiscal com redução do corte nas emendas parlamentares"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "PEC",
+    "significado": "Proposta de Emenda à Constituição que altera regras fiscais"
+   },
+   {
+    "termo": "Dívida pública",
+    "significado": "Total das obrigações financeiras do governo com credores"
+   },
+   {
+    "termo": "Emendas parlamentares",
+    "significado": "Recursos destinados pelos parlamentares para projetos locais"
+   }
+  ],
+  "pergunta": "Você acha que o pacote fiscal é suficiente para controlar as despesas públicas?",
+  "tamanhoTexto": 12000,
+  "numeros": [
+   {
+    "valor": "5,7 bilhões",
+    "rotulo": "Corte em emendas parlamentares aprovado"
+   },
+   {
+    "valor": "78,4 bilhões",
+    "rotulo": "Economia inicial estimada com pacote fiscal"
+   },
+   {
+    "valor": "66 bilhões",
+    "rotulo": "Economia estimada para 2027 após modificações"
+   },
+   {
+    "valor": "88%",
+    "rotulo": "Projeção da dívida do PIB para 2027"
+   },
+   {
+    "valor": "30%",
+    "rotulo": "Corte original previsto nas emendas parlamentares"
+   },
+   {
+    "valor": "1,8%",
+    "rotulo": "Limite de crescimento dos gastos públicos acima da inflação"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "Corte em emendas parlamentares",
+    "antes": "30%",
+    "depois": "10%"
+   },
+   {
+    "item": "Economia prevista inicialmente",
+    "antes": "R$ 78,4 bilhões",
+    "depois": "R$ 66 bilhões"
+   }
+  ],
+  "destaque": "R$ 5,7 bilhões",
+  "porQueImporta": "Esse pacote fiscal e suas medidas impactam diretamente o ajuste das contas públicas, um fator essencial para a estabilidade econômica que afeta investimentos, confiança do mercado e condições de crédito no país.",
+  "impactoMercado": "Medidas fiscais influenciam a confiança do mercado e a formação das expectativas sobre juros, dívidas e investimentos em setores sensíveis como bancos e tecnologia, especialmente diante do desafio do novo ministro da Fazenda.",
+  "entenda": "Pacote fiscal é um conjunto de medidas para controlar gastos públicos e dívida, buscando maior equilíbrio nas contas do governo e sinalização clara para investidores sobre a sustentabilidade financeira do país.",
+  "observar": "Fique atento à formação da equipe de Trabuco e novas medidas fiscais nos primeiros meses de 2027; possíveis ajustes podem influenciar mercados e expectativas.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Empresários"
+  ],
+  "angulo": "Explicamos o impacto do pacote fiscal aprovado e os desafios do novo ministro para quem quer entender as decisões que afetam o mercado financeiro e a economia.",
+  "gancho": "*Pacote Fiscal* dá fôlego, mas desafia Trabuco",
+  "ideias": [
+   "O que mudou no pacote fiscal para 2027?",
+   "Desafios do novo ministro Trabuco para o ajuste fiscal",
+   "Como o pacote fiscal aprovado impacta o mercado"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Economia",
+  "icone": "escudo",
+  "fonte": "Folha Mercado",
+  "impacto": "medio",
+  "ordem": 6,
+  "status": "nova",
+  "coletadoEm": "2026-12-11T23:53:04-03:00",
+  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/aprovacao-de-pacote-fiscal-da-folego-mas-exigira-de-trabuco-novas-medidas-em-2027-dizem-especialistas.shtml",
+  "publicadoEm": "2026-12-11T23:00:00-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-11-17"
+ },
+ {
+  "titulo": "Raízen planeja R$ 40 bilhões em nova dívida no plano de recuperação",
+  "resumo": "Raízen e subsidiária terão R$ 13,7 bilhões em dívidas em reais e US$ 4,7 bilhões em dólares, totalizando cerca de R$ 40,8 bilhões, segundo plano de recuperação extrajudicial divulgado em 11 de fevereiro.",
+  "fatos": [
+   "Raízen e Raízen Energia terão R$ 13,7 bilhões em dívida na moeda brasileira.",
+   "Dívida em dólares será de US$ 4,7 bilhões, equivalentes a R$ 27,1 bilhões.",
+   "Câmbio considerado foi R$ 5,75 por dólar em 11 de fevereiro.",
+   "Raízen S.A. terá R$ 9,356 bilhões em debêntures e US$ 2,606 bilhões em bonds.",
+   "Raízen Energia terá R$ 2,026 bilhões em debêntures e R$ 1,415 bilhão em CRA.",
+   "Dívidas possuem amortização prevista entre 2032 e 2035.",
+   "Pagamento dos juros previsto semestralmente.",
+   "Garantias das dívidas são específicas para cada empresa, sem garantias cruzadas.",
+   "Nova dívida negociável a partir de 21 de dezembro de 2026.",
+   "Reestruturação inclui aumento de capital de R$ 32,38 bilhões convertendo dívidas em ações."
+  ],
+  "explicacao": [
+   "A Raízen e sua subsidiária Raízen Energia divulgam, no plano de recuperação extrajudicial, a emissão de novos instrumentos de dívida que somam aproximadamente R$ 40,8 bilhões, considerando a cotação do dólar a R$ 5,75 em 11 de fevereiro.",
+   "Esses novos débitos contemplam debêntures e empréstimos em reais e dólares, além de Certificados de Recebíveis do Agronegócio para a subsidiária. As amortizações e pagamentos de juros ocorrerão entre 2032 e 2035, conforme cada tipo de instrumento.",
+   "A dívida da Raízen S.A. representa cerca de R$ 27,9 bilhões, enquanto a subsidiária Raízen Energia fica com o restante. As garantias dos novos títulos são específicas, sem cruzamento entre empresas para oferecer maior segurança aos investidores.",
+   "O plano ainda prevê a negociação dos novos instrumentos a partir de 21 de dezembro de 2026, além da divisão da empresa em duas entidades independentes em 2027, separando a distribuição de combustíveis da área de açúcar, etanol e bioenergia."
+  ],
+  "detalhes": [
+   "Quem: Raízen S.A. e subsidiária Raízen Energia, joint venture entre Shell e Cosan.",
+   "Quanto: cerca de R$ 40,8 bilhões em nova dívida somada, entre reais e dólares.",
+   "Quando: fato relevante divulgado em 11 de fevereiro; negociação começa em 21/12/2026.",
+   "Como: emissão de debêntures, bonds, term loans e CRA com diferentes prazos e juros.",
+   "Amortização: metade das dívidas para 2032-2033, outra metade para 2034-2035.",
+   "Contexto: plano faz parte da recuperação extrajudicial para reestruturação financeira.",
+   "Objetivo: dividir a Raízen em duas empresas independentes em 2027."
+  ],
+  "declaracoes": [],
+  "cronologia": [
+   {
+    "quando": "11 de fevereiro de 2022",
+    "oque": "Divulgado plano de recuperação extrajudicial e dívida de R$ 40 bilhões"
+   },
+   {
+    "quando": "Dezembro de 2026",
+    "oque": "Início da negociação dos novos instrumentos de dívida"
+   },
+   {
+    "quando": "2027",
+    "oque": "Divisão da Raízen em duas empresas independentes"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Debênture",
+    "significado": "Título de dívida emitido por empresas para captar recursos no mercado."
+   },
+   {
+    "termo": "Bond",
+    "significado": "Título de dívida emitido no mercado internacional ou em dólar."
+   },
+   {
+    "termo": "Term loan",
+    "significado": "Empréstimo de longo prazo com parcelas e prazos definidos."
+   }
+  ],
+  "pergunta": "O que você acha do impacto da reestruturação da Raízen no mercado de energia?",
+  "tamanhoTexto": 3985,
+  "numeros": [
+   {
+    "valor": "R$ 40,8 bilhões",
+    "rotulo": "Valor total da dívida nova convertida em reais"
+   },
+   {
+    "valor": "R$ 13,7 bilhões",
+    "rotulo": "Dívida em reais emitida pelas duas empresas"
+   },
+   {
+    "valor": "US$ 4,7 bilhões",
+    "rotulo": "Dívida em dólares das duas empresas"
+   },
+   {
+    "valor": "R$ 5,75",
+    "rotulo": "Cotação do dólar para conversão dos valores"
+   },
+   {
+    "valor": "R$ 9,356 bilhões",
+    "rotulo": "Debêntures da Raízen S.A."
+   },
+   {
+    "valor": "US$ 2,606 bilhões",
+    "rotulo": "Bonds da Raízen S.A."
+   }
+  ],
+  "comparativo": [],
+  "destaque": "R$ 40,8 bilhões",
+  "porQueImporta": "A grande emissão de dívida da Raízen mostra um processo intenso de reestruturação financeira, impactando o custo do capital e o perfil de endividamento. Investidores devem entender a extensão dessas operações para avaliar riscos e futuros resultados da empresa.",
+  "impactoMercado": "Essa reestruturação e aumento intensa de dívida podem influenciar o setor de energia e combustíveis, afetando o mercado de crédito corporativo, debêntures e os títulos de dívida empresarial no Brasil.",
+  "entenda": "Plano de recuperação extrajudicial é um acordo para reorganizar dívidas sem passar pela Justiça. Aqui, a Raízen emite novos títulos e converte dívidas antigas em ações. As debêntures e bonds são formas de empréstimos usados para financiar a empresa a longo prazo.",
+  "observar": "Fique de olho na negociação dos novos títulos a partir de dezembro de 2026 e na divisão da empresa em duas em 2027, que poderão mudar o perfil operacional e financeiro da Raízen.",
+  "publico": [
+   "Investidores",
+   "Empresários"
+  ],
+  "angulo": "Entenda passo a passo como a Raízen planeja reestruturar suas dívidas e dividir a empresa, explicando os impactos financeiros e a dinâmica do mercado de capitais.",
+  "gancho": "*Raízen* e *dívidas* no radar",
+  "ideias": [
+   "Como funciona um plano de recuperação extrajudicial?",
+   "Impactos da emissão de R$ 40 bi de dívida da Raízen",
+   "Por que a Raízen vai se dividir em 2027?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Empresas",
+  "icone": "cadeado",
+  "fonte": "InvestNews",
+  "impacto": "medio",
+  "ordem": 7,
+  "status": "nova",
+  "coletadoEm": "2026-12-11T23:53:04-03:00",
+  "url": "https://investnews.com.br/negocios/raizen-vai-emitir-r-16-bilhoes-divida/",
+  "publicadoEm": "2026-12-11T20:27:12-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-11-18"
+ },
+ {
+  "titulo": "Câmara aprova taxação de 5% para rendimentos de FIIs e Fiagros",
+  "resumo": "Câmara dos Deputados aprovou cobrança de 5% de IR sobre rendimentos de FIIs e Fiagros em títulos de renda fixa a partir de 2027.",
+  "fatos": [
+   "5% de Imposto de Renda será cobrado sobre rendimentos de FIIs e Fiagros em títulos de renda fixa.",
+   "Taxação valerá para títulos emitidos a partir de 2027.",
+   "Inclui CRIs, CRAs, LCIs, LCAs e LIGs.",
+   "Distribuição direta de rendimentos aos cotistas permanece isenta.",
+   "A medida integra pacote de ajuste fiscal aprovado pela Câmara.",
+   "Projeto segue para sanção presidencial para entrar em vigor.",
+   "Fundos de papel e Fiagros serão mais afetados que fundos de tijolo.",
+   "Títulos adquiridos até 31/12/2026 não serão tributados."
+  ],
+  "explicacao": [
+   "A Câmara dos Deputados concluiu a votação do projeto de lei de ajuste fiscal que cria uma taxação de 5% de Imposto de Renda sobre rendimentos de fundos imobiliários (FIIs) e Fiagros que investirão em títulos de renda fixa, hoje isentos.",
+   "Essa taxa incide sobre rendimentos provenientes de CRIs, CRAs, LCIs, LCAs e LIGs adquiridos a partir de 2027. A distribuição de rendimentos diretamente aos cotistas permanece isenta, apenas o rendimento com os títulos de crédito será tributado.",
+   "A nova regra afeta principalmente fundos de papel e Fiagros, que concentram grande parte dos ganhos nesses títulos. Fundos de tijolo, que recebem rendas via aluguéis, sofrerão menos impacto.",
+   "O projeto segue agora para sanção do presidente Luiz Inácio Lula da Silva para entrar em vigor. Títulos adquiridos até 31 de dezembro de 2026 permanecem isentos dessa nova cobrança."
+  ],
+  "detalhes": [
+   "A cobrança de 5% de IR incidirá sobre receitas obtidas em aplicações de fundos imobiliários e Fiagros.",
+   "Medida acaba com isenção até então aplicável aos rendimentos provenientes de títulos de crédito.",
+   "A votação foi concluída na Câmara dos Deputados após revisão no Senado.",
+   "Títulos de renda fixa afetados incluem Certificados de Recebíveis Imobiliários e do Agronegócio.",
+   "Fiagros são fundos de investimento do agronegócio.",
+   "A receita distribuída diretamente aos cotistas dos fundos imobiliários continua isenta de IR.",
+   "O ajuste fiscal também prevê outras medidas, como taxação de big techs e aumento da CSLL dos bancos."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Suno Notícias",
+    "oque": "Destaca que a medida reduz o valor disponível para repasse de rendimentos aos cotistas."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "2027",
+    "oque": "Início da cobrança de 5% de IR sobre rendimentos em títulos adquiridos."
+   },
+   {
+    "quando": "Até 31 de dezembro de 2026",
+    "oque": "Títulos emitidos permanecem isentos da nova tributação."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "FIIs",
+    "significado": "Fundos que investem em imóveis ou títulos relacionados ao setor imobiliário."
+   },
+   {
+    "termo": "Fiagros",
+    "significado": "Fundos de investimento dedicados ao agronegócio."
+   },
+   {
+    "termo": "CRIs e CRAs",
+    "significado": "Títulos de recebíveis imobiliários e do agronegócio, usados para captar recursos."
+   }
+  ],
+  "pergunta": "Como você pretende ajustar seus investimentos após esta nova taxação?",
+  "tamanhoTexto": 2560,
+  "numeros": [
+   {
+    "valor": "5%",
+    "rotulo": "Alíquota de IR para rendimentos sobre títulos de FIIs e Fiagros"
+   },
+   {
+    "valor": "2027",
+    "rotulo": "Ano em que começa a valer a nova taxação"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "5% de imposto",
+  "porQueImporta": "Essa nova taxação altera o retorno líquido dos fundos imobiliários e Fiagros que aplicam em títulos de renda fixa, podendo impactar a estratégia de investimento e o valor recebido pelos cotistas. Investidores devem estar atentos às mudanças para ajustar suas carteiras.",
+  "impactoMercado": "A mudança pode reduzir o apelo dos fundos que investem majoritariamente em títulos de renda fixa, afetando principalmente fundos de papel e Fiagros. A contínua isenção para rendimentos diretos mantém o interesse em fundos de tijolo. Mercado imobiliário e agronegócio podem ter reações diversas.",
+  "entenda": "O Imposto de Renda incide sobre ganhos financeiros. Fundos imobiliários e Fiagros são veículos que aplicam em ativos como CRIs e CRAs, que antes tinham isenção. A mudança significa que os rendimentos obtidos nessas aplicações passarão a ser tributados a 5%, diminuindo o rendimento líquido dos fundos.",
+  "observar": "Acompanhe a sanção presidencial para confirmar vigência da lei e os possíveis ajustes no mercado. Avalie as carteiras dos FIIs e Fiagros visando o impacto da taxação a partir de 2027.",
+  "publico": [
+   "Investidores",
+   "Iniciantes",
+   "Day traders"
+  ],
+  "angulo": "Explicar a mudança tributária ajuda investidores e iniciantes a entenderem o impacto no rendimento dos FIIs e Fiagros, relacionando com a faculdade de mercado para formar operadores preparados.",
+  "gancho": "*Taxação* em FIIs e Fiagros",
+  "ideias": [
+   "O que muda para FIIs e Fiagros com a nova taxação",
+   "Como a cobrança de 5% no IR afeta seus rendimentos",
+   "Dicas para entender o impacto da nova regra nos fundos imobiliários"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Economia",
+  "icone": "seta",
+  "fonte": "Suno Notícias",
+  "impacto": "medio",
+  "ordem": 8,
+  "status": "nova",
+  "coletadoEm": "2026-12-11T23:53:04-03:00",
+  "url": "https://www.suno.com.br/noticias/fundos-imobiliarios-taxacao-5-aplicacoes-camara/",
+  "publicadoEm": "2026-12-11T18:01:27-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-11-19"
+ },
+ {
+  "titulo": "Fed ainda precisa elevar juros mais duas ou três vezes, diz diretora",
+  "resumo": "Lisa Cook, diretora do Federal Reserve, afirma que inflação acima de 2% persiste por mais de cinco anos e defende novos aumentos nas taxas.",
+  "fatos": [
+   "Lisa Cook é diretora do Federal Reserve dos EUA.",
+   "Inflação está acima da meta de 2% há mais de cinco anos.",
+   "Fed realizou aumento recente da taxa de juros.",
+   "Cook afirmou mais dois ou três aumentos são necessários.",
+   "Declarações ocorreram após participação em evento em Nova York.",
+   "Data da declaração: 11 de dezembro de 2026.",
+   "O foco principal do Fed é reduzir a inflação."
+  ],
+  "explicacao": [
+   "A diretora do Federal Reserve, Lisa Cook, afirmou em 11 de dezembro de 2026 que os índices de inflação permanecem persistentemente elevados nos EUA, o que motivou o recente aumento da taxa de juros pelo banco central.",
+   "Cook destacou que a inflação está acima da meta de 2% há mais de cinco anos, e por isso o Fed ainda não realizou um aperto monetário suficiente para controlá-la.",
+   "Ela reforçou a necessidade de manter o foco na redução da inflação para garantir a estabilidade econômica, indicando que são necessários mais dois ou três aumentos nas taxas de juros.",
+   "Esse posicionamento mostra que o banco central ainda está em um processo de ajuste gradual e que o combate à inflação continua sendo prioridade para as próximas reuniões."
+  ],
+  "detalhes": [
+   "Declaração divulgada em 11/12/2026 às 19h41.",
+   "Cook participou de evento em Nova York quando falou sobre o tema.",
+   "Fed tem meta oficial de inflação em 2%.",
+   "Inflação está acima dessa meta há mais de cinco anos consecutivos.",
+   "Aperto monetário refere-se ao aumento das taxas de juros para controlar a inflação.",
+   "Aumento recente nas taxas ocorreu nesta semana (referente à data da fala).",
+   "O banco central ainda não considera o aperto monetário suficiente."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Lisa Cook, diretora do Federal Reserve",
+    "oque": "Precisamos reduzir a inflação e ainda faremos mais dois ou três aumentos nos juros."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "semana de 11 de dezembro de",
+    "oque": "Fed realiza aumento recente da taxa de juros."
+   },
+   {
+    "quando": "11 de dezembro de 2026",
+    "oque": "Lisa Cook reafirma necessidade de mais aumentos nas taxas."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Fed",
+    "significado": "Banco central dos Estados Unidos, que define políticas monetárias."
+   },
+   {
+    "termo": "Inflação",
+    "significado": "Aumento generalizado dos preços de bens e serviços."
+   },
+   {
+    "termo": "Aperto monetário",
+    "significado": "Aumento das taxas de juros para conter a inflação."
+   }
+  ],
+  "pergunta": "Como você acha que mais aumentos nos juros do Fed podem impactar seus investimentos?",
+  "tamanhoTexto": 656,
+  "numeros": [
+   {
+    "valor": "2%",
+    "rotulo": "meta oficial de inflação do Fed"
+   },
+   {
+    "valor": "mais de cinco anos",
+    "rotulo": "tempo em que a inflação está acima da meta"
+   },
+   {
+    "valor": "2 a 3",
+    "rotulo": "quantidade de aumentos futuros nas taxas defendidos por Cook"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "2 a 3",
+  "porQueImporta": "A fala de Lisa Cook sinaliza que o Fed ainda está na fase de contenção da inflação, impactando assim juros, crédito e investimentos. Para quem opera, entender esse ciclo ajuda a acompanhar riscos e oportunidades de mercado.",
+  "impactoMercado": "Novos aumentos de juros tendem a valorizar o dólar e pressionar os ativos de risco no curto prazo. Setores endividados podem sentir impacto, enquanto investidores buscam ajustar carteiras ao cenário de juros mais altos.",
+  "entenda": "O Federal Reserve usa a taxa de juros para controlar a inflação: aumentando as taxas, desestimula o consumo e desacelera os preços. Manter a inflação próxima de 2% é meta para garantir a saúde da economia americana.",
+  "observar": "Fique atento às próximas reuniões do Federal Reserve, onde serão decididos novos níveis da taxa de juros e atualizações das projeções econômicas, influenciando o mercado global.",
+  "publico": [
+   "Investidores",
+   "Day traders",
+   "Iniciantes"
+  ],
+  "angulo": "Explicamos por que o Fed ainda precisa elevar juros, ajudando você a entender decisões que impactam juros, câmbio e Bolsa, e mostrando a importância de acompanhar a política monetária.",
+  "gancho": "*Fed* vai subir juros novamente",
+  "ideias": [
+   "Por que o Fed ainda vai aumentar os juros?",
+   "Como a inflação acima da meta influencia o Fed?",
+   "O que significa um aperto monetário para seu bolso?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Juros",
+  "icone": "seta",
+  "fonte": "InfoMoney",
+  "impacto": "medio",
+  "ordem": 9,
+  "status": "nova",
+  "coletadoEm": "2026-12-11T23:53:04-03:00",
+  "url": "https://www.infomoney.com.br/economia/fed-ainda-precisa-elevar-juros-mais-duas-ou-tres-vezes-diz-lisa-cook/",
+  "publicadoEm": "2026-12-11T19:41:20-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-11-20"
+ },
+ {
+  "titulo": "Faturamento da indústria de materiais de construção cai 0,8% em novembro",
+  "resumo": "Setor registrou queda de 0,8% em novembro e retração de 3% no ano. Abramat revisou projeção de retração para 2026, passando de 1,3% para 2,8%.",
+  "fatos": [
+   "Faturamento caiu 0,8% em novembro de 2026 frente a novembro de 2025.",
+   "Queda acumulada no ano de 3% até novembro de 2026.",
+   "Revisão de previsão da Abramat eleva retração para 2,8% em 2026.",
+   "Em 2024, o setor teve alta de 5,5%, única dos últimos cinco anos.",
+   "Materiais de base caíram 2,9% e materiais de acabamento 3,1% no ano.",
+   "Em 2025, o setor recuou 1,2% no faturamento.",
+   "Chuvas intensas no Sul e Sudeste contribuíram para desaceleração recente.",
+   "Mauro Franco é presidente da Abramat."
+  ],
+  "explicacao": [
+   "O faturamento da indústria de materiais de construção recuou 0,8% em novembro de 2026, na comparação com novembro de 2025, segundo dados da Associação Brasileira da Indústria de Materiais de Construção (Abramat). No acumulado do ano, a queda chegou a 3%.",
+   "Essa desaceleração reflete o desempenho fraco do varejo de materiais de construção e dos empreendimentos imobiliários de médio e alto padrão, além da redução geral da atividade da construção civil nos últimos meses, segundo a Abramat.",
+   "De janeiro a novembro, materiais de base tiveram retração de 2,9% no faturamento, enquanto materiais de acabamento caíram 3,1%. Desde 2022, o setor só teve saldo positivo em 2024, com alta de 5,5%.",
+   "Diante desse cenário, a Abramat revisou sua previsão para 2026, aumentando a expectativa de retração do faturamento de 1,3% para 2,8%, esperando agora um ano mais desafiador para o setor."
+  ],
+  "detalhes": [
+   "Dados foram divulgados em 11 de dezembro de 2026.",
+   "Abramat é a Associação Brasileira da Indústria de Materiais de Construção.",
+   "Retração do faturamento indica queda das vendas no varejo e no setor imobiliário.",
+   "Previsão anterior para 2026 era queda de 1,3%, agora ajustada para 2,8%.",
+   "Segmentos do setor que tiveram melhor resultado também desaceleraram.",
+   "Chuvas nas regiões Sul e Sudeste impactaram as operações recentes.",
+   "O faturamento inclui os materiais de base e de acabamento."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Mauro Franco, presidente da Abramat",
+    "oque": "2026 será um ano muito desafiador para a indústria de materiais de construção."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "2022 a 2026",
+    "oque": "Setor só registrou aumento no faturamento em 2024."
+   },
+   {
+    "quando": "2025",
+    "oque": "Ano terminou com queda de 1,2% no faturamento."
+   },
+   {
+    "quando": "Novembro de 2026",
+    "oque": "Faturamento caiu 0,8% em relação ao mesmo mês de 2025."
+   },
+   {
+    "quando": "11 de dezembro de 2026",
+    "oque": "Abramat revisa projeção para o ano de 2026."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Faturamento",
+    "significado": "Total das vendas ou receitas geradas por uma empresa ou setor."
+   },
+   {
+    "termo": "Retração",
+    "significado": "Redução ou queda em atividade econômica ou vendas."
+   },
+   {
+    "termo": "Materiais de acabamento",
+    "significado": "Produtos usados nas fases finais da construção, como revestimentos."
+   }
+  ],
+  "pergunta": "Você já sentiu impacto da crise da construção no seu dia a dia ou investimento?",
+  "tamanhoTexto": 3013,
+  "numeros": [
+   {
+    "valor": "0,8%",
+    "rotulo": "queda do faturamento em novembro de 2026"
+   },
+   {
+    "valor": "3%",
+    "rotulo": "retração do faturamento acumulada em 2026"
+   },
+   {
+    "valor": "2,8%",
+    "rotulo": "nova projeção de queda para 2026"
+   },
+   {
+    "valor": "1,3%",
+    "rotulo": "projeção anterior de queda para 2026"
+   },
+   {
+    "valor": "5,5%",
+    "rotulo": "alta em 2024, única positiva nos últimos cinco anos"
+   },
+   {
+    "valor": "1,2%",
+    "rotulo": "queda em 2025"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "Previsão de retração do faturamento 2026",
+    "antes": "1,3%",
+    "depois": "2,8%"
+   }
+  ],
+  "destaque": "2,8%",
+  "porQueImporta": "Esta retração maior no setor de materiais de construção impacta o mercado financeiro, pois afeta empresas listadas e pode indicar desaceleração econômica. É um sinal relevante para investidores acompanharem os setores de construção e varejo, além dos impactos nas cadeias produtivas associadas.",
+  "impactoMercado": "Com a queda do faturamento e revisão para retração mais alta, setores ligados à construção podem apresentar pior desempenho. Isso pode influenciar índices de ações desses segmentos e afetar expectativas de crescimento, ajudando investidores a ajustar suas estratégias sem apostar em movimentos específicos.",
+  "entenda": "Faturamento é a soma das vendas da indústria em um período, representando a receita bruta. A retração indica menos vendas ou preços menores, refletindo menor atividade do setor. A indústria de materiais de construção é fundamental para a economia, pois depende da demanda da construção civil, ligada a imóveis e infraestrutura.",
+  "observar": "Fique atento aos próximos dados mensais de faturamento, além de indicadores da construção civil e vendas no varejo, para acompanhar se a desaceleração permanece ou se há recuperação no setor.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Empresários"
+  ],
+  "angulo": "A notícia mostra o cenário real do setor de construção, trazendo dados concretos para entender ciclos econômicos e a importância da indústria para o mercado, incentivando a busca por conhecimento em finanças.",
+  "gancho": "*Faturamento* em queda: construção",
+  "ideias": [
+   "O que a queda no faturamento da construção significa para o mercado?",
+   "Como a indústria de materiais influencia a economia e seu bolso",
+   "Abramat revisa previsão: entenda o impacto da desaceleração"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Empresas",
+  "icone": "queda",
+  "fonte": "Valor Econômico",
+  "impacto": "medio",
+  "ordem": 10,
+  "status": "nova",
+  "coletadoEm": "2026-12-11T23:53:04-03:00",
+  "url": "https://valor.globo.com/empresas/noticia/2026/12/11/faturamento-da-industria-de-materiais-de-construcao-tem-nova-queda-e-associacao-atualiza-previsao-para-2026.ghtml",
+  "publicadoEm": "2026-12-11T21:22:51-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-11-21"
+ },
+ {
+  "titulo": "Ministros confirmados e negociações para o governo Lula em 2027",
+  "resumo": "Dois ministros foram confirmados no governo Lula a partir de janeiro de 2027, enquanto outras indicações ainda estão em negociação com partidos aliados e lideranças do Congresso.",
+  "fatos": [
+   "Geraldo Alckmin será ministro da Segurança Pública em 2027 e manterá a vice-presidência.",
+   "Luiz Carlos Trabuco foi confirmado para o Ministério da Fazenda.",
+   "A Esplanada pode chegar a até 41 ministérios com novas pastas.",
+   "Camilo Santana é cotado para comandar a Casa Civil.",
+   "Pedro Lucas Fernandes pode assumir Ministério da Integração e Desenvolvimento Regional.",
+   "Moses Rodrigues é indicado para o Ministério do Turismo.",
+   "Rui Costa deve retornar ao Ministério de Minas e Energia.",
+   "Nomes do PT, PSD, União Brasil, PP e MDB disputam cargos na Esplanada.",
+   "Posse do governo Lula está marcada para 5 de janeiro de 2027.",
+   "Novas definições ministeriais devem sair em dezembro, mas parte pode ficar para janeiro."
+  ],
+  "explicacao": [
+   "O presidente Lula inicia seu quarto mandato em janeiro de 2027 e a composição ministerial ainda está em definição, com negociações entre os partidos aliados e lideranças do Congresso Nacional. O Palácio do Planalto anunciou oficialmente até agora dois ministros.",
+   "Luiz Carlos Trabuco foi nomeado para o Ministério da Fazenda, enquanto Geraldo Alckmin, do PSB, vai assumir o novo Ministério da Segurança Pública, sem deixar o posto de vice-presidente. A criação de novas pastas pode elevar o total de ministérios para até 41.",
+   "Além desses, outros nomes são cotados nos bastidores, como Camilo Santana para a Casa Civil e Pedro Lucas Fernandes para o Ministério da Integração e do Desenvolvimento Regional, mas a maioria das vagas ainda depende de definição.",
+   "A expectativa é que mais indicações sejam divulgadas ainda em dezembro, porém algumas podem ser confirmadas apenas próximo à posse, em 5 de janeiro de 2027, buscando ampliar a base de apoio governamental junto ao Legislativo."
+  ],
+  "detalhes": [
+   "Luiz Carlos Trabuco e Geraldo Alckmin foram os únicos ministros oficialmente anunciados até 11 de dezembro de 2026.",
+   "O novo Ministério da Segurança Pública será criado no governo Lula a partir de 2027.",
+   "O total de ministérios pode aumentar dos atuais 38 para até 40 ou 41.",
+   "A distribuição dos ministérios envolve partidos como MDB, PSD, PP, Republicanos e União Brasil.",
+   "Camilo Santana foi ex-ministro da Educação e senador pelo PT do Ceará.",
+   "Pedro Lucas Fernandes é líder do União Brasil na Câmara dos Deputados.",
+   "Algumas pastas ainda estão abertas e dependem de negociações para definições oficiais."
+  ],
+  "declaracoes": [],
+  "cronologia": [
+   {
+    "quando": "11 de dezembro de 2026",
+    "oque": "Anúncio oficial dos primeiros ministros para o governo Lula 2027"
+   },
+   {
+    "quando": "5 de janeiro de 2027",
+    "oque": "Posse do quarto mandato presidencial de Lula"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Esplanada",
+    "significado": "Conjunto de ministérios do governo federal"
+   },
+   {
+    "termo": "Casa Civil",
+    "significado": "Ministério que coordena a política e administração do governo"
+   },
+   {
+    "termo": "Ministério da Fazenda",
+    "significado": "Pasta responsável pela política econômica e fiscal"
+   }
+  ],
+  "pergunta": "Qual pasta você acha mais estratégica para a economia no próximo governo?",
+  "tamanhoTexto": 3809,
+  "numeros": [
+   {
+    "valor": "38",
+    "rotulo": "Ministérios atuais"
+   },
+   {
+    "valor": "40 ou 41",
+    "rotulo": "Possível número de ministérios em 2027"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "2 ministros confirmados",
+  "porQueImporta": "A composição ministerial indica como o governo Lula estruturará suas políticas e base política. Entender as confirmações e negociações ajuda investidores a avaliar a estabilidade política e possíveis impactos nas áreas econômicas relacionadas aos ministérios chave.",
+  "impactoMercado": "Definições ministeriais influenciam decisões de investidores, especialmente se envolvem Fazenda, Energia e Segurança Pública, setores diretamente relacionados a políticas econômicas e regulatórias. A ampliação dos ministérios também pode afetar a alocação de recursos públicos.",
+  "entenda": "O ministério é o núcleo do governo responsável por executar políticas públicas. A distribuição dessas pastas entre partidos aliados ajuda a garantir apoio político para aprovar leis e implementar o plano do governo. A confirmação de ministros é parte essencial para a estabilidade administrativa.",
+  "observar": "Acompanhe anúncios oficiais até o fim de dezembro e próximos à posse em janeiro. Mudanças na composição ministerial podem ocorrer até pouco antes de 5 de janeiro de 2027.",
+  "publico": [
+   "Investidores",
+   "Iniciantes",
+   "Empresários"
+  ],
+  "angulo": "Essa notícia ajuda quem quer entender como se estrutura um governo e por que a escolha dos ministros impacta os setores econômicos. Conhecer as negociações políticas amplia a compreensão do funcionamento do mercado e mostra o papel da faculdade para",
+  "gancho": "*Ministros* para 2027",
+  "ideias": [
+   "Ministros já confirmados no governo Lula 2027",
+   "Como serão distribuídos os ministérios no próximo governo?",
+   "A importância da Esplanada nos rumos da economia brasileira"
+  ],
+  "formatos": [
+   "Carrossel"
+  ],
+  "categoria": "Política monetária",
+  "icone": "alvo",
+  "fonte": "Exame",
+  "impacto": "medio",
+  "ordem": 11,
+  "status": "nova",
+  "coletadoEm": "2026-12-11T23:53:04-03:00",
+  "url": "https://exame.com/esferabrasil/quais-sao-os-ministros-confirmados-para-o-quarto-mandato-de-lula/",
+  "publicadoEm": "2026-12-11T16:44:53-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-11-22"
+ },
+ {
+  "titulo": "IPCA de novembro registra alta de 0,36% impulsionada por alimentos",
+  "resumo": "Inflação oficial em novembro foi de 0,36%, acumulando 4,82% em 12 meses, acima do teto da meta de 4,5%. Alimentos, especialmente tomate e leite longa vida, foram os principais responsáveis pelo aumento.",
+  "fatos": [
+   "IPCA de novembro ficou em 0,36%, conforme IBGE.",
+   "Inflação acumulada em 12 meses atinge 4,82%.",
+   "Meta do governo para inflação é 3% com tolerância até 4,5%.",
+   "Alimentos e bebidas subiram 1,70% em novembro.",
+   "Tomate acumula alta de 172,04% em 2026.",
+   "Leite longa vida subiu 1,15% em novembro.",
+   "Selic está mantida em 13,75% pelo Banco Central.",
+   "Quatro dos nove grupos monitorados tiveram alta em novembro.",
+   "58% dos 377 produtos pesquisados tiveram aumento de preço."
+  ],
+  "explicacao": [
+   "O IPCA de novembro, índice oficial de inflação, atingiu 0,36%, puxado pela maior alta nos preços dos alimentos em mais de quatro anos, segundo dados do IBGE divulgados em 11 de novembro de 2026.",
+   "Essa alta foi impulsionada por fatores climáticos, como excesso de chuvas e calor que atrasaram a maturação do tomate, principal produto a pressionar preços, com alta acumulada de 172,04% no ano, além da redução na oferta de carnes.",
+   "Com esse resultado, o IPCA acumulado em 12 meses chega a 4,82%, ficando acima do teto da meta estipulada pelo governo, que é de 4,5%, configurando o terceiro mês consecutivo acima do limite.",
+   "Para o índice fechar 2026 dentro da meta, a inflação de dezembro precisaria ficar em no máximo 0,03%, cenário difícil devido ao impacto contínuo dos alimentos e o aquecimento econômico ainda presente."
+  ],
+  "detalhes": [
+   "Os dados foram divulgados pelo Instituto Brasileiro de Geografia e Estatística (IBGE) em 11 de novembro de 2026.",
+   "A inflação acumulada ultrapassa o teto da meta do Conselho Monetário Nacional, que é 4,5%, já pelo terceiro mês consecutivo.",
+   "O IBGE calcula o IPCA com levantamento de preços em 16 capitais e metropolitanas brasileiras.",
+   "A inflação em alimentação no domicílio ficou em 2,01%, enquanto fora aumentou 0,91%.",
+   "Grupos como artigos de residência e saúde registraram deflação, influenciados por promoções de Black Friday.",
+   "A manutenção da Selic em 13,75% indica preocupação do Banco Central com a inflação persistente.",
+   "O fenômeno climático El Niño é apontado como uma das causas das pressões nos preços dos alimentos."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Fernando Gonçalves, gerente da pesquisa do IBGE",
+    "oque": "A inflação do tomate é causada por chuvas e calor em excesso, atrasando sua maturação e reduzindo a oferta."
+   },
+   {
+    "quem": "Fernando Gonçalves, gerente da pesquisa do IBGE",
+    "oque": "Para o IPCA fechar 2026 dentro da meta, a inflação de dezembro precisa ser no máximo 0,03%."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "7 de novembro de 2026",
+    "oque": "Relatório Focus projetava inflação de 0,36% para novembro."
+   },
+   {
+    "quando": "11 de novembro de 2026",
+    "oque": "IBGE divulgou IPCA de 0,36% para novembro."
+   },
+   {
+    "quando": "Setembro de 2025",
+    "oque": "Última vez que o acumulado anual passou de 5%, com 5,17%."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "IPCA",
+    "significado": "Índice oficial que mede a inflação para famílias brasileiras"
+   },
+   {
+    "termo": "Selic",
+    "significado": "Taxa básica de juros usada para controlar a inflação"
+   },
+   {
+    "termo": "Meta de inflação",
+    "significado": "Intervalo estabelecido para a inflação anual aceitável pelo governo"
+   }
+  ],
+  "pergunta": "Como o aumento dos preços dos alimentos impacta seu cotidiano e investimentos?",
+  "tamanhoTexto": 5479,
+  "numeros": [
+   {
+    "valor": "0,36%",
+    "rotulo": "IPCA oficial de novembro"
+   },
+   {
+    "valor": "4,82%",
+    "rotulo": "Acumulado do IPCA em 12 meses"
+   },
+   {
+    "valor": "4,5%",
+    "rotulo": "Teto da meta anual de inflação"
+   },
+   {
+    "valor": "1,70%",
+    "rotulo": "Alta do grupo alimentação e bebidas em novembro"
+   },
+   {
+    "valor": "172,04%",
+    "rotulo": "Alta acumulada do tomate em 2026"
+   },
+   {
+    "valor": "13,75%",
+    "rotulo": "Taxa Selic mantida pelo BC"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "Acumulado do IPCA em 12 meses",
+    "antes": "4,63% em outubro de 2026",
+    "depois": "4,82% em novembro de 2026"
+   }
+  ],
+  "destaque": "4,82%",
+  "porQueImporta": "A inflação acumulada acima do teto da meta influencia os juros e o custo de vida, afetando decisões de investidores e operadores que buscam entender o cenário econômico e seus impactos diretos nos preços de bens e serviços, além das estratégias do Banco Central.",
+  "impactoMercado": "A persistência da inflação acima da meta mantém a Selic elevada, influenciando o custo do crédito e o desempenho de setores como alimentação e transporte. Investidores devem acompanhar esses indicadores para avaliar o efeito nas taxas de juros e no comportamento do consumidor.",
+  "entenda": "O IPCA mede a variação média de preços que impacta famílias com renda de até 40 salários mínimos. Ele reflete a inflação oficial usada pelo governo para definir políticas econômicas, como a taxa Selic, que busca controlar o aumento dos preços e preservar o poder de compra.",
+  "observar": "Fique atento à inflação de dezembro e à próxima ata do Banco Central, que indicarão a direção da política de juros diante da inflação persistente e dos impactos climáticos nos preços dos alimentos.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders",
+   "CLT"
+  ],
+  "angulo": "Explicamos como a inflação oficial afeta o mercado e suas decisões, mostrando a importância de entender preços e juros para operar de forma consciente na bolsa e na renda fixa com conteúdos simples e práticos.",
+  "gancho": "*Inflação* em alta: entenda o IPCA",
+  "ideias": [
+   "Como os alimentos pressionam a inflação no Brasil",
+   "O que significa o IPCA para seu dinheiro",
+   "Selic e inflação: qual a relação para investidores"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Inflação",
+  "icone": "seta",
+  "fonte": "Bora Investir (B3)",
+  "impacto": "medio",
+  "ordem": 12,
+  "status": "nova",
+  "coletadoEm": "2026-12-11T23:53:04-03:00",
+  "url": "https://borainvestir.b3.com.br/noticias/ipca-inflacao-oficial-fica-em-036-em-novembro-puxada-por-alimentos/",
+  "publicadoEm": "2026-12-11T11:17:09-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-11-23"
+ },
+ {
+  "titulo": "Tomate, cebola e carnes elevam preços de alimentos em novembro",
+  "resumo": "O IPCA subiu 0,36% em novembro, puxado pela alta de 1,70% em Alimentação e Bebidas, maior desde abril de 2022. Tomate disparou 43,36%, cebola 18,40% e carnes 3,54%.",
+  "fatos": [
+   "IPCA subiu 0,36% em novembro",
+   "Alimentação e bebidas avançou 1,70% no mês",
+   "Tomate teve alta de 43,36%",
+   "Cebola subiu 18,40%",
+   "Carnes subiram 3,54%",
+   "Alimentos para consumo em casa ficaram 2,01% mais caros",
+   "Alimentos fora do domicílio subiram 0,91%",
+   "Leite longa vida caiu 2,81%",
+   "Café moído caiu 1,82%",
+   "No acumulado do ano, IPCA chegou a 4,47%"
+  ],
+  "explicacao": [
+   "Em novembro, o Índice Nacional de Preços ao Consumidor Amplo (IPCA) teve aumento de 0,36%, segundo o IBGE, refletindo uma inflação acelerada principalmente no grupo de Alimentação e Bebidas, que cresceu 1,70%, maior taxa desde abril de 2022.",
+   "Esse avanço nos preços foi impulsionado principalmente pelo tomate, com alta de 43,36%, e pela cebola, que subiu 18,40%. Para esses produtos, o principal motivo foi a redução da oferta causadas por chuvas intensas e as dificuldades na produção, agravadas por preços baixos no início do ano que desestimularam o plantio.",
+   "As carnes registraram aumento de 3,54%, devido a menos animais disponíveis para abate, o aumento nas exportações e maior demanda interna na época das festas de final de ano. Produtores estão retendo fêmeas para reprodução, reduzindo ainda mais a oferta de boi para abate.",
+   "Esse cenário sinaliza que os preços de alimentos essenciais para o consumo doméstico continuam pressionados, com expectativa de acomodação em alguns produtos como tomate e cebola, mas com tendência de alta sustentada nos preços das carnes nos próximos meses."
+  ],
+  "detalhes": [
+   "Dados divulgados em 11 de novembro pelo IBGE",
+   "Alta do grupo Alimentação e Bebidas foi a maior desde abril de 2022",
+   "Chuvas intensas prejudicaram lavouras de tomate e cebola",
+   "Preços baixos no começo do ano desestimularam plantio de tomate e cebola",
+   "Oferta de tomate no atacado caiu entre 30% e 35%",
+   "Produtores retêm fêmeas para reprodução, provocando menos abates",
+   "Demanda por carne aumenta no fim do ano, pressionando preços"
+  ],
+  "declaracoes": [
+   {
+    "quem": "Thiago Oliveira, economista da Ceagesp",
+    "oque": "Preços baixos e chuvas acima da média reduziram oferta de tomate e cebola"
+   },
+   {
+    "quem": "Felippe Serigati, economista da FGV",
+    "oque": "Retenção de fêmeas e alta demanda elevam preços da carne e devem manter alta"
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "abril de 2022",
+    "oque": "Grupo Alimentação e Bebidas teve alta de 2,06%, maior anterior à de novembro de 2023"
+   },
+   {
+    "quando": "início de 2023",
+    "oque": "Preços baixos desestimularam plantio de tomate e cebola"
+   },
+   {
+    "quando": "novembro de 2023",
+    "oque": "IPCA subiu 0,36% com alta em alimentos puxada por tomate, cebola e carnes"
+   },
+   {
+    "quando": "próximos meses de 2023",
+    "oque": "Expectativa de normalização da oferta de cebola com safra de Santa Catarina"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "IPCA",
+    "significado": "índice oficial que mede a inflação no Brasil"
+   },
+   {
+    "termo": "Inflação",
+    "significado": "aumento generalizado dos preços na economia"
+   },
+   {
+    "termo": "Oferta",
+    "significado": "quantidade disponível de um produto para venda"
+   }
+  ],
+  "pergunta": "Você sentiu no bolso a alta do preço do tomate e da carne este mês?",
+  "tamanhoTexto": 5100,
+  "numeros": [
+   {
+    "valor": "0,36%",
+    "rotulo": "alta do IPCA em novembro"
+   },
+   {
+    "valor": "1,70%",
+    "rotulo": "alta da categoria Alimentação e Bebidas em novembro"
+   },
+   {
+    "valor": "43,36%",
+    "rotulo": "alta do preço do tomate em novembro"
+   },
+   {
+    "valor": "18,40%",
+    "rotulo": "alta do preço da cebola em novembro"
+   },
+   {
+    "valor": "3,54%",
+    "rotulo": "alta do preço das carnes em novembro"
+   },
+   {
+    "valor": "4,47%",
+    "rotulo": "IPCA acumulado no ano até novembro"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "Alimentação e Bebidas",
+    "antes": "0,14% em outubro",
+    "depois": "1,70% em novembro"
+   }
+  ],
+  "destaque": "43,36% alta no",
+  "porQueImporta": "A alta nos preços de alimentos essenciais impacta diretamente o custo de vida, principalmente para quem faz compras para consumo diário. Para investidores e operadores, entender os fatores que influenciam esses aumentos ajuda a interpretar a inflação e possíveis mudanças na política econômica.",
+  "impactoMercado": "A pressão nos preços de alimentos pode levar a reajustes em setores ligados ao consumo e logística e influenciar decisões de política monetária. A alta nas carnes, por exemplo, pode afetar as ações de frigoríficos e influenciar a inflação geral, impactando juros e dólar.",
+  "entenda": "O IPCA é o índice oficial que mede a inflação no Brasil, refletindo a variação dos preços de bens e serviços. Quando alimentos e bebidas sobem forte, como no caso de tomate e carne, isso pressiona a inflação, o que pode levar o Banco Central a ajustar os juros para controlar os preços.",
+  "observar": "Acompanhe os dados de inflação e oferta no início de dezembro, além da safra de cebola em Santa Catarina, que deve impactar os preços. Fique de olho em notícias de chuvas e clima, pois afetam diretamente a produção agrícola.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "CLT"
+  ],
+  "angulo": "Explicar as causas da alta dos alimentos ajuda quem quer entender como fatores climáticos e decisões dos produtores influenciam a inflação e o mercado, mostrando a importância de acompanhar dados econômicos no dia a dia.",
+  "gancho": "*Inflação* alimentos *preços*",
+  "ideias": [
+   "Por que o preço do tomate disparou em 2023?",
+   "Impacto da alta das carnes no bolso e na inflação",
+   "Entenda o que influenciou a inflação de novembro"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "categoria": "Inflação",
+  "icone": "seta",
+  "fonte": "G1 Economia",
+  "impacto": "medio",
+  "ordem": 13,
+  "status": "nova",
+  "coletadoEm": "2026-12-11T23:53:04-03:00",
+  "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/11/alimentos-preco-carne.ghtml",
+  "publicadoEm": "2026-12-11T09:52:20-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-11-24"
+ },
+ {
+  "titulo": "Cenário global complica ajuste fiscal do Brasil, dizem economistas",
+  "resumo": "Economistas Mansueto Almeida e Rodrigo Azevedo divergem sobre o ajuste fiscal brasileiro. Ambiente externo mais desafiador pode dificultar a redução do déficit e dos juros em 2024.",
+  "fatos": [
+   "IV Seminário FGV IBRE aconteceu em 11/12/2023 no Rio",
+   "Almeida é economista-chefe do BTG Pactual e ex-secretário do Tesouro",
+   "Deficit primário caiu de 2,4% do PIB em 2023 para 0,5% em 2024",
+   "Dívida bruta subiu de 71,7% para 83,7% do PIB no mandato",
+   "Juro real da NTN-B oscilou entre 7% e 8% desde 2024",
+   "Dólar terminou 2024 cotado a R$ 6,20",
+   "Selic real pode permanecer mais alta devido a juro global",
+   "PEC do gasto limita crescimento real do gasto a 1,8%, mas teto efetivo é cerca de 2,3%",
+   "92% da despesa pública é obrigatória",
+   "Projeções indicam mais incerteza e possível mini crise fiscal similar a 2015"
+  ],
+  "explicacao": [
+   "No IV Seminário de Análise Conjuntural do FGV IBRE, em 11/12/2023, os economistas Mansueto Almeida (BTG Pactual) e Rodrigo Azevedo (Ibiuna Investimentos) debateram o desafio fiscal brasileiro frente ao cenário global. Almeida destaca que resolver o problema fiscal não é tão difícil, enquanto Azevedo alerta para um ambiente externo mais complexo.",
+   "Almeida lembra que o arcabouço fiscal anunciado em abril de 2023 teve boa recepção, com juro real da NTN-B longa em 5,3% em agosto de 2023. Porém, em 2024, programas fora da regra fiscal aumentaram o juro real para cerca de 8%, e a dívida bruta subiu para 83,7% do PIB, mesmo com o déficit primário caindo de 2,4% para 0,5%.",
+   "Azevedo pondera que o juro real global está em alta devido a fatores como o aumento das dívidas públicas pandêmicas e investimentos em inteligência artificial. Com a Selic projetada mais alta e menor diferencial em relação ao juro americano, a queda dos juros brasileiros terá limites, dificultando o ajuste rápido.",
+   "Ambos concordam que o déficit nominal ainda está elevado, e o atraso no ajuste fiscal exigirá mais esforço para reduzir os juros reais, que hoje oscilam entre 7% e 8%, o que impacta o custo da dívida e as expectativas do mercado."
+  ],
+  "detalhes": [
+   "Evento realizado na sede da FGV no Rio de Janeiro",
+   "Almeida citou que o mercado reagiu bem ao arcabouço fiscal em 2023, com queda do juro real",
+   "Em 2024, pressão sobre déficits e juros gerou reversão dessa melhora",
+   "Rodrigo Azevedo destaca o cenário global de juros maiores por fatores mundiais",
+   "O avanço microeconômico (concessões e saneamento) é positivo, mas gasto público cresce forte",
+   "O pacote fiscal recente não muda muito cenário fiscal brasileiro",
+   "Economista destaca que o crescimento do gasto real não pode ser zero para o ajuste ser suficiente"
+  ],
+  "declaracoes": [
+   {
+    "quem": "Mansueto Almeida, economista-chefe do BTG Pactual",
+    "oque": "Resolver o problema fiscal brasileiro não é tão difícil tecnicamente"
+   },
+   {
+    "quem": "Rodrigo Azevedo, ex-diretor do Banco Central",
+    "oque": "Ambiente externo tornará o ajuste fiscal mais árduo nos próximos anos"
+   },
+   {
+    "quem": "Rodrigo Azevedo",
+    "oque": "Juro real global mais alto veio para ficar, entre 2% e 4%"
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "abril de 2023",
+    "oque": "Anúncio do arcabouço fiscal com boa aceitação pelo mercado"
+   },
+   {
+    "quando": "agosto de 2023",
+    "oque": "Juro real da NTN-B longa chegou a 5,3%"
+   },
+   {
+    "quando": "2024",
+    "oque": "Juro real sobe para 8% e dólar fecha em R$ 6,20"
+   },
+   {
+    "quando": "11/12/2023",
+    "oque": "Seminário FGV IBRE com apresentações de Almeida e Azevedo"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Déficit Primário",
+    "significado": "Saldo negativo das contas públicas excluindo o pagamento de juros da dívida"
+   },
+   {
+    "termo": "Dívida Bruta",
+    "significado": "Total das dívidas do governo em proporção ao PIB"
+   },
+   {
+    "termo": "NTN-B",
+    "significado": "Título público que paga juros reais indexados à inflação"
+   }
+  ],
+  "pergunta": "Como você acha que a alta dos juros globais vai impactar a economia brasileira?",
+  "tamanhoTexto": 5199,
+  "numeros": [
+   {
+    "valor": "2,4%",
+    "rotulo": "Déficit primário em 2023"
+   },
+   {
+    "valor": "0,5%",
+    "rotulo": "Déficit primário estimado para 2024"
+   },
+   {
+    "valor": "8,8%",
+    "rotulo": "Déficit nominal em 2023"
+   },
+   {
+    "valor": "9,4%",
+    "rotulo": "Déficit nominal em 12 meses até 2024"
+   },
+   {
+    "valor": "71,7%",
+    "rotulo": "Dívida bruta em % do PIB no início do mandato"
+   },
+   {
+    "valor": "83,7%",
+    "rotulo": "Dívida bruta em % do PIB em 2024"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "83,7% do PIB",
+  "porQueImporta": "O elevado endividamento e o aumento dos juros reais impactam diretamente o custo da dívida pública e as condições para o financiamento do governo, que refletem no ambiente para investimentos e na estabilidade econômica essencial para investidores e operadores.",
+  "impactoMercado": "A alta dos juros reais e a incerteza sobre o ajuste fiscal podem afetar os ativos de renda fixa, o câmbio e a confiança do mercado, influenciando setores sensíveis à política monetária e fiscal, sem garantir previsões, apenas indicando maior risco e volatilidade.",
+  "entenda": "Déficit primário é o gasto do governo menos as receitas, sem contar os juros da dívida. Déficit nominal inclui esses juros. Quanto maior o déficit e a dívida, maior chance de juros subirem, afetando os custos do governo e o mercado financeiro.",
+  "observar": "Acompanhe os próximos dados fiscais e decisões do Banco Central, especialmente projeções do PIB e IPCA para 2027-2028, e eventuais medidas de ajuste fiscal ou mudanças na política monetária.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders"
+  ],
+  "angulo": "Explicar como fatores globais complicam o ajuste fiscal brasileiro ajuda quem quer entender riscos macroeconômicos, mostrando a importância da faculdade para compreender decisões que influenciam os mercados.",
+  "gancho": "Ajuste fiscal e juros em alta",
+  "ideias": [
+   "Por que o déficit nominal preocupa investidores em 2024?",
+   "Como o cenário global muda a estratégia fiscal do Brasil?",
+   "O que o juro real da NTN-B revela sobre a confiança do mercado?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Economia",
+  "icone": "grafico",
+  "fonte": "Estadão Economia",
+  "impacto": "medio",
+  "ordem": 14,
+  "status": "nova",
+  "coletadoEm": "2026-12-11T23:53:04-03:00",
+  "url": "https://www.estadao.com.br/economia/fernando-dantas/cenario-global-eleva-a-barra-para-o-ajuste-fiscal-brasileiro/",
+  "publicadoEm": "2026-12-11T19:30:12-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-11-25"
+ },
+ {
+  "titulo": "Ibovespa cai 13 mil pontos em dezembro; Petrobras (PETR4) recua 4%",
+  "resumo": "Ibovespa fechou a 165.174,38 pontos no dia 11, com baixa semanal de 3% e queda acumulada de 13 mil pontos em dezembro. Petrobras (PETR4) sofreu uma queda de 4% em meio ao cenário econômico negativo.",
+  "fatos": [
+   "Ibovespa caiu 0,24% em 11 de dezembro, fechando nos 165.174,38 pontos",
+   "Índice acumulou queda de 3% na semana encerrada em 11 de dezembro",
+   "Na parcial de dezembro, Ibovespa perdeu mais de 13 mil pontos desde novembro",
+   "Petrobras (PETR4) teve queda de 4% na mesma semana",
+   "IPCA de novembro ficou próximo das expectativas do mercado",
+   "Pressão nos preços dos alimentos foi impactada pelo El Niño",
+   "Média dos núcleos de inflação subiu 0,19% em novembro",
+   "Acumulado de 12 meses da inflação de núcleos caiu de 4,51% para 4,46%",
+   "IBC-Br de outubro mostrou crescimento abaixo do esperado",
+   "Pacote fiscal divulgado no Congresso perdeu força e não recuperou confiança"
+  ],
+  "explicacao": [
+   "Na sexta-feira, 11 de dezembro, o Ibovespa encerrou em queda de 0,24%, aos 165.174,38 pontos, refletindo uma semana negativa de 3% e um recuo de mais de 13 mil pontos desde o final de novembro. A Petrobras (PETR4) caiu 4% no mesmo período.",
+   "Esse desempenho é influenciado por fatores como inflação persistente, atividade econômica fraca e incertezas sobre a dívida pública. O IPCA de novembro confirmou pressões, principalmente nos preços dos alimentos, alinhadas ao fenômeno El Niño.",
+   "A prévia do PIB, medida pelo IBC-Br de outubro, também ficou aquém do esperado, mantendo o temor de expansão econômica limitada ou recessão técnica. Além disso, o pacote fiscal aprovado falhou em restaurar a confiança dos investidores.",
+   "Para os próximos passos, o mercado brasileiro segue cauteloso em dezembro, com atenção a dados econômicos, evolução da dívida pública e respostas do governo às medidas fiscais, fatores decisivos para o rumo do Ibovespa em 2027."
+  ],
+  "detalhes": [
+   "Fechamento do Ibovespa em 11 de dezembro foi em 165.174,38 pontos",
+   "Queda semanal do Ibovespa foi de 3% na semana até 11/12",
+   "Perda acumulada no mês é superior a 13 mil pontos desde fim de novembro",
+   "Petrobras (PETR4) despencou 4% na mesma cotação e momento",
+   "IPCA de novembro refletiu pressões principalmente em alimentos por El Niño",
+   "Núcleos de inflação tiveram alta mensal, mas desaceleração no acumulado anual",
+   "IBC-Br, prévia do PIB, indicou crescimento abaixo das expectativas de outubro"
+  ],
+  "declaracoes": [],
+  "cronologia": [
+   {
+    "quando": "11 de dezembro de 2026",
+    "oque": "Ibovespa fechou em queda, com perda semanal e queda acumulada significativa"
+   },
+   {
+    "quando": "Novembro de 2026",
+    "oque": "Cálculo do IPCA e núcleos de inflação com pressões e leve desaceleração"
+   },
+   {
+    "quando": "Outubro de 2026",
+    "oque": "IBC-Br mostrou crescimento econômico abaixo do esperado"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Ibovespa",
+    "significado": "Índice que representa o desempenho das ações mais negociadas na Bolsa brasileira"
+   },
+   {
+    "termo": "IPCA",
+    "significado": "Índice oficial que mede a inflação no Brasil"
+   },
+   {
+    "termo": "Núcleos de inflação",
+    "significado": "Medida que mostra a inflação sem preços voláteis como alimentos e energia"
+   }
+  ],
+  "pergunta": "Como você avalia o impacto da queda do Ibovespa para seus investimentos?",
+  "tamanhoTexto": 1533,
+  "numeros": [
+   {
+    "valor": "165.174,38",
+    "rotulo": "fechamento do Ibovespa em 11 de dezembro"
+   },
+   {
+    "valor": "-0,24%",
+    "rotulo": "queda do Ibovespa em 11 de dezembro"
+   },
+   {
+    "valor": "-3%",
+    "rotulo": "queda semanal do Ibovespa"
+   },
+   {
+    "valor": "-4%",
+    "rotulo": "queda da Petrobras (PETR4)"
+   },
+   {
+    "valor": "0,19%",
+    "rotulo": "alta mensal média dos núcleos da inflação"
+   },
+   {
+    "valor": "4,46%",
+    "rotulo": "acumulado em 12 meses dos núcleos de inflação"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "Acumulado 12 meses dos núcleos de inflação",
+    "antes": "4,51%",
+    "depois": "4,46%"
+   }
+  ],
+  "destaque": "queda de 13",
+  "porQueImporta": "A queda do Ibovespa e a desvalorização da Petrobras mostram os efeitos diretos da inflação alta, crescimento econômico baixo e dúvidas fiscais sobre os investimentos no Brasil. Entender esses movimentos ajuda investidores e traders a avaliar riscos e ajustar estratégias conforme o cenário econômico.",
+  "impactoMercado": "O desempenho do Ibovespa e da Petrobras pode afetar setores ligados a commodities e energia. A incerteza fiscal e a inflação resistente pressionam juros e refletem na confiança do mercado, influenciando decisões em renda variável e renda fixa para o início de 2027.",
+  "entenda": "O Ibovespa é o principal índice da bolsa brasileira, que mede a performance das ações mais negociadas. Quando ele cai, significa que os preços das ações dessas empresas estão ficando menores, refletindo pessimismo econômico. A inflação alta eleva custos e reduz consumo, afetando empresas e investidores.",
+  "observar": "Fique atento ao resultado do IPCA de dezembro, decisões fiscais do governo e dados do IBC-Br nas próximas semanas para entender o rumo do mercado em 2027.",
+  "publico": [
+   "Iniciantes",
+   "Day traders",
+   "Investidores",
+   "CLT"
+  ],
+  "angulo": "Explicamos o desempenho do Ibovespa e sua relação com inflação e política fiscal para ajudar a entender o cenário e potencial impacto no mercado de ações e Petrobras.",
+  "gancho": "*Ibovespa* em queda forte",
+  "ideias": [
+   "O que derrubou o Ibovespa em dezembro?",
+   "Petrobras cai 4%: entenda o que diz o mercado",
+   "Inflação resistente e pacote fiscal: impacto na Bolsa"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "categoria": "Bolsa",
+  "icone": "queda",
+  "fonte": "Suno Notícias",
+  "impacto": "medio",
+  "ordem": 15,
+  "status": "nova",
+  "coletadoEm": "2026-12-11T23:53:04-03:00",
+  "url": "https://www.suno.com.br/noticias/ibovespa-hoje-11-dezembro-queda-semanal-petrobras/",
+  "publicadoEm": "2026-12-11T18:59:50-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-11-26"
+ },
+ {
+  "titulo": "China compra 351 mil toneladas de sorgo dos EUA, maior em 11 meses",
+  "resumo": "O USDA confirmou venda privada de 351 mil toneladas de sorgo dos EUA para China, maior desde há 11 meses. A ação ocorre antes da cúpula do G20, entre os presidentes Donald Trump e Xi Jinping.",
+  "fatos": [
+   "USDA confirmou venda privada de 351 mil toneladas métricas de sorgo para China.",
+   "É a maior venda para China em pelo menos 11 meses.",
+   "Cúpula do G20 ocorrerá em Miami na próxima semana, com reunião entre Trump e Xi Jinping.",
+   "China aplicou tarifa retaliatória de 10% sobre sorgo dos EUA desde 2022.",
+   "China representa quase 80% das exportações americanas de sorgo historicamente.",
+   "USDA reduziu previsão de exportações americanas para 2,7 milhões de toneladas na safra 2026/27.",
+   "Exportações de sorgo dos EUA foram 8,9 milhões de toneladas em 2014/15.",
+   "Brasil deve exportar cerca de 3 milhões de toneladas de sorgo para China em 2026.",
+   "Analista StoneX vê compra dos EUA como gesto político pré-G20.",
+   "Produtores americanos veem compra como sinal positivo para plantio de 2027."
+  ],
+  "explicacao": [
+   "O Departamento de Agricultura dos EUA (USDA) anunciou a venda de 351 mil toneladas métricas de sorgo dos EUA para a China. É a maior venda ao maior importador mundial deste cereal em pelo menos 11 meses, confirmada na sexta-feira antes da cúpula do G20 em Miami.",
+   "A compra vem depois de meses em que a China interrompeu as compras de sorgo dos EUA por conta das tarifas comerciais mútuas impostas desde o ano passado. A tarifa chinesa de 10% sobre sorgo dos EUA ainda está em vigor, o que reduziu o volume das exportações americanas, que também enfrentam concorrência do Brasil e outros países.",
+   "O sorgo é cultivado principalmente nas Planícies Americanas, usado em ração, etanol e na bebida chinesa baijiu. A retomada da compra americana é vista como uma possível demonstração de boa vontade antes da reunião do G20 entre Trump e Xi Jinping, e pode influenciar o planejamento dos agricultores quanto ao plantio de 2027.",
+   "Com a venda, o USDA ainda revisou para baixo sua projeção de exportação de sorgo norte-americano para 2026/27, para 2,7 milhões de toneladas. O Brasil ganhou espaço vendendo cerca de 3 milhões de toneladas para a China, mas este pedido dos EUA traz esperança para o setor nacional."
+  ],
+  "detalhes": [
+   "Quem: USDA e National Sorghum Producers, com apoio do analista Mike Castle da StoneX.",
+   "Quanto: 351 mil toneladas métricas de sorgo norte-americano.",
+   "Quando: anúncio em sexta-feira, antes da cúpula do G20 na próxima semana.",
+   "Onde: compra entre EUA e China, com Brasil competindo no mercado chinês.",
+   "Como: compra privada oficial confirmada pelo USDA.",
+   "Contexto: interrupção dos negócios após tarifas de 2022; China retomou compras em volume menor.",
+   "Comparação: exportações americanas caíram de pico de 8,9 milhões (2014/15) para previsão de 2,7 milhões (2026/27)."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Mike Castle, analista da StoneX",
+    "oque": "Compra parece motivada politicamente como demonstração de boa vontade antes do G20."
+   },
+   {
+    "quem": "Garrett Love, presidente da National Sorghum Producers",
+    "oque": "Pedido de quase 14 milhões de bushels é grande e o momento excelente."
+   },
+   {
+    "quem": "Wayne Cleveland, diretor executivo da Texas Grain Sorghum Producers",
+    "oque": "Compra provavelmente vai incentivar maior plantio de sorgo em 2027."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "Sexta-feira anterior ao G20",
+    "oque": "USDA confirmou venda privada de sorgo à China."
+   },
+   {
+    "quando": "Ano passado",
+    "oque": "China suspendeu importações de sorgo americano após tarifas comerciais."
+   },
+   {
+    "quando": "Agosto de 2026",
+    "oque": "Cofco do Brasil despachou primeira carga grande de sorgo para China."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Sorgo",
+    "significado": "Cereal usado em ração, etanol e bebidas, resistente à seca."
+   },
+   {
+    "termo": "Tarifa retaliatória",
+    "significado": "Imposto aplicado em resposta a tarifas de outro país."
+   },
+   {
+    "termo": "Exportação",
+    "significado": "Venda de produtos para outros países."
+   }
+  ],
+  "pergunta": "Você acha que essa compra sinaliza melhora nas relações comerciais EUA-China?",
+  "tamanhoTexto": 5088,
+  "numeros": [
+   {
+    "valor": "351.000",
+    "rotulo": "toneladas métricas de sorgo vendidas para China"
+   },
+   {
+    "valor": "10%",
+    "rotulo": "tarifa retaliatória da China sobre sorgo dos EUA"
+   },
+   {
+    "valor": "2,7 milhões",
+    "rotulo": "previsão de exportação de sorgo dos EUA para 2026/27 em toneladas"
+   },
+   {
+    "valor": "3 milhões",
+    "rotulo": "exportações projetadas de sorgo do Brasil para China em 2026 (toneladas)"
+   },
+   {
+    "valor": "8,9 milhões",
+    "rotulo": "exportações máximas históricas dos EUA em 2014/15 (toneladas)"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "Exportações de sorgo dos EUA",
+    "antes": "3,2 milhões toneladas previstas",
+    "depois": "2,7 milhões toneladas previstas"
+   }
+  ],
+  "destaque": "351.000 toneladas de",
+  "porQueImporta": "Essa compra da China impacta os produtores americanos, mostrando a retomada de negociações comerciais importantes para o sorgo, que é vital em várias cadeias produtivas. Para investidores e operadores, indica movimentação potencial em commodities agrícolas e no setor agrícola americano, além de reflexo das relações comerciais globais.",
+  "impactoMercado": "A retomada da demanda chinesa pode favorecer os preços do sorgo e estimular plantios futuros nos EUA, afetando setores de ração e etanol. O movimento sinaliza possível amenização das tensões comerciais entre EUA e China, o que pode influenciar negociações em outras commodities e ativos relacionados.",
+  "entenda": "O sorgo é um cereal usado para alimentação animal, produção de biocombustíveis e em bebidas na China. Exportações dependem da política comercial internacional e das tarifas impostas em guerras comerciais. Essa venda anunciada reflete como fatores políticos influenciam fluxos comerciais agrícolas.",
+  "observar": "Acompanhe a cúpula do G20 na próxima semana em Miami, especialmente as declarações de Trump e Xi, pois podem impactar as negociações agrícolas e futuras exportações de sorgo e outros produtos.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Empresários"
+  ],
+  "angulo": "Essa notícia traz a oportunidade de entender como tarifas e negociações políticas influenciam o mercado agrícola e as oportunidades para quem quer operar na bolsa ou entender cadeias globais.",
+  "gancho": "*China* compra *sorgo* histórico",
+  "ideias": [
+   "Como tarifas impactam exportações agrícolas dos EUA",
+   "O que a compra chinesa de sorgo significa para produtores",
+   "Política e mercado: efeitos da guerra comercial no sorgo"
+  ],
+  "formatos": [
+   "Carrossel"
+  ],
+  "categoria": "Commodities",
+  "icone": "globo",
+  "fonte": "Money Times",
+  "impacto": "medio",
+  "ordem": 16,
+  "status": "nova",
+  "coletadoEm": "2026-12-11T23:53:04-03:00",
+  "url": "https://www.moneytimes.com.br/china-faz-maior-compra-de-sorgo-dos-eua-em-11-meses-diz-usda/",
+  "publicadoEm": "2026-12-11T19:01:38-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-11-27"
+ },
+ {
+  "titulo": "Confiança da indústria sobe em dezembro, mas continua baixa em 2026",
+  "resumo": "Índice de Confiança do Empresário Industrial subiu 2 pontos em dezembro, atingindo 42,2. Mesmo com avanço, setor acumula dois anos de pessimismo sob juros altos e incertezas.",
+  "fatos": [
+   "Icei registrou 42,2 pontos em dezembro de 2026, alta de 2 pontos.",
+   "O patamar de confiança é 50 pontos; índice está abaixo deste desde janeiro de 2025.",
+   "Juros altos persistem: Selic ficou 15% por nove meses, agora em 13,75%.",
+   "Índice de Condições Atuais subiu para 38,7 pontos em dezembro, ainda baixo.",
+   "Índice de Expectativas avançou para 44 pontos, também abaixo da confiança.",
+   "Pesquisa ouviu 1.121 empresas de diversos portes entre 1º e 8 de dezembro.",
+   "Expectativas para a economia estão em 35,8 pontos; para as empresas, 48,1 pontos."
+  ],
+  "explicacao": [
+   "Em dezembro de 2026, o Índice de Confiança do Empresário Industrial (Icei) subiu 2 pontos, chegando a 42,2, conforme divulgado pela CNI. Apesar da melhora, o indicador segue abaixo dos 50 pontos, limiar de confiança no setor, demonstrando recessão na confiança dos empresários.",
+   "O principal motivo do pessimismo industrial é a persistência de juros elevados, que tornam caro o crédito, dificultam investimentos e reduz o consumo. Outros fatores negativos são tarifas dos EUA, concorrência de importações, alta do petróleo e frete, além de incertezas fiscais e aumento dos custos pela redução da jornada.",
+   "A melhora recente, conforme a análise da CNI, ainda não representa um cenário sólido de recuperação. Com os cortes de juros interrompidos e ambiente externo desfavorável, a expectativa é que a confiança demore a se recuperar no começo de 2027.",
+   "Além da confiança geral, os empresários mostraram leve melhora na avaliação da economia atual e suas empresas, mas ainda predominam avaliações negativas. As expectativas para os próximos seis meses também melhoraram, porém permanecem abaixo do nível considerado positivo."
+  ],
+  "detalhes": [
+   "O Icei mede a confiança do empresário industrial numa escala de 0 a 100 pontos.",
+   "A última confiança positiva ocorreu em dezembro de 2024, com 50,1 pontos.",
+   "A CNI atribui o pessimismo a juros altos, tarifas internacionais, importações, custo de petróleo e fretes, incerteza fiscal e redução da jornada.",
+   "O levantamento foi realizado pela Confederação Nacional da Indústria (CNI).",
+   "O período de coleta dos dados foi entre 1º e 8 de dezembro de 2026.",
+   "A amostra abrangeu 475 pequenas, 399 médias e 247 grandes empresas.",
+   "O gerente de Análise Econômica da CNI é Marcelo Azevedo, que comentou as causas do pessimismo."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Marcelo Azevedo, gerente de Análise Econômica da CNI",
+    "oque": "Juros altos encarecem o crédito, atrasam investimentos e enfraquecem a demanda industrial."
+   },
+   {
+    "quem": "Marcelo Azevedo, gerente de Análise Econômica da CNI",
+    "oque": "A melhora de dezembro não muda o quadro forte de falta de confiança no setor."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "dezembro de 2024",
+    "oque": "Índice de Confiança da Indústria estava em 50,1 pontos, último patamar positivo."
+   },
+   {
+    "quando": "período de coleta: 1º a 8",
+    "oque": "Pesquisa da CNI com 1.121 empresas do setor industrial."
+   },
+   {
+    "quando": "2026",
+    "oque": "Juros Selic ficaram em 15% por quase nove meses."
+   },
+   {
+    "quando": "dezembro de 2026",
+    "oque": "Icei sobe 2 pontos para 42,2, mas permanece abaixo da confiança."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Índice de Confiança do Empresário",
+    "significado": "Mede o otimismo dos empresários do setor industrial sobre economia e negócios."
+   },
+   {
+    "termo": "Selic",
+    "significado": "Taxa básica de juros da economia brasileira, usada como referência."
+   }
+  ],
+  "pergunta": "Você acha que a indústria brasileira voltará a confiar no próximo ano?",
+  "tamanhoTexto": 4286,
+  "numeros": [
+   {
+    "valor": "42,2",
+    "rotulo": "Índice de Confiança do Empresário Industrial em dezembro de 2026"
+   },
+   {
+    "valor": "2",
+    "rotulo": "Pontos que o Icei avançou em dezembro"
+   },
+   {
+    "valor": "50",
+    "rotulo": "Patamar que define confiança no Índice de Confiança"
+   },
+   {
+    "valor": "15%",
+    "rotulo": "Taxa Selic mantida por quase nove meses em 2026"
+   },
+   {
+    "valor": "13,75%",
+    "rotulo": "Taxa Selic em dezembro de 2026, após cortes"
+   },
+   {
+    "valor": "1.121",
+    "rotulo": "Empresas ouvidas pela pesquisa da CNI"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "Índice de Confiança do Empresário Industrial",
+    "antes": "40,2",
+    "depois": "42,2"
+   },
+   {
+    "item": "Índice de Condições Atuais",
+    "antes": "37,7",
+    "depois": "38,7"
+   },
+   {
+    "item": "Índice de Expectativas",
+    "antes": "41,5",
+    "depois": "44"
+   }
+  ],
+  "destaque": "42,2 pontos no",
+  "porQueImporta": "O índice de confiança da indústria influencia decisões de investimento, produção e emprego. Juros altos e incertezas deterioram o ambiente para negócios, refletindo em menor atividade econômica. Quem opera ou investe acompanha esses dados para entender o momento do setor industrial, importante para a economia brasileira.",
+  "impactoMercado": "A persistente baixa confiança e juros elevados podem reduzir aportes no setor industrial, afetando empresas de capital aberto e fornecedores. O cenário dificulta retomada econômica e pode impactar índices acionários relacionados ao setor no curto prazo, além de influenciar decisões de crédito e políticas econômicas.",
+  "entenda": "O Índice de Confiança do Empresário Industrial é uma pesquisa que mede o otimismo dos empresários diante da economia, com pontuação de 0 a 100. Acima de 50 indica confiança; abaixo, pessimismo, o que pode inibir investimentos e produção no setor industrial.",
+  "observar": "Acompanhe as próximas decisões de política monetária que podem alterar a Selic e impactar a confiança. Dados econômicos globais e indicadores setoriais, divulgados nos meses seguintes, serão importantes para avaliar a recuperação do setor industrial em 2027.",
+  "publico": [
+   "Investidores",
+   "Empresários",
+   "Iniciantes"
+  ],
+  "angulo": "Exploramos como a confiança empresarial afeta decisões de investimentos na indústria, mostrando as razões do pessimismo e os impactos dos juros. Entender isso ajuda quem quer entrar no mercado financeiro ou operar na bolsa a ler os sinais econômicos.",
+  "gancho": "*Confiança* da Indústria em Baixa",
+  "ideias": [
+   "Por que a confiança da indústria está baixa desde 2025?",
+   "Como os juros altos afetam a indústria e investidores?",
+   "Entenda o Índice de Confiança do Empresário Industrial"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Economia",
+  "icone": "seta",
+  "fonte": "Agência Brasil Economia",
+  "impacto": "medio",
+  "ordem": 17,
+  "status": "nova",
+  "coletadoEm": "2026-12-11T23:53:04-03:00",
+  "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/confianca-da-industria-sobe-2-pontos-em-dezembro-mas-segue-baixa",
+  "publicadoEm": "2026-12-11T17:31:00-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-11-28"
+ },
+ {
+  "titulo": "Liderança que centraliza decisões trava crescimento da empresa",
+  "resumo": "Executivos que centralizam o controle limitam o crescimento da empresa e sua própria evolução. A empresária Renata Vichi alerta que delegar e confiar no time é essencial para avançar.",
+  "fatos": [
+   "Renata Vichi é empresária e conselheira do Grupo CRM.",
+   "O Grupo CRM é dono das marcas Kopenhagen, Chocolates Brasil Cacau e Kop Koffee.",
+   "Executivos centralizadores respondem emails até nas férias como se estivessem em Copa do Mundo.",
+   "Esse comportamento gera gargalos e trava o crescimento no ritmo da agenda do líder.",
+   "O time perde autonomia e espera autorização para agir, limitando o desenvolvimento.",
+   "Delegar com confiança significa aceitar que decisões poderão ser diferentes e até melhores.",
+   "Líder exausto pensa mal e toma decisões piores, prejudicando a empresa.",
+   "A pergunta proposta: 'Se você sumisse por um mês, o que aconteceria?' revela a dependência da estrutura."
+  ],
+  "explicacao": [
+   "A empresária e conselheira do Grupo CRM, responsável por marcas como Kopenhagen e Chocolates Brasil Cacau, explica que líderes centralizadores criam uma dependência que atrasa o crescimento da empresa. Esse controle excessivo manifesta-se, por exemplo, quando um executivo recebe demandas até tarde de domingo.",
+   "Esse comportamento nasce do orgulho e da sensação momentânea de indispensabilidade, mas gera um gargalo, pois o ritmo da empresa passa a depender da agenda limitada do líder. Além disso, o time perde autonomia, esperando aprovação para decisões simples.",
+   "Para prevenir essa armadilha, Vichi enfatiza a importância de treinar o time, delegar decisões de verdade e confiar no trabalho dos colegas, mesmo com o risco de diferenças. Essa abordagem gera segurança e engajamento, fundamentais para a longevidade do negócio.",
+   "A empresária alerta ainda que a falta de desconexão compromete a saúde do líder e sua visão estratégica. Uma pergunta-chave que ela propõe é: 'Se você sumisse por um mês, o que aconteceria?', para avaliar se a estrutura está adequada à autonomia da equipe."
+  ],
+  "detalhes": [
+   "Quem falou: Renata Vichi, empresária e conselheira do Grupo CRM.",
+   "O Grupo CRM controla marcas tradicionais no mercado de chocolates.",
+   "O foco é na liderança e seus impactos internos na empresa.",
+   "O problema ocorre quando o líder centraliza decisões e não delega.",
+   "Consequência: empresa cresce à velocidade do líder, travando expansão.",
+   "Confiança mútua entre líder e time é chave para delegar com sucesso.",
+   "Líderes que não desaceleram comprometem sua saúde e o futuro do negócio."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Renata Vichi, empresária e conselheira do Grupo CRM",
+    "oque": "Líder que centraliza decisões vira gargalo e limita o crescimento da empresa."
+   },
+   {
+    "quem": "Renata Vichi, empresária e conselheira do Grupo CRM",
+    "oque": "Treinar, delegar e confiar são estratégias essenciais, não apenas boas práticas."
+   },
+   {
+    "quem": "Renata Vichi, empresária e conselheira do Grupo CRM",
+    "oque": "Desacelerar mantém o principal ativo do líder: a capacidade de enxergar longe."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "domingo às 23h",
+    "oque": "Líder recebe ligação e sente orgulho ao ser o único que resolve o problema."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Delegar",
+    "significado": "Transferir responsabilidades e decisões para outras pessoas da equipe."
+   },
+   {
+    "termo": "Liderança centralizadora",
+    "significado": "Estilo de gestão em que o líder controla todas as decisões."
+   },
+   {
+    "termo": "Gargalo",
+    "significado": "Ponto de lentidão que atrapalha o fluxo normal de processos."
+   }
+  ],
+  "pergunta": "Você acha seu time pronto para tomar decisões sem supervisão constante?",
+  "tamanhoTexto": 7009,
+  "numeros": [],
+  "comparativo": [],
+  "destaque": "",
+  "porQueImporta": "Essa reflexão é importante para investidores e empresários pois mostra que lideranças centralizadoras podem prejudicar o desempenho e crescimento das empresas, refletindo diretamente nos resultados e sustentação de negócios no mercado.",
+  "impactoMercado": "Empresas com líderes que centralizam decisões podem ter crescimento mais lento, afetando a competitividade e valorização no mercado. Investidores devem entender a importância da cultura organizacional para avaliar a sustentabilidade do negócio.",
+  "entenda": "O texto explica a diferença entre ser 'fundamental' e 'indispensável' na liderança: fundamental é formar pessoas e criar autonomia, indispensável é não conseguir delegar e segurar tudo, o que trava o crescimento e gera dependência.",
+  "observar": "Acompanhe seus próprios processos e times para avaliar a autonomia presente. Reflita sobre o impacto da liderança no desempenho e cultura da empresa, avaliando se a estrutura permite crescimento sem dependência excessiva.",
+  "publico": [
+   "Investidores",
+   "Empresários",
+   "CLT"
+  ],
+  "angulo": "A notícia mostra como o excesso de controle na liderança compromete o crescimento e a longevidade das empresas, um tema vital para quem quer entender a gestão eficiente e se preparar para atuar melhor no mercado.",
+  "gancho": "*Liderança* e *Crescimento*",
+  "ideias": [
+   "Por que centralizar decisões trava sua empresa",
+   "Liderança eficiente: o segredo da autonomia no time",
+   "O que significa ser líder indispensável e seus riscos"
+  ],
+  "formatos": [
+   "Carrossel"
+  ],
+  "categoria": "Comportamento do investidor",
+  "icone": "grafico",
+  "fonte": "Folha Mercado",
+  "impacto": "medio",
+  "ordem": 18,
+  "status": "nova",
+  "coletadoEm": "2026-12-11T23:53:04-03:00",
+  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/renata-vichi/2026/12/a-armadilha-de-ser-indispensavel.shtml",
+  "publicadoEm": "2026-12-11T23:00:00-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-11-29"
+ },
+ {
+  "titulo": "Gasmig recebe 26 propostas para fornecimento diário de biometano",
+  "resumo": "A Gasmig recebeu 26 propostas de 11 empresas para fornecer mais de 800 mil m³ de biometano por dia. Esta é a segunda chamada pública da companhia para ampliar o uso do biometano.",
+  "fatos": [
+   "Gasmig é parte do Grupo Cemig.",
+   "Foram recebidas 26 propostas de 11 empresas.",
+   "O volume potencial é de mais de 800 mil metros cúbicos por dia.",
+   "Esta é a segunda chamada pública de biometano realizada pela companhia.",
+   "O processo de recebimento de propostas foi concluído nesta semana."
+  ],
+  "explicacao": [
+   "A Companhia de Gás de Minas Gerais (Gasmig), do Grupo Cemig, encerrou a segunda fase de recebimento de ofertas para o fornecimento de biometano. Ao todo, 11 empresas enviaram 26 propostas, com capacidade total que ultrapassa 800 mil metros cúbicos diários.",
+   "Este processo faz parte da estratégia da Gasmig para aumentar o uso de biometano em sua matriz energética, aproveitando fontes renováveis e contribuindo para a sustentabilidade do setor de gás natural. A iniciativa está alinhada ao movimento global de energia limpa.",
+   "A alta quantidade de propostas indica o interesse crescente do mercado na produção de biometano, que é uma alternativa ao gás tradicional, com menor impacto ambiental. Para o investidor, isso sinaliza o fortalecimento dos negócios ligados a energias renováveis.",
+   "O próximo passo é a análise das propostas feita pela Gasmig, que definirá os contratos de fornecimento. A expectativa é que as empresas selecionadas comecem a entregar o biometano para integrar a rede de distribuição da companhia."
+  ],
+  "detalhes": [
+   "As propostas foram entregues na segunda chamada pública da Gasmig.",
+   "O biometano oferecido tem potencial para abastecer a rede da companhia.",
+   "A quantidade total proposta supera 800 mil metros cúbicos por dia.",
+   "11 empresas participaram enviando 26 propostas diferentes.",
+   "A Gasmig é uma empresa ligada ao Grupo Cemig, que atua em Minas Gerais.",
+   "A chamada reflete o crescimento da participação do biometano no setor de gás.",
+   "O processo foi finalizado em dezembro de 2026."
+  ],
+  "declaracoes": [],
+  "cronologia": [
+   {
+    "quando": "semana de 11 de dezembro de",
+    "oque": "Concluída fase de recebimento de propostas da segunda chamada pública"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "biometano",
+    "significado": "gás renovável derivado da decomposição de matéria orgânica"
+   },
+   {
+    "termo": "segunda chamada pública",
+    "significado": "processo de seleção para contratar fornecedores, etapa repetida"
+   },
+   {
+    "termo": "Gasmig",
+    "significado": "Companhia de Gás de Minas Gerais, controlada pela Cemig"
+   }
+  ],
+  "pergunta": "Você acredita que o biometano vai ganhar espaço no mercado de energia brasileiro?",
+  "tamanhoTexto": 1731,
+  "numeros": [
+   {
+    "valor": "26",
+    "rotulo": "número de propostas recebidas"
+   },
+   {
+    "valor": "11",
+    "rotulo": "número de empresas participantes"
+   },
+   {
+    "valor": "800.000 m³",
+    "rotulo": "volume potencial de biometano por dia"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "26 propostas para",
+  "porQueImporta": "Esta notícia destaca o avanço da Gasmig na incorporação do biometano, fonte renovável de energia, refletindo a tendência de sustentabilidade no setor de gás. Investidores e operadores devem acompanhar como o mercado de energia limpa pode impactar negócios ligados a combustíveis fósseis.",
+  "impactoMercado": "A entrada crescente do biometano pode influenciar a estrutura do mercado de gás, potencialmente reduzindo a dependência do gás natural tradicional. Isso pode afetar setores ligados à energia e investidores atentos a temas ambientais e regulatórios.",
+  "entenda": "Biometano é um gás renovável produzido a partir de matéria orgânica. Ele pode substituir o gás natural em diversas aplicações, reduzindo emissões de carbono. A Gasmig busca ampliar o uso dessa fonte através da compra direta de biometano produzido por empresas especializadas.",
+  "observar": "Fique atento às próximas etapas do processo de seleção da Gasmig e divulgações sobre contratos fechados, que definirão a entrada efetiva do biometano na rede de gás regional.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Empresários"
+  ],
+  "angulo": "Mostramos como o mercado de energia renovável cresce e por que entender biometano ajuda a aproveitar as oportunidades do setor. Conheça o mercado e prepare-se com conteúdo da faculdade Trader School Wendell Guimarães.",
+  "gancho": "*biometano* cresce no gás",
+  "ideias": [
+   "O que é biometano e por que importa para o Brasil",
+   "Como a Gasmig está ampliando a energia renovável em Minas Gerais",
+   "Impactos do biometano no mercado de gás e investimentos"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Commodities",
+  "icone": "grafico",
+  "fonte": "Valor Econômico",
+  "impacto": "medio",
+  "ordem": 19,
+  "status": "nova",
+  "coletadoEm": "2026-12-11T23:53:04-03:00",
+  "url": "https://valor.globo.com/empresas/noticia/2026/12/11/gasmig-recebe-26-propostas-para-fornecimento-de-mais-de-800-mil-m-de-biometano-por-dia.ghtml",
+  "publicadoEm": "2026-12-11T18:44:08-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-11-30"
+ },
+ {
+  "titulo": "Paleontóloga brasileira identifica nova espécie de pterossauro na Inglaterra",
+  "resumo": "Rubi Pêgas e equipe descobriram Hintighernia edingerae, um réptil voador sem dentes, a partir de fóssil de 150 anos no Museu Sedgwick. Pesquisa revela novas pistas da origem dos tapejarídeos.",
+  "fatos": [
+   "Nome da espécie: Hintighernia edingerae",
+   "Fóssil guardado há mais de 150 anos na Inglaterra",
+   "Liderança da pesquisa: paleontóloga brasileira Rubi Pêgas",
+   "Fóssil pertence ao acervo do Museu Sedgwick, Universidade de Cambridge",
+   "Técnica utilizada: tomografia computadorizada",
+   "Falta de dentes e presença de crista craniana na espécie",
+   "Animal classificado na família tapejarídeos",
+   "Primeiros tapejarídeos descritos a partir de fósseis do Ceará",
+   "Pesquisa publicada no Zoological Journal of the Linnean Society em novembro de 2026",
+   "Nome edingerae homenageia paleontóloga Tilly Edinger"
+  ],
+  "explicacao": [
+   "Uma paleontóloga brasileira, Rubi Pêgas, liderou equipe que identificou uma nova espécie de pterossauro, Hintighernia edingerae, de fóssil preservado há mais de 150 anos no Museu Sedgwick, Universidade de Cambridge, Inglaterra.",
+   "O fóssil foi analisado com tomografia computadorizada para reconstruir 3D o crânio e estruturas internas, o que revelou características do animal: ausência de dentes e uma crista craniana, indicando possível dieta herbívora ou onívora.",
+   "Esta espécie é da família tapejarídeos, grupo de répteis voadores cujos primeiros fósseis foram descobertos no Ceará, Brasil. A pesquisa sugere que a origem desse grupo pode ser europeia, com dispersão para Ásia e América do Sul.",
+   "A descoberta publicada em novembro de 2026 no Zoological Journal of the Linnean Society traz entendimento mais profundo sobre evolução e dispersão dos tapejarídeos e homenageia a paleoneurologia e pioneiros da área."
+  ],
+  "detalhes": [
+   "O fóssil foi descrito pela primeira vez em 1870, mas classificação correta só foi possível com tecnologia moderna em 2026",
+   "A tomografia computadorizada permitiu reconstrução digital do crânio e cavidade cerebral do pterossauro",
+   "Tapejarídeos são répteis voadores com cristas no crânio e dieta provável herbívora ou onívora",
+   "Descoberta reforça hipótese de origem europeia dos tapejarídeos, com dispersão para Brasil e China",
+   "O nome Hintighernia mixa termos do proto-britônico e referência ao 'senhor dos caminhos'",
+   "Tilly Edinger foi pioneira da paleoneurologia e refugiada do nazismo, homenageada no nome da espécie",
+   "Rubi Pêgas é professora visitante da Universidade Federal do ABC (UFABC), Brasil"
+  ],
+  "declaracoes": [
+   {
+    "quem": "Rubi Pêgas, paleontóloga líder da pesquisa",
+    "oque": "Identificação não seria possível há 150 anos devido a limitações tecnológicas e falta de conhecimento para comparar anatomias"
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "1870",
+    "oque": "Fóssil foi descrito pela primeira vez, sem classificação definida"
+   },
+   {
+    "quando": "Novembro de 2026",
+    "oque": "Pesquisa foi publicada no Zoological Journal of the Linnean Society"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Tomografia computadorizada",
+    "significado": "Técnica que cria imagens internas tridimensionais de objetos, usada para analisar fósseis"
+   },
+   {
+    "termo": "Tapejarídeos",
+    "significado": "Família de pterossauros com crista no crânio e sem dentes"
+   },
+   {
+    "termo": "Paleoneurologia",
+    "significado": "Estudo do cérebro de animais extintos por fósseis"
+   }
+  ],
+  "pergunta": "Você sabia que fósseis antigos podem revelar novas espécies com tecnologia moderna?",
+  "tamanhoTexto": 4575,
+  "numeros": [
+   {
+    "valor": "150",
+    "rotulo": "anos que o fóssil estava preservado antes da nova identificação"
+   },
+   {
+    "valor": "1989",
+    "rotulo": "ano da descrição do primeiro tapejarídeo cientificamente, Tapejara wellnhoferi"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "Hintighernia edingerae, fóssil",
+  "porQueImporta": "A descoberta da nova espécie de pterossauro ajuda a entender a evolução e dispersão dos tapejarídeos, ampliando o conhecimento sobre esses répteis voadores e integrando tecnologia moderna e paleontologia histórica.",
+  "impactoMercado": "Apesar de área acadêmica, a pesquisa exemplifica como inovação tecnológica e colaboração internacional podem transformar dados antigos em novos conhecimentos, gerando avanços na ciência, que podem influenciar setores como ensino e pesquisa.",
+  "entenda": "Pterossauros eram répteis voadores extintos que habitaram a Terra há milhões de anos. Tapejarídeos são um grupo deles, reconhecidos por cristas no crânio e dieta não carnívora. A tomografia computadorizada permite examinar fósseis internamente sem danos.",
+  "observar": "Acompanhe futuras publicações dos pesquisadores e novas descobertas sobre tapejarídeos, além do uso crescente da tomografia em paleontologia e a colaboração internacional na área.",
+  "publico": [
+   "Iniciantes",
+   "Investidores"
+  ],
+  "angulo": "A notícia mostra como a tecnologia e a ciência avançam para revelar novos conhecimentos, inspirando quem quer entender o papel da inovação e das pesquisas históricas, alinhado ao aprendizado da faculdade de mercado financeiro sobre análise detalhada.",
+  "gancho": "Nova espécie *pterossauro* descoberta",
+  "ideias": [
+   "Como a tomografia revela fósseis inéditos",
+   "Tapejarídeos: quem foram esses répteis voadores?",
+   "Paleontologia brasileira e descobertas históricas"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Economia",
+  "icone": "globo",
+  "fonte": "Exame",
+  "impacto": "medio",
+  "ordem": 21,
+  "status": "nova",
+  "coletadoEm": "2026-12-11T23:53:04-03:00",
+  "url": "https://exame.com/ciencia/brasileira-identifica-nova-especie-de-pterossauro-guardado-ha-150-anos/",
+  "publicadoEm": "2026-12-11T15:53:12-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-11-31"
+ },
+ {
+  "titulo": "Ministério de Minas e Energia assina contratos para levar luz a 8,6 mil famílias",
+  "resumo": "O MME firmou sete contratos do programa Luz para Todos para eletrificar 8,6 mil famílias em seis estados, com investimento de R$ 315,8 milhões.",
+  "fatos": [
+   "Sete contratos assinados nesta sexta-feira (11) pelo MME",
+   "8,6 mil famílias atendidas em seis estados",
+   "Investimento total de R$ 315,8 milhões",
+   "Acre com 3.872 ligações previstas",
+   "Ceará com 2.307 ligações previstas",
+   "Mato Grosso com 1.600 ligações divididas em dois contratos",
+   "Tocantins, Mato Grosso do Sul e Rondônia com 851 ligações em regiões remotas",
+   "Uso de três modalidades para fornecimento de energia",
+   "Outros nove estados terão aditivos para conclusão de obras",
+   "Somados contratos e aditivos vão atender cerca de 80 mil famílias em 15 estados"
+  ],
+  "explicacao": [
+   "Na sexta-feira (11), o Ministério de Minas e Energia assinou sete contratos para ampliar o acesso à energia elétrica, beneficiando 8,6 mil famílias em seis estados brasileiros, com investimento previsto de R$ 315,8 milhões.",
+   "Esses contratos fazem parte do Programa Nacional de Universalização do Acesso e Uso da Energia Elétrica, cujo foco é levar eletricidade a áreas rurais e regiões remotas da Amazônia Legal sem serviço público de energia.",
+   "O Acre receberá o maior número de ligações, com 3.872 famílias atendidas, seguido por Ceará (2.307), Mato Grosso (1.600 em dois contratos) e outros estados como Tocantins, Mato Grosso do Sul e Rondônia, em regiões remotas.",
+   "A energia será fornecida por modalidades como Sistemas Individuais de Geração com Fonte Intermitente, Microssistemas Isolados e extensão das redes rurais convencionais, com postes e transformadores."
+  ],
+  "detalhes": [
+   "Data da assinatura: 11 de agosto de 2023",
+   "Estados atendidos diretamente: Acre, Ceará, Mato Grosso, Tocantins, Mato Grosso do Sul e Rondônia",
+   "Modalidades de energia: SIGFI, MIGDI e extensão de redes convencionais",
+   "Maior número de ligações previstas está no Acre",
+   "Outros nove estados beneficiados com aditivos contratuais para conclusão de obras",
+   "Programa foca áreas rurais e regiões remotas da Amazônia Legal",
+   "Investimento total previsto abrange contratos e aditivos que atenderão 80 mil famílias"
+  ],
+  "declaracoes": [],
+  "cronologia": [
+   {
+    "quando": "11 de agosto de 2023",
+    "oque": "O MME assinou sete contratos do programa Luz para Todos"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "SIGFI",
+    "significado": "Sistema Individual de Geração com Fonte Intermitente, usado para gerar energia em locais isolados"
+   },
+   {
+    "termo": "MIGDI",
+    "significado": "Microssistema Isolado de Geração e Distribuição, sistema de energia autônomo para áreas remotas"
+   }
+  ],
+  "pergunta": "Você já sabia desse programa que leva luz elétrica a áreas rurais e remotas?",
+  "tamanhoTexto": 2707,
+  "numeros": [
+   {
+    "valor": "8.600",
+    "rotulo": "Famílias a serem eletrificadas com os novos contratos"
+   },
+   {
+    "valor": "R$ 315,8 milhões",
+    "rotulo": "Investimento total estimado dos contratos assinados"
+   },
+   {
+    "valor": "3.872",
+    "rotulo": "Ligações previstas no Acre"
+   },
+   {
+    "valor": "15",
+    "rotulo": "Estados beneficiados somando contratos e aditivos"
+   },
+   {
+    "valor": "80.000",
+    "rotulo": "Famílias atendidas com contratos e aditivos juntos"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "R$ 315,8 milhões",
+  "porQueImporta": "Esse programa representa um avanço importante para o acesso à energia elétrica em áreas rurais e regiões isoladas, melhorando qualidade de vida e oportunidades econômicas nesses locais que ainda enfrentam exclusão energética.",
+  "impactoMercado": "Ao ampliar o acesso à eletricidade, o programa pode estimular o desenvolvimento econômico local e influenciar setores ligados a infraestrutura, consumo energético e serviços públicos nessas regiões, além de impactar investimentos públicos e privados.",
+  "entenda": "O Luz para Todos é um programa que busca levar energia elétrica a lugares onde ainda não há distribuição pública, principalmente em áreas rurais e remotas, usando desde extensões convencionais de rede até sistemas isolados para garantir a eletrificação.",
+  "observar": "Fique atento aos próximos aditivos contratuais e às etapas das obras de expansão em outros nove estados, que juntos ampliarão o atendimento para cerca de 80 mil famílias.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Empresários",
+   "CLT",
+   "Aposentados"
+  ],
+  "angulo": "Explica como ações governamentais ampliam infraestrutura essencial e mostram oportunidades no setor elétrico para quem quer entender investimentos em projetos sociais e infraestrutura.",
+  "gancho": "*Energia* e *Inclusão* para o Brasil",
+  "ideias": [
+   "Como o Luz para Todos ajuda famílias rurais",
+   "Modalidades para levar energia a locais isolados",
+   "Veja onde o Governo está investindo em eletrificação"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Economia",
+  "icone": "foguete",
+  "fonte": "G1 Economia",
+  "impacto": "medio",
+  "ordem": 22,
+  "status": "nova",
+  "coletadoEm": "2026-12-11T23:53:04-03:00",
+  "url": "https://g1.globo.com/economia/noticia/2026/12/11/governo-assina-novos-contratos-para-expandir-acesso-a-luz-eletrica-em-6-estados.ghtml",
+  "publicadoEm": "2026-12-11T12:03:49-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-11-32"
+ },
+ {
+  "tipo": "sinal",
+  "slug": "how-many-fed-rate-hikes-in-2027",
+  "titulo": "Mercado vê 35% de chance de 2 aumentos de juros pelo Fed em 2027!",
+  "resumo": "Avaliação aponta 35% de probabilidade de que o Fed aumente as taxas por duas vezes em 2027.",
+  "probs": [
+   {
+    "opcao": "2",
+    "prob": 35.0
+   },
+   {
+    "opcao": "1",
+    "prob": 28.5
+   },
+   {
+    "opcao": "3",
+    "prob": 21.5
+   },
+   {
+    "opcao": "0",
+    "prob": 12.5
+   }
+  ],
+  "prazo": "2028-01-01",
+  "volume24h": "US$ 24 mil",
+  "fatos": [
+   "2: 35,0%",
+   "1: 28,5%",
+   "3: 21,5%",
+   "0: 12,5%"
+  ],
+  "numeros": [
+   {
+    "valor": "35,0%",
+    "rotulo": "2"
+   },
+   {
+    "valor": "28,5%",
+    "rotulo": "1"
+   },
+   {
+    "valor": "21,5%",
+    "rotulo": "3"
+   },
+   {
+    "valor": "12,5%",
+    "rotulo": "0"
+   }
+  ],
+  "destaque": "35,0%",
+  "gancho": "*Expectativa* para o Fed em 2027!",
+  "entenda": "Os aumentos de juros pelo Fed impactam a economia, afetando empréstimos e investimentos. A especulação atual é crucial para a tomada de decisões.",
+  "categoria": "Previsões",
+  "icone": "alvo",
+  "impacto": "medio",
+  "ordem": 50,
+  "fonte": "Polymarket (mercado de previsões)",
+  "url": "https://polymarket.com/event/how-many-fed-rate-hikes-in-2027",
+  "publicadoEm": "2026-12-11T23:53:04-03:00",
+  "horaEstimada": true,
+  "coletadoEm": "2026-12-11T23:53:04-03:00",
+  "data": "2026-12-11",
+  "status": "nova",
+  "id": "2026-12-11-p2"
+ },
+ {
   "titulo": "Petróleo cai 5% após mudanças políticas nos EUA e Israel; AIE corta oferta 2027",
   "resumo": "Preços do Brent recuaram para US$ 85,75 e WTI para US$ 77,73 com apostas em trégua no Oriente Médio. AIE reduziu projeção da oferta global em 1,3 milhão de barris/dia para 2027, citando riscos de segurança.",
   "fatos": [
@@ -3936,53 +6443,53 @@
  {
   "tipo": "sinal",
   "slug": "what-price-will-bitcoin-hit-before-2027",
-  "titulo": "Mercado de previsões vê 81,5% de chance de Bitcoin abaixo de 45.000 até 2026",
-  "resumo": "Investidores apostam em uma forte probabilidade de que o Bitcoin fique abaixo do patamar de 45.000 dólares até o final de 2026.",
+  "titulo": "Mercado prevê 72.5% de chance do Bitcoin cair para $45,000 até 2026!",
+  "resumo": "Os apostadores acreditam que o preço do Bitcoin estará abaixo de $45,000, com 72.5% de probabilidade.",
   "probs": [
    {
     "opcao": "↓ 45,000",
-    "prob": 81.5
+    "prob": 72.5
    },
    {
     "opcao": "↓ 40,000",
-    "prob": 38.1
+    "prob": 30.8
    },
    {
     "opcao": "↑ 55,000",
-    "prob": 28.5
+    "prob": 25.5
    },
    {
     "opcao": "↓ 35,000",
-    "prob": 15.1
+    "prob": 13.1
    }
   ],
   "prazo": "2027-01-01",
-  "volume24h": "US$ 627 mil",
+  "volume24h": "US$ 1,1 mi",
   "fatos": [
-   "↓ 45,000: 81,5%",
-   "↓ 40,000: 38,1%",
-   "↑ 55,000: 28,5%",
-   "↓ 35,000: 15,1%"
+   "↓ 45,000: 72,5%",
+   "↓ 40,000: 30,8%",
+   "↑ 55,000: 25,5%",
+   "↓ 35,000: 13,1%"
   ],
   "numeros": [
    {
-    "valor": "81,5%",
+    "valor": "72,5%",
     "rotulo": "↓ 45,000"
    },
    {
-    "valor": "38,1%",
+    "valor": "30,8%",
     "rotulo": "↓ 40,000"
    },
    {
-    "valor": "28,5%",
+    "valor": "25,5%",
     "rotulo": "↑ 55,000"
    },
    {
-    "valor": "15,1%",
+    "valor": "13,1%",
     "rotulo": "↓ 35,000"
    }
   ],
-  "destaque": "81,5%",
+  "destaque": "72,5%",
   "gancho": "*Volatilidade do Bitcoin* em foco!",
   "entenda": "Bitcoin é uma criptomoeda com grande variação de preço, influenciada por diversos fatores de mercado.",
   "categoria": "Previsões",
@@ -3997,7 +6504,7 @@
   "data": "2026-12-09",
   "status": "atualizada",
   "id": "2026-12-09-p3",
-  "atualizadoEm": "2026-12-10T23:54:48-03:00"
+  "atualizadoEm": "2026-12-11T23:53:04-03:00"
  },
  {
   "titulo": "Senado prioriza pacote de ajuste fiscal com corte em emendas parlamentares",
@@ -6026,16 +8533,16 @@
  {
   "tipo": "sinal",
   "slug": "bank-of-england-decision-in-december-2026",
-  "titulo": "Mercado de previsões vê 75% de chance de aumento de 25 bps pelo BoE.",
-  "resumo": "Investidores esperam que o Banco da Inglaterra aumente as taxas de juros na sua próxima reunião.",
+  "titulo": "Mercado vê 86% de chance de aumento de 25 bps pelo Banco da Inglaterra em dezembro!",
+  "resumo": "Os apostadores acreditam na possibilidade de aumento em 25 bps, com uma probabilidade de 86%.",
   "probs": [
    {
     "opcao": "Aumento de 25 bps",
-    "prob": 75.0
+    "prob": 86.0
    },
    {
-    "opcao": "Sem mudança",
-    "prob": 24.3
+    "opcao": "Sem alteração",
+    "prob": 13.8
    },
    {
     "opcao": "Redução de 50+ bps",
@@ -6047,21 +8554,21 @@
    }
   ],
   "prazo": "2026-12-17",
-  "volume24h": "US$ 125 mil",
+  "volume24h": "US$ 90 mil",
   "fatos": [
-   "Aumento de 25 bps: 75,0%",
-   "Sem mudança: 24,3%",
+   "Aumento de 25 bps: 86,0%",
+   "Sem alteração: 13,8%",
    "Redução de 50+ bps: 0,1%",
    "Redução de 25 bps: 0,1%"
   ],
   "numeros": [
    {
-    "valor": "75,0%",
+    "valor": "86,0%",
     "rotulo": "Aumento de 25 bps"
    },
    {
-    "valor": "24,3%",
-    "rotulo": "Sem mudança"
+    "valor": "13,8%",
+    "rotulo": "Sem alteração"
    },
    {
     "valor": "0,1%",
@@ -6072,7 +8579,7 @@
     "rotulo": "Redução de 25 bps"
    }
   ],
-  "destaque": "75,0%",
+  "destaque": "86,0%",
   "gancho": "*Expectativas* globais de juros *em alta*",
   "entenda": "Decisões sobre taxas de juros afetam a política monetária e podem influenciar a economia global, especialmente em um ambiente de inflação.",
   "categoria": "Previsões",
@@ -6087,7 +8594,7 @@
   "data": "2026-12-08",
   "status": "atualizada",
   "id": "2026-12-08-p2",
-  "atualizadoEm": "2026-12-11T08:09:07-03:00"
+  "atualizadoEm": "2026-12-11T23:53:04-03:00"
  },
  {
   "titulo": "Ford enfrenta processos nos EUA por recall de 800 mil SUVs Bronco e Escape",
@@ -8345,53 +10852,53 @@
  {
   "tipo": "sinal",
   "slug": "fed-decision-in-january-20260729233815502",
-  "titulo": "Mercado de previsões vê 67,5% de chance de aumento de 25 bps no Fed",
-  "resumo": "Os apostadores estimam que a probabilidade de um aumento de juros pelo Fed em janeiro é de 67,5%.",
+  "titulo": "Mercado de previsões vê 74.5% de chance de aumento de 25 bps pelo Fed em janeiro!",
+  "resumo": "Os apostadores apostam que o Fed aumentará as taxas em 25 bps, avaliado em 74.5%.",
   "probs": [
    {
     "opcao": "Aumento de 25 bps",
-    "prob": 67.5
+    "prob": 74.5
    },
    {
     "opcao": "Sem alteração",
-    "prob": 30.5
+    "prob": 23.5
    },
    {
     "opcao": "Aumento de 50+ bps",
-    "prob": 1.4
+    "prob": 1.5
    },
    {
-    "opcao": "Redução de 25 bps",
-    "prob": 0.8
+    "opcao": "Redução de 50+ bps",
+    "prob": 0.9
    }
   ],
   "prazo": "2027-01-28",
-  "volume24h": "US$ 1,2 mi",
+  "volume24h": "US$ 1,3 mi",
   "fatos": [
-   "Aumento de 25 bps: 67,5%",
-   "Sem alteração: 30,5%",
-   "Aumento de 50+ bps: 1,4%",
-   "Redução de 25 bps: 0,8%"
+   "Aumento de 25 bps: 74,5%",
+   "Sem alteração: 23,5%",
+   "Aumento de 50+ bps: 1,5%",
+   "Redução de 50+ bps: 0,9%"
   ],
   "numeros": [
    {
-    "valor": "67,5%",
+    "valor": "74,5%",
     "rotulo": "Aumento de 25 bps"
    },
    {
-    "valor": "30,5%",
+    "valor": "23,5%",
     "rotulo": "Sem alteração"
    },
    {
-    "valor": "1,4%",
+    "valor": "1,5%",
     "rotulo": "Aumento de 50+ bps"
    },
    {
-    "valor": "0,8%",
-    "rotulo": "Redução de 25 bps"
+    "valor": "0,9%",
+    "rotulo": "Redução de 50+ bps"
    }
   ],
-  "destaque": "67,5%",
+  "destaque": "74,5%",
   "gancho": "*O que esperar* em janeiro?",
   "entenda": "Decisões do Fed sobre taxas podem alterar a confiança do consumidor e o cenário econômico mais amplo.",
   "categoria": "Previsões",
@@ -8406,7 +10913,7 @@
   "data": "2026-12-05",
   "status": "atualizada",
   "id": "2026-12-05-p2",
-  "atualizadoEm": "2026-12-09T21:23:08-03:00"
+  "atualizadoEm": "2026-12-11T23:53:04-03:00"
  },
  {
   "titulo": "Mercado cripto perde US$ 242 bi após alerta dos EUA sobre segurança digital",
