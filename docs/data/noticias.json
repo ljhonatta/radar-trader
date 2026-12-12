@@ -1,5 +1,837 @@
 [
  {
+  "titulo": "Banco do Japão enfrenta desafio para conter desvalorização do iene",
+  "resumo": "Na próxima semana, o Banco do Japão decide sobre sua política monetária para evitar queda intensa do iene, com dólar acima de 161 ienes.",
+  "fatos": [
+   "Decisão do Banco do Japão será na madrugada de quinta para sexta-feira da próxima semana.",
+   "Dólar tem estado acima de 161 ienes antes da decisão do BoJ.",
+   "Banco do Japão busca evitar desvalorização intensa do iene.",
+   "O BoJ mantém uma política monetária muito acomodatícia desde 2022.",
+   "Mercado considera missão do BoJ para controlar câmbio como ingrata."
+  ],
+  "explicacao": [
+   "Na madrugada de quinta para sexta-feira da próxima semana, o Banco do Japão (BoJ) deve definir os próximos passos de sua política monetária. O objetivo principal é frear a desvalorização acelerada do iene frente ao dólar, que tem ultrapassado 161 ienes.",
+   "Essa situação ocorre devido a pressões externas e políticas internas do Japão, que mantêm uma política monetária muito acomodatícia, dificultando a valorização da moeda local. O BoJ precisa atuar para evitar uma queda adicional que pode afetar a economia japonesa.",
+   "Para o mercado, a decisão do BoJ é vista como uma missão difícil, pois é necessário equilibrar o controle da inflação, a estabilidade da moeda e o estímulo à economia nacional. Intervenções cambiais podem ser consideradas para controlar oscilações bruscas do iene.",
+   "O que vem agora será observado globalmente, já que a decisão do BoJ pode influenciar os mercados cambiais internacionais e impactar investidores que operam em moedas emergentes e países exportadores."
+  ],
+  "detalhes": [
+   "Quem: Banco do Japão (BoJ).",
+   "Quando: madrugada entre quinta e sexta-feira da próxima semana.",
+   "O que: decisão sobre política monetária e intervenção cambial.",
+   "Contexto: dólar acima de 161 ienes, indicando desvalorização do iene.",
+   "Porque: manter a estabilidade econômica e evitar forte desvalorização.",
+   "Situação atual: política monetária do BoJ desde 2022 tem sido acomodatícia.",
+   "Impacto: pode alterar dinâmicas cambiais globais e na economia japonesa."
+  ],
+  "declaracoes": [],
+  "cronologia": [
+   {
+    "quando": "Desde 2022",
+    "oque": "BoJ mantém política monetária muito acomodatícia"
+   },
+   {
+    "quando": "Na próxima semana, madrugada de quinta",
+    "oque": "Decisão do Banco do Japão sobre política monetária"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Política Monetária",
+    "significado": "Conjunto de ações que controla juros e oferta de dinheiro na economia"
+   },
+   {
+    "termo": "Intervenção Cambial",
+    "significado": "Ato do banco central para comprar ou vender moeda para controlar câmbio"
+   },
+   {
+    "termo": "Iene",
+    "significado": "Moeda do Japão"
+   }
+  ],
+  "pergunta": "Como você acha que a decisão do BoJ pode impactar o dólar e o real?",
+  "tamanhoTexto": 1618,
+  "numeros": [
+   {
+    "valor": "161",
+    "rotulo": "valor do dólar em ienes antes da decisão do BoJ"
+   },
+   {
+    "valor": "2022",
+    "rotulo": "ano início da política acomodatícia do BoJ"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "dólar acima de",
+  "porQueImporta": "Essa decisão é crucial para investidores porque a estabilidade do iene influencia o câmbio global, afetando operações em moedas estrangeiras, custos de importação e exportação, além do cenário de investimentos em ativos japoneses e internacionais.",
+  "impactoMercado": "Uma intervenção ou mudança na política monetária do BoJ pode alterar a dinâmica dos mercados cambiais, afetando especialmente setores ligados a exportações e importações no Japão e também influenciando o dólar e moedas emergentes.",
+  "entenda": "O Banco do Japão regula a economia usando a política monetária, que inclui decisões sobre taxas de juros e compra de ativos para controlar inflação e valor da moeda (iene). Quando o iene perde valor, o BoJ pode intervir para evitar impactos negativos no comércio e investimentos.",
+  "observar": "Acompanhe a reunião do BoJ na madrugada proposta, além dos comentários de mercado e variações do dólar e iene nos dias seguintes para entender os impactos da decisão.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders"
+  ],
+  "angulo": "A notícia ajuda quem quer entender como decisões internacionais influenciam a moeda e os mercados, aproximando o investidor da análise global necessária para a carreira em finanças.",
+  "gancho": "*BoJ* e o câmbio do *iene*",
+  "ideias": [
+   "O que pode mudar no iene após a decisão do BoJ",
+   "Como funciona a intervenção cambial do Banco do Japão",
+   "Por que o dólar está valorizado frente ao iene?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "categoria": "Câmbio",
+  "icone": "moeda",
+  "fonte": "Valor Econômico",
+  "impacto": "medio",
+  "ordem": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-12T08:29:50-03:00",
+  "url": "https://valor.globo.com/financas/intraday/post/2026/12/o-risco-de-uma-nova-intervencao-no-cambio-no-japao.ghtml",
+  "publicadoEm": "2026-12-12T08:02:01-03:00",
+  "data": "2026-12-12",
+  "id": "2026-12-12-03"
+ },
+ {
+  "titulo": "Outback busca R$ 1,05 bilhão para refinanciar dívida e ganhar prazo",
+  "resumo": "Outback pediu à CVM oferta de debêntures para captar R$ 1,05 bilhão e adiar pagamento do principal da dívida até 2028. Bancos Santander, BTG Pactual e UBS BB coordenam a operação com recursos previstos para 21 de dezembro.",
+  "fatos": [
+   "Outback pediu registro para oferta de debêntures na CVM em 11 de novembro.",
+   "Captação prevista para 21 de dezembro de 2026.",
+   "Dívida original da aquisição foi de R$ 1 bilhão contratada em 2025.",
+   "Primeira amortização da dívida atual é de R$ 90,9 milhões em 28 de novembro de 2026.",
+   "Novo prazo para pagamento do principal será a partir de 28 de dezembro de 2028.",
+   "Última parcela da dívida deve ser paga em 28 de dezembro de 2031.",
+   "Taxa indicativa da nova emissão é CDI mais 3,5 pontos percentuais ao ano.",
+   "Lucro líquido caiu 62%, de R$ 180,1 milhões em 2024 para R$ 68,4 milhões em 2025.",
+   "Receita líquida do Outback está em R$ 2,81 bilhões, estável em relação ao ano anterior.",
+   "Outback inaugurou seu 200º restaurante em 30 de novembro de 2026."
+  ],
+  "explicacao": [
+   "O Outback protocolou na Comissão de Valores Mobiliários um pedido para captar R$ 1,05 bilhão via emissão de debêntures, com previsão de captar os recursos em 21 de dezembro deste ano. A operação tem o objetivo de administrar e refinanciar suas dívidas, especialmente a que financiou a compra do controle da empresa pela gestora Vinci.",
+   "A dívida atual, de R$ 1 bilhão contratada em 2025 pela Vinci para adquirir 67% do Outback Brasil, tem primeira amortização de R$ 90,9 milhões a ser paga em 28 de novembro. Com a nova emissão, o pagamento do principal ficará para 28 de dezembro de 2028, estendendo o prazo por dois anos, enquanto a última parcela mantém-se para 2031.",
+   "Refinanciar a dívida permite um alívio de caixa imediato para o Outback, mas deve representar juros mais altos, pois a taxa indicativa da nova emissão está em CDI mais 3,5 pontos percentuais ao ano, contra CDI mais 2,75 pontos da dívida atual. A definição final da remuneração depende da aceitação dos investidores.",
+   "Após a compra pela Vinci, o Outback apresentou queda de 62% no lucro líquido de 2024 para 2025, enquanto manteve receita estável e passou por aumento de custos. A rede também segue expandindo, com a inauguração do 200º restaurante e planos de lançar a Shake Shack no Brasil em 2027."
+  ],
+  "detalhes": [
+   "Outback é controlada pela gestora Vinci desde dezembro de 2024.",
+   "Oferta de debêntures está coordenada por Santander, BTG Pactual e UBS BB.",
+   "Dívida original foi tomada para financiar compra de 67% da Bloomin' Brands Brasil, dona do Outback, Abbraccio e Aussie Grill.",
+   "Em abril de 2025, Osaka Participações emitiu a dívida original, depois incorporada pelo Outback Brasil.",
+   "Nova emissão amplia prazos para pagamento do principal da dívida em dois anos.",
+   "Taxa de juros proposta para a nova emissão é mais alta que a da dívida original.",
+   "Outback planeja lançar a rede de hamburgueria Shake Shack no Brasil até 2027."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Outback Brasil (pedido à CVM)",
+    "oque": "Recursos da emissão serão usados para administração das dívidas da companhia."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "2 de outubro de 2026",
+    "oque": "Assinado acordo de acionistas da Vinci e Outback com dívida financeira única."
+   },
+   {
+    "quando": "abril de 2025",
+    "oque": "Emissão inicial de R$ 1 bilhão em debêntures pela Osaka para compra da Outback."
+   },
+   {
+    "quando": "28 de novembro de 2026",
+    "oque": "Primeira amortização da dívida atual de R$ 90,9 milhões."
+   },
+   {
+    "quando": "21 de dezembro de 2026",
+    "oque": "Previsto recebimento da nova captação de R$ 1,05 bilhão."
+   },
+   {
+    "quando": "28 de dezembro de 2028",
+    "oque": "Início previsto para pagamento do principal da nova dívida."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Debêntures",
+    "significado": "Títulos de dívida emitidos por empresas para captar dinheiro no mercado."
+   },
+   {
+    "termo": "CVM",
+    "significado": "Comissão de Valores Mobiliários, reguladora do mercado de capitais no Brasil."
+   },
+   {
+    "termo": "CDI",
+    "significado": "Taxa de referência que acompanha a Selic, usada em investimentos e dívidas."
+   }
+  ],
+  "pergunta": "Você já investiu em debêntures de empresas do setor de alimentação? Por quê?",
+  "tamanhoTexto": 4355,
+  "numeros": [
+   {
+    "valor": "R$ 1,05 bilhão",
+    "rotulo": "Valor da nova emissão de debêntures"
+   },
+   {
+    "valor": "R$ 1 bilhão",
+    "rotulo": "Dívida atual contratada em 2025"
+   },
+   {
+    "valor": "R$ 90,9 milhões",
+    "rotulo": "Primeira amortização da dívida original"
+   },
+   {
+    "valor": "CDI + 2,75%",
+    "rotulo": "Taxa atual da dívida em circulação"
+   },
+   {
+    "valor": "CDI + 3,5%",
+    "rotulo": "Taxa indicativa da nova emissão"
+   },
+   {
+    "valor": "62%",
+    "rotulo": "Queda do lucro líquido de 2024 para 2025"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "Taxa de juros da dívida",
+    "antes": "CDI + 2,75%",
+    "depois": "CDI + 3,5% (indicativa)"
+   }
+  ],
+  "destaque": "R$ 1,05 bilhão",
+  "porQueImporta": "Para investidores e operadores, o refinanciamento indica movimento estratégico de gestão da dívida, podendo aliviar pressões financeiras no curto prazo, apesar de custos aumentados por juros mais altos. Entender este movimento ajuda a avaliar a saúde financeira e perspectivas do Outback, especialmente para quem acompanha o setor de restaurantes e consumo.",
+  "impactoMercado": "A operação pode influenciar crédito corporativo e ratings para empresas do setor de alimentação, afetando apetites por ativos com perfil de dívida similar. Juros mais altos refletem ambiente de custos financeiros maiores, impactando decisões de investimento e portfólios que incluem debêntures e títulos de empresas de varejo e serviços.",
+  "entenda": "Debêntures são títulos de dívida emitidos por empresas para captar recursos no mercado. A empresa se compromete a pagar juros e devolver o valor emprestado em prazos estabelecidos. Refinanciar ou rolar dívida significa emitir um novo título para pagar outro que está vencendo, muitas vezes para melhorar o prazo ou condições de pagamento.",
+  "observar": "Fique atento à finalização da emissão em 21 de dezembro e aos resultados futuros do Outback, especialmente o impacto do reajuste de juros e os próximos balanços trimestrais para avaliar efeitos do refinanciamento.",
+  "publico": [
+   "Investidores",
+   "Iniciantes",
+   "Empresários"
+  ],
+  "angulo": "Analisamos a operação do Outback para ilustrar o que significa e como funciona o refinanciamento de dívidas corporativas, permitindo que o seguidor entenda decisões estratégicas financeiras e o funcionamento das debêntures no mercado.",
+  "gancho": "Outback *refinancia* dívida bilionária",
+  "ideias": [
+   "O que são debêntures na prática? Explicação com o caso Outback",
+   "Como o refinanciamento pode ajudar empresas a melhorar o caixa",
+   "Entenda a operação da Vinci e o impacto nas finanças do Outback"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Empresas",
+  "icone": "moeda",
+  "fonte": "InvestNews",
+  "impacto": "medio",
+  "ordem": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-12T08:29:50-03:00",
+  "url": "https://investnews.com.br/negocios/outback-busca-1-bilhao-divida/",
+  "publicadoEm": "2026-12-12T07:54:07-03:00",
+  "data": "2026-12-12",
+  "id": "2026-12-12-04"
+ },
+ {
+  "titulo": "Dólar recua 0,54% e fecha a R$ 5,7506 com alívio no exterior",
+  "resumo": "O dólar à vista caiu 0,54% na sexta-feira (11), fechando a R$ 5,7506, influenciado pela queda do petróleo e pela troca no governo de Israel. Apesar do recuo, a moeda americana avançou 0,66% na soma da semana.",
+  "fatos": [
+   "Dólar à vista fechou sexta (11) em baixa de 0,54%, a R$ 5,7506.",
+   "Índice DXY recuou 0,17%, para 105,5030 pontos.",
+   "Petróleo caiu mais de 5% após relatório da AIE.",
+   "IPCA de novembro acelerou para 0,36%, ante 0,14% em outubro.",
+   "Na semana, dólar subiu 0,66% frente ao real.",
+   "Gadi Eisenkot assumiu comando em Israel no lugar de Netanyahu.",
+   "Pacote fiscal aprovado na Câmara teve redução no alcance das medidas.",
+   "Saldo cambial do Brasil ficou negativo em US$ 3,698 bilhões em novembro.",
+   "Saldo cambial acumulado no ano até 4/12 segue positivo em US$ 26,747 bilhões."
+  ],
+  "explicacao": [
+   "Na sexta-feira (11), o dólar à vista recuou 0,54%, terminando cotado a R$ 5,7506. A desvalorização acompanhou o movimento global da moeda americana, que também caiu, refletido no índice DXY, que recuou 0,17% para 105,5030 pontos.",
+   "A queda do dólar foi impulsionada pela forte redução de mais de 5% no preço do petróleo, causada pelo relatório mensal da Agência Internacional de Energia (AIE), e pela mudança no comando do governo israelense, que pode reduzir tensões geopolíticas no Oriente Médio.",
+   "No cenário interno, o mercado observou a aceleração da inflação medida pelo IPCA, que avançou 0,36% em novembro ante 0,14% em outubro, e a aprovação do pacote fiscal na Câmara, que sofreu alterações reduzindo seu alcance, gerando certa cautela.",
+   "Apesar da queda nesta sexta, o dólar acumulou valorização de 0,66% frente ao real durante a semana, indicando volatilidade em meio a fatores externos e internos. Investidores seguem atentos às decisões do Fed e do Banco Central, que influenciam expectativas para juros futuros."
+  ],
+  "detalhes": [
+   "Data do fechamento do dólar: sexta-feira, 11 de novembro.",
+   "Queda da moeda associada ao recuo do petróleo e avanço na negociação política internacional.",
+   "Relatório mensal da Agência Internacional de Energia destacou na queda do petróleo.",
+   "Mudança no comando israelense alterou expectativas para tensão regional, especialmente entre Israel e Irã.",
+   "Programa fiscal interno alterado na Câmara, reduzindo medidas originalmente previstas.",
+   "IPCA acelerou 0,22 ponto percentual entre outubro e novembro.",
+   "Dados do fluxo cambial do Banco Central mostram comportamento negativo em novembro, mas saldo positivo no ano."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Pedro Tiezzi, estrategista-chefe na SVN",
+    "oque": "Especialistas recomendam diversificação internacional com aportes regulares, não tentando cravar cotação perfeita."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "11 de novembro",
+    "oque": "Dólar fechou em baixa após queda do petróleo e troca no comando de Israel."
+   },
+   {
+    "quando": "Semana até 11 de novembro",
+    "oque": "Dólar acumulou alta de 0,66% frente ao real."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Índice DXY",
+    "significado": "Mede o desempenho do dólar frente a uma cesta de seis moedas globais."
+   },
+   {
+    "termo": "IPCA",
+    "significado": "Índice oficial que mede a inflação ao consumidor no Brasil."
+   },
+   {
+    "termo": "Pacote fiscal",
+    "significado": "Conjunto de medidas para ajuste das contas públicas."
+   }
+  ],
+  "pergunta": "Como a mudança política em Israel pode afetar o mercado cambial brasileiro?",
+  "tamanhoTexto": 3891,
+  "numeros": [
+   {
+    "valor": "0,54%",
+    "rotulo": "queda do dólar na sexta-feira"
+   },
+   {
+    "valor": "5,7506",
+    "rotulo": "cotação final do dólar em reais na sexta"
+   },
+   {
+    "valor": "0,17%",
+    "rotulo": "queda do índice DXY na sexta-feira"
+   },
+   {
+    "valor": "105,5030",
+    "rotulo": "pontos do índice DXY na sexta-feira"
+   },
+   {
+    "valor": "5%",
+    "rotulo": "queda do preço do petróleo após relatório da AIE"
+   },
+   {
+    "valor": "0,36%",
+    "rotulo": "IPCA de novembro"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "0,54%",
+  "porQueImporta": "O recuo do dólar impacta investidores ao influenciar custos de importação e estratégias de proteção contra volatilidade cambial, especialmente diante da alta recente. A atualização dos dados de inflação e cenário externo indicam volatilidade, importantes para decisões de quem opera ou investe em ativos ligados ao câmbio.",
+  "impactoMercado": "A desvalorização do dólar pode aliviar pressões em setores importadores e reduzir custos para empresas com dívidas em moeda estrangeira. O mercado acompanha decisões do Fed e do Banco Central, que moldam expectativas para juros e câmbio, com reflexos para ações, renda fixa e commodities.",
+  "entenda": "O dólar à vista é a negociação imediata da moeda, que reflete oferta e demanda no mercado. O índice DXY mede a força do dólar perante outras moedas importantes. A alta volatilidade do dólar é influenciada por fatores externos, como preço do petróleo e tensões geopolíticas, e fatores internos, como inflação e políticas fiscais.",
+  "observar": "Próximas decisões do Fed e do Banco Central terão impacto direto no dólar e juros. Também fique atento à divulgação futura do IPCA e ao andamento das negociações políticas internas que podem influenciar o câmbio.",
+  "publico": [
+   "Iniciantes",
+   "Day traders",
+   "Investidores"
+  ],
+  "angulo": "Explique para quem quer entender como eventos globais e locais afetam o dólar e a economia, incentivando a formação em finanças para operar com conhecimento.",
+  "gancho": "*Dólar* recua com *petróleo* e *Política*",
+  "ideias": [
+   "Veja por que o dólar caiu 0,54% nesta sexta",
+   "Impacto da queda do petróleo no dólar e na inflação",
+   "Como a troca de comando em Israel influencia o câmbio"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Câmbio",
+  "icone": "moeda",
+  "fonte": "BP Money",
+  "impacto": "medio",
+  "ordem": 6,
+  "status": "nova",
+  "coletadoEm": "2026-12-12T08:29:50-03:00",
+  "url": "https://bpmoney.com.br/mercado/cambio/dolar-fecha-queda-054-r-57506-alivio-externo/",
+  "publicadoEm": "2026-12-11T17:34:16-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-12-05"
+ },
+ {
+  "titulo": "Ouro cai 0,06% com expectativa de juros mais altos nos EUA",
+  "resumo": "O ouro recuou 0,06% na sessão de 11 de novembro, a US$ 1.743,7 a onça, diante da perspectiva de aperto monetário do Fed.",
+  "fatos": [
+   "Ouro caiu 0,06% em 11 de novembro",
+   "Preço do ouro fechou a US$ 1.743,7 por onça-troy",
+   "Prata recuou 1,45%, para US$ 43,682 por onça-troy",
+   "Queda semanal foi de 1,05% para ouro e 5,29% para prata",
+   "Fed pode subir juros em cerca de 50 pontos-base em 2024",
+   "ETF de ouro nos EUA teve saídas em novembro após cinco meses",
+   "Vencedor político Gadi Eisenkot diminuiu tensões do Oriente Médio",
+   "Petróleo caiu cerca de 6% com expectativas de menor conflito"
+  ],
+  "explicacao": [
+   "Nesta sexta-feira (11), o ouro fechou em leve queda de 0,06%, cotado a US$ 1.743,7 por onça-troy, apesar da forte queda nos preços do petróleo, que costumam aliviar a inflação.",
+   "A principal causa foi a expectativa de que o Federal Reserve (Fed) dos EUA manterá uma política monetária mais restritiva, com possibilidade de um aumento adicional de 50 pontos-base nos juros em 2024.",
+   "Esse cenário mantém o ouro pressionado, já que juros mais altos elevam o custo de oportunidade de manter ativos que não pagam rendimento, como o ouro.",
+   "Para o futuro, analistas indicam que a continuidade do aperto monetário pode fazer o ouro seguir em baixa até o início de 2027, quando uma recuperação estaria ligada ao fim desse ciclo."
+  ],
+  "detalhes": [
+   "O ouro negociado na Comex, divisão da NYMEX, finalizou em leve queda no dia 11/11",
+   "Análise do MUFG destaca a inflação americana como motivadora de política mais dura do Fed",
+   "Capital Economics prevê queda contínua do ouro até meados de 2027",
+   "TD Securities indica recuperação do ouro prevista para o segundo semestre de 2027",
+   "A redução nas tensões do Oriente Médio decorrente da eleição de Gadi Eisenkot influenciou a queda do petróleo",
+   "ETFs de ouro, principalmente nos EUA, que são usados por investidores institucionais, tiveram saídas em novembro",
+   "A queda do ouro ocorre apesar da diminuição dos preços do petróleo, que geralmente alivia a inflação"
+  ],
+  "declaracoes": [
+   {
+    "quem": "Analistas do MUFG",
+    "oque": "Expectativa de alta de 50 pontos-base nos juros americanos pode manter ouro em queda"
+   },
+   {
+    "quem": "Capital Economics",
+    "oque": "Política agressiva do Fed deve derrubar mais os preços do ouro até 2027"
+   },
+   {
+    "quem": "TD Securities",
+    "oque": "Ouro deve performar bem no segundo semestre de 2027 com fim do aperto monetário"
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "11 de novembro de 2023",
+    "oque": "Ouro fecha com leve queda de 0,06% na Comex"
+   },
+   {
+    "quando": "Novembro de 2023",
+    "oque": "Primeira saída de fundos de ouro em cinco meses"
+   },
+   {
+    "quando": "Início de 2024",
+    "oque": "Possível nova alta de 50 pontos-base nos juros americanos"
+   },
+   {
+    "quando": "Segundo semestre de 2027",
+    "oque": "Previsão de recuperação do ouro com fim do aperto monetário"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Onça-troy",
+    "significado": "Unidade de peso usada para metais preciosos, equivalente a cerca de 31,1 gramas"
+   },
+   {
+    "termo": "Fed",
+    "significado": "Banco Central dos Estados Unidos, responsável pela política monetária"
+   },
+   {
+    "termo": "Pontos-base",
+    "significado": "Unidade de medida para taxa de juros, 1% = 100 pontos-base"
+   }
+  ],
+  "pergunta": "Como você acha que a alta dos juros impacta o preço do ouro?",
+  "tamanhoTexto": 3967,
+  "numeros": [
+   {
+    "valor": "0,06%",
+    "rotulo": "queda do ouro na sessão de 11 de novembro"
+   },
+   {
+    "valor": "US$ 1.743,7",
+    "rotulo": "preço do ouro por onça-troy em 11 de novembro"
+   },
+   {
+    "valor": "1,45%",
+    "rotulo": "queda da prata no dia 11 de novembro"
+   },
+   {
+    "valor": "50 pontos-base",
+    "rotulo": "possível aumento dos juros pelo Fed em 2024"
+   },
+   {
+    "valor": "6%",
+    "rotulo": "queda aproximada do preço do petróleo nessa sessão"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "0,06%",
+  "porQueImporta": "A expectativa de aumento dos juros nos EUA impacta diretamente o ouro porque juros maiores tornam investimentos sem rendimento como o ouro menos atraentes. Para quem opera ou investe em commodities ou ativos vinculados, entender esses movimentos ajuda a avaliar riscos e oportunidades no mercado de metais preciosos.",
+  "impactoMercado": "A política monetária restritiva sinaliza possibilidade de pressão contínua nas commodities, especialmente ouro e prata. Setores ligados a metais preciosos podem ver volatilidade, e fundos de investimento podem ajustar posições. Isso também pode refletir no dólar e na percepção da inflação global.",
+  "entenda": "O ouro é um ativo considerado proteção contra inflação. Quando o banco central dos EUA, o Fed, aumenta os juros para conter a inflação, o ouro tende a cair porque investidores preferem ativos que rendem juros. O preço da onça-troy é a cotação padrão usada para negociar esse metal no mercado internacional.",
+  "observar": "Fique atento a possíveis decisões do Fed sobre a taxa de juros no início de 2024 e às movimentações dos ETFs de ouro, que indicam o interesse do mercado institucional. Também acompanhe conflitos no Oriente Médio, que podem afetar petróleo e metais preciosos.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders"
+  ],
+  "angulo": "Esta notícia ajuda a entender como a política monetária e eventos globais influenciam o preço do ouro, importante para quem quer operar ou investir em commodities e metais preciosos, mostrando como fatores econômicos interferem diretamente nos mercados.",
+  "gancho": "*Ouro* em queda com juros EUA",
+  "ideias": [
+   "Como juros altos dos EUA afetam o ouro?",
+   "O que esperar para o ouro em 2024?",
+   "Entenda a relação entre petróleo e ouro"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "categoria": "Commodities",
+  "icone": "grafico",
+  "fonte": "Money Times",
+  "impacto": "medio",
+  "ordem": 7,
+  "status": "nova",
+  "coletadoEm": "2026-12-12T08:29:50-03:00",
+  "url": "https://www.moneytimes.com.br/ouro-fecha-em-leve-queda-de-006-com-perspectiva-de-politica-monetaria-mais-restritiva-nos-eua-davs/",
+  "publicadoEm": "2026-12-11T16:32:42-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-12-06"
+ },
+ {
+  "titulo": "Cade investiga Meta por restrições a chatbots de IA no WhatsApp",
+  "resumo": "O Cade abriu processo contra a Meta por barreiras à entrada de provedores independentes de IA no WhatsApp. A Meta tem 30 dias para defesa; possível monopólio motivou apuração após denúncia de startups.",
+  "fatos": [
+   "Processo administrativo instaurado pelo Cade em 11 de junho de 2026.",
+   "Meta tem 30 dias para apresentar defesa e indicar testemunhas.",
+   "Denúncia partiu das startups Zapia e Luzia, que operam via WhatsApp e Telegram.",
+   "Pesquisa do Cade colheu informações de provedores de IA, integradores e da própria Meta.",
+   "Alterações nos termos do WhatsApp afetaram provedores independentes de IA.",
+   "Medida preventiva exige que Meta permita retorno dos chatbots desativados.",
+   "Tribunal do Cade referendou a medida cautelar em março de 2026.",
+   "Meta AI tem integração nativa no WhatsApp, diferentemente de provedores externos.",
+   "Indícios apontam para prática exclusionária e restrição de concorrência.",
+   "Meta justifica custos e limitações técnicas do WhatsApp para chatbots."
+  ],
+  "explicacao": [
+   "O Conselho Administrativo de Defesa Econômica (Cade), por meio da Superintendência-Geral, instaurou processo contra a Meta na última sexta-feira, 11, para investigar uso de chatbots de inteligência artificial (IA) no WhatsApp.",
+   "A investigação foi motivada por denúncia das startups Zapia e Luzia, que alegam que os novos termos do WhatsApp proíbem desenvolvedores de IA de operar na plataforma, garantindo monopólio para a Meta AI.",
+   "A Meta defende que o WhatsApp não é uma loja de aplicativos e que a sobrecarga causada por chatbots de IA na Business API justifica as restrições impostas, direcionando o mercado para outras lojas e sites oficiais.",
+   "O Cade apurou que as restrições possivelmente dificultam a competição e favorecem a solução própria da Meta, mantendo medida cautelar que exige que chatbots desabilitados possam voltar a funcionar na plataforma enquanto o processo segue."
+  ],
+  "detalhes": [
+   "Quem: Conselho Administrativo de Defesa Econômica (Cade) e Meta.",
+   "Quando: decisão publicada em 11 de junho de 2026; denúncia ocorreu no fim de 2025.",
+   "O quê: restrição ao uso de chatbots independentes de IA no WhatsApp Business API.",
+   "Como: novos termos do WhatsApp impedem desenvolvedores terceiros na plataforma.",
+   "Contexto: Meta AI permanece com acesso privilegiado via integração nativa.",
+   "Processo inclui análise de documentos e depoimentos de vários envolvidos.",
+   "Medida preventiva exige restabelecimento dos serviços até finalização do processo."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Felipe Roquete, superintendente-geral interino do Cade",
+    "oque": "Alterações da Meta restringiram a capacidade competitiva de provedores independentes de IA."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "Fim de 2025",
+    "oque": "Início da investigação após denúncia das startups Zapia e Luzia."
+   },
+   {
+    "quando": "Março de 2026",
+    "oque": "Tribunal do Cade mantém medida preventiva contra a Meta."
+   },
+   {
+    "quando": "11 de junho de 2026",
+    "oque": "Instaurado processo administrativo formal contra a Meta."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Chatbot de IA",
+    "significado": "Programa que usa inteligência artificial para interagir automaticamente com usuários."
+   },
+   {
+    "termo": "Business API",
+    "significado": "Interface de programação do WhatsApp para empresas integrarem serviços e bots."
+   },
+   {
+    "termo": "Medida preventiva",
+    "significado": "Decisão provisória para evitar danos enquanto processo continua."
+   }
+  ],
+  "pergunta": "O que você acha do impacto das restrições da Meta no mercado de IA? Comente!",
+  "tamanhoTexto": 5042,
+  "numeros": [
+   {
+    "valor": "30",
+    "rotulo": "dias para Meta apresentar defesa"
+   },
+   {
+    "valor": "11",
+    "rotulo": "de junho, data da decisão do Cade"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "Processo do Cade",
+  "porQueImporta": "Este processo é fundamental para investidores compreenderem como disputas regulatórias e práticas anticompetitivas em tecnologia podem impactar mercados digitais e o ambiente competitivo, afetando desde startups até grandes empresas de tecnologia.",
+  "impactoMercado": "Investidores devem observar que decisões como essa podem influenciar a oferta e adoção de serviços de IA, repercutindo em ações de tecnologia, plataformas digitais e até na regulamentação futura. Setores ligados a inovação e dados estão especialmente atentos.",
+  "entenda": "O Cade é o órgão antitruste que verifica práticas que possam impedir competição justa. O WhatsApp Business API é uma versão do aplicativo usada por empresas para comunicação automatizada, e os chatbots de IA são assistentes virtuais que atuam nessa plataforma.",
+  "observar": "Fique atento ao prazo de defesa da Meta e às próximas decisões do Cade que podem influenciar regras para prestação de serviços de IA no WhatsApp.",
+  "publico": [
+   "Iniciantes",
+   "Day traders",
+   "Investidores",
+   "Empresários"
+  ],
+  "angulo": "Explicação clara sobre como regulação antitruste afeta competição em tecnologia, mostrando relevância de entender processos e termos de uso nas plataformas digitais.",
+  "gancho": "*Meta*, *IA* e Cade",
+  "ideias": [
+   "Entenda o processo do Cade contra a Meta e suas implicações",
+   "Como a Meta pode limitar concorrência em chatbots de IA no WhatsApp",
+   "Por que Cade investiga restrições a startups no WhatsApp Business"
+  ],
+  "formatos": [
+   "Carrossel"
+  ],
+  "categoria": "Política monetária",
+  "icone": "escudo",
+  "fonte": "Estadão Economia",
+  "impacto": "medio",
+  "ordem": 8,
+  "status": "nova",
+  "coletadoEm": "2026-12-12T08:29:50-03:00",
+  "url": "https://www.estadao.com.br/economia/cade-instaura-processo-contra-a-meta-por-restricoes-a-oferta-de-ia-no-whatsapp/",
+  "publicadoEm": "2026-12-11T20:42:53-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-12-07"
+ },
+ {
+  "titulo": "Salário mínimo deve subir para R$ 1.743 em 2027 com reajuste de 7,5%",
+  "resumo": "O salário mínimo previsto para 2027 é de R$ 1.743, alta de 7,5% em relação a 2026. O reajuste inclui inflação de 4,89% e crescimento máximo do PIB de 2,5%.",
+  "fatos": [
+   "Salário mínimo atual: R$ 1.621",
+   "Salário mínimo previsto para 2027: R$ 1.743",
+   "Reajuste previsto: R$ 122, cerca de 7,5%",
+   "Inflação (INPC acumulado até novembro): 4,89%",
+   "Crescimento do PIB previsto para 2025: 2,5%",
+   "Valor antes do arredondamento: R$ 1.742,77",
+   "Arredondamento legal do salário mínimo para cima",
+   "Novo valor ficou R$ 2 acima da estimativa inicial do governo em agosto (R$ 1.741)"
+  ],
+  "explicacao": [
+   "O salário mínimo nacional deve passar dos atuais R$ 1.621 para R$ 1.743 em 1º de janeiro de 2027, representando um aumento de aproximadamente 7,5%.",
+   "O cálculo do reajuste considera a inflação medida pelo INPC, que acumulou 4,89% em 12 meses até novembro, e o crescimento do Produto Interno Bruto (PIB) de dois anos antes.",
+   "A previsão do PIB foi revisada de 2,3% para 2,5%, mas a lei limita o ganho real do salário a no máximo 2,5%. A soma da inflação e do crescimento real compõe o reajuste total.",
+   "O valor exato antes do arredondamento é R$ 1.742,77, mas por determinação legal, o salário é arredondado para cima, fechando o valor em R$ 1.743."
+  ],
+  "detalhes": [
+   "O cálculo usa o INPC acumulado em 12 meses até novembro para corrigir o custo de vida",
+   "O crescimento do PIB considerado é o de dois anos antes da data do reajuste",
+   "O teto máximo do ganho real do salário mínimo é de 2,5% ao ano",
+   "A previsão inicial do governo em agosto era de R$ 1.741 para o salário mínimo 2027",
+   "O IBGE foi responsável pela divulgação dos dados de inflação utilizados",
+   "A regra visa garantir que o trabalhador não perca poder de compra e tenha aumento real",
+   "O Ministério do Planejamento e Orçamento ainda não se manifestou oficialmente sobre o novo valor"
+  ],
+  "declaracoes": [],
+  "cronologia": [
+   {
+    "quando": "Agosto de 2024",
+    "oque": "Governo previa salário mínimo de R$ 1.741 para 2027"
+   },
+   {
+    "quando": "Novembro de 2024",
+    "oque": "IBGE divulgou inflação acumulada de 4,89% pelo INPC"
+   },
+   {
+    "quando": "Janeiro de 2027",
+    "oque": "Novo salário mínimo de R$ 1.743 deve entrar em vigor"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "INPC",
+    "significado": "Índice que mede a inflação para famílias de baixa renda"
+   },
+   {
+    "termo": "PIB",
+    "significado": "Produto Interno Bruto, soma dos bens e serviços produzidos"
+   },
+   {
+    "termo": "Reajuste real",
+    "significado": "Aumento do salário acima da inflação"
+   }
+  ],
+  "pergunta": "Como o reajuste do salário mínimo impacta sua vida financeira?",
+  "tamanhoTexto": 1937,
+  "numeros": [
+   {
+    "valor": "1.621",
+    "rotulo": "salário mínimo atual em reais"
+   },
+   {
+    "valor": "1.743",
+    "rotulo": "salário mínimo previsto para 2027 em reais"
+   },
+   {
+    "valor": "7,5%",
+    "rotulo": "reajuste percentual do salário mínimo"
+   },
+   {
+    "valor": "4,89%",
+    "rotulo": "inflação acumulada pelo INPC"
+   },
+   {
+    "valor": "2,5%",
+    "rotulo": "crescimento máximo do PIB para cálculo"
+   },
+   {
+    "valor": "1.742,77",
+    "rotulo": "valor exato antes do arredondamento"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "R$ 1.743",
+  "porQueImporta": "O reajuste do salário mínimo protege o poder de compra do trabalhador ao corrigir a inflação e garantir aumento real baseado no crescimento econômico. Isso afeta o orçamento de milhões de brasileiros e impacta setores de consumo e política salarial.",
+  "impactoMercado": "O aumento do salário mínimo pode influenciar setores ligados ao consumo, como varejo e serviços, além de gerar efeitos nos custos das empresas. Para investidores, mudanças nos índices de inflação e crescimento econômico são indicadores importantes para decisões.",
+  "entenda": "O salário mínimo é o valor salarial mínimo permitido por lei. Seu reajuste usa o INPC para corrigir a inflação e o crescimento do PIB para garantir aumento real, mantendo o poder de compra do trabalhador, protegendo-o contra a perda causada pelo aumento dos preços.",
+  "observar": "Fique atento à divulgação oficial do Ministério do Planejamento e Orçamento e possíveis revisões econômicas futuras que podem ajustar a previsão do salário mínimo.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "CLT"
+  ],
+  "angulo": "A notícia explica o cálculo do salário mínimo, mostrando como inflação e crescimento econômico influenciam finanças pessoais, fundamental para quem quer entender economia e mercado.",
+  "gancho": "*salário mínimo* e *reajuste* em 2027",
+  "ideias": [
+   "Entenda como o salário mínimo é calculado",
+   "Por que o salário mínimo vai subir em 2027?",
+   "Impactos do reajuste do salário mínimo na economia"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Economia",
+  "icone": "seta",
+  "fonte": "Estadão Economia",
+  "impacto": "medio",
+  "ordem": 9,
+  "status": "nova",
+  "coletadoEm": "2026-12-12T08:29:50-03:00",
+  "url": "https://www.estadao.com.br/economia/salario-minimo-deve-chegar-1743-2027-entenda-calculo-npr/",
+  "publicadoEm": "2026-12-11T17:09:10-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-12-08"
+ },
+ {
+  "titulo": "Atividade econômica do Brasil cresce 0,1% em outubro, diz BC",
+  "resumo": "O Índice de Atividade Econômica do Banco Central (IBC-Br) subiu 0,1% em outubro frente a setembro. No acumulado do ano, o crescimento foi de 1,2%, apesar da queda de 0,7% em relação a outubro de 2025.",
+  "fatos": [
+   "IBC-Br cresceu 0,1% em outubro frente a setembro, com ajuste sazonal",
+   "Atividade econômica caiu 0,7% em outubro na comparação anual",
+   "Crescimento acumulado de 1,2% de janeiro a outubro de 2026",
+   "Alta de 1,3% no acumulado em 12 meses",
+   "Agropecuária caiu 0,1% em outubro, indústria 0,2%, serviços estáveis",
+   "Impostos sobre produtos cresceram 0,3% em outubro",
+   "No trimestre agosto a outubro, IBC-Br recuou 0,4% em relação a maio a julho",
+   "Agropecuária cresceu 2,6% na comparação anual de outubro",
+   "Indústria recuou 2% e serviços caíram 0,3% na comparação anual",
+   "No acumulado do ano: agropecuária +2,4%, indústria +0,2%, serviços +1,6%"
+  ],
+  "explicacao": [
+   "O Banco Central divulgou em 11 de novembro que o IBC-Br cresceu 0,1% em outubro na comparação dessazonalizada com setembro, eliminando efeitos sazonais para maior precisão.",
+   "Apesar desse avanço mensal, o indicador apresenta recuo de 0,7% na comparação anual entre outubro deste ano e outubro de 2025, refletindo desaceleração no curto prazo.",
+   "O IBC-Br mostra crescimento acumulado de 1,2% entre janeiro e outubro, e de 1,3% em 12 meses, sinalizando uma melhora gradual na atividade econômica brasileira.",
+   "Setores como agropecuária recuaram 0,1% em outubro, indústria caiu 0,2% e serviços se mantiveram estáveis, enquanto impostos sobre produtos aumentaram 0,3%, indicando variações setoriais no resultado."
+  ],
+  "detalhes": [
+   "Dados divulgados pelo Banco Central em 11 de novembro de 2026",
+   "Índice considera informações de agropecuária, indústria, serviços e impostos",
+   "Valores são dessazonalizados para eliminar efeitos temporais sazonais",
+   "Setores apresentam variações distintas que influenciam o resultado geral",
+   "IBC-Br é um indicador mensal que antecipa o desempenho econômico ao PIB",
+   "PIB oficial é calculado pelo IBGE, com metodologia diferente",
+   "No trimestre agosto-outubro, houve leve desaceleração em relação aos meses anteriores"
+  ],
+  "declaracoes": [],
+  "cronologia": [
+   {
+    "quando": "11 de novembro de 2026",
+    "oque": "Banco Central divulga dados do IBC-Br referentes a outubro"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "IBC-Br",
+    "significado": "Índice que mede a atividade econômica nacional mensalmente"
+   },
+   {
+    "termo": "Dessazonalizado",
+    "significado": "Dados ajustados para retirar efeitos de sazonalidade"
+   },
+   {
+    "termo": "PIB",
+    "significado": "Produto Interno Bruto, medidor oficial da economia"
+   }
+  ],
+  "pergunta": "Você acha o crescimento da economia em 0,1% suficiente para 2026?",
+  "tamanhoTexto": 2004,
+  "numeros": [
+   {
+    "valor": "0,1%",
+    "rotulo": "Crescimento do IBC-Br em outubro frente a setembro"
+   },
+   {
+    "valor": "-0,7%",
+    "rotulo": "Queda anual do IBC-Br na comparação outubro 2026 vs. outubro 2025"
+   },
+   {
+    "valor": "1,2%",
+    "rotulo": "Crescimento acumulado do IBC-Br de janeiro a outubro"
+   },
+   {
+    "valor": "1,3%",
+    "rotulo": "Crescimento acumulado do IBC-Br em 12 meses"
+   },
+   {
+    "valor": "-0,1%",
+    "rotulo": "Recuo da agropecuária em outubro"
+   },
+   {
+    "valor": "-0,2%",
+    "rotulo": "Recuperação da indústria em outubro"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "0,1% de crescimento",
+  "porQueImporta": "O dado do IBC-Br indica o ritmo atual da economia brasileira com maior frequência que o PIB oficial, importante para quem investe pois mostra o momento real da atividade econômica e possíveis impactos em setores e ativos no curto prazo.",
+  "impactoMercado": "Com o crescimento modesto e variações setoriais, investidores podem ficar atentos à performance da indústria e agropecuária, setores que influenciam commodities e investimentos, além do impacto nos impostos que afetam o consumo e economia interna.",
+  "entenda": "O IBC-Br é um índice que mede mensalmente o desempenho da economia brasileira, considerando agropecuária, indústria, serviços e impostos. Ele permite antecipar indicadores econômicos maiores, como o PIB, ajudando investidores a analisar tendências de curto prazo.",
+  "observar": "Acompanhe dados futuros do IBC-Br e o PIB trimestral para ver se a atividade econômica mantém crescimento ou sofre desaceleração nos próximos meses.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders"
+  ],
+  "angulo": "A notícia ajuda a entender como a economia se comporta mês a mês, mostrando variações em setores importantes e antecipando tendências para quem quer aprender mercado financeiro.",
+  "gancho": "*Economia* cresce leve em outubro",
+  "ideias": [
+   "O que o IBC-Br mostra sobre a economia brasileira em 2026?",
+   "Setores que influenciam o crescimento econômico: agro, indústria e serviços",
+   "Por que o IBC-Br é importante para investidores e traders"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Economia",
+  "icone": "grafico",
+  "fonte": "Agência Brasil Economia",
+  "impacto": "medio",
+  "ordem": 10,
+  "status": "nova",
+  "coletadoEm": "2026-12-12T08:29:50-03:00",
+  "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/atividade-economica-cresce-01-em-outubro-informa-bc",
+  "publicadoEm": "2026-12-11T11:03:00-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-12-09"
+ },
+ {
   "titulo": "Ibovespa cai com dados da inflação e ajuste fiscal na mira",
   "resumo": "O Ibovespa fechou em queda de 0,24%, aos 165.174 pontos, influenciado por inflação maior e ajuste fiscal. Governo revisou para baixo a economia prevista na PEC do ajuste, para R$ 92 bilhões em 2027.",
   "fatos": [
@@ -7879,53 +8711,53 @@
  {
   "tipo": "sinal",
   "slug": "what-price-will-ethereum-hit-december-7-13-2026",
-  "titulo": "Mercado de previsões vê 83.5% de chance do Ethereum cair abaixo de 1,400 em dezembro",
-  "resumo": "Apostadores esperam uma forte desvalorização do Ethereum.",
+  "titulo": "Mercado de previsões vê 42% de chance do Ethereum atingir $1,500 em dezembro de 2026",
+  "resumo": "Expectativas sobre o preço do Ethereum variam entre apostadores.",
   "probs": [
    {
-    "opcao": "cair abaixo de 1,400",
-    "prob": 83.5
+    "opcao": "↑ 1,500",
+    "prob": 42.0
    },
    {
-    "opcao": "subir acima de 1,500",
-    "prob": 58.5
+    "opcao": "↓ 1,400",
+    "prob": 18.9
    },
    {
-    "opcao": "cair abaixo de 1,300",
-    "prob": 34.5
+    "opcao": "↓ 1,300",
+    "prob": 2.2
    },
    {
-    "opcao": "subir acima de 1,600",
-    "prob": 20.5
+    "opcao": "↑ 1,600",
+    "prob": 2.1
    }
   ],
   "prazo": "2026-12-14",
-  "volume24h": "US$ 379 mil",
+  "volume24h": "US$ 194 mil",
   "fatos": [
-   "cair abaixo de 1,400: 83,5%",
-   "subir acima de 1,500: 58,5%",
-   "cair abaixo de 1,300: 34,5%",
-   "subir acima de 1,600: 20,5%"
+   "↑ 1,500: 42,0%",
+   "↓ 1,400: 18,9%",
+   "↓ 1,300: 2,2%",
+   "↑ 1,600: 2,1%"
   ],
   "numeros": [
    {
-    "valor": "83,5%",
-    "rotulo": "cair abaixo de 1,400"
+    "valor": "42,0%",
+    "rotulo": "↑ 1,500"
    },
    {
-    "valor": "58,5%",
-    "rotulo": "subir acima de 1,500"
+    "valor": "18,9%",
+    "rotulo": "↓ 1,400"
    },
    {
-    "valor": "34,5%",
-    "rotulo": "cair abaixo de 1,300"
+    "valor": "2,2%",
+    "rotulo": "↓ 1,300"
    },
    {
-    "valor": "20,5%",
-    "rotulo": "subir acima de 1,600"
+    "valor": "2,1%",
+    "rotulo": "↑ 1,600"
    }
   ],
-  "destaque": "83,5%",
+  "destaque": "42,0%",
   "gancho": "Esperada *queda acentuada do Ethereum*",
   "entenda": "Os preços de criptomoedas como Ethereum podem ser voláteis, influenciados por especulação e eventos do setor.",
   "categoria": "Previsões",
@@ -7938,8 +8770,9 @@
   "horaEstimada": true,
   "coletadoEm": "2026-12-08T22:27:25-03:00",
   "data": "2026-12-08",
-  "status": "nova",
-  "id": "2026-12-08-p4"
+  "status": "atualizada",
+  "id": "2026-12-08-p4",
+  "atualizadoEm": "2026-12-12T08:29:50-03:00"
  },
  {
   "titulo": "Acordo para votar PEC do novo ajuste fiscal ainda nesta semana",

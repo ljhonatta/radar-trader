@@ -1,15 +1,16 @@
 {
  "coleta": {
-  "ultimaColeta": "2026-12-12T04:51:25-03:00",
-  "novas": 3,
+  "ultimaColeta": "2026-12-12T08:29:50-03:00",
+  "novas": 7,
   "atualizadas": 1,
   "status": "ok",
-  "mensagem": "3 nova(s) e 1 atualizada(s): Inflação e Ajuste Fiscal no Ibovespa; IFIX cai em dezembro.",
+  "mensagem": "7 nova(s) e 1 atualizada(s): BoJ e o câmbio do iene; Outback refinancia dívida bilionária; Dólar recua com petróleo e Política.",
   "falhas": [
-   "Sem cotação confiável: Dólar comercial"
+   "Google Notícias 'Ibovespa fechamento' (HTTPError)"
   ],
   "manual": false,
   "historico": [
+   "2026-12-12T08:29:50-03:00",
    "2026-12-12T04:51:25-03:00",
    "2026-12-11T23:53:04-03:00",
    "2026-12-11T08:09:07-03:00",
@@ -20,12 +21,11 @@
    "2026-12-09T21:23:08-03:00",
    "2026-12-09T03:08:31-03:00",
    "2026-12-08T22:27:25-03:00",
-   "2026-12-08T18:35:40-03:00",
-   "2026-12-08T04:16:44-03:00"
+   "2026-12-08T18:35:40-03:00"
   ],
   "modelo": "gpt-4o-mini",
   "modeloEscrita": "gpt-4.1-mini",
-  "textosCompletos": 5
+  "textosCompletos": 10
  },
  "placar": {
   "itens": [
@@ -36,6 +36,12 @@
     "var": "-0,24%"
    },
    {
+    "k": "USD",
+    "nome": "Dólar comercial",
+    "v": "R$ 5,75",
+    "var": "-0,55%"
+   },
+   {
     "k": "EUR",
     "nome": "Euro",
     "v": "R$ 6,20",
@@ -44,8 +50,8 @@
    {
     "k": "BTC",
     "nome": "Bitcoin",
-    "v": "US$ 47,5 mil",
-    "var": "+2,60%"
+    "v": "US$ 47,7 mil",
+    "var": "+1,71%"
    },
    {
     "k": "SPX",
@@ -85,13 +91,13 @@
    }
   ],
   "obs": "Último fechamento",
-  "hora": "sáb 4h",
+  "hora": "sáb 8h",
   "data": "2026-12-12",
-  "atualizadoEm": "2026-12-12T04:51:25-03:00",
+  "atualizadoEm": "2026-12-12T08:29:50-03:00",
   "ibov": "165.174",
   "ibovVar": "-0,24%",
-  "dolar": "",
-  "dolarVar": "",
-  "btc": "US$ 47,5 mil"
+  "dolar": "R$ 5,75",
+  "dolarVar": "-0,55%",
+  "btc": "US$ 47,7 mil"
  }
 }
