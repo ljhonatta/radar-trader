@@ -1,15 +1,16 @@
 {
  "coleta": {
-  "ultimaColeta": "2026-12-11T23:53:04-03:00",
-  "novas": 21,
-  "atualizadas": 3,
+  "ultimaColeta": "2026-12-12T04:51:25-03:00",
+  "novas": 3,
+  "atualizadas": 1,
   "status": "ok",
-  "mensagem": "21 nova(s) e 3 atualizada(s): Dólar cai e sobe na semana; Tarifa Hora Certa e energia; Recall Volvo: R$ 4.600 por mês.",
+  "mensagem": "3 nova(s) e 1 atualizada(s): Inflação e Ajuste Fiscal no Ibovespa; IFIX cai em dezembro.",
   "falhas": [
-   "Sem cotação confiável: S&P 500"
+   "Sem cotação confiável: Dólar comercial"
   ],
   "manual": false,
   "historico": [
+   "2026-12-12T04:51:25-03:00",
    "2026-12-11T23:53:04-03:00",
    "2026-12-11T08:09:07-03:00",
    "2026-12-11T04:48:16-03:00",
@@ -20,12 +21,11 @@
    "2026-12-09T03:08:31-03:00",
    "2026-12-08T22:27:25-03:00",
    "2026-12-08T18:35:40-03:00",
-   "2026-12-08T04:16:44-03:00",
-   "2026-12-08T01:38:36-03:00"
+   "2026-12-08T04:16:44-03:00"
   ],
   "modelo": "gpt-4o-mini",
   "modeloEscrita": "gpt-4.1-mini",
-  "textosCompletos": 21
+  "textosCompletos": 5
  },
  "placar": {
   "itens": [
@@ -36,12 +36,6 @@
     "var": "-0,24%"
    },
    {
-    "k": "USD",
-    "nome": "Dólar comercial",
-    "v": "R$ 5,75",
-    "var": "-0,55%"
-   },
-   {
     "k": "EUR",
     "nome": "Euro",
     "v": "R$ 6,20",
@@ -50,8 +44,14 @@
    {
     "k": "BTC",
     "nome": "Bitcoin",
-    "v": "US$ 47,4 mil",
-    "var": "+1,41%"
+    "v": "US$ 47,5 mil",
+    "var": "+2,60%"
+   },
+   {
+    "k": "SPX",
+    "nome": "S&P 500",
+    "v": "7.066",
+    "var": "+0,28%"
    },
    {
     "k": "NDX",
@@ -84,14 +84,14 @@
     "var": ""
    }
   ],
-  "obs": "Fechamento",
-  "hora": "sex 23h",
-  "data": "2026-12-11",
-  "atualizadoEm": "2026-12-11T23:53:04-03:00",
+  "obs": "Último fechamento",
+  "hora": "sáb 4h",
+  "data": "2026-12-12",
+  "atualizadoEm": "2026-12-12T04:51:25-03:00",
   "ibov": "165.174",
   "ibovVar": "-0,24%",
-  "dolar": "R$ 5,75",
-  "dolarVar": "-0,55%",
-  "btc": "US$ 47,4 mil"
+  "dolar": "",
+  "dolarVar": "",
+  "btc": "US$ 47,5 mil"
  }
 }

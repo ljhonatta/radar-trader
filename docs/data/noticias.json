@@ -1,5 +1,329 @@
 [
  {
+  "titulo": "Ibovespa cai com dados da inflação e ajuste fiscal na mira",
+  "resumo": "O Ibovespa fechou em queda de 0,24%, aos 165.174 pontos, influenciado por inflação maior e ajuste fiscal. Governo revisou para baixo a economia prevista na PEC do ajuste, para R$ 92 bilhões em 2027.",
+  "fatos": [
+   "Ibovespa caiu 0,24% em 11 de novembro, fechando em 165.174,38 pontos.",
+   "Dólar comercial recuou 0,56%, cotado a R$ 5,750 na mesma data.",
+   "IPCA de novembro subiu 0,36%, contra 0,14% em outubro.",
+   "IBC-Br avançou 0,12% em outubro, prévia do PIB.",
+   "Câmara aprovou tributação das big techs e aumento de impostos sobre bancos.",
+   "PEC do ajuste fiscal alterada para permitir doações empresariais a campanhas eleitorais.",
+   "Governo reduziu previsão de economia com a PEC para 2027 de R$ 100 bi para R$ 92 bi.",
+   "Estimativa revisada representa queda de 8% na economia prevista."
+  ],
+  "explicacao": [
+   "Na sexta-feira (11), o Ibovespa recuou 0,24%, fechando aos 165.174,38 pontos, após oscilar entre 166.708,99 e 164.996,29 no pregão. O dólar caiu 0,56%, cotado a R$ 5,750. O mercado reagiu a dados do IPCA e do IBC-Br divulgados recentemente.",
+   "O IPCA de novembro subiu 0,36%, acelerando 0,22 ponto percentual em relação a outubro (0,14%). Já o IBC-Br, prévia do PIB, avançou 0,12% em outubro, mostrando um ritmo ainda modesto da atividade econômica brasileira.",
+   "No campo político, a Câmara aprovou medidas que aumentam tributos sobre big techs e bancos e alterou a PEC do ajuste fiscal para liberar doações empresariais a campanhas. O governo, por sua vez, baixou a estimativa de economia da PEC para 2027 de R$ 100 bilhões para R$ 92 bilhões.",
+   "Essas informações indicam cautela no mercado diante da aceleração da inflação e do menor espaço para conter gastos públicos. Investidores seguem atentos ao desenrolar do ajuste fiscal e à evolução dos preços e da atividade econômica."
+  ],
+  "detalhes": [
+   "A queda do Ibovespa ocorreu em um pregão de volatilidade entre 166.708,99 e 164.996,29 pontos.",
+   "O IPCA é o índice oficial da inflação, que acelerou no mês considerado.",
+   "O IBC-Br serve como indicativo antecipado da atividade econômica brasileira mensal.",
+   "A PEC do ajuste fiscal visa conter despesas públicas e a trajetória da dívida.",
+   "A redução da economia prevista passa de R$ 100 bilhões para R$ 92 bilhões em 2027.",
+   "Além da inflação e atividade, o mercado observa o andamento do ajuste fiscal no Congresso.",
+   "O dólar em queda pode refletir ambiente externo e local com menor aversão a risco."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Bruno Moretti, ministro do Planejamento",
+    "oque": "A projeção da economia com o ajuste fiscal em 2027 caiu de R$ 100 bilhões para R$ 92 bilhões."
+   },
+   {
+    "quem": "Roberta Folgueral, diretora na B&T XP",
+    "oque": "O sucesso do ajuste fiscal depende da capacidade de controlar despesas e alterar a trajetória da dívida pública."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "11 de novembro",
+    "oque": "Ibovespa fecha em queda após dados do IPCA e IBC-Br."
+   },
+   {
+    "quando": "novembro",
+    "oque": "IPCA oficial sobe 0,36%, acelerando inflação."
+   },
+   {
+    "quando": "outubro",
+    "oque": "IBC-Br avança 0,12%, mostrando atividade econômica."
+   },
+   {
+    "quando": "data recente",
+    "oque": "Câmara aprova tributação de big techs e mudanças na PEC do ajuste."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Ibovespa",
+    "significado": "Índice das ações mais negociadas na Bolsa de São Paulo."
+   },
+   {
+    "termo": "IPCA",
+    "significado": "Índice que mede a inflação oficial do Brasil."
+   },
+   {
+    "termo": "IBC-Br",
+    "significado": "Indicador mensal do Banco Central que antecipa o desempenho do PIB."
+   }
+  ],
+  "pergunta": "Como você vê o impacto da inflação e do ajuste fiscal no mercado?",
+  "tamanhoTexto": 4322,
+  "numeros": [
+   {
+    "valor": "165.174,38",
+    "rotulo": "Ibovespa em 11 de novembro"
+   },
+   {
+    "valor": "-0,24%",
+    "rotulo": "Queda do Ibovespa no dia"
+   },
+   {
+    "valor": "0,36%",
+    "rotulo": "IPCA de novembro"
+   },
+   {
+    "valor": "0,14%",
+    "rotulo": "IPCA de outubro"
+   },
+   {
+    "valor": "0,12%",
+    "rotulo": "Avanço do IBC-Br em outubro"
+   },
+   {
+    "valor": "5,750",
+    "rotulo": "Cotação do dólar em reais"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "Economia prevista da PEC do ajuste fiscal em 2027",
+    "antes": "R$ 100 bilhões",
+    "depois": "R$ 92 bilhões"
+   },
+   {
+    "item": "IPCA mensal",
+    "antes": "0,14% em outubro",
+    "depois": "0,36% em novembro"
+   }
+  ],
+  "destaque": "IBOV 165.174 com",
+  "porQueImporta": "Para investidores, o aumento da inflação aponta para pressão nos preços e custos, enquanto o ajuste fiscal menor reduz a confiança na capacidade do governo de controlar gastos e a dívida, afetando o cenário macroeconômico e decisões de investimento.",
+  "impactoMercado": "A combinação de inflação mais alta e menor economia fiscal pode gerar maior volatilidade no Ibovespa e ajustar expectativas sobre juros, dívida e moedas, impactando ações dos setores financeiro e tecnológico, além de fortalecer o monitoramento das políticas públicas e indicadores econômicos.",
+  "entenda": "O Ibovespa é o principal índice da Bolsa brasileira, refletindo o desempenho das ações mais negociadas. O IPCA mede a inflação oficial, e o IBC-Br indica o ritmo da economia. A PEC do ajuste fiscal é uma proposta para reduzir gastos públicos e conter o crescimento da dívida, com impactos no orçamento e no mercado.",
+  "observar": "Fique atento nos próximos dados de inflação e PIB, além da tramitação da PEC do ajuste fiscal no Congresso, que podem influenciar o mercado nas próximas semanas.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders"
+  ],
+  "angulo": "Esta notícia mostra como indicadores econômicos e decisões políticas influenciam o Ibovespa, ensinando a interpretar dados fundamentais para operar na Bolsa e entender os rumos da economia.",
+  "gancho": "*Inflação* e *Ajuste Fiscal* no Ibovespa",
+  "ideias": [
+   "O que é IPCA e como afeta a Bolsa?",
+   "Entenda a PEC do ajuste fiscal e seu impacto no mercado",
+   "Por que o Ibovespa caiu mesmo com dados mistos de economia?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Bolsa",
+  "icone": "grafico",
+  "fonte": "BP Money",
+  "impacto": "medio",
+  "ordem": 1,
+  "status": "nova",
+  "coletadoEm": "2026-12-12T04:51:25-03:00",
+  "url": "https://bpmoney.com.br/mercado/ibovespa-fecha-em-queda-com-inflacao-e-ajuste-fiscal-no-radar/",
+  "publicadoEm": "2026-12-11T18:21:52-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-12-01"
+ },
+ {
+  "titulo": "IFIX cai 2,36% em duas semanas de dezembro com alta volatilidade",
+  "resumo": "O IFIX, índice de fundos imobiliários da B3, fechou em 3.506,56 pontos após queda de 0,23% nesta sexta, acumulando recuo de 2,36% nas últimas duas semanas.",
+  "fatos": [
+   "IFIX fechou em 3.506,56 pontos em 11 de dezembro",
+   "Queda intradia de 0,23% nessa sexta-feira",
+   "Máxima no pregão foi 3.543,82 e mínima 3.498,31 pontos",
+   "IFIX acumulou queda de 2,36% desde 4 de dezembro",
+   "Primeira semana de dezembro teve perda de 1,99%",
+   "Cartesia Recebíveis Imobiliários (CACR11) subiu 6,42% a R$ 8,78",
+   "Átrio REIT (ARRI11) caiu 4,90% a R$ 2,72",
+   "IFIX está 12,27% abaixo da máxima das últimas 52 semanas",
+   "AJ Malls (AJFI11) negociou 12,42 milhões de cotas"
+  ],
+  "explicacao": [
+   "Nesta sexta-feira (11), o IFIX, que representa os fundos imobiliários negociados na B3, caiu 0,23%, encerrando o pregão aos 3.506,56 pontos. Essa baixa confirma perdas pela segunda semana consecutiva no mês de dezembro.",
+   "O recuo do índice reflete a volatilidade no mercado de fundos imobiliários, que teve oscilações durante o pregão entre uma máxima de 3.543,82 pontos e uma mínima de 3.498,31 pontos, evidenciando o movimento oscilante dos investidores.",
+   "Desde a última sexta-feira (4), o IFIX recuou 2,36%, o que equivale a uma perda de 84,74 pontos, somando com a queda de 1,99% na primeira semana do mês, totalizando perda de cerca de 4,3% em dezembro até o momento.",
+   "Agora, o mercado segue atento ao comportamento dos fundos imobiliários, com destaque para fundos que lideraram altas e baixas, enquanto o IFIX permanece mais de 12% abaixo do seu pico das últimas 52 semanas, registrado em cerca de 3.997 pontos."
+  ],
+  "detalhes": [
+   "O índice IFIX é o principal indicador dos fundos imobiliários da B3",
+   "A cotação de fechamento do IFIX em 11/12 foi 3.506,56 pontos",
+   "Nos últimos dois pregões consecutivos o índice tem queda",
+   "Cartesia Recebíveis Imobiliários foi o fundo com maior valorização",
+   "Átrio REIT e Valora RE III foram os fundos com maiores perdas",
+   "AJ Malls liderou o volume de negociações na sexta-feira",
+   "O IFIX está 12,27% abaixo do seu maior valor em 52 semanas"
+  ],
+  "declaracoes": [],
+  "cronologia": [
+   {
+    "quando": "4 de dezembro",
+    "oque": "IFIX fechou em 3.591,30 pontos, início da queda"
+   },
+   {
+    "quando": "11 de dezembro",
+    "oque": "IFIX fechou em 3.506,56 pontos, queda de 0,23% no dia"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "IFIX",
+    "significado": "Índice da B3 que mede o desempenho dos fundos imobiliários"
+   },
+   {
+    "termo": "FII",
+    "significado": "Fundo de Investimento Imobiliário, ativo que reúne imóveis ou direitos imobiliários"
+   },
+   {
+    "termo": "Ponto",
+    "significado": "Unidade de medida para índices financeiros"
+   }
+  ],
+  "pergunta": "Você já investe em fundos imobiliários? Como vê a atual volatilidade do IFIX?",
+  "tamanhoTexto": 2246,
+  "numeros": [
+   {
+    "valor": "3.506,56",
+    "rotulo": "IFIX fechamento em 11 de dezembro"
+   },
+   {
+    "valor": "-0,23%",
+    "rotulo": "Queda do IFIX em 11 de dezembro"
+   },
+   {
+    "valor": "2,36%",
+    "rotulo": "Perda acumulada do IFIX em duas semanas"
+   },
+   {
+    "valor": "84,74",
+    "rotulo": "Pontos perdidos pelo IFIX em duas semanas"
+   },
+   {
+    "valor": "12,27%",
+    "rotulo": "Percentual que IFIX está abaixo da máxima 52 semanas"
+   },
+   {
+    "valor": "6,42%",
+    "rotulo": "Valorização do fundo CACR11 (Cartesia Recebíveis)"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "2,36% de perda",
+  "porQueImporta": "Para investidores e operadores de fundos imobiliários, acompanhar o IFIX é essencial para entender o momento de mercado. A perda de 2,36% em duas semanas indica volatilidade relevante, afetando a performance dos FIIs e influenciando decisões sobre cotas e rentabilidade.",
+  "impactoMercado": "A queda contínua do IFIX pode impactar o volume e os preços dos fundos imobiliários na B3, influenciando setores ligados a imóveis comerciais e recebíveis imobiliários. Investidores devem monitorar essa volatilidade para ajustar estratégias diante da oscilação do mercado de FIIs.",
+  "entenda": "O IFIX é um índice que representa o desempenho dos fundos imobiliários negociados na bolsa brasileira. Ele reflete a média ponderada dos preços desses fundos, sendo um termômetro do setor imobiliário para investidores que querem exposição a imóveis via bolsa.",
+  "observar": "Fique atento aos próximos pregões para observar se o IFIX consegue retomar alta ou se a tendência de queda persiste, acompanhando semanalmente o volume e as comparações com referências de 52 semanas.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders"
+  ],
+  "angulo": "Explicar a queda e volatilidade do IFIX ajuda quem quer entender fundos imobiliários e iniciar investimentos, mostrando que mercado tem altos e baixos reais para quem quer operar ou investir na bolsa.",
+  "gancho": "*IFIX* cai em dezembro",
+  "ideias": [
+   "O que é IFIX e por que ele caiu em dezembro?",
+   "Como a volatilidade do IFIX afeta seus investimentos em FIIs?",
+   "Ranking dos fundos imobiliários que mais subiram e caíram no IFIX"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "FIIs",
+  "icone": "grafico",
+  "fonte": "Suno Notícias",
+  "impacto": "medio",
+  "ordem": 1,
+  "status": "nova",
+  "coletadoEm": "2026-12-12T04:51:25-03:00",
+  "url": "https://www.suno.com.br/noticias/ifix-fecha-em-queda-pela-segunda-semana/",
+  "publicadoEm": "2026-12-11T19:11:38-03:00",
+  "data": "2026-12-11",
+  "id": "2026-12-12-02"
+ },
+ {
+  "tipo": "sinal",
+  "slug": "fed-decision-in-april-2027",
+  "titulo": "Mercado de previsões vê 70,5% de chance de não mudança nas taxas pelo Fed em abril",
+  "resumo": "Expectativa de estabilidade pode impactar decisões de investimentos e o mercado financeiro como um todo.",
+  "probs": [
+   {
+    "opcao": "Sem mudança",
+    "prob": 70.5
+   },
+   {
+    "opcao": "Aumento de 25 bps",
+    "prob": 19.5
+   },
+   {
+    "opcao": "Redução de 25 bps",
+    "prob": 7.0
+   },
+   {
+    "opcao": "Redução de 50+ bps",
+    "prob": 2.1
+   }
+  ],
+  "prazo": "2027-04-28",
+  "volume24h": "US$ 37 mil",
+  "fatos": [
+   "Sem mudança: 70,5%",
+   "Aumento de 25 bps: 19,5%",
+   "Redução de 25 bps: 7,0%",
+   "Redução de 50+ bps: 2,1%"
+  ],
+  "numeros": [
+   {
+    "valor": "70,5%",
+    "rotulo": "Sem mudança"
+   },
+   {
+    "valor": "19,5%",
+    "rotulo": "Aumento de 25 bps"
+   },
+   {
+    "valor": "7,0%",
+    "rotulo": "Redução de 25 bps"
+   },
+   {
+    "valor": "2,1%",
+    "rotulo": "Redução de 50+ bps"
+   }
+  ],
+  "destaque": "70,5%",
+  "gancho": "*Estabilidade* é a prioridade",
+  "entenda": "Manter as taxas estáveis pode favorecer empréstimos e investimentos, influenciando a atividade econômica e os mercados.",
+  "categoria": "Previsões",
+  "icone": "alvo",
+  "impacto": "medio",
+  "ordem": 50,
+  "fonte": "Polymarket (mercado de previsões)",
+  "url": "https://polymarket.com/event/fed-decision-in-april-2027",
+  "publicadoEm": "2026-12-12T04:51:25-03:00",
+  "horaEstimada": true,
+  "coletadoEm": "2026-12-12T04:51:25-03:00",
+  "data": "2026-12-12",
+  "status": "nova",
+  "id": "2026-12-12-p1"
+ },
+ {
   "titulo": "Dólar cai para R$ 5,75, mas fecha semana com alta de 0,74%",
   "resumo": "Dólar fechou em queda nesta sexta-feira (11), a R$ 5,75, com recuo de 0,54%. Apesar disso, acumulou alta semanal de 0,74%, influenciado por ajuste fiscal aprovado no Brasil e cenário externo.",
   "fatos": [
@@ -4214,53 +4538,53 @@
  {
   "tipo": "sinal",
   "slug": "what-price-will-bitcoin-hit-in-december-2026",
-  "titulo": "Mercado vê 97.6% de chance de que o preço do Bitcoin fique abaixo de $47,500 em dezembro.",
-  "resumo": "Essas probabilidades refletem as expectativas dos apostadores sobre o valor do Bitcoin no fim de 2026.",
+  "titulo": "Mercado de previsões vê 71,5% de chance do Bitcoin acima de 50.000 em dezembro de 2026",
+  "resumo": "Expectativas elevadas para o preço do Bitcoin no final de 2026 podem movimentar mercados de criptomoedas.",
   "probs": [
    {
-    "opcao": "abaixo de $47,500",
-    "prob": 97.6
+    "opcao": "Acima de 50.000",
+    "prob": 71.5
    },
    {
-    "opcao": "abaixo de $45,000",
-    "prob": 73.5
+    "opcao": "Abaixo de 45.000",
+    "prob": 69.5
    },
    {
-    "opcao": "acima de $52,500",
-    "prob": 53.5
+    "opcao": "Abaixo de 42.500",
+    "prob": 44.7
    },
    {
-    "opcao": "abaixo de $42,500",
-    "prob": 53.0
+    "opcao": "Acima de 52.500",
+    "prob": 44.0
    }
   ],
   "prazo": "2027-01-01",
-  "volume24h": "US$ 727 mil",
+  "volume24h": "US$ 501 mil",
   "fatos": [
-   "abaixo de $47,500: 97,6%",
-   "abaixo de $45,000: 73,5%",
-   "acima de $52,500: 53,5%",
-   "abaixo de $42,500: 53,0%"
+   "Acima de 50.000: 71,5%",
+   "Abaixo de 45.000: 69,5%",
+   "Abaixo de 42.500: 44,7%",
+   "Acima de 52.500: 44,0%"
   ],
   "numeros": [
    {
-    "valor": "97,6%",
-    "rotulo": "abaixo de $47,500"
+    "valor": "71,5%",
+    "rotulo": "Acima de 50.000"
    },
    {
-    "valor": "73,5%",
-    "rotulo": "abaixo de $45,000"
+    "valor": "69,5%",
+    "rotulo": "Abaixo de 45.000"
    },
    {
-    "valor": "53,5%",
-    "rotulo": "acima de $52,500"
+    "valor": "44,7%",
+    "rotulo": "Abaixo de 42.500"
    },
    {
-    "valor": "53,0%",
-    "rotulo": "abaixo de $42,500"
+    "valor": "44,0%",
+    "rotulo": "Acima de 52.500"
    }
   ],
-  "destaque": "97,6%",
+  "destaque": "71,5%",
   "gancho": "*Cuidado* com as criptos!",
   "entenda": "Bitcoin é uma criptomoeda altamente volátil. As expectativas de preços refletem a confiança dos investidores em relação ao mercado cripto.",
   "categoria": "Previsões",
@@ -4273,8 +4597,9 @@
   "horaEstimada": true,
   "coletadoEm": "2026-12-10T06:57:24-03:00",
   "data": "2026-12-10",
-  "status": "nova",
-  "id": "2026-12-10-p2"
+  "status": "atualizada",
+  "id": "2026-12-10-p2",
+  "atualizadoEm": "2026-12-12T04:51:25-03:00"
  },
  {
   "titulo": "Copom mantém Selic em 13,75% e sinaliza pausa até 2027",
@@ -11056,151 +11381,6 @@
   "id": "2026-12-05-01"
  },
  {
-  "titulo": "Dólar supera R$ 5,70; bolsa cai 0,25% com incertezas fiscais",
-  "resumo": "Dólar fecha a R$ 5,7084, alta de 0,39% no dia e 3,5% na semana. Ibovespa recua 0,25%, acumulando quatro sessões seguidas de queda, pressionado por dúvidas sobre pacote fiscal.",
-  "fatos": [
-   "Dólar comercial fechou a R$ 5,7084 em alta de 0,39% no dia.",
-   "Dólar acumulou valorização de 3,5% na semana e 4% no ano.",
-   "Ibovespa recuou 0,25%, fechando aos 170.284,48 pontos.",
-   "Ibovespa tem quatro sessões consecutivas de queda e queda semanal de 3,56%.",
-   "Volume financeiro negociado na sexta foi de R$ 24,74 bilhões.",
-   "EUA fecharam 6 mil vagas de emprego em novembro, bem abaixo dos 90 mil esperados.",
-   "Petróleo Brent recuou 1,41% a US$ 91,63 o barril; WTI caiu 1,43% a US$ 83,15.",
-   "Índice DXY do dólar global caiu 0,13%, para 104,904 pontos.",
-   "Governo federal prevê apresentar medidas fiscais para ajuste das contas na próxima semana.",
-   "Reunião entre atual equipe econômica e futuro ministro da Fazenda, Luiz Carlos Trabuco, ocorrerá neste fim de semana."
-  ],
-  "explicacao": [
-   "Na sexta-feira (4), o dólar comercial fechou em alta de 0,39%, cotado a R$ 5,7084, e acumulou cinco dias consecutivos de valorização, totalizando 3,5% na semana. O Ibovespa recuou 0,25%, situando-se próximo a 170.284 pontos e completou quatro pregões seguidos de queda.",
-   "A valorização do dólar é impulsionada pelas incertezas sobre as medidas fiscais que o governo federal pretende anunciar para ajustar as contas públicas, com apresentação prevista para a próxima semana. Investidores demonstram cautela diante da indefinição do pacote fiscal e sua repercussão na economia brasileira.",
-   "No cenário externo, dados negativos sobre o emprego nos EUA — com fechamento de 6 mil vagas em novembro, muito abaixo da expectativa de 90 mil — influenciaram o dólar global, que recuou frente a moedas fortes, enquanto subiu em relação às emergentes. O petróleo caiu mais de 1% após dados de estoques e oferta nos EUA, mas tensões no Oriente Médio limitaram perdas.",
-   "A próxima semana tem agenda relevante para o mercado brasileiro, com expectativa de manutenção da taxa Selic em 13,75% pelo Banco Central e a divulgação do pacote fiscal que poderá definir o rumo do câmbio e da bolsa. A atenção dos investidores permanece na política econômica federal e nos efeitos externos sobre o mercado."
-  ],
-  "detalhes": [
-   "O dólar atingiu máxima intradia de R$ 5,7140 à manhã de sexta-feira.",
-   "Em seguida, recuou a mínima de R$ 5,668 após notícias de diálogo com futuro ministro da Fazenda.",
-   "Pacote fiscal sofreu adiamento, previsto para chegar ao Congresso em 7 de dezembro.",
-   "Presidente Lula reuniu-se com líderes do Congresso para discutir cenário fiscal recentemente.",
-   "Dados dos EUA influenciam queda do dólar global, mas não seguraram alta doméstica contra emergentes.",
-   "Petróleo sofreu pressão por dados da Administração de Informação de Energia dos EUA mostrando aumento de estoques.",
-   "Tensões no Estreito de Ormuz seguem no radar por explosões em petroleiros iranianos."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Emerson Junior, head de câmbio e contas internacionais da Convexa",
-    "oque": "Alta do dólar reflete prêmio de risco fiscal no Brasil diante de incertezas."
-   },
-   {
-    "quem": "William Castro, estrategista-chefe da Avenue",
-    "oque": "Resultado de emprego dos EUA não altera substancialmente cenário econômico, média móvel está saudável."
-   },
-   {
-    "quem": "James Knightley, economista-chefe internacional do ING",
-    "oque": "Payroll dos EUA está inconsistente; aumento de juros é esperado, mas não demais."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "4 de dezembro",
-    "oque": "Dólar fecha a R$ 5,7084 após cinco dias consecutivos de alta."
-   },
-   {
-    "quando": "Próxima semana (a partir de 7",
-    "oque": "Governo deve apresentar novas medidas fiscais para o ajuste das contas."
-   },
-   {
-    "quando": "9 de dezembro",
-    "oque": "Decisão sobre juros pelo Fed, com alta esperada de 25 pontos-base."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "Ibovespa",
-    "significado": "Índice que mede o desempenho das ações mais negociadas na Bolsa brasileira."
-   },
-   {
-    "termo": "Selic",
-    "significado": "Taxa básica de juros da economia brasileira definida pelo Banco Central."
-   },
-   {
-    "termo": "Payroll",
-    "significado": "Relatório mensal de empregos nos EUA, importante para política monetária."
-   }
-  ],
-  "pergunta": "Como você acha que a política fiscal influencia o dólar e a bolsa?",
-  "tamanhoTexto": 14225,
-  "numeros": [
-   {
-    "valor": "5,7084",
-    "rotulo": "Cotação do dólar em reais no fechamento"
-   },
-   {
-    "valor": "0,39%",
-    "rotulo": "Alta do dólar no dia"
-   },
-   {
-    "valor": "3,5%",
-    "rotulo": "Valorização do dólar na semana"
-   },
-   {
-    "valor": "170.284",
-    "rotulo": "Fechamento do Ibovespa em pontos"
-   },
-   {
-    "valor": "0,25%",
-    "rotulo": "Queda do Ibovespa no dia"
-   },
-   {
-    "valor": "3,56%",
-    "rotulo": "Queda acumulada do Ibovespa na semana"
-   }
-  ],
-  "comparativo": [
-   {
-    "item": "Dólar comercial",
-    "antes": "R$ 5,515 (aprox.)",
-    "depois": "R$ 5,7084"
-   },
-   {
-    "item": "Ibovespa",
-    "antes": "177.039 (aprox.)",
-    "depois": "170.284,48"
-   }
-  ],
-  "destaque": "R$ 5,7084",
-  "porQueImporta": "A alta do dólar com incertezas fiscais indica maior volatilidade no mercado financeiro, afetando investidores e operações em câmbio e renda variável. A incerteza no pacote fiscal pode alterar o apetite a risco, impacto direto para quem opera ou investe no Brasil.",
-  "impactoMercado": "Setores sensíveis ao câmbio e à política fiscal, como exportadores e bancos, podem sofrer maior volatilidade. A manutenção da Selic esperada pelo Banco Central, em meio a dados externos e fiscais, influencia decisões sobre renda fixa e ações de empresas brasileiras.",
-  "entenda": "O Ibovespa é o principal índice da bolsa brasileira, refletindo o desempenho das ações mais negociadas. A alta do dólar indica valorização da moeda americana, muitas vezes associada a riscos fiscais. O payroll é um relatório mensal que mede empregos nos EUA, influenciando decisões globais de juros.",
-  "observar": "Fique atento às medidas fiscais que o governo apresentará na próxima semana, à decisão do Banco Central sobre a Selic e aos dados econômicos nos EUA, que podem influenciar o dólar e a bolsa.",
-  "publico": [
-   "Iniciantes",
-   "Day traders",
-   "Investidores"
-  ],
-  "angulo": "Explicar como as incertezas fiscais influenciam a cotação do dólar e a queda do Ibovespa ajuda quem quer entender o mercado antes de operar ou investir, mostrando a importância de acompanhar notícias e política econômica.",
-  "gancho": "*Dólar* e *Bolsa*: R$ 5,70 e queda",
-  "ideias": [
-   "Por que o dólar subiu para R$ 5,70? Entenda o fiscal",
-   "Ibovespa cai quatro dias seguidos: saiba os motivos",
-   "Impactos do payroll fraco dos EUA no mercado brasileiro"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Câmbio",
-  "icone": "moeda",
-  "fonte": "Agência Brasil Economia; bra1.com.br; Money Times",
-  "impacto": "alto",
-  "ordem": 2,
-  "status": "nova",
-  "coletadoEm": "2026-12-05T15:26:11-03:00",
-  "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-fecha-acima-de-r-570-e-sobe-35-na-semana",
-  "publicadoEm": "2026-12-04T19:43:00-03:00",
-  "data": "2026-12-04",
-  "id": "2026-12-05-02"
- },
- {
   "titulo": "Risco de recessão cresce com perda do poder de compra das famílias",
   "resumo": "Economistas alertam que endividamento e alta dos preços devem limitar consumo em 2027, ameaçando a economia. Projeções indicam possível retração do PIB de até 0,3% no próximo ano.",
   "fatos": [
@@ -11831,133 +12011,6 @@
   "id": "2026-12-05-07"
  },
  {
-  "titulo": "Comerc vence leilão e investirá R$ 420 milhões em baterias em MG",
-  "resumo": "Comerc Energia venceu leilão da Aneel e contratará 80 MW em dois projetos em Minas Gerais, com investimento de R$ 420 milhões e contratos de 15 anos.",
-  "fatos": [
-   "Comerc Energia venceu leilão da Aneel para baterias em 4 de agosto de 2023.",
-   "Contrato assinado prevê 80 megawatts de potência em dois projetos.",
-   "Capacidade total de armazenamento será de 320 megawatts-hora.",
-   "Investimento total previsto é de R$ 420 milhões.",
-   "Contrato dura 15 anos, com início previsto em 1º de agosto de 2028.",
-   "Receita fixa anual prevista é R$ 68,8 milhões corrigida pelo IPCA.",
-   "Receita total prevista em 15 anos é R$ 1,031 bilhão a valores de dezembro de 2026.",
-   "Cada projeto terá 40 MW de potência e 160 MWh de armazenamento.",
-   "94% do investimento já está contratado em reais e a preços fixos.",
-   "A Comerc deve apresentar garantia de fiel cumprimento de R$ 48 milhões."
-  ],
-  "explicacao": [
-   "Nesta sexta-feira (4), a Comerc Energia ganhou o leilão da Agência Nacional de Energia Elétrica (Aneel) para reserva de capacidade de armazenamento em baterias. A empresa vai desenvolver dois projetos em Minas Gerais, totalizando 80 MW de potência e 320 MWh de armazenamento.",
-   "O investimento previsto é de R$ 420 milhões, direcionado a equipamentos como baterias, conversores, conexão e arrendamento de terrenos. O recurso tem 94% já contratado em reais, reduzindo riscos de custos. Os contratos terão 15 anos, iniciando a operação em 1º de agosto de 2028.",
-   "A remuneração da Comerc será uma receita anual fixa de R$ 68,8 milhões corrigida pela inflação (IPCA), totalizando R$ 1,031 bilhão em 15 anos, remunerando a disponibilidade de energia, mesmo sem acionamento constante. Isso traz segurança financeira para a empresa.",
-   "Os projetos podem receber financiamento do BNDES pelo Fundo Clima, financiando até 80% do investimento, e benefícios fiscais pelo Reidi. A iniciativa faz parte de esforços para ampliar o uso de redes confiáveis que armazenam energia de fontes renováveis, garantindo mais estabilidade ao sistema."
-  ],
-  "detalhes": [
-   "Os dois projetos, chamados HLV X e HLV XI, ficam em Minas Gerais.",
-   "O investimento de R$ 420 milhões equivale a R$ 5,2 milhões por MW contratado.",
-   "Os recursos investirão em compra de baterias, conversores, conexão e arrendamento.",
-   "Financiamento pode ser obtido do BNDES pelo Fundo Clima, até 80% do aporte.",
-   "Benefícios fiscais previstos são do Regime Especial de Incentivos para a Infraestrutura (Reidi).",
-   "O leilão não exigiu conteúdo nacional nos equipamentos, diferente do primeiro leilão.",
-   "A Comerc tem mais de oito anos de experiência e opera 57 MWh em sistemas no mercado."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Comerc Energia",
-    "oque": "94% do valor do investimento está contratado em reais e a preços fixos"
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "4 de agosto de 2023",
-    "oque": "Leilão da Aneel para armazenamento em baterias realizado."
-   },
-   {
-    "quando": "1º de agosto de 2028",
-    "oque": "Início previsto da operação dos dois projetos contratados."
-   },
-   {
-    "quando": "2 de dezembro de 2022",
-    "oque": "Primeiro leilão de baterias com exigência de conteúdo nacional."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "Leilão de reserva de capacidade",
-    "significado": "Processo para contratar oferta garantida de energia futura."
-   },
-   {
-    "termo": "MWh",
-    "significado": "Megawatt-hora, unidade de energia armazenada ou consumida."
-   },
-   {
-    "termo": "IPCA",
-    "significado": "Índice que mede a inflação oficial no Brasil."
-   }
-  ],
-  "pergunta": "Você acredita que o armazenamento em baterias vai transformar o setor elétrico brasileiro?",
-  "tamanhoTexto": 5254,
-  "numeros": [
-   {
-    "valor": "80 MW",
-    "rotulo": "Potência contratada em dois projetos"
-   },
-   {
-    "valor": "320 MWh",
-    "rotulo": "Capacidade total de armazenamento"
-   },
-   {
-    "valor": "R$ 420 milhões",
-    "rotulo": "Investimento previsto pela Comerc"
-   },
-   {
-    "valor": "15 anos",
-    "rotulo": "Duração dos contratos"
-   },
-   {
-    "valor": "R$ 68,8 milhões",
-    "rotulo": "Receita fixa anual prevista pela Comerc"
-   },
-   {
-    "valor": "R$ 1,031 bilhão",
-    "rotulo": "Receita fixa total prevista em 15 anos"
-   }
-  ],
-  "comparativo": [],
-  "destaque": "R$ 420 milhões",
-  "porQueImporta": "Esse investimento da Comerc representa avanço crucial na expansão da infraestrutura para armazenamento de energia, fundamental para integrar fontes renováveis ao sistema elétrico. Para investidores, mostra como o mercado de energia limpa ganha contratos estáveis e impulso financeiro relevante.",
-  "impactoMercado": "A ampliação da capacidade de baterias pode melhorar a gestão da rede, beneficiando setores ligados a energias renováveis e transmitiendo maior segurança aos contratos de energia. Isso pode impactar positivamente empresas de tecnologia energética e distribuição, sem prever preços específicos.",
-  "entenda": "Armazenamento em baterias funciona como reserva de energia, mantendo eletricidade para usar quando a geração de fontes como sol e vento cai. Essa técnica ajuda a equilibrar oferta e demanda, fundamental para um sistema elétrico sustentável e eficiente no Brasil.",
-  "observar": "Fique atento às etapas de habilitação, homologação e assinatura do contrato pela Aneel e à possível liberação do financiamento do BNDES, que poderão confirmar o avanço dos projetos.",
-  "publico": [
-   "Investidores",
-   "Empresários",
-   "Iniciantes"
-  ],
-  "angulo": "A vitória da Comerc no leilão mostra como projetos de energia limpa ganham escala e estabilidade, um tema importante para quem quer entender o mercado e conhecer carreiras ligadas a investimentos sustentáveis.",
-  "gancho": "*Energia* e *investimento* em baterias",
-  "ideias": [
-   "Conheça o leilão de armazenamento de energia da Aneel",
-   "Como a Comerc investirá R$ 420 milhões em baterias",
-   "Por que as baterias são essenciais para a energia renovável"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories",
-   "Reels"
-  ],
-  "categoria": "Empresas",
-  "icone": "raio",
-  "fonte": "InvestNews",
-  "impacto": "medio",
-  "ordem": 12,
-  "status": "nova",
-  "coletadoEm": "2026-12-05T15:26:11-03:00",
-  "url": "https://investnews.com.br/negocios/comerc-vence-leilao-de-baterias-e-preve-investimento-de-r-420-milhoes/",
-  "publicadoEm": "2026-12-04T15:31:23-03:00",
-  "data": "2026-12-04",
-  "id": "2026-12-05-08"
- },
- {
   "titulo": "Isack Hadjar conquista primeira pole na F1 em Abu Dhabi",
   "resumo": "Isack Hadjar, da Red Bull, garantiu sua primeira pole position no GP de Abu Dhabi. Max Verstappen, seu companheiro, ficou em quarto lugar na classificação realizada em 5 de dezembro de 2026.",
   "fatos": [
@@ -12081,1187 +12134,5 @@
   "publicadoEm": "2026-12-05T11:06:37-03:00",
   "data": "2026-12-05",
   "id": "2026-12-05-09"
- },
- {
-  "titulo": "Brasil estrutura mercado regulado de créditos de carbono com B3 e governo",
-  "resumo": "B3, Ministério da Fazenda e CVM fecharam acordo para mapear infraestrutura do mercado brasileiro de carbono, buscando operacionalizar o registro e negociação de créditos até 2027.",
-  "fatos": [
-   "Acordo foi firmado em 4 de outubro de 2024.",
-   "O Módulo Transacional do Registro Central do SBCE foi criado pela Lei 15.042/2024.",
-   "A parceria tem duração prevista de dois anos.",
-   "A B3 ficará responsável pela infraestrutura financeira do mercado de carbono.",
-   "A Secretaria Extraordinária do Mercado de Carbono (SEMC) do Ministério da Fazenda gerenciará o sistema de escrituração e o controle dos ativos.",
-   "A CVM está criando a Superintendência de Sustentabilidade para fiscalizar o mercado, com conclusão prevista para dezembro de 2026.",
-   "A emissão e negociação dos Certificados de Redução ou Remoção Verificada de Emissões (CRVEs) devem começar em 2027.",
-   "O mercado regulado para grandes emissores estará em vigor em 2030.",
-   "A novidade busca atrair fundos, investidores institucionais e ampliar a liquidez do mercado de créditos.",
-   "O presidente da CVM, Otto Lobo, é entusiasta do rápido avanço do mercado de carbono."
-  ],
-  "explicacao": [
-   "Na sexta-feira, 4 de outubro, B3, Ministério da Fazenda e CVM firmaram um acordo de cooperação técnica para desenvolver o mercado regulado de créditos de carbono no Brasil. O objetivo é estruturar o Módulo Transacional do Registro Central do Sistema Brasileiro de Comércio de Emissões (SBCE).",
-   "O mercado regulado busca integrar o registro oficial do governo com a infraestrutura financeira da B3, viabilizando custódia, negociação, compensação, liquidação e leilões das cotas de emissões previstas na Lei 15.042/2024.",
-   "O acordo prevê estudos técnicos, operacionais e normativos para conectar os sistemas de depósito e negociação, além de desenhar a plataforma que irá operar esses ativos, aproximando o avanço regulatório com a governança de mercados financeiros.",
-   "A previsão de início da emissão e negociação dos Certificados de Redução ou Remoção Verificada de Emissões (CRVEs) é para o segundo semestre de 2027, enquanto o mercado regulado para grandes emissores deve estar implementado até 2030, com controle e fiscalização feitos pelo governo e supervisão da CVM."
-  ],
-  "detalhes": [
-   "O acordo visa conectar o registro do governo com a infraestrutura financeira da B3 para negociação de créditos ambientais.",
-   "Os ativos serão criados no sistema do governo e negociados na B3, com transferência entre os ambientes para cumprimento de metas.",
-   "A CVM supervisionará os valores mobiliários envolvidos, com regras contra corrupção e lavagem de dinheiro.",
-   "A Superintendência de Sustentabilidade da CVM está sendo implementada até dezembro de 2026.",
-   "A aproximação das instituições vem desde a elaboração da legislação em 2023.",
-   "O acordo não é exclusivo à B3, mas a bolsa lidera a modelagem da infraestrutura.",
-   "O Brasil pode se tornar referência global no mercado de créditos de carbono com esse avanço."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Luiz Masagão, vice-presidente de Produtos e Clientes da B3",
-    "oque": "O Brasil pode ser a Arábia Saudita do mercado de créditos de carbono."
-   },
-   {
-    "quem": "Cristina Fróes de Borja Reis, secretária extraordinária do Mercado de",
-    "oque": "A parceria permitirá aprofundar estudos para conectar o registro do SBCE às infraestruturas de mercado."
-   },
-   {
-    "quem": "Otto Lobo, presidente da CVM",
-    "oque": "Sustentabilidade é prioridade, e o mercado terá regras rigorosas contra corrupção e lavagem."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "2023",
-    "oque": "Elaboração da legislação do mercado regulado de carbono."
-   },
-   {
-    "quando": "4 de outubro de 2024",
-    "oque": "Assinatura do acordo entre B3, Ministério da Fazenda e CVM."
-   },
-   {
-    "quando": "até dezembro de 2026",
-    "oque": "Implementação da Superintendência de Sustentabilidade da CVM."
-   },
-   {
-    "quando": "Segundo semestre de 2027",
-    "oque": "Possível início da emissão e negociação de CRVEs."
-   },
-   {
-    "quando": "2030",
-    "oque": "Implementação do mercado regulado completo para grandes emissores."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "Crédito de carbono",
-    "significado": "Certificado que representa a redução de uma tonelada de CO2 equivalente."
-   },
-   {
-    "termo": "SBCE",
-    "significado": "Sistema Brasileiro de Comércio de Emissões, o registro oficial dos créditos."
-   },
-   {
-    "termo": "CRVEs",
-    "significado": "Certificados de Redução ou Remoção Verificada de Emissões."
-   }
-  ],
-  "pergunta": "Você acha que o mercado de carbono vai impulsionar investimentos sustentáveis no Brasil?",
-  "tamanhoTexto": 14726,
-  "numeros": [
-   {
-    "valor": "2024",
-    "rotulo": "Ano da assinatura do acordo"
-   },
-   {
-    "valor": "2 anos",
-    "rotulo": "Duração prevista da cooperação técnica"
-   },
-   {
-    "valor": "15.042",
-    "rotulo": "Número da lei que criou o SBCE"
-   },
-   {
-    "valor": "2030",
-    "rotulo": "Ano previsto para mercado regulado estar em vigor"
-   },
-   {
-    "valor": "2027",
-    "rotulo": "Ano previsto para início da negociação dos primeiros certificados"
-   }
-  ],
-  "comparativo": [],
-  "destaque": "Acordo para estruturar",
-  "porQueImporta": "Esse avanço cria uma infraestrutura robusta para o mercado de créditos de carbono, que deve atrair investidores institucionais e estrangeiros, além de fortalecer a governança e transparência do setor. É um passo essencial para o Brasil se destacar globalmente na transição para uma economia descarbonizada.",
-  "impactoMercado": "O início da negociação de créditos regulados pode estimular setores ligados à sustentabilidade, influenciar valorização de ativos ambientais e trazer novidades para fundos e investidores focados em ESG. A supervisão da CVM também traz segurança para o mercado financeiro.",
-  "entenda": "O mercado de créditos de carbono permite que empresas compensem suas emissões adquirindo créditos de quem reduz ou evita poluição. A estrutura regulada cria um ambiente oficial para registrar, negociar e fiscalizar esses ativos, trazendo credibilidade e liquidez ao mercado ambiental brasileiro.",
-  "observar": "Fique atento à implementação da Superintendência de Sustentabilidade da CVM até dezembro de 2026 e ao início da emissão dos CRVEs previsto para 2027, eventos que vão marcar fases importantes do mercado de carbono.",
-  "publico": [
-   "Iniciantes",
-   "Investidores",
-   "Empresários",
-   "Day traders"
-  ],
-  "angulo": "A notícia mostra a formação do mercado regulado de carbono, um tema atual que une economia, sustentabilidade e finanças, ideal para quem deseja entender um setor emergente e a estrutura de ativos ambientais em bolsa.",
-  "gancho": "*Carbono* e mercado em expansão",
-  "ideias": [
-   "Como funciona o mercado de créditos de carbono no Brasil?",
-   "O papel da B3 e da CVM no mercado ambiental brasileiro",
-   "O que muda com o mercado regulado de carbono em 2027?"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Reels",
-   "Stories"
-  ],
-  "categoria": "Commodities",
-  "icone": "globo",
-  "fonte": "Folha Mercado; Estadão Economia; Seu Dinheiro",
-  "impacto": "medio",
-  "ordem": 3,
-  "status": "nova",
-  "coletadoEm": "2026-12-04T19:44:22-03:00",
-  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/os-fundamentos-por-tras-dos-numeros.shtml",
-  "publicadoEm": "2026-12-04T18:39:00-03:00",
-  "data": "2026-12-04",
-  "id": "2026-12-04-07"
- },
- {
-  "titulo": "Bolsas dos EUA terão pregão quase 24h a partir de 6 de dezembro",
-  "resumo": "Nasdaq e NYSE passarão a operar 23 horas por dia, com sessão overnight das 21h às 4h. A ampliação mantém pregão regular e leilões de preço como estão.",
-  "fatos": [
-   "Nasdaq lançará sessão overnight das 21h às 4h (horário de Nova York).",
-   "As bolsas passarão a operar 23 horas por dia, cinco dias por semana.",
-   "Mudança começa no dia 6 de dezembro de 2026.",
-   "NYSE também adotará o modelo na semana seguinte.",
-   "A negociação noturna cresceu 359% em um ano, para 144,6 milhões de ações por dia.",
-   "24X National Exchange planeja início em dezembro.",
-   "Pregão regular e definição de preços por leilões permanecerão inalterados.",
-   "Volatilidade e liquidez durante a noite já existiam em sistemas alternativos."
-  ],
-  "explicacao": [
-   "A partir do dia 6 de dezembro, as bolsas dos Estados Unidos, incluindo Nasdaq e NYSE, estenderão suas operações para praticamente 24 horas diárias. A Nasdaq anunciou uma sessão overnight que funcionará das 21h às 4h, no horário de Nova York, ampliando o pregão para 23 horas diárias, cinco dias por semana.",
-   "Essa mudança ocorre porque o volume de negociação no período noturno já cresceu 359% em um ano, atingindo uma média de 144,6 milhões de ações por dia em sistemas alternativos de negociação. A alteração formaliza e expande essas operações já existentes, sem modificar os horários do pregão regular.",
-   "Apesar do aumento no tempo de funcionamento, os preços de abertura e fechamento continuarão sendo definidos em leilões, que agregam ordens de compra e venda para estabelecer preços referenciais. A 24X National Exchange também planeja adotar o modelo em dezembro, com os provedores de dados se preparando para o novo horário.",
-   "Essa ampliação representa uma adaptação do mercado às demandas por maior flexibilidade e acesso, podendo influenciar a liquidez e a dinâmica de negociação. Os atletas e investidores devem acompanhar como essa expansão impactará a operação diária das bolsas e volumes negociados."
-  ],
-  "detalhes": [
-   "Quem: Nasdaq, New York Stock Exchange (NYSE) e 24X National Exchange.",
-   "Quando: a partir de 6 de dezembro de 2026.",
-   "O que: nova sessão de negociação overnight das 21h às 4h.",
-   "Como: extensão das horas de operação para 23 horas diárias, mantendo o pregão regular.",
-   "Por que: crescimento significativo da negociação noturna em sistemas alternativos.",
-   "Contexto: preços continuam sendo definidos em leilões tradicionais.",
-   "Impacto esperado: maior continuidade e potencial aumento na liquidez do mercado."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Nasdaq",
-    "oque": "Anunciou o lançamento da sessão overnight para ampliar mercado já existente."
-   },
-   {
-    "quem": "New York Stock Exchange (NYSE)",
-    "oque": "Informou que adotará o modelo de operação estendida na semana seguinte."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "6 de dezembro de 2026",
-    "oque": "Início da operação de 23 horas diárias da Nasdaq."
-   },
-   {
-    "quando": "Próxima semana após 6 de dezembro",
-    "oque": "NYSE começará a operação no novo horário."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "Pregão regular",
-    "significado": "Horário padrão de negociação nas bolsas, com preços definidos por leilões."
-   },
-   {
-    "termo": "Leilões",
-    "significado": "Sistema que reúne ordens para definir preço de abertura ou fechamento."
-   },
-   {
-    "termo": "Sessão overnight",
-    "significado": "Período de negociação após o pregão regular, durante a noite."
-   }
-  ],
-  "pergunta": "Você acha que negociar quase 24 horas por dia muda a sua estratégia? Por quê?",
-  "tamanhoTexto": 4199,
-  "numeros": [
-   {
-    "valor": "23 horas por dia",
-    "rotulo": "tempo de operação das bolsas por dia"
-   },
-   {
-    "valor": "21h às 4h",
-    "rotulo": "horário da nova sessão overnight (horário de Nova York)"
-   },
-   {
-    "valor": "359%",
-    "rotulo": "crescimento da negociação noturna em um ano"
-   },
-   {
-    "valor": "144,6 milhões",
-    "rotulo": "média diária de ações negociadas na sessão overnight"
-   }
-  ],
-  "comparativo": [],
-  "destaque": "23 horas por",
-  "porQueImporta": "A ampliação da operação das bolsas para quase 24 horas por dia oferece mais oportunidades para investidores e traders negociarem em horários flexíveis, refletindo a crescente demanda por liquidez e acesso constante. Isso pode influenciar a dinâmica de preço e estratégia no mercado global.",
-  "impactoMercado": "A extensão do pregão pode aumentar a liquidez e o volume negociado, especialmente no período noturno, afetando ativos negociados nas bolsas americanas e influenciando o comportamento dos mercados globais. Investidores devem ficar atentos às mudanças para ajustar suas operações.",
-  "entenda": "As bolsas de valores funcionam em horários específicos, com o pregão regular definindo preços via leilões que equilibram oferta e procura. A expansão para operações quase 24 horas significa que será possível comprar e vender ações praticamente a qualquer momento durante a semana, aumentando a flexibilidade e potencial liquidez.",
-  "observar": "Fique atento para o início da nova sessão em 6 de dezembro e sua adoção pela NYSE na semana seguinte. Observe o impacto na liquidez, volumes e possíveis alterações na dinâmica das negociações noturnas.",
-  "publico": [
-   "Iniciantes",
-   "Day traders",
-   "Investidores"
-  ],
-  "angulo": "Explica como a ampliação do horário das bolsas torna o mercado mais acessível e contínuo, despertando o interesse por estratégias e conhecimentos que a faculdade Trader School pode oferecer.",
-  "gancho": "*Pregão* quase *24h* nos EUA",
-  "ideias": [
-   "Conheça o pregão overnight das bolsas americanas",
-   "Como negociar na sessão de 23 horas da Nasdaq e NYSE",
-   "Por que as bolsas estendem o horário e o que muda para você"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Bolsa",
-  "icone": "seta",
-  "fonte": "Money Times; InfoMoney",
-  "impacto": "medio",
-  "ordem": 5,
-  "status": "nova",
-  "coletadoEm": "2026-12-04T19:44:22-03:00",
-  "url": "https://www.moneytimes.com.br/bolsas-de-ny-funcionarao-23-horas-por-dia-a-partir-de-domingo-pads/",
-  "publicadoEm": "2026-12-04T19:19:40-03:00",
-  "data": "2026-12-04",
-  "id": "2026-12-04-08"
- },
- {
-  "titulo": "Casas Bahia adia divulgação de resultados do 3º trimestre para 18/12",
-  "resumo": "Casas Bahia (BHIA3) reporta novo atraso na divulgação de balanço trimestral, agora para 18 de dezembro de 2026, devido a necessidade de revisão contábil.",
-  "fatos": [
-   "Anúncio do adiamento feito em 4 de dezembro de 2026.",
-   "Data original para o balanço era 11 de novembro de 2026.",
-   "Primeiro adiamento recolocou divulgação para 10 de dezembro de 2026.",
-   "Nova data definida para divulgação é 18 de dezembro de 2026.",
-   "Motivo do atraso: necessidade de prazo extra para revisão contábil e financeira.",
-   "Processo envolve a companhia e seus assessores na recuperação judicial.",
-   "Objetivo da extensão é garantir consistência, precisão e conformidade nas demonstrações.",
-   "Grupo Casas Bahia está em recuperação judicial.",
-   "Ações da empresa têm sido observadas pelo mercado devido à recuperação e sustentabilidade financeira.",
-   "Companhia se compromete a informar o mercado sobre desdobramentos."
-  ],
-  "explicacao": [
-   "O Grupo Casas Bahia, com ações sob o código BHIA3, anunciou nesta sexta-feira (4) que a divulgação dos resultados financeiros do terceiro trimestre de 2026 foi adiada. A nova data para o balanço foi fixada em 18 de dezembro de 2026.",
-   "O adiamento ocorre porque a empresa e seus assessores envolvidos na recuperação judicial precisam de mais tempo para finalizar a elaboração, consolidação e revisão das informações contábeis e financeiras do período.",
-   "Esse prazo adicional visa assegurar que as demonstrações financeiras sejam consistentes, precisas e estejam em conformidade com as exigências regulatórias, especialmente considerando o contexto delicado da recuperação judicial em andamento.",
-   "A Casas Bahia seguirá atualizando os investidores sobre quaisquer novidades relevantes e reforça a atenção do mercado no andamento do plano de recuperação e suas consequências para a sustentabilidade financeira do grupo."
-  ],
-  "detalhes": [
-   "Quem: Grupo Casas Bahia (BHIA3).",
-   "Quando: divulgação adiada para 18 de dezembro de 2026.",
-   "Onde: comunicação via fato relevante ao mercado.",
-   "Como: atraso justificado pela necessidade de mais prazo para elaboração e revisão financeira.",
-   "Comparação: data inicial era 11/11/2026; primeiro adiamento para 10/12/2026.",
-   "Contexto: recuperação judicial em andamento impacta procedimentos.",
-   "Impacto: atenção dos investidores está no progresso da recuperação financeira."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Grupo Casas Bahia em fato relevante",
-    "oque": "Adiamento visa garantir consistência e conformidade técnica das demonstrações financeiras."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "11 de novembro de 2026",
-    "oque": "Data inicialmente prevista para divulgação dos resultados trimestrais."
-   },
-   {
-    "quando": "10 de dezembro de 2026",
-    "oque": "Primeiro adiamento anunciado para divulgação."
-   },
-   {
-    "quando": "4 de dezembro de 2026",
-    "oque": "Novo adiamento oficializado, nova data em 18 de dezembro de 2026."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "Recuperação Judicial",
-    "significado": "Processo para evitar falência e reestruturar dívidas da empresa."
-   },
-   {
-    "termo": "Demonstrações Financeiras",
-    "significado": "Documentos que mostram a situação econômica da empresa."
-   }
-  ],
-  "pergunta": "Você já passou por atrasos na divulgação de resultados em suas operações?",
-  "tamanhoTexto": 1472,
-  "numeros": [
-   {
-    "valor": "11/11/2026",
-    "rotulo": "Data original para divulgação do balanço"
-   },
-   {
-    "valor": "10/12/2026",
-    "rotulo": "Primeira data de divulgação pós-adiamento"
-   },
-   {
-    "valor": "18/12/2026",
-    "rotulo": "Nova data para divulgação dos resultados"
-   }
-  ],
-  "comparativo": [
-   {
-    "item": "Data divulgação resultados 3T 2026",
-    "antes": "11 de novembro de 2026",
-    "depois": "18 de dezembro de 2026"
-   }
-  ],
-  "destaque": "18 de dezembro",
-  "porQueImporta": "Para quem investe ou opera, saber sobre atrasos na divulgação influencia o planejamento e análise do ativo. Mudanças no calendário podem gerar incertezas e impactar decisões, principalmente em empresas sob recuperação judicial como a Casas Bahia.",
-  "impactoMercado": "O adiamento reforça a cautela no mercado diante das condições financeiras da Casas Bahia e pode influenciar a avaliação de risco dos investidores que acompanham o setor varejista, afetando percepção sobre ações e liquidez.",
-  "entenda": "A recuperação judicial é um mecanismo que empresas usam para evitar falência, permitindo reorganizar dívidas. Durante este processo, a divulgação financeira pode ser mais complexa, pois exige maior rigor na revisão dos números para proteger investidores e credores.",
-  "observar": "Acompanhe atualizações da Casas Bahia até 18 de dezembro e fique atento a novidades sobre a recuperação judicial e próximos balanços.",
-  "publico": [
-   "Investidores",
-   "Day traders",
-   "Iniciantes"
-  ],
-  "angulo": "O relato do adiantamento da divulgação dos resultados da Casas Bahia ajuda a entender a importância da precisão e transparência financeira, especialmente durante processos de recuperação judicial, reforçando a relevância de estudar o mercado com fundamentos sólidos.",
-  "gancho": "*Casas Bahia* adia resultados 3T",
-  "ideias": [
-   "Por que a Casas Bahia atrasou o balanço do 3º trimestre?",
-   "Recuperação judicial e divulgação financeira: entenda o impacto",
-   "Como atrasos no balanço afetam investidores? Casos reais"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Empresas",
-  "icone": "grafico",
-  "fonte": "InfoMoney",
-  "impacto": "medio",
-  "ordem": 6,
-  "status": "nova",
-  "coletadoEm": "2026-12-04T19:44:22-03:00",
-  "url": "https://www.infomoney.com.br/mercados/casas-bahia-bhia3-adia-novamente-divulgacao-de-resultados-do-3o-trimestre/",
-  "publicadoEm": "2026-12-04T19:38:06-03:00",
-  "data": "2026-12-04",
-  "id": "2026-12-04-09"
- },
- {
-  "titulo": "Aeroporto de Guarulhos interrompe cargas secas por quatro dias em dezembro",
-  "resumo": "GRU Airport vai suspender o recebimento de cargas secas no TECA de 7 a 11 de dezembro devido ao alto volume de importações.",
-  "fatos": [
-   "GRU Airport administra o Aeroporto Internacional de São Paulo, em Guarulhos.",
-   "Suspensão do recebimento de cargas secas no TECA entre 7 e 11 de dezembro de 2026.",
-   "Motivo: volume de importações superou a média prevista para o período.",
-   "TECA significa Terminal de Cargas.",
-   "Medida visa evitar sobrecarga no terminal."
-  ],
-  "explicacao": [
-   "A concessionária GRU Airport, que administra o Aeroporto Internacional de São Paulo em Guarulhos, anunciou a suspensão do recebimento de cargas secas no Terminal de Cargas (TECA) entre os dias 7 e 11 de dezembro de 2026.",
-   "A medida foi necessária porque o volume de importações no período superou a média prevista, gerando capacidade insuficiente para receber novas cargas secas no terminal.",
-   "Essa suspensão temporária visa evitar congestionamentos e assegurar o funcionamento organizado do terminal, fundamental para a logística do mercado internacional e nacional.",
-   "Após este período de interrupção, espera-se que o fluxo de cargas volte ao normal, com a retomada da capacidade de recebimento conforme a demanda estimada."
-  ],
-  "detalhes": [
-   "Quem: GRU Airport, concessionária do aeroporto de Guarulhos.",
-   "Quando: entre 7 e 11 de dezembro de 2026.",
-   "O que: suspensão do recebimento de cargas secas no terminal.",
-   "Por que: alta demanda de importações acima da média estimada.",
-   "Onde: Aeroporto Internacional de São Paulo, terminal de cargas.",
-   "Contexto: volume importado maior que o esperado, exigindo medida temporária."
-  ],
-  "declaracoes": [],
-  "cronologia": [
-   {
-    "quando": "7 a 11 de dezembro de",
-    "oque": "Suspensão do recebimento de cargas secas no TECA de Guarulhos."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "TECA",
-    "significado": "Terminal especializado para cargas aéreas no aeroporto."
-   }
-  ],
-  "pergunta": "Você já teve impacto em operações por suspensão de carga em aeroportos?",
-  "tamanhoTexto": 64,
-  "numeros": [
-   {
-    "valor": "4",
-    "rotulo": "número de dias da suspensão"
-   },
-   {
-    "valor": "7 a 11/12/2026",
-    "rotulo": "período da suspensão"
-   }
-  ],
-  "comparativo": [],
-  "destaque": "suspensão de 4",
-  "porQueImporta": "Para quem opera ou investe no setor logístico e de comércio exterior, essa suspensão mostra a importância do controle de fluxo de cargas, que impacta prazos e custos das importações, refletindo na cadeia produtiva e no mercado financeiro ligado ao comércio internacional.",
-  "impactoMercado": "O bloqueio temporário pode afetar empresas que dependem de importações, influenciando setores como varejo, indústria e transporte. Assim, pode haver ajustes temporários em ações e ativos relacionados ao comércio exterior e logística.",
-  "entenda": "O Terminal de Cargas (TECA) é o local onde chegam e saem mercadorias importadas e exportadas. Quando a demanda ultrapassa o limite, o aeroporto pode suspender temporariamente o recebimento para organizar o fluxo e evitar atrasos maiores.",
-  "observar": "Fique atento após 11 de dezembro para retomada da operação no TECA, e a possíveis comunicados sobre novo volume de importações.",
-  "publico": [
-   "Investidores",
-   "Empresários",
-   "Day traders",
-   "Iniciantes"
-  ],
-  "angulo": "Explicamos o impacto direto da logística aérea no mercado financeiro e em operações de importação, mostrando a importância de entender fatos operacionais para navegar melhor no mercado.",
-  "gancho": "*Carga* Suspensa em Guarulhos",
-  "ideias": [
-   "O que significa suspensão de cargas no aeroporto para importadores?",
-   "Como o volume de importações afeta o mercado financeiro?",
-   "Entenda o papel do TECA e sua influência no comércio exterior"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Empresas",
-  "icone": "cadeado",
-  "fonte": "Folha Mercado",
-  "impacto": "medio",
-  "ordem": 7,
-  "status": "nova",
-  "coletadoEm": "2026-12-04T19:44:22-03:00",
-  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://aovivo.folha.uol.com.br/mercado/2026/12/01/6570-dolar-empresas-e-bolsas-acompanhe-ao-vivo-o-mercado.shtml#post468093",
-  "publicadoEm": "2026-12-04T19:02:00-03:00",
-  "data": "2026-12-04",
-  "id": "2026-12-04-10"
- },
- {
-  "titulo": "Balança Comercial tem superávit de US$ 7,66 bi em novembro de 2026",
-  "resumo": "Balança comercial brasileira alcançou superávit de US$ 7,66 bilhões em novembro, 33% maior que em 2025. Exportações somaram US$ 35,04 bilhões e importações US$ 27,37 bilhões no mês.",
-  "fatos": [
-   "Superávit comercial de novembro: US$ 7,66 bilhões.",
-   "Crescimento do superávit em relação a novembro de 2025: 33%.",
-   "Exportações de novembro: US$ 35,04 bilhões (+24,4%).",
-   "Importações de novembro: US$ 27,37 bilhões (+22,2%).",
-   "Superávit acumulado de janeiro a novembro: US$ 78,47 bilhões (+33,6%).",
-   "Exportações para os EUA cresceram 45,5% em novembro, chegando a US$ 3,77 bilhões.",
-   "Exportações para a China cresceram 9,7%, totalizando US$ 8,95 bilhões em novembro.",
-   "Exportações para a União Europeia subiram 45,6%, chegando a US$ 6,04 bilhões.",
-   "Exportações de petróleo bruto dobraram (+126,9%), US$ 7,88 bilhões em novembro.",
-   "Importações de bens de capital cresceram 86,9%, para US$ 6,6 bilhões."
-  ],
-  "explicacao": [
-   "Em novembro de 2026, o saldo da balança comercial brasileira registrou superávit de US$ 7,66 bilhões, segundo dados divulgados pela Secretaria de Comércio Exterior (Secex) do Ministério do Desenvolvimento. Este valor representa crescimento de 33% em comparação a novembro de 2025, quando o superávit foi de US$ 5,8 bilhões.",
-   "Esse resultado foi impulsionado pelo aumento expressivo nas exportações, que atingiram US$ 35,04 bilhões, elevação de 24,4% em relação ao mesmo mês do ano anterior. Já as importações também cresceram 22,2%, somando US$ 27,37 bilhões em novembro. Destaques nas exportações incluem petróleo bruto, agropecuária e indústria extrativa.",
-   "O superávit acumulado de janeiro a novembro chegou a US$ 78,47 bilhões, o maior para o período desde 2023, com crescimento de 33,6%. Isso indica um fortalecimento das vendas brasileiras ao exterior na maior parte dos setores e para diferentes blocos econômicos, especialmente a China, Estados Unidos e União Europeia.",
-   "Olhar para as exportações por mercados mostra alta para os EUA (45,5%), Europa (45,6%) e China (9,7%) em novembro. Para as próximas análises, será importante observar a continuidade da demanda global e os preços de commodities, que influenciam a balança no contexto da economia mundial projetada para seguir crescendo em 2026, segundo a OCDE."
-  ],
-  "detalhes": [
-   "Dados divulgados em 4 de dezembro de 2026 pela Secretaria de Comércio Exterior (Secex).",
-   "Petróleo bruto representou 22,5% das exportações brasileiras em novembro.",
-   "Exportações de milho cresceram 52,8% e de soja, 3,9%.",
-   "Importações de plataformas e estruturas flutuantes passaram de US$ 25 milhões em 2025 para US$ 3 bilhões em 2026.",
-   "Correlação entre alta das exportações e aumentos de preços e volumes no setor de petróleo.",
-   "A corrente de comércio (exportações + importações) somou US$ 62,41 bilhões em novembro, aumento de 23,4%.",
-   "Exportações da indústria extrativa cresceram 55,9% com destaque para petróleo."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Ministério do Desenvolvimento, Indústria, Comércio e Serviços (Mdic)",
-    "oque": "Divulgou o superávit comercial e destacou crescimento das vendas externas em novembro."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "04/12/2026",
-    "oque": "Divulgação dos dados da balança comercial de novembro de 2026."
-   },
-   {
-    "quando": "Janeiro a novembro de 2026",
-    "oque": "Acumulado do superávit comercial soma US$ 78,47 bilhões."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "Superávit Comercial",
-    "significado": "Quando exportações superam importações em valor."
-   },
-   {
-    "termo": "Corrente de Comércio",
-    "significado": "Soma das exportações e importações num período."
-   },
-   {
-    "termo": "Indústria Extrativa",
-    "significado": "Setor que extrai recursos naturais, como petróleo e minerais."
-   }
-  ],
-  "pergunta": "Você já acompanha como a balança comercial influencia o dólar e os juros no Brasil?",
-  "tamanhoTexto": 10383,
-  "numeros": [
-   {
-    "valor": "7,66 bilhões",
-    "rotulo": "superávit comercial em novembro de 2026 (US$)"
-   },
-   {
-    "valor": "33%",
-    "rotulo": "alta do superávit em relação a novembro de 2025"
-   },
-   {
-    "valor": "35,04 bilhões",
-    "rotulo": "exportações em novembro de 2026 (US$)"
-   },
-   {
-    "valor": "27,37 bilhões",
-    "rotulo": "importações em novembro de 2026 (US$)"
-   },
-   {
-    "valor": "78,47 bilhões",
-    "rotulo": "superávit acumulado janeiro-novembro 2026 (US$)"
-   },
-   {
-    "valor": "126,9%",
-    "rotulo": "alta das exportações de petróleo bruto em novembro"
-   }
-  ],
-  "comparativo": [
-   {
-    "item": "Superávit comercial (novembro)",
-    "antes": "US$ 5,8 bilhões (2025)",
-    "depois": "US$ 7,66 bilhões (2026)"
-   },
-   {
-    "item": "Exportações (novembro)",
-    "antes": "US$ 28,15 bilhões (2025)",
-    "depois": "US$ 35,04 bilhões (2026)"
-   },
-   {
-    "item": "Importações (novembro)",
-    "antes": "US$ 22,39 bilhões (2025)",
-    "depois": "US$ 27,37 bilhões (2026)"
-   }
-  ],
-  "destaque": "US$ 7,66 bi",
-  "porQueImporta": "Um superávit comercial robusto indica boa performance das exportações brasileiras, que podem fortalecer setores produtivos e impactar balanços e receitas das empresas exportadoras, além de influenciar o fluxo cambial e a balança de pagamentos do Brasil em 2026.",
-  "impactoMercado": "O crescimento das exportações, especialmente de commodities como petróleo e produtos agropecuários, pode favorecer setores ligados à indústria extrativa e transformação, influenciando cadeias produtivas e setores exportadores do mercado financeiro.",
-  "entenda": "A balança comercial é a diferença entre o valor das exportações e importações de um país. Um superávit indica que o país vende mais ao exterior do que compra, o que pode ajudar na geração de moeda estrangeira e estabilidade da economia.",
-  "observar": "Acompanhe os dados da balança comercial nos próximos meses e o comportamento do mercado internacional, especialmente preços do petróleo e demanda por commodities agrícolas que influenciam as exportações brasileiras.",
-  "publico": [
-   "Iniciantes",
-   "Investidores",
-   "Day traders",
-   "Empresários"
-  ],
-  "angulo": "A notícia traz uma análise detalhada sobre o desempenho do comércio exterior, essencial para entender como fatores globais e setoriais impactam resultados do Brasil, estimulando o interesse em aprofundar o conhecimento financeiro na Trader School.",
-  "gancho": "*Superávit* comercial atinge US$7,66 bi",
-  "ideias": [
-   "Como a balança comercial impacta seu investimento",
-   "O que impulsionou o superávit em novembro de 2026?",
-   "Exportações brasileiras: setores e destinos em destaque"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Economia",
-  "icone": "seta",
-  "fonte": "Valor Econômico; CNN Brasil; TradingView",
-  "impacto": "alto",
-  "ordem": 1,
-  "status": "nova",
-  "coletadoEm": "2026-12-04T15:24:32-03:00",
-  "url": "https://valor.globo.com/brasil/noticia/2026/12/04/balanca-comercial-tem-superavit-de-us-766-bi-em-novembro-2o-melhor-resultado-para-o-mes.ghtml",
-  "publicadoEm": "2026-12-04T15:11:40-03:00",
-  "data": "2026-12-04",
-  "id": "2026-12-04-02"
- },
- {
-  "titulo": "Christine Lagarde é eleita presidente do Fórum Econômico Mundial",
-  "resumo": "Christine Lagarde, atual presidente do BCE, será a nova presidente do Fórum Econômico Mundial a partir de março. Ela deixará a presidência do BCE em fevereiro de 2027, sucedida pelo espanhol Pablo Hernández de Cos.",
-  "fatos": [
-   "Christine Lagarde é atual presidente do BCE.",
-   "Ela foi eleita presidente do Fórum Econômico Mundial em 4 de fevereiro de 2024.",
-   "A posse será na segunda metade de março, data ainda não definida.",
-   "Lagarde deixará a presidência do BCE em 7 de fevereiro de 2027.",
-   "Larry Fink e André Hoffmann são copresidentes atuais do Fórum Econômico Mundial.",
-   "Klaus Schwab, fundador do Fórum, deixou o cargo em 2023 após denúncias.",
-   "Investigação concluiu que não houve irregularidades por Schwab.",
-   "Pablo Hernández de Cos foi escolhido para suceder Lagarde no BCE em 26 de novembro de 2023.",
-   "A escolha ocorreu em meio a desafios econômicos na Europa."
-  ],
-  "explicacao": [
-   "Christine Lagarde, presidente atual do Banco Central Europeu (BCE), foi eleita presidente do Fórum Econômico Mundial. A decisão unânime do conselho foi anunciada em 4 de fevereiro, com início do mandato previsto para a segunda metade de março, data ainda a ser definida.",
-   "Lagarde anunciou sua saída antecipada do BCE, que ocorrerá em 7 de fevereiro de 2027. Em sua mensagem à equipe do BCE, ela destacou os desafios globais em áreas geopolítica, econômica, tecnológica e climática, ressaltando a importância do diálogo internacional.",
-   "A eleição de Lagarde para o Fórum Econômico Mundial ocorre num contexto em que o fundador Klaus Schwab deixou a presidência no ano passado após denúncias, posteriormente desconstruídas por investigação independente. Larry Fink e André Hoffmann são os atuais copresidentes.",
-   "Pablo Hernández de Cos, ex-presidente do Banco Central da Espanha, foi escolhido em novembro de 2023 para suceder Lagarde no BCE. Sua nomeação ocorre em meio a desafios na política monetária da UE, como inflação e elevada dívida pública."
-  ],
-  "detalhes": [
-   "Quem: Christine Lagarde, francesa e presidente do BCE.",
-   "Quando: Eleita em 4 de fevereiro de 2024; posse em março de 2024; saída do BCE em fevereiro de 2027.",
-   "Onde: Fórum Econômico Mundial organiza o evento anual em Davos.",
-   "Como: Eleita por voto unânime do conselho de administração do Fórum.",
-   "Contexto: Larry Fink e André Hoffmann lideram o Fórum após Schwab.",
-   "Por que: Desafios globais motivam liderança focada na cooperação internacional.",
-   "Comparação: Lagarde sucede Klaus Schwab na presidência do Fórum."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Larry Fink e André Hoffmann, copresidentes do Fórum Econômico Mundial",
-    "oque": "Lagarde é uma líder extraordinária que valoriza cooperação e diálogo para progresso."
-   },
-   {
-    "quem": "Christine Lagarde, presidente do BCE",
-    "oque": "Sinto-me honrada em liderar o Fórum diante dos desafios globais atuais."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "4 de fevereiro de 2024",
-    "oque": "Anúncio da eleição de Christine Lagarde como presidente do Fórum Econômico Mundial."
-   },
-   {
-    "quando": "26 de novembro de 2023",
-    "oque": "Pablo Hernández de Cos escolhido para substituir Lagarde no BCE."
-   },
-   {
-    "quando": "7 de fevereiro de 2027",
-    "oque": "Data prevista para saída oficial de Lagarde da presidência do BCE."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "Banco Central Europeu (BCE)",
-    "significado": "Instituição que define a política monetária da zona do euro."
-   },
-   {
-    "termo": "Fórum Econômico Mundial",
-    "significado": "Organização que promove diálogo entre líderes globais em Davos."
-   }
-  ],
-  "pergunta": "Como você acha que a eleição de Lagarde impacta o cenário econômico global?",
-  "tamanhoTexto": 2885,
-  "numeros": [
-   {
-    "valor": "4 de fevereiro de 2024",
-    "rotulo": "Data do anúncio da eleição de Lagarde"
-   },
-   {
-    "valor": "7 de fevereiro de 2027",
-    "rotulo": "Data prevista para saída de Lagarde do BCE"
-   },
-   {
-    "valor": "26 de novembro de 2023",
-    "rotulo": "Data da escolha de Pablo Hernández de Cos para o BCE"
-   },
-   {
-    "valor": "88 anos",
-    "rotulo": "Idade de Klaus Schwab"
-   }
-  ],
-  "comparativo": [],
-  "destaque": "Eleição de Christine",
-  "porQueImporta": "A liderança de Christine Lagarde no Fórum Econômico Mundial indica a importância da cooperação global em desafios econômicos, políticos e climáticos, impactando decisões que influenciam mercados e políticas internacionais.",
-  "impactoMercado": "A transição na presidência do BCE e a eleição de Lagarde no Fórum influenciam confiança e expectativas sobre políticas monetárias europeias e diálogos globais, importantes para investidores e operadores atentos a riscos geopolíticos e econômicos.",
-  "entenda": "O Fórum Econômico Mundial é uma organização que promove debates e cooperação internacional entre líderes políticos e econômicos. Sua presidência guia essas discussões, afetando perspectivas globais que refletem no mercado financeiro.",
-  "observar": "Fique atento à posse de Lagarde no Fórum, prevista para março de 2024, e à transição da presidência do BCE em fevereiro de 2027, além de decisões do BCE com o novo presidente Pablo Hernández de Cos.",
-  "publico": [
-   "Iniciantes",
-   "Investidores",
-   "Day traders",
-   "Empresários"
-  ],
-  "angulo": "Notícia conecta liderança econômica global e mercado, essencial para entender políticas e decisões que influenciam investimentos, fortalecendo interesse em educação financeira prática.",
-  "gancho": "*Lagarde* assume *Fórum Mundial*",
-  "ideias": [
-   "Por que Lagarde vai liderar o Fórum Econômico Mundial?",
-   "Saiba quem sucederá Lagarde no BCE e seus desafios",
-   "O que o novo presidente do Fórum Econômico Mundial significa para mercados"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Global",
-  "icone": "globo",
-  "fonte": "Estadão Economia",
-  "impacto": "medio",
-  "ordem": 2,
-  "status": "nova",
-  "coletadoEm": "2026-12-04T15:24:32-03:00",
-  "url": "https://www.estadao.com.br/economia/christine-lagarde-presidente-forum-economico-mundial-npr/",
-  "publicadoEm": "2026-12-04T15:08:54-03:00",
-  "data": "2026-12-04",
-  "id": "2026-12-04-04"
- },
- {
-  "titulo": "CGI.Br defende regulação ampla e urgente das redes sociais no Brasil",
-  "resumo": "CGI.Br propõe regulação robusta das redes sociais para proteger direitos e eleições 2026. Coordenadora Renata Mielli destaca ausência de marco legal e o papel do STF e TSE no tema.",
-  "fatos": [
-   "CGI.br defende regulação 'geral e robusta' das redes sociais no Brasil.",
-   "Renata Mielli é coordenadora do CGI.br e doutora em Ciências da Comunicação.",
-   "A falta de marco legal levou a decisões do STF e do TSE para suprir o vazio regulatório.",
-   "PL das Fake News (2630/2020) não avançou no Congresso.",
-   "Recomenda-se órgão regulador para fiscalizar plataformas digitais.",
-   "FOCO: Transparência e investigação da isonomia no processo eleitoral 2026.",
-   "Eleições de 2026 reforçam urgência do debate sobre regulação.",
-   "Recomendações incluem monitorar monetização de anúncios antidemocráticos."
-  ],
-  "explicacao": [
-   "O Comitê Gestor da Internet no Brasil (CGI.br), por meio da coordenadora Renata Mielli, defendeu uma regulação ampla e robusta das plataformas digitais para garantir direitos dos usuários, segurança do ambiente digital e proteção da democracia, especialmente diante das eleições de 2026. A proposta inclui criação de um órgão regulador para fiscalizar as empresas.",
-   "A demanda por essa regulamentação cresce pela falta de um marco legal específico que discipline as plataformas digitais, levando a um vazio regulatório preenchido em parte por decisões do Supremo Tribunal Federal (STF) e do Tribunal Superior Eleitoral (TSE). O PL das Fake News (2630/2020), que avançou no debate, não foi aprovado no Congresso.",
-   "A transparência dessas redes sociais é foco do CGI.br, que recomenda investigação de possíveis quebras de isonomia no pleito de 2026, além do monitoramento de instrumentos de monetização e impulsionamento de conteúdos antidemocráticos, como disparos em massa via aplicativos e redes sociais.",
-   "Para avançar, o comitê acredita ser necessária uma discussão pública ampla, com participação social e legislativa, que crie mecanismos permanentes de governança e contemple a moderação protetiva do conteúdo, resguardando a liberdade de expressão e a integridade da informação, garantias essenciais para o Estado Democrático de Direito."
-  ],
-  "detalhes": [
-   "Proposta de regulação busca garantir direitos, segurança e inovação no ambiente digital.",
-   "Renata Mielli destaca ausência de procedimentos para um órgão regulador estatal.",
-   "TSE já criou resoluções para uso das plataformas durante eleições.",
-   "Marco Civil da Internet e LGPD são as legislações vigentes relacionadas.",
-   "Monetização e disparos em massa por apps preocupam e são foco de investigação.",
-   "CGI.br está vinculado ao Ministério da Ciência, Tecnologia e Inovação.",
-   "As recomendações foram discutidas na 10ª Reunião Ordinária do CGI.br em novembro."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Renata Mielli, coordenadora do CGI.br",
-    "oque": "Falta de regras e órgão regulador dificulta fiscalização efetiva das plataformas."
-   },
-   {
-    "quem": "Renata Mielli, coordenadora do CGI.br",
-    "oque": "Moderação deve proteger liberdade de expressão e assegurar acesso a informação de qualidade."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "novembro de 2026",
-    "oque": "10ª Reunião Ordinária do CGI.br debate as propostas de regulação."
-   },
-   {
-    "quando": "2014",
-    "oque": "Marco Civil da Internet é promulgado, iniciando o acompanhamento do tema."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "Regulação",
-    "significado": "Conjunto de regras para controlar e orientar funcionamento das redes sociais."
-   },
-   {
-    "termo": "Isonomia",
-    "significado": "Tratamento igual e justo para todos, especialmente em eleições."
-   },
-   {
-    "termo": "Marco Civil da Internet",
-    "significado": "Lei que regula o uso da internet no Brasil desde 2014."
-   }
-  ],
-  "pergunta": "Você acha que as redes sociais precisam de regulação mais rigorosa no Brasil?",
-  "tamanhoTexto": 8826,
-  "numeros": [
-   {
-    "valor": "2630/2020",
-    "rotulo": "Número do PL das Fake News"
-   }
-  ],
-  "comparativo": [],
-  "destaque": "Regulação ampla e",
-  "porQueImporta": "A regulação das redes sociais é vital para garantir direitos digitais, transparência e segurança, especialmente em ano eleitoral. Para quem opera ou investe, entender as normas que podem influenciar o ambiente digital ajuda a compreender riscos, oportunidades e o impacto nas decisões de consumo e comunicação online.",
-  "impactoMercado": "Uma regulação robusta pode afetar plataformas digitais, publicidade online e setores ligados à tecnologia e serviços digitais. Isso pode influenciar a dinâmica de negócios, com maior fiscalização e transparência, alterando o ambiente para anunciantes, usuários e operadores do mercado digital.",
-  "entenda": "O CGI.br é um órgão ligado ao governo que propõe regras para internet no Brasil. A regulação das redes sociais significa criar leis e órgãos para fiscalizar como essas plataformas operam, garantir justiça, transparência e proteger o processo eleitoral contra desinformação e manipulação.",
-  "observar": "Acompanhar possíveis avanços legislativos sobre regulação digital em 2026 e ações do STF e TSE sobre o tema, especialmente para as eleições daquele ano. Monitorar encontros do CGI.br para novas recomendações.",
-  "publico": [
-   "Iniciantes",
-   "Investidores",
-   "Day traders",
-   "Empresários",
-   "CLT"
-  ],
-  "angulo": "Entender a regulação das redes sociais permite ao público compreender como a governança digital impacta a economia e investimentos, conectado ao conteúdo da faculdade de mercado financeiro e como o ambiente digital influencia decisões financeiras.",
-  "gancho": "*Regulação* nas redes sociais",
-  "ideias": [
-   "Por que o CGI.br pede regulação das redes sociais?",
-   "Como a falta de regras afeta as eleições de 2026?",
-   "O que o PL das Fake News tentou resolver e por que não avançou?"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Política monetária",
-  "icone": "escudo",
-  "fonte": "BP Money; Estadão Economia",
-  "impacto": "medio",
-  "ordem": 3,
-  "status": "nova",
-  "coletadoEm": "2026-12-04T15:24:32-03:00",
-  "url": "https://bpmoney.com.br/inovacao/tecnologia/cgi-br-regular-redes-sociais-urgente/",
-  "publicadoEm": "2026-12-04T14:50:18-03:00",
-  "data": "2026-12-04",
-  "id": "2026-12-04-05"
- },
- {
-  "titulo": "RN abre negociação com descontos de até 70% em dívidas ativas",
-  "resumo": "Procuradoria do RN oferece até 70% de desconto em dívidas ativas, com parcelamento em até 120 vezes. Prazo para adesão vai até 26 de fevereiro de 2027, para pessoas físicas, MEIs e empresas.",
-  "fatos": [
-   "Descontos de até 70% sobre multas, juros e encargos em dívidas ativas.",
-   "Parcelamento disponível em até 120 vezes.",
-   "Públicos contemplados: pessoas físicas, MEIs e empresas.",
-   "Prazo para adesão até 26 de fevereiro de 2027.",
-   "Negociação feita pela plataforma Regularize Mais RN (https://divida.pge.rn.gov.br/regularizemaisrn/)."
-  ],
-  "explicacao": [
-   "A Procuradoria-Geral do Estado do Rio Grande do Norte iniciou uma nova rodada para negociação de débitos inscritos na dívida ativa, que envolve multas, juros e encargos. O programa oferece descontos de até 70% conforme a modalidade e o número de parcelas.",
-   "A iniciativa abrange diversos públicos, incluindo pessoas físicas, microempreendedores individuais (MEIs) e empresas, com possibilidade de parcelar o montante em até 120 vezes, facilitando o pagamento.",
-   "O valor original da dívida não sofre redução; o desconto incide apenas sobre encargos adicionais, o que significa que o principal permanece integral. A negociação acontece pela plataforma digital Regularize Mais RN.",
-   "O prazo para adesão vai até o dia 26 de fevereiro de 2027, oferecendo um período extenso para que os contribuintes regularizem suas pendências com o Estado de forma facilitada."
-  ],
-  "detalhes": [
-   "Quem: Procuradoria-Geral do Estado do Rio Grande do Norte.",
-   "O quê: negociação de débitos inscritos na dívida ativa.",
-   "Desconto: até 70% sobre multas, juros e encargos, sem reduzir o valor principal.",
-   "Parcelamento: até 120 vezes para facilitar o pagamento.",
-   "Abrangência: pessoas físicas, microempreendedores individuais e empresas.",
-   "Meio: plataforma online Regularize Mais RN.",
-   "Prazo final: até 26 de fevereiro de 2027."
-  ],
-  "declaracoes": [],
-  "cronologia": [
-   {
-    "quando": "até 26 de fevereiro de 2027",
-    "oque": "prazo para aderir à negociação dos débitos com desconto"
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "Dívida ativa",
-    "significado": "Débitos não pagos ao Estado inscritos para cobrança judicial."
-   },
-   {
-    "termo": "Parcelamento",
-    "significado": "Dividir o pagamento em várias vezes."
-   },
-   {
-    "termo": "Multa",
-    "significado": "Penalidade financeira por atraso no pagamento."
-   }
-  ],
-  "pergunta": "Você considera importante usar descontos para quitar dívidas com o Estado?",
-  "tamanhoTexto": 12000,
-  "numeros": [
-   {
-    "valor": "70%",
-    "rotulo": "descontos máximos em multas, juros e encargos"
-   },
-   {
-    "valor": "120",
-    "rotulo": "parcelas máximas para pagamento da dívida"
-   },
-   {
-    "valor": "2027-02-26",
-    "rotulo": "prazo final para adesão à negociação"
-   }
-  ],
-  "comparativo": [],
-  "destaque": "70% de desconto",
-  "porQueImporta": "Essa negociação oferece uma chance significativa para quem tem dívidas com o estado do RN, reduzindo multas e juros em até 70% e facilitando o pagamento com parcelamentos longos, impactando a saúde financeira do contribuinte e possibilitando regularização fiscal.",
-  "impactoMercado": "Com a regularização de dívidas, espera-se um aumento na arrecadação do Estado do RN e maior segurança jurídica para contribuintes e empresas, influenciando positivamente o ambiente de negócios local e a confiança no sistema tributário.",
-  "entenda": "Dívida ativa é o conjunto de débitos tributários inscritos pelo Estado quando não são pagos no prazo. A negociação permite descontos nos encargos que aumentam o valor final, mas o valor principal da dívida permanece igual.",
-  "observar": "Fique atento ao prazo final de adesão que vai até 26 de fevereiro de 2027 e consulte a plataforma Regularize Mais RN para verificar as condições específicas para o seu caso.",
-  "publico": [
-   "Iniciantes",
-   "Investidores",
-   "Empresários",
-   "CLT"
-  ],
-  "angulo": "Essa notícia mostra como o conhecimento das políticas públicas e tributos pode ajudar a planejar melhor a gestão financeira pessoal e empresarial, destacando a importância de entender o funcionamento do mercado financeiro e as oportunidades legais para regularizar pendências.",
-  "gancho": "*Descontos* em dívidas no RN",
-  "ideias": [
-   "Como negociar suas dívidas com até 70% de desconto no RN",
-   "Parcelamento em até 120 vezes: entenda a oferta do RN",
-   "Passo a passo para usar a plataforma Regularize Mais RN"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Economia",
-  "icone": "cadeado",
-  "fonte": "Blog Lucas Tavares",
-  "impacto": "medio",
-  "ordem": 5,
-  "status": "nova",
-  "coletadoEm": "2026-12-04T15:24:32-03:00",
-  "url": "https://bloglucastavares.com/2026/12/04/rn-oferece-descontos-de-ate-70-para-negociacao-de-dividas-com-o-estado/",
-  "publicadoEm": "2026-12-04T15:13:16-03:00",
-  "data": "2026-12-04",
-  "id": "2026-12-04-06"
- },
- {
-  "tipo": "sinal",
-  "slug": "what-price-will-ethereum-hit-in-december-2026",
-  "titulo": "Mercado de previsões vê 86,3% de chance de Ethereum acima de 1.400 em dezembro de 2026",
-  "resumo": "Apostadores acreditam em alta significativa para Ethereum; essa é a probabilidade precificada por eles.",
-  "probs": [
-   {
-    "opcao": "↑ 1.400",
-    "prob": 86.3
-   },
-   {
-    "opcao": "↓ 1.200",
-    "prob": 69.0
-   },
-   {
-    "opcao": "↓ 1.300",
-    "prob": 64.5
-   },
-   {
-    "opcao": "↑ 1.500",
-    "prob": 63.5
-   }
-  ],
-  "prazo": "2027-01-01",
-  "volume24h": "US$ 262 mil",
-  "fatos": [
-   "↑ 1.400: 86,3%",
-   "↓ 1.200: 69,0%",
-   "↓ 1.300: 64,5%",
-   "↑ 1.500: 63,5%"
-  ],
-  "numeros": [
-   {
-    "valor": "86,3%",
-    "rotulo": "↑ 1.400"
-   },
-   {
-    "valor": "69,0%",
-    "rotulo": "↓ 1.200"
-   },
-   {
-    "valor": "64,5%",
-    "rotulo": "↓ 1.300"
-   },
-   {
-    "valor": "63,5%",
-    "rotulo": "↑ 1.500"
-   }
-  ],
-  "destaque": "86,3%",
-  "gancho": "*Expectativa de preço* do Ethereum",
-  "entenda": "Mudanças no preço da Ethereum podem ser influenciadas por inovações tecnológicas e tendências de mercado.",
-  "categoria": "Previsões",
-  "icone": "alvo",
-  "impacto": "medio",
-  "ordem": 50,
-  "fonte": "Polymarket (mercado de previsões)",
-  "url": "https://polymarket.com/event/what-price-will-ethereum-hit-in-december-2026",
-  "publicadoEm": "2026-12-04T15:24:32-03:00",
-  "horaEstimada": true,
-  "coletadoEm": "2026-12-04T15:24:32-03:00",
-  "data": "2026-12-04",
-  "status": "atualizada",
-  "id": "2026-12-04-p2",
-  "atualizadoEm": "2026-12-05T15:26:11-03:00"
- },
- {
-  "titulo": "Ibovespa reage ao payroll dos EUA; RBIR11 anuncia amortização de R$ 9 mi",
-  "resumo": "Ibovespa segue Wall Street após relatório de empregos dos EUA, payroll, de novembro. RB Capital Desenvolvimento Residencial IV (RBIR11) fará amortização extraordinária de capital de R$ 9 milhões, R$ 5,88 por cota, pagamento em 18 de dezembro.",
-  "fatos": [
-   "O payroll dos EUA de novembro deve mostrar criação de 90 mil vagas.",
-   "Taxa de desemprego dos EUA projetada em 4,1%, igual a outubro.",
-   "RBIR11 fará amortização de R$ 9 milhões, R$ 5,88 por cota.",
-   "Pagamento da amortização previsto para 18 de dezembro.",
-   "Cotistas posicionados em 30 de outubro têm direito à amortização.",
-   "Governo Lula apresentará novo pacote fiscal nesta sexta-feira (4).",
-   "Proporção de instituições financeiras que veem risco fiscal sobe de 34% para 37%.",
-   "Ibovespa segue Wall Street em dia de volatilidade e incertezas pelo payroll.",
-   "Bolsa Asiática fecha em queda diante de derrocada das criptomoedas.",
-   "Ministério da Segurança Pública criado pelo governo Lula para integração e combate à criminalidade."
-  ],
-  "explicacao": [
-   "O Ibovespa está atento às reações do mercado americano, especialmente ao payroll, relatório oficial de empregos dos EUA referente a novembro, que deve influenciar as expectativas sobre a política de juros do Federal Reserve.",
-   "A projeção dos analistas é a criação de 90 mil vagas nesse mês com taxa de desemprego estável em 4,1%, o que pode confirmar ou alterar as chances de elevação dos juros americanos.",
-   "No mercado de fundos imobiliários, o RB Capital Desenvolvimento Residencial IV (RBIR11) comunicou uma amortização extraordinária de capital no total de R$ 9 milhões, sendo R$ 5,88 por cota, com pagamento previsto para 18 de dezembro para cotistas em 30 de outubro.",
-   "Além disso, o governo brasileiro planeja anunciar um novo pacote de ajuste fiscal em 4 de dezembro, com medidas para conter gastos públicos dependentes da dívida, afetando percepções do risco fiscal e influenciando mercados locais."
-  ],
-  "detalhes": [
-   "Payroll é o relatório oficial mensal de empregos dos EUA, fundamental para decisões do Fed.",
-   "Amortização do RBIR11 visa devolver capital aos cotistas, valor por cota é R$ 5,88.",
-   "Pacote fiscal do governo deve incluir PEC para gatilhos de contenção de gastos.",
-   "Ibovespa sofre influência direta das notícias e dados do mercado americano.",
-   "Ministério da Segurança Pública terá coordenação do Sistema Único de Segurança Pública.",
-   "Medidas econômicas para o setor aéreo foram anunciadas para reduzir custo do querosene.",
-   "Vendas de veículos novos cresceram 2,73% em novembro comparado a outubro."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Secretaria de Comunicação Social (Secom)",
-    "oque": "Novo ministério coordenará segurança pública com foco em crime organizado e ações federais."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "4 de dezembro",
-    "oque": "Divulgação do payroll dos Estados Unidos referente a novembro."
-   },
-   {
-    "quando": "18 de dezembro",
-    "oque": "Pagamento da amortização extraordinária do RBIR11 aos cotistas."
-   },
-   {
-    "quando": "3 de dezembro",
-    "oque": "Governo Lula anuncia criação do Ministério da Segurança Pública."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "Payroll",
-    "significado": "Relatório mensal oficial de empregos nos EUA."
-   },
-   {
-    "termo": "Amortização",
-    "significado": "Devolução de capital aos investidores em fundos."
-   },
-   {
-    "termo": "PEC",
-    "significado": "Proposta de Emenda à Constituição."
-   }
-  ],
-  "pergunta": "Como você acha que o payroll dos EUA pode impactar o Ibovespa hoje?",
-  "tamanhoTexto": 8657,
-  "numeros": [
-   {
-    "valor": "90 mil",
-    "rotulo": "Vagas projetadas no payroll de novembro"
-   },
-   {
-    "valor": "4,1%",
-    "rotulo": "Taxa de desemprego projetada nos EUA em novembro"
-   },
-   {
-    "valor": "R$ 9 milhões",
-    "rotulo": "Valor da amortização do RBIR11"
-   },
-   {
-    "valor": "R$ 5,88",
-    "rotulo": "Amortização por cota do RBIR11"
-   },
-   {
-    "valor": "37%",
-    "rotulo": "Instituições financeiras que veem risco fiscal como principal em novembro"
-   },
-   {
-    "valor": "2,73%",
-    "rotulo": "Crescimento mensal dos emplacamentos de veículos em novembro"
-   }
-  ],
-  "comparativo": [
-   {
-    "item": "Proporção que vê risco fiscal como maior",
-    "antes": "34%",
-    "depois": "37%"
-   }
-  ],
-  "destaque": "R$ 9 milhões",
-  "porQueImporta": "Entender o impacto do payroll dos EUA é fundamental porque ele pode mudar expectativas sobre a política de juros do Federal Reserve, afetando o dólar e o Ibovespa. Além disso, o ajuste fiscal brasileiro e movimentações como amortizações em FIIs refletem a saúde e a dinâmica do mercado local, relevantes para investidores e traders.",
-  "impactoMercado": "O payroll pode causar volatilidade global nos ativos financeiros, incluindo a Bolsa brasileira, enquanto o ajuste fiscal e amortizações no mercado interno indicam possíveis alterações na percepção de risco e na liquidez. Setores como fundos imobiliários e ações ligadas à política econômica podem ser especialmente influenciados.",
-  "entenda": "O payroll é um relatório mensal que mostra a criação ou perda de empregos nos EUA, influenciando as expectativas sobre a economia e os juros americanos. O Ibovespa, principal índice brasileiro, reage a esses dados que afetam investidores estrangeiros e locais. Amortizações em fundos imobiliários retornam dinheiro aos cotistas, impactando renda e preço das cotas.",
-  "observar": "Acompanhe a divulgação do payroll dos EUA em 4 de dezembro, o pacote fiscal do governo brasileiro anunciado no mesmo dia, e o pagamento da amortização do RBIR11 em 18 de dezembro para entender os próximos movimentos do mercado.",
-  "publico": [
-   "Iniciantes",
-   "Day traders",
-   "Investidores",
-   "Empresários",
-   "CLT",
-   "Aposentados"
-  ],
-  "angulo": "Essa notícia conecta dados internacionais à dinâmica do mercado brasileiro, mostrando como indicadores globais dialogam com ajustes fiscais e fundos imobiliários, motivando o aprendizado sobre mercado financeiro e os instrumentos para operar com consciência e informação.",
-  "gancho": "*Ibovespa* e *Payroll*: entenda",
-  "ideias": [
-   "O que é payroll e por que o Ibovespa reage a ele?",
-   "Amortização em FIIs: o que significa para investidores?",
-   "Como o ajuste fiscal pode impactar o mercado brasileiro?"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Bolsa",
-  "icone": "grafico",
-  "fonte": "Money Times",
-  "impacto": "medio",
-  "ordem": 3,
-  "status": "nova",
-  "coletadoEm": "2026-12-04T07:48:21-03:00",
-  "url": "https://www.moneytimes.com.br/tempo-real-ibovespa-4-12-26-lils-davs/",
-  "publicadoEm": "2026-12-04T06:00:00-03:00",
-  "data": "2026-12-04",
-  "id": "2026-12-04-01"
- },
- {
-  "tipo": "sinal",
-  "slug": "what-will-the-fed-rate-be-at-the-end-of-2026",
-  "titulo": "Mercado prevê 93.7% de chance de taxa do Fed em 4.25% até o fim de 2026",
-  "resumo": "Os apostadores esperam que a taxa do Fed se mantenha em 4.25% no final de 2026, com pouca variação nas expectativas.",
-  "probs": [
-   {
-    "opcao": "4.25%",
-    "prob": 93.7
-   },
-   {
-    "opcao": "≥ 4.5%",
-    "prob": 4.2
-   },
-   {
-    "opcao": "4.0%",
-    "prob": 1.3
-   },
-   {
-    "opcao": "1.25",
-    "prob": 0.2
-   }
-  ],
-  "prazo": "2027-01-01",
-  "volume24h": "US$ 36 mil",
-  "fatos": [
-   "4.25%: 93,7%",
-   "≥ 4.5%: 4,2%",
-   "4.0%: 1,3%",
-   "1.25: 0,2%"
-  ],
-  "numeros": [
-   {
-    "valor": "93,7%",
-    "rotulo": "4.25%"
-   },
-   {
-    "valor": "4,2%",
-    "rotulo": "≥ 4.5%"
-   },
-   {
-    "valor": "1,3%",
-    "rotulo": "4.0%"
-   },
-   {
-    "valor": "0,2%",
-    "rotulo": "1.25"
-   }
-  ],
-  "destaque": "93,7%",
-  "gancho": "*Expectativa estável* para taxa do Fed",
-  "entenda": "A taxa básica de juros do Fed serve como referência para as taxas de juros em toda a economia dos EUA.",
-  "categoria": "Previsões",
-  "icone": "alvo",
-  "impacto": "medio",
-  "ordem": 50,
-  "fonte": "Polymarket (mercado de previsões)",
-  "url": "https://polymarket.com/event/what-will-the-fed-rate-be-at-the-end-of-2026",
-  "publicadoEm": "2026-12-04T07:48:21-03:00",
-  "horaEstimada": true,
-  "coletadoEm": "2026-12-04T07:48:21-03:00",
-  "data": "2026-12-04",
-  "status": "nova",
-  "id": "2026-12-04-p1"
  }
 ]
