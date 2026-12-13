@@ -1,15 +1,16 @@
 {
  "coleta": {
-  "ultimaColeta": "2026-12-13T03:04:50-03:00",
-  "novas": 6,
-  "atualizadas": 1,
+  "ultimaColeta": "2026-12-13T06:17:18-03:00",
+  "novas": 19,
+  "atualizadas": 0,
   "status": "ok",
-  "mensagem": "6 nova(s) e 1 atualizada(s): Reforma e Contratos Públicos; Reforma e Inflação 2027; Ibovespa em queda: juros e fiscal pressionam.",
+  "mensagem": "19 nova(s): Bondinho reconhecido mundialmente; Amazon e nuvem em meio a conflitos; ajuste fiscal emenda 143/2026.",
   "falhas": [
-   "Sem cotação confiável: Euro, S&P 500"
+   "Sem cotação confiável: Euro"
   ],
   "manual": false,
   "historico": [
+   "2026-12-13T06:17:18-03:00",
    "2026-12-13T03:04:50-03:00",
    "2026-12-12T22:36:04-03:00",
    "2026-12-12T08:29:50-03:00",
@@ -20,12 +21,11 @@
    "2026-12-10T23:54:48-03:00",
    "2026-12-10T06:57:24-03:00",
    "2026-12-10T02:56:43-03:00",
-   "2026-12-09T21:23:08-03:00",
-   "2026-12-09T03:08:31-03:00"
+   "2026-12-09T21:23:08-03:00"
   ],
   "modelo": "gpt-4o-mini",
   "modeloEscrita": "gpt-4.1-mini",
-  "textosCompletos": 5
+  "textosCompletos": 21
  },
  "placar": {
   "itens": [
@@ -44,8 +44,14 @@
    {
     "k": "BTC",
     "nome": "Bitcoin",
-    "v": "US$ 48,4 mil",
-    "var": "+2,00%"
+    "v": "US$ 48,2 mil",
+    "var": "+1,02%"
+   },
+   {
+    "k": "SPX",
+    "nome": "S&P 500",
+    "v": "7.066",
+    "var": "+0,28%"
    },
    {
     "k": "NDX",
@@ -79,13 +85,13 @@
    }
   ],
   "obs": "Último fechamento",
-  "hora": "dom 3h",
+  "hora": "dom 6h",
   "data": "2026-12-13",
-  "atualizadoEm": "2026-12-13T03:04:50-03:00",
+  "atualizadoEm": "2026-12-13T06:17:18-03:00",
   "ibov": "165.174",
   "ibovVar": "-0,24%",
   "dolar": "R$ 5,75",
   "dolarVar": "-0,55%",
-  "btc": "US$ 48,4 mil"
+  "btc": "US$ 48,2 mil"
  }
 }
