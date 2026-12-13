@@ -1,5 +1,737 @@
 [
  {
+  "titulo": "Reforma tributária exigirá revisão de 218 mil contratos do governo de R$ 538 bi",
+  "resumo": "Mais de 218 mil contratos federais, totalizando R$ 538 bilhões, terão valores ajustados devido à redução da alíquota tributária para 6,3% prevista na reforma tributária.",
+  "fatos": [
+   "Mais de 218 mil contratos serão revisados pelo governo federal.",
+   "Os contratos representam gastos anuais de R$ 538 bilhões.",
+   "A alíquota tributária sobre compras públicas cai de 10,5% para 6,3%.",
+   "Revisão inclui contratos de limpeza, vigilância, manutenção e tecnologia.",
+   "TCU informou que redução ou aumento dos valores depende da participação da mão de obra e insumos.",
+   "Empresas do Simples Nacional não terão mudança na carga tributária para efeito dos contratos.",
+   "O TCU desenvolveu simulações para estimar impacto nos preços conforme o regime tributário das empresas.",
+   "Uma ferramenta para identificar contratos prioritários está sendo testada pelo Ministério da Gestão e Inovação em Serviços Públicos.",
+   "A reforma tributária entra em vigor a partir de janeiro de 2027.",
+   "TCU alerta que a complexidade da reforma dificulta estimar seu impacto total nos contratos."
+  ],
+  "explicacao": [
+   "A reforma tributária aprovada prevê redução da alíquota para compras públicas de 10,5% para 6,3%, impactando mais de 218 mil contratos do governo federal.",
+   "Esses contratos, que englobam serviços como limpeza, vigilância, manutenção e tecnologia, somam R$ 538 bilhões anuais em gastos públicos.",
+   "A complexidade está na diferença da carga tributária efetiva em cada contrato, pois depende não só da alíquota, mas dos créditos fiscais sobre insumos, variando o impacto.",
+   "O governo, em conjunto com o TCU, desenvolve parâmetros e uma ferramenta para priorizar e revisar contratos, equilibrando possíveis aumentos e reduções de preços."
+  ],
+  "detalhes": [
+   "Empresas do lucro real tendem a ter redução nos preços dos contratos devido à carga tributária menor.",
+   "Contratos com prestadores no regime cumulativo poderão ter aumento de preço se os insumos não representarem percentual suficiente.",
+   "Micro e pequenas empresas do Simples Nacional estão isentas de reequilíbrio de contratos pela manutenção da carga tributária.",
+   "Governo e TCU negociam critérios para análise de impacto dos contratos para evitar excessos em pedidos de aumento.",
+   "Há incertezas quanto à inclusão da CBS na base de cálculo do ISS, o que pode alterar a tributação final.",
+   "Exemplo do TCU: contrato de limpeza de R$ 1 milhão pode cair até 5,3% ou subir 2,4%, dependendo dos custos.",
+   "Ministério da Gestão e Inovação criou página e seminário para esclarecer os efeitos da reforma tributária."
+  ],
+  "declaracoes": [
+   {
+    "quem": "ministro Benjamin Zymler, relator do processo no TCU",
+    "oque": "A avaliação do reequilíbrio deve considerar a carga tributária efetiva, incluindo créditos fiscais, não só variação das alíquotas nominais."
+   },
+   {
+    "quem": "Antonio Amendola, sócio do Dias Carneiro Advogados",
+    "oque": "Espera grande volume de pedidos para revisão da parte dos fornecedores, mas a administração pública tem obrigação de revisar contratos que apresentarem economia."
+   },
+   {
+    "quem": "TCU (Tribunal de Contas da União)",
+    "oque": "A implementação da reforma enfrenta apreensão e exige regras claras para análise jurídica e tributária."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "janeiro de 2027",
+    "oque": "Início da vigência da nova tributação com alíquota reduzida para compras públicas."
+   },
+   {
+    "quando": "2026",
+    "oque": "Início das discussões e elaboração de ferramentas e parâmetros para revisão dos contratos."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "CBS",
+    "significado": "Contribuição sobre Bens e Serviços, imposto federal novo"
+   },
+   {
+    "termo": "IBS",
+    "significado": "Imposto sobre Bens e Serviços, imposto estadual e municipal"
+   },
+   {
+    "termo": "Simples Nacional",
+    "significado": "Regime tributário simplificado para micro e pequenas empresas"
+   }
+  ],
+  "pergunta": "Você sabia que a reforma tributária afetará os contratos do governo com fornecedores?",
+  "tamanhoTexto": 23555,
+  "numeros": [
+   {
+    "valor": "218.000",
+    "rotulo": "contratos federais a serem revisados"
+   },
+   {
+    "valor": "R$ 538 bilhões",
+    "rotulo": "valor anual dos contratos do governo federal"
+   },
+   {
+    "valor": "6,3%",
+    "rotulo": "nova alíquota de tributos para compras públicas"
+   },
+   {
+    "valor": "10,5%",
+    "rotulo": "alíquota atual de tributos para compras públicas"
+   },
+   {
+    "valor": "30%",
+    "rotulo": "custo da mão de obra sobre o custo total para aumento do preço em contratos do lucro presumido"
+   },
+   {
+    "valor": "32,71%",
+    "rotulo": "percentual de insumos que geram créditos para redução tributária"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "Alíquota tributária compras públicas",
+    "antes": "10,5%",
+    "depois": "6,3%"
+   }
+  ],
+  "destaque": "218 mil contratos",
+  "porQueImporta": "Essa revisão massiva afetará a gestão dos contratos públicos, com potencial impacto nos custos para o governo e fornecedores, importante para investidores e operadores compreenderem o ambiente tributário e regulatório que influencia contratos e investimentos públicos.",
+  "impactoMercado": "A alteração tributária pode modificar a percepção de risco e custo em contratos governamentais, afetando fornecedores e setores ligados à prestação de serviços ao governo, além de influenciar cenários macroeconômicos que impactam bolsas e juros.",
+  "entenda": "A reforma tributária reduce a carga tributária sobre compras do governo de 10,5% para 6,3%. Isso significa que o custo dos contratos pode diminuir ou aumentar, dependendo do regime tributário da empresa e dos créditos fiscais disponíveis. Revisar contratos é necessário para ajustar os preços corretamente.",
+  "observar": "Acompanhe em 2027 a implementação da reforma, decisões do governo e TCU sobre parâmetros de revisão e novidades regulatórias que afetarão contratos públicos e fornecedores.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Empresários",
+   "Day traders"
+  ],
+  "angulo": "Entenda como a mudança na tributação sobre compras públicas pode impactar contratos e custos para o governo e fornecedores, mostrando a complexidade que envolve o mercado e a importância de estar informado.",
+  "gancho": "*Reforma* e *Contratos* Públicos",
+  "ideias": [
+   "Como a reforma tributária muda contratos do governo?",
+   "Revisão de R$ 538 bilhões em contratos públicos: o que saber?",
+   "Impacto da alíquota reduzida nas compras governamentais"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Economia",
+  "icone": "seta",
+  "fonte": "Folha Mercado; G1 Economia",
+  "impacto": "alto",
+  "ordem": 1,
+  "status": "nova",
+  "coletadoEm": "2026-12-13T03:04:50-03:00",
+  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-federal-tera-de-revisar-mais-de-218-mil-contratos-com-valor-de-r-538-bi-devido-a-reforma-tributaria.shtml",
+  "publicadoEm": "2026-12-12T23:00:00-03:00",
+  "data": "2026-12-12",
+  "id": "2026-12-13-01"
+ },
+ {
+  "titulo": "Reforma tributária pode pressionar inflação e encarecer serviços em 2027",
+  "resumo": "Economista do Itaú Unibanco alerta que a reforma tributária pode elevar preços de serviços em 2027. A cobrança plena da CBS e a transferência de impostos da indústria para serviços são causas principais.",
+  "fatos": [
+   "CBS terá alíquota de 10,5% em 2027, aprovada pela Comissão de Assuntos Econômicos do Senado.",
+   "Reforma substitui PIS, Cofins, IPI, ICMS e ISS por CBS e IBS.",
+   "IBS terá cobrança gradual, começando com 0,1% em 2027, com integral em 2033.",
+   "Split payment, sistema de recolhimento automático de impostos, deve ser obrigatório em 2028.",
+   "Setores com cadeias produtivas longas, como indústria, tendem a ter redução de carga tributária.",
+   "Setores de serviços, com cadeias curtas, provavelmente terão aumento da carga tributária e preços.",
+   "Necessidade de capital de giro pode aumentar devido ao novo modelo de recolhimento.",
+   "Recolhimento pelo Adquirente (RAD) pode acelerar créditos tributários para empresas."
+  ],
+  "explicacao": [
+   "A reforma tributária, sancionada recentemente, vai alterar a cobrança de impostos sobre consumo no Brasil a partir de 2027. A Contribuição sobre Bens e Serviços (CBS) terá alíquota cheia e o Imposto sobre Bens e Serviços (IBS) começará com 0,1%, substituindo cinco tributos atuais, incluindo PIS, Cofins e ICMS.",
+   "Pedro Renault, economista do Itaú, destaca que a mudança tende a beneficiar setores com cadeias produtivas longas, como a indústria, que poderá descontar mais créditos tributários. Por outro lado, serviços, com cadeias mais curtas, podem enfrentar aumento da carga tributária, elevando seus preços.",
+   "Esse efeito pode causar um aumento inicial da inflação específica em serviços devido ao repasse mais rápido dos custos para os preços. Já a indústria deve ter um impacto menor ou até redução, pois pode compensar melhor os impostos ao longo da cadeia produtiva.",
+   "Embora no curto prazo a reforma pressione a inflação, especialmente em serviços, o novo sistema baseado no IVA deve, ao final da transição em 2032, reduzir custos, melhorar a eficiência econômica e favorecer o crescimento. A implementação do mecanismo de 'split payment' será gradual até 2028."
+  ],
+  "detalhes": [
+   "Pedro Renault é economista e superintendente de pesquisa econômica do Itaú Unibanco.",
+   "A reforma tributária será iniciada efetivamente em 2027 com cobrança da CBS e IBS.",
+   "A CBS é de competência federal, enquanto o IBS reúne tributos estaduais e municipais.",
+   "A transição completa do IBS ocorrerá até 2032 e a cobrança total em 2033.",
+   "O sistema de IVA permite descontar impostos pagos nas etapas anteriores da produção.",
+   "O split payment separará impostos automaticamente no momento da operação.",
+   "Juros elevados podem aumentar a demanda por crédito nas empresas devido à necessidade de capital de giro."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Pedro Renault, economista e superintendente de pesquisa econômica do Itaú",
+    "oque": "O aumento de carga tributária em serviços deve pressionar a inflação de serviços inicialmente."
+   },
+   {
+    "quem": "Pedro Renault",
+    "oque": "No longo prazo, a reforma é desinflacionária e positiva para o crescimento econômico."
+   },
+   {
+    "quem": "Pedro Renault",
+    "oque": "O novo modelo de tributação alivia setores com cadeias produtivas longas devido aos créditos fiscais."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "2027",
+    "oque": "Começa cobrança cheia da CBS e alíquota inicial do IBS"
+   },
+   {
+    "quando": "2032",
+    "oque": "Final da transição gradual dos tributos estaduais e municipais"
+   },
+   {
+    "quando": "2033",
+    "oque": "Cobrança integral do IBS"
+   },
+   {
+    "quando": "2028",
+    "oque": "Uso obrigatório do split payment deve iniciar"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "CBS",
+    "significado": "Contribuição sobre Bens e Serviços, imposto federal sobre consumo"
+   },
+   {
+    "termo": "IBS",
+    "significado": "Imposto sobre Bens e Serviços, que será estadual e municipal"
+   },
+   {
+    "termo": "IVA",
+    "significado": "Imposto sobre Valor Agregado, que permite deduzir impostos pagos antes"
+   }
+  ],
+  "pergunta": "Como você acha que a reforma tributária vai impactar seus custos ou investimentos?",
+  "tamanhoTexto": 8421,
+  "numeros": [
+   {
+    "valor": "10,5%",
+    "rotulo": "Alíquota de referência da CBS em 2027"
+   },
+   {
+    "valor": "5",
+    "rotulo": "Tributos substituídos pela reforma (PIS, Cofins, IPI, ICMS e ISS)"
+   },
+   {
+    "valor": "0,1%",
+    "rotulo": "Alíquota inicial do IBS em 2027"
+   },
+   {
+    "valor": "2032",
+    "rotulo": "Ano previsto para conclusão da transição dos impostos estaduais e municipais"
+   },
+   {
+    "valor": "2033",
+    "rotulo": "Ano de cobrança integral do IBS"
+   },
+   {
+    "valor": "2028",
+    "rotulo": "Ano esperado para o uso obrigatório do split payment"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "10,5% alíquota da",
+  "porQueImporta": "Essa reforma altera fundamentalmente a tributação do consumo no Brasil, impactando preços de bens e serviços, especialmente no curto prazo. Investidores e operadores devem entender que setores podem sofrer inflação inicial e quais podem se beneficiar no longo prazo, influenciando decisões estratégicas.",
+  "impactoMercado": "Setores de serviços podem ter custos mais altos e inflação maior, afetando empresas e preços ao consumidor. Indústrias podem se beneficiar da redução de carga fiscal. O mecanismo de split payment pode aumentar a demanda por crédito e mudar o fluxo financeiro das companhias.",
+  "entenda": "A reforma muda impostos sobre consumo para um modelo do tipo IVA, que desconta tributos pagos em etapas anteriores da produção. Isso reduz a cumulatividade fiscal, beneficiando setores com processos longos. A CBS e IBS unificam tributos atuais, e o split payment facilita o recolhimento em tempo real.",
+  "observar": "Acompanhe a confirmação da alíquota da CBS para 2027 e a implementação do split payment até 2028. Observe como setores de serviços reagirão à nova carga tributária e o impacto na inflação dos preços ao consumidor.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Empresários",
+   "Day traders",
+   "CLT"
+  ],
+  "angulo": "Explicamos como a reforma tributária impacta preços e inflação, trazendo clareza para quem quer entender o mercado e se preparar para mudanças importantes na economia.",
+  "gancho": "*Reforma* e *Inflação* 2027",
+  "ideias": [
+   "Como a reforma tributária vai mudar preços de serviços?",
+   "Entenda o impacto da CBS na inflação a partir de 2027",
+   "O que é o split payment e por que importa para sua empresa?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Economia",
+  "icone": "seta",
+  "fonte": "G1 Economia",
+  "impacto": "alto",
+  "ordem": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-13T03:04:50-03:00",
+  "url": "https://g1.globo.com/economia/noticia/2026/12/12/reforma-tributaria-pode-encarecer-servicos-e-pressionar-inflacao-de-2027-diz-economista.ghtml",
+  "publicadoEm": "2026-12-12T05:00:01-03:00",
+  "data": "2026-12-12",
+  "id": "2026-12-13-02"
+ },
+ {
+  "titulo": "Ibovespa cai 3% na semana com pacote fiscal desidratado e juros nos EUA",
+  "resumo": "Ibovespa encerrou a semana aos 165.174,38 pontos, caindo 3%, afetado por dúvidas fiscais e decisões do Copom e Fed. Dólar fechou a R$ 5,7506, com alta semanal de 0,66%.",
+  "fatos": [
+   "Ibovespa caiu 3% na semana, fechando aos 165.174,38 pontos.",
+   "Dólar à vista fechou a R$ 5,7506, alta semanal de 0,66% ante o real.",
+   "Segundo pacote fiscal prevê economia de R$ 78,4 bilhões em 2027, mas cortes caíram para R$ 59,4 bilhões.",
+   "Cortes retiraram R$ 19 bilhões das economias previstas ao tirar emendas parlamentares e mudanças no Fundeb.",
+   "Pacote fiscal inclui taxação de 5% sobre big techs e aumento da CSLL para bancos a 25%.",
+   "Copom manteve Selic em 13,75% ao ano na quarta-feira (9), decisão unânime.",
+   "Fed aumentou taxa de juros em 0,25 ponto percentual para faixa de 4% a 4,25% ao ano.",
+   "Fed agora prevê duas altas adicionais nos juros para 2024, conforme dot plot.",
+   "Apenas sete ações do Ibovespa encerraram a semana no positivo.",
+   "Estimativa do governo aponta perda de R$ 8 bilhões pelo pacote fiscal desidratado, economistas calculam até R$ 13 bilhões."
+  ],
+  "explicacao": [
+   "A bolsa brasileira, Ibovespa, acumulou queda de 3% na semana e fechou a última sessão em 165.174,38 pontos. O dólar valorizou 0,66%, cotado a R$ 5,7506. O cenário fiscal e os juros no Brasil e nos EUA foram os principais fatores.",
+   "Houve uma desidratação do pacote fiscal apresentado no Congresso, que inicialmente previa ajuste de R$ 78,4 bilhões para 2027, mas com cortes menores e retirada de medidas econômicas importantes, gerando dúvidas sobre a estabilização da dívida.",
+   "No âmbito monetário, o Copom manteve a Selic em 13,75% ao ano pela segunda vez, enquanto o Fed elevou juros em 0,25 ponto percentual, indicando mais aumentos para 2024, elevando o prêmio de risco e pressionando o mercado.",
+   "O pacote fiscal segue para sanção presidencial após aprovação na Câmara e Senado. O mercado e investidores agora monitoram a efetividade dessas medidas e as decisões futuras de política monetária global e interna."
+  ],
+  "detalhes": [
+   "O pacote fiscal original previa R$ 78,4 bilhões de economia para 2027, mas com alterações no Congresso a economia caiu para cerca de R$ 59,4 bilhões.",
+   "O futuro ministro da Fazenda, Luiz Carlos Trabuco, fez seu primeiro pronunciamento após indicação pelo presidente Lula.",
+   "PEC aprovada no Senado trouxe redução menor nos cortes das despesas e retirou medida sobre o Fundeb, retirando R$ 19 bilhões da economia prevista.",
+   "O projeto com taxação de 5% para big techs e aumento da CSLL para bancos foi aprovado no Congresso, mas a alíquota de 10% para produtores rurais ricos foi retirada.",
+   "Copom manteve a Selic no atual patamar desde o início do mandato Lula em janeiro de 2023.",
+   "IPCA acumulado em 12 meses fechou novembro em 4,82%, acima do teto da meta do BC.",
+   "Indicador IBC-Br, prévia do PIB, registrou alta de 1,3% nos últimos 12 meses."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Bruna Sene, analista de renda variável da Rico",
+    "oque": "Pacote fiscal melhora contas em 2027, mas dúvidas persistem sobre estabilização da dívida."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "7 de dezembro",
+    "oque": "Apresentação do segundo pacote fiscal e primeira fala de Luiz Carlos Trabuco."
+   },
+   {
+    "quando": "9 de dezembro",
+    "oque": "Copom manteve taxa Selic em 13,75% ao ano, decisão unânime."
+   },
+   {
+    "quando": "Data da última sessão da semana",
+    "oque": "Ibovespa fechou aos 165.174,38 pontos com queda semanal de 3%."
+   },
+   {
+    "quando": "Data próxima semana",
+    "oque": "Pacote fiscal deve ser promulgado após aprovação na Câmara."
+   },
+   {
+    "quando": "Sexta-feira passada",
+    "oque": "Senado dos EUA evitou shutdown, enviando texto para aprovação final."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Pacote fiscal",
+    "significado": "Conjunto de medidas para ajustar as contas públicas e controlar a dívida."
+   },
+   {
+    "termo": "Copom",
+    "significado": "Comitê que define a taxa básica de juros, Selic, no Brasil."
+   },
+   {
+    "termo": "Selic",
+    "significado": "Taxa básica de juros usada como referência na economia brasileira."
+   }
+  ],
+  "pergunta": "Como você avalia o impacto das decisões de juros e pacote fiscal no seu investimento?",
+  "tamanhoTexto": 6364,
+  "numeros": [
+   {
+    "valor": "165174,38",
+    "rotulo": "Pontos de fechamento do Ibovespa"
+   },
+   {
+    "valor": "-3%",
+    "rotulo": "Queda do Ibovespa na semana"
+   },
+   {
+    "valor": "5,7506",
+    "rotulo": "Cotação do dólar à vista em real"
+   },
+   {
+    "valor": "0,66%",
+    "rotulo": "Valorização do dólar na semana"
+   },
+   {
+    "valor": "78,4 bilhões",
+    "rotulo": "Economia prevista inicialmente pelo pacote fiscal para 2027"
+   },
+   {
+    "valor": "19 bilhões",
+    "rotulo": "Redução da economia prevista pelo Congresso nas medidas fiscais"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "Taxa Selic",
+    "antes": "13,75%",
+    "depois": "13,75%"
+   }
+  ],
+  "destaque": "queda de 3%",
+  "porQueImporta": "Esse movimento mostra como fatores fiscais e decisões de juros impactam a bolsa, mantendo o risco elevado. Entender a relação entre política econômica, inflação, e juros ajuda investidores a acompanhar o comportamento dos ativos e ajustar suas estratégias.",
+  "impactoMercado": "A perspectiva de juros altos tanto no Brasil, com a Selic mantida, quanto nos EUA, com mais aumentos previstos, pode pesar em setores sensíveis a custos financeiros, mantendo a volatilidade no mercado acionário e influenciando dólar e títulos públicos.",
+  "entenda": "O Ibovespa é o principal índice da bolsa brasileira, representando o desempenho das maiores ações. O pacote fiscal busca ajustar contas públicas para reduzir dívida, e o Copom define a Selic para controlar inflação. Já o Fed influencia juros globais com suas decisões nos EUA.",
+  "observar": "Fique atento à promulgação do pacote fiscal, às próximas decisões do Copom e às mudanças no dot plot do Fed. Eventos fiscais e monetários podem alterar o sentimento no mercado acionário e câmbio nas próximas semanas.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders",
+   "CLT",
+   "Aposentados"
+  ],
+  "angulo": "A notícia detalha como política fiscal e decisões de juros influenciam os índices e lançam luz sobre riscos no mercado, motivando o seguidor a compreender os fundamentos econômicos e a importância da educação para operar com mais segurança.",
+  "gancho": "Ibovespa em queda: *juros* e *fiscal* pressionam",
+  "ideias": [
+   "Entenda a queda do Ibovespa em 3% na semana",
+   "Por que o pacote fiscal desidratado preocupa investidores",
+   "Como as decisões do Copom e Fed afetam o mercado brasileiro"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "categoria": "Bolsa",
+  "icone": "queda",
+  "fonte": "Money Times",
+  "impacto": "alto",
+  "ordem": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-13T03:04:50-03:00",
+  "url": "https://www.moneytimes.com.br/ibovespa-destaques-da-semana-50-2026-lils/",
+  "publicadoEm": "2026-12-12T08:18:00-03:00",
+  "data": "2026-12-12",
+  "id": "2026-12-13-03"
+ },
+ {
+  "titulo": "China aprova sete novos frigoríficos brasileiros para exportar carnes",
+  "resumo": "China libera sete estabelecimentos brasileiros, incluindo bovinos, aves e suínos, para exportação. São 11 habilitações após auditorias entre setembro e dezembro de 2026.",
+  "fatos": [
+   "A China autorizou sete novos frigoríficos brasileiros para exportar carnes",
+   "São três fábricas de carne bovina, três de aves e uma de suínos",
+   "Os estabelecimentos estão distribuídos em cinco estados brasileiros",
+   "As auditorias remotas ocorreram entre 17 e 23 de setembro de 2026",
+   "De 17 frigoríficos avaliados, sete foram aprovados nesta última fase",
+   "Quatro frigoríficos haviam recebido autorização em setembro, totalizando 11 aprovações",
+   "China representa 31,2% das exportações brasileiras do agronegócio em 2026 até novembro",
+   "Exportações brasileiras para a China somaram US$ 51,4 bilhões em 11 meses",
+   "Ministério da Agricultura e Pecuária divulgou o comunicado à imprensa",
+   "A habilitação facilita o acesso dos frigoríficos brasileiros ao maior mercado mundial de carnes"
+  ],
+  "explicacao": [
+   "A Administração-Geral de Aduanas da China (GACC) autorizou mais sete frigoríficos brasileiros para exportar carnes ao país, segundo o Ministério da Agricultura e Pecuária. Eles incluem três de carne bovina, três de aves e um de suínos, localizados em cinco estados brasileiros.",
+   "Essa liberação decorreu de auditorias remotas feitas pelas autoridades chinesas de 17 a 23 de setembro de 2026, que avaliaram 17 estabelecimentos. A ocorrência antecede outro anúncio que já havia liberado quatro frigoríficos naquele mês.",
+   "Com a nova aprovação, sobe para 11 o total de frigoríficos brasileiros habilitados a enviar carnes para a China desde as avaliações do governo asiático. O mercado chinês é fundamental, absorvendo 31,2% das exportações agropecuárias brasileiras de janeiro a novembro de 2026.",
+   "Essas exportações resultaram em US$ 51,4 bilhões no período, reforçando a importância das autorizações para o setor do agronegócio nacional. O próximo passo é acompanhar eventuais auditorias futuras e o desempenho das vendas no mercado chinês."
+  ],
+  "detalhes": [
+   "Quem: Administração-Geral de Aduanas da China (GACC) e Ministério da Agricultura e Pecuária do Brasil",
+   "Quando: Anúncio em 12 de dezembro de 2026 com auditorias entre 17 e 23 de setembro",
+   "O que: Liberação de sete frigoríficos para exportar carnes bovinas, de aves e suínas",
+   "Por que: Resultado das auditorias remotas feitas pelas autoridades chinesas",
+   "Onde: Estabelecimentos em cinco estados brasileiros, não identificados nominalmente",
+   "Comparação: Já haviam sido liberados quatro frigoríficos na mesma série de auditorias",
+   "Contexto: China é maior destino das exportações brasileiras do agronegócio, com US$ 51,4 bilhões em 2026"
+  ],
+  "declaracoes": [
+   {
+    "quem": "Ministério da Agricultura e Pecuária",
+    "oque": "Confirmou que as habilitações são fruto das auditorias remotas conduzidas pela China."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "17 a 23 de setembro de",
+    "oque": "Foram realizadas auditorias remotas em 17 frigoríficos brasileiros"
+   },
+   {
+    "quando": "Setembro de 2026",
+    "oque": "Quatro estabelecimentos receberam autorização para exportar à China"
+   },
+   {
+    "quando": "12 de dezembro de 2026",
+    "oque": "China aprovou mais sete frigoríficos brasileiros"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Administração-Geral de Aduanas da China",
+    "significado": "Órgão governamental que regula importação e exportação na China."
+   },
+   {
+    "termo": "Frigorífico",
+    "significado": "Estabelecimento que processa carnes para consumo e exportação."
+   },
+   {
+    "termo": "Auditorias remotas",
+    "significado": "Inspeções feitas de forma virtual sem visita presencial."
+   }
+  ],
+  "pergunta": "Você sabia da importância das auditorias para exportar carnes à China?",
+  "tamanhoTexto": 1725,
+  "numeros": [
+   {
+    "valor": "7",
+    "rotulo": "Novos frigoríficos brasileiros autorizados pela China"
+   },
+   {
+    "valor": "11",
+    "rotulo": "Total de frigoríficos liberados após auditorias em 2026"
+   },
+   {
+    "valor": "31,2%",
+    "rotulo": "Participação da China nas exportações do agronegócio brasileiro"
+   },
+   {
+    "valor": "US$ 51,4 bilhões",
+    "rotulo": "Exportações agropecuárias brasileiras para China em 11 meses de 2026"
+   },
+   {
+    "valor": "17 a 23 setembro 2026",
+    "rotulo": "Período das auditorias remotas da GACC"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "7 frigoríficos autorizados",
+  "porQueImporta": "Essa liberação amplia a capacidade de exportação brasileira para um dos maiores mercados mundiais de carnes, a China. Isso impacta diretamente o agronegócio, fortalecendo as vendas externas em um período de alta demanda e reafirmando a importância estratégica do mercado chinês.",
+  "impactoMercado": "Para investidores e operadores, a expansão da lista de estabelecimentos autorizados indica potencial de crescimento das exportações, beneficiando setores ligados à carne e o agronegócio. Pode influenciar ações de frigoríficos e de empresas exportadoras, além de afetar o câmbio e preços de commodities.",
+  "entenda": "A habilitação é o processo pelo qual autoridades chinesas aprovam frigoríficos para exportar carnes. Auditorias técnicas e de segurança alimentar avaliam se os estabelecimentos cumprem normas chinesas, o que permite ou bloqueia o acesso ao mercado chinês, vital para o setor brasileiro de carnes.",
+  "observar": "Fique atento a possíveis novas autorizações ou restrições que podem ocorrer após auditorias futuras e ao impacto das exportações para a economia brasileira em 2027.",
+  "publico": [
+   "Investidores",
+   "Iniciantes",
+   "Empresários",
+   "Day traders"
+  ],
+  "angulo": "Entenda como uma aprovação internacional amplia oportunidades comerciais para o agronegócio e impacta o mercado financeiro ligado às exportações brasileiras.",
+  "gancho": "*China* libera *exportação* de *carnes*",
+  "ideias": [
+   "Entenda a nova liberação chinesa para frigoríficos brasileiros",
+   "Como auditorias chinesas afetam o agronegócio brasileiro",
+   "O que muda para o mercado com as exportações de carnes para a China"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Empresas",
+  "icone": "globo",
+  "fonte": "Folha Mercado",
+  "impacto": "medio",
+  "ordem": 2,
+  "status": "nova",
+  "coletadoEm": "2026-12-13T03:04:50-03:00",
+  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/agro/2026/12/china-habilita-mais-sete-estabelecimentos-brasileiros-para-exportacao-de-carnes-diz-ministerio.shtml",
+  "publicadoEm": "2026-12-12T12:31:00-03:00",
+  "data": "2026-12-12",
+  "id": "2026-12-13-04"
+ },
+ {
+  "titulo": "Lula 4 começa com PIB fraco e risco de recessão técnica em 2027",
+  "resumo": "Levantamento com 20 bancos projeta crescimento de só 0,6% para o PIB de 2027, menor desde pandemia. Queda de 0,4% no 3º trimestre elevou alerta para recessão técnica.",
+  "fatos": [
+   "Levantamento com 20 instituições financeiras projeta PIB de 0,6% para 2027.",
+   "Esse será o segundo pior crescimento do PIB no governo Lula, somente acima de 2009 (-0,1%).",
+   "PIB do 3º trimestre recuou 0,4% em relação ao anterior, primeiro recuo desde o 2º trimestre de 2021.",
+   "PIB cresceu 3,4% em 2024 e 2,3% em 2025, projetando 1,7% para 2026 segundo Boletim Focus.",
+   "Mediana das projeções para 2027 caiu de 0,90% para 0,71% em última semana.",
+   "XP Investimentos projeta crescimento ainda menor, de 0,3% para 2027.",
+   "2010 teve o melhor PIB do governo Lula, com alta de 7,5%.",
+   "A queda do PIB no 3º trimestre acendeu o alerta sobre recessão técnica."
+  ],
+  "explicacao": [
+   "O quarto mandato de Lula deve iniciar com a economia brasileira praticamente estagnada, segundo levantamento com 20 instituições financeiras que indicam alta de 0,6% do PIB em 2027, o pior resultado desde a pandemia.",
+   "Essa perspectiva pessimista decorre dos juros altos, da dívida elevada das famílias e da queda dos investimentos, que freiam a atividade econômica para o próximo ano.",
+   "No terceiro trimestre, o PIB caiu 0,4% em relação ao trimestre anterior, o primeiro recuo desde meados de 2021, e esse desempenho inferior ao esperado trouxe temores de uma recessão técnica, caracterizada por duas quedas consecutivas do PIB.",
+   "Para o economista da XP Rodolfo Margato, o cenário apresenta um ponto de partida complicado para o governo, apesar da reeleição, marcando uma desaceleração forte diante dos avanços recentes da economia."
+  ],
+  "detalhes": [
+   "O levantamento foi feito após divulgação do PIB do terceiro trimestre pelo IBGE.",
+   "O recuo de 0,4% do PIB ocorreu entre julho e setembro, comparado ao trimestre anterior.",
+   "A recessão técnica é definida por dois trimestres seguidos de queda do PIB.",
+   "O banco central divulga o Boletim Focus toda semana com projeções do mercado.",
+   "2010, último ano do segundo mandato Lula, teve crescimento recorde de 7,5%.",
+   "A revisão para baixo da projeção para 2027 já ocorreu oito vezes consecutivas.",
+   "Causas da fraqueza econômica incluem juros altos, endividamento das famílias e menor investimento."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Rodolfo Margato, economista da XP",
+    "oque": "O próximo governo assume em uma posição difícil, mesmo com reeleição."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "3º trimestre 2023",
+    "oque": "PIB caiu 0,4% em relação ao segundo trimestre"
+   },
+   {
+    "quando": "7 de agosto 2023",
+    "oque": "Divulgação do último Boletim Focus com nova queda nas projeções"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "PIB",
+    "significado": "Total de bens e serviços produzidos em um período"
+   },
+   {
+    "termo": "Recessão técnica",
+    "significado": "Dois trimestres seguidos de queda no PIB"
+   },
+   {
+    "termo": "Boletim Focus",
+    "significado": "Relatório semanal com projeções econômicas oficiais"
+   }
+  ],
+  "pergunta": "Como você acha que a economia fraca em 2027 pode impactar seus investimentos?",
+  "tamanhoTexto": 1975,
+  "numeros": [
+   {
+    "valor": "0,6%",
+    "rotulo": "Crescimento projetado do PIB em 2027 pelo mercado"
+   },
+   {
+    "valor": "-0,4%",
+    "rotulo": "Queda do PIB no 3º trimestre em relação ao trimestre anterior"
+   },
+   {
+    "valor": "3,4%",
+    "rotulo": "Crescimento do PIB em 2024"
+   },
+   {
+    "valor": "2,3%",
+    "rotulo": "Crescimento projetado do PIB para 2025"
+   },
+   {
+    "valor": "1,7%",
+    "rotulo": "Projeção de crescimento do PIB para 2026 segundo Boletim Focus"
+   },
+   {
+    "valor": "0,71%",
+    "rotulo": "Mediana das projeções para o PIB de 2027 na última semana"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "Projeção do PIB para 2027",
+    "antes": "0,90%",
+    "depois": "0,71%"
+   }
+  ],
+  "destaque": "0,6% PIB projetado",
+  "porQueImporta": "A desaceleração do PIB e o risco de recessão técnica indicam um cenário econômico desafiador para o governo e investidores. Juros altos e endividamento limitam crescimento, impactando decisões sobre investimentos e políticas econômicas.",
+  "impactoMercado": "Setores ligados a crédito, consumo e investimentos podem sofrer com crescimento baixo. O aumento do risco de recessão eleva a cautela e pode influenciar bancos, ações e juros futuros, afetando estratégias de traders e investidores.",
+  "entenda": "O PIB (Produto Interno Bruto) mede a soma de bens e serviços produzidos no país. Recessão técnica é quando a economia encolhe em dois trimestres seguidos, sinalizando contração e preocupação para o mercado financeiro.",
+  "observar": "Fique atento às próximas divulgações do PIB e ao Boletim Focus para atualizações sobre o cenário econômico e possíveis mudanças na trajetória do crescimento em 2027.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders"
+  ],
+  "angulo": "Abordar a perspectiva econômica fraca ensina os seguidores a interpretar indicadores como PIB e projeções, mostrando a importância de entender cenários macro antes de operar ou investir.",
+  "gancho": "*PIB* fraco e risco *recessão* em 2027",
+  "ideias": [
+   "O que é recessão técnica e como ela afeta o mercado?",
+   "2027: por que o PIB deve crescer menos no governo Lula 4?",
+   "Juros altos e endividamento: freios para a economia brasileira"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Economia",
+  "icone": "queda",
+  "fonte": "Investidor10",
+  "impacto": "medio",
+  "ordem": 6,
+  "status": "nova",
+  "coletadoEm": "2026-12-13T03:04:50-03:00",
+  "url": "https://investidor10.com.br/amp/noticias/lula-4-comeca-com-pib-fraco-e-risco-de-recessao-tecnica-no-radar-124447/",
+  "publicadoEm": "2026-12-12T15:50:40-03:00",
+  "data": "2026-12-12",
+  "id": "2026-12-13-05"
+ },
+ {
+  "tipo": "sinal",
+  "slug": "bank-of-russia-decision-in-december",
+  "titulo": "Mercado de previsões vê 95.7% de chance de sem mudança na taxa do Banco da Rússia",
+  "resumo": "Apostadores indicam que as taxas do Banco da Rússia permanecerão inalteradas em dezembro de 2026.",
+  "probs": [
+   {
+    "opcao": "sem alteração",
+    "prob": 95.7
+   },
+   {
+    "opcao": "aumento de 25 bps",
+    "prob": 2.5
+   },
+   {
+    "opcao": "aumento de 50+ bps",
+    "prob": 1.1
+   },
+   {
+    "opcao": "redução de 25 bps",
+    "prob": 0.9
+   }
+  ],
+  "prazo": "2026-12-18",
+  "volume24h": "US$ 17 mil",
+  "fatos": [
+   "sem alteração: 95,7%",
+   "aumento de 25 bps: 2,5%",
+   "aumento de 50+ bps: 1,1%",
+   "redução de 25 bps: 0,9%"
+  ],
+  "numeros": [
+   {
+    "valor": "95,7%",
+    "rotulo": "sem alteração"
+   },
+   {
+    "valor": "2,5%",
+    "rotulo": "aumento de 25 bps"
+   },
+   {
+    "valor": "1,1%",
+    "rotulo": "aumento de 50+ bps"
+   },
+   {
+    "valor": "0,9%",
+    "rotulo": "redução de 25 bps"
+   }
+  ],
+  "destaque": "95,7%",
+  "gancho": "*Expectativa* do Banco da Rússia",
+  "entenda": "O Banco da Rússia, assim como outros bancos centrais, decide sobre as taxas de juros para gerenciar a economia e a inflação do país.",
+  "categoria": "Previsões",
+  "icone": "alvo",
+  "impacto": "medio",
+  "ordem": 50,
+  "fonte": "Polymarket (mercado de previsões)",
+  "url": "https://polymarket.com/event/bank-of-russia-decision-in-december",
+  "publicadoEm": "2026-12-13T03:04:50-03:00",
+  "horaEstimada": true,
+  "coletadoEm": "2026-12-13T03:04:50-03:00",
+  "data": "2026-12-13",
+  "status": "nova",
+  "id": "2026-12-13-p1"
+ },
+ {
   "titulo": "Corte de 20% em benefícios fiscais é medida-chave da PEC do ajuste fiscal",
   "resumo": "A PEC aprovada reduz em 20% benefícios tributários, podendo gerar R$ 48 bilhões em receitas. O impacto depende da aplicação pela equipe econômica do governo Lula a partir de 2027.",
   "fatos": [
@@ -8312,53 +9044,53 @@
  {
   "tipo": "sinal",
   "slug": "what-price-will-bitcoin-hit-before-2027",
-  "titulo": "Mercado prevê 72.5% de chance do Bitcoin cair para $45,000 até 2026!",
-  "resumo": "Os apostadores acreditam que o preço do Bitcoin estará abaixo de $45,000, com 72.5% de probabilidade.",
+  "titulo": "Mercado de previsões vê 61.5% de chance do Bitcoin cair abaixo de 45.000",
+  "resumo": "Apostadores esperam que o preço do Bitcoin diminua até 2026.",
   "probs": [
    {
     "opcao": "↓ 45,000",
-    "prob": 72.5
-   },
-   {
-    "opcao": "↓ 40,000",
-    "prob": 30.8
+    "prob": 61.5
    },
    {
     "opcao": "↑ 55,000",
-    "prob": 25.5
+    "prob": 31.5
    },
    {
-    "opcao": "↓ 35,000",
-    "prob": 13.1
+    "opcao": "↓ 40,000",
+    "prob": 22.9
+   },
+   {
+    "opcao": "↑ 60,000",
+    "prob": 9.5
    }
   ],
   "prazo": "2027-01-01",
-  "volume24h": "US$ 1,1 mi",
+  "volume24h": "US$ 689 mil",
   "fatos": [
-   "↓ 45,000: 72,5%",
-   "↓ 40,000: 30,8%",
-   "↑ 55,000: 25,5%",
-   "↓ 35,000: 13,1%"
+   "↓ 45,000: 61,5%",
+   "↑ 55,000: 31,5%",
+   "↓ 40,000: 22,9%",
+   "↑ 60,000: 9,5%"
   ],
   "numeros": [
    {
-    "valor": "72,5%",
+    "valor": "61,5%",
     "rotulo": "↓ 45,000"
    },
    {
-    "valor": "30,8%",
-    "rotulo": "↓ 40,000"
-   },
-   {
-    "valor": "25,5%",
+    "valor": "31,5%",
     "rotulo": "↑ 55,000"
    },
    {
-    "valor": "13,1%",
-    "rotulo": "↓ 35,000"
+    "valor": "22,9%",
+    "rotulo": "↓ 40,000"
+   },
+   {
+    "valor": "9,5%",
+    "rotulo": "↑ 60,000"
    }
   ],
-  "destaque": "72,5%",
+  "destaque": "61,5%",
   "gancho": "*Volatilidade do Bitcoin* em foco!",
   "entenda": "Bitcoin é uma criptomoeda com grande variação de preço, influenciada por diversos fatores de mercado.",
   "categoria": "Previsões",
@@ -8373,7 +9105,7 @@
   "data": "2026-12-09",
   "status": "atualizada",
   "id": "2026-12-09-p3",
-  "atualizadoEm": "2026-12-11T23:53:04-03:00"
+  "atualizadoEm": "2026-12-13T03:04:50-03:00"
  },
  {
   "titulo": "Senado prioriza pacote de ajuste fiscal com corte em emendas parlamentares",
@@ -11867,137 +12599,6 @@
   "id": "2026-12-06-01"
  },
  {
-  "titulo": "PEC do ajuste limita gastos reais a 2% se dívida pública subir",
-  "resumo": "A PEC de ajuste vai manter a expansão real dos gastos públicos abaixo de 2% caso a dívida pública aumente, reforçando regras fiscais atuais.",
-  "fatos": [
-   "PEC prevê limite de expansão real de gastos abaixo de 2% se a dívida subir.",
-   "Dívida bruta do governo alcançou 83,7% do PIB em outubro de 2026.",
-   "Dívida aumentou 12 pontos percentuais desde início do terceiro mandato de Lula.",
-   "Plano Moretti aprovado inclui congelamento de despesas e aumento de receitas.",
-   "Corte de 30% previsto nas emendas parlamentares na PEC.",
-   "Medidas também abrangem revisão de benefícios previdenciários e BPC.",
-   "Limitação nas compensações tributárias faz parte do ajuste.",
-   "Projetos para conter supersalários e gastos com precatórios estão em discussão.",
-   "Lula rejeita cortes que comprometam políticas sociais.",
-   "PEC reforça arcabouço fiscal que atualiza limite de gastos pela inflação mais percentual."
-  ],
-  "explicacao": [
-   "A proposta de emenda à Constituição (PEC) do governo Lula prevê um gatilho que limita o crescimento real dos gastos públicos a menos de 2% se a dívida pública iniciar uma trajetória de alta. A ideia foi comunicada recentemente a agentes do mercado financeiro e Congresso.",
-   "Esse gatilho visa reforçar o arcabouço fiscal vigente, que determina manter a dívida pública em níveis sustentáveis. O governo implementa essa medida diante do aumento da dívida, que em outubro chegou a 83,7% do PIB, maior patamar desde 2021.",
-   "A PEC incluirá também cortes de 30% em emendas parlamentares e metas para revisão de gastos previdenciários e do BPC, além de limitação nas compensações tributárias e medidas contra despesas com precatórios. A intenção é equilibrar as contas e manter a solvência do país.",
-   "Após a aprovação dessa primeira etapa, que analistas consideram ainda insuficiente, o governo pode precisar reforçar mecanismos de contenção, especialmente focados em despesas, visando cumprir metas fiscais futuras e manter a confiança do mercado."
-  ],
-  "detalhes": [
-   "Quem: Governo Luiz Inácio Lula da Silva e ministro Bruno Moretti.",
-   "Quando: Medidas discutidas em novembro e anunciadas em dezembro de 2026.",
-   "Onde: Brasil, ações aprovadas no Congresso Nacional.",
-   "Como: Com gatilhos automáticos para conter gastos se a dívida subir.",
-   "Comparação: Dívida vigente subiu de 71,7% do PIB para 83,7% desde início do mandato atual.",
-   "Contexto: Pressão do mercado por medidas fiscais mais rígidas após aumento da dívida pública.",
-   "Instrumentos: Arcabouço fiscal vigente será reforçado, mantendo limites anuais de gastos."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Guilherme Boulos, ministro-chefe da Secretaria-Geral da Presidência",
-    "oque": "As novas medidas incluem cortes em emendas parlamentares, gastos tributários, privilégios e supersalários."
-   },
-   {
-    "quem": "Luiz Inácio Lula da Silva, presidente",
-    "oque": "Responsabilidade fiscal deve estar a serviço do desenvolvimento e da justiça social."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "Outubro de 2026",
-    "oque": "Dívida bruta do governo chegou a 83,7% do PIB."
-   },
-   {
-    "quando": "Novembro de 2026",
-    "oque": "Governo aprovou plano Moretti com medidas de ajuste."
-   },
-   {
-    "quando": "Dezembro de 2026",
-    "oque": "PEC do ajuste com gatilhos para limitar gastos prevista para discussão."
-   },
-   {
-    "quando": "4 de dezembro de 2026",
-    "oque": "Discurso de Lula enfatiza responsabilidade fiscal e sociais."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "PEC",
-    "significado": "Proposta de Emenda à Constituição que altera regras do país."
-   },
-   {
-    "termo": "Dívida Pública",
-    "significado": "Total de obrigações financeiras do governo com terceiros."
-   },
-   {
-    "termo": "Arcabouço Fiscal",
-    "significado": "Conjunto de regras para limitar gastos e controlar finanças públicas."
-   }
-  ],
-  "pergunta": "Como você vê o impacto dessa nova regra fiscal nos investimentos do Brasil?",
-  "tamanhoTexto": 8484,
-  "numeros": [
-   {
-    "valor": "83,7%",
-    "rotulo": "Dívida bruta do governo em relação ao PIB (out/2026)"
-   },
-   {
-    "valor": "71,7%",
-    "rotulo": "Dívida no início do terceiro mandato de Lula"
-   },
-   {
-    "valor": "12 pontos percentuais",
-    "rotulo": "Aumento da dívida desde o início do mandato atual"
-   },
-   {
-    "valor": "2%",
-    "rotulo": "Teto para expansão real de gastos se dívida subir"
-   },
-   {
-    "valor": "30%",
-    "rotulo": "Corte previsto em emendas parlamentares"
-   }
-  ],
-  "comparativo": [],
-  "destaque": "limite de 2%",
-  "porQueImporta": "Essa PEC impacta diretamente o controle das despesas públicas, principal demanda do mercado diante do aumento da dívida. Para investidores e operadores, o ajuste indica esforço em proteger a sustentabilidade fiscal, influenciando a percepção de risco dos títulos públicos e a estabilidade econômica.",
-  "impactoMercado": "O reforço no arcabouço fiscal pode influenciar taxas de juros, dólar e bolsas, pois tende a reduzir preocupações sobre déficit e dívida. Além disso, medidas que limitam gastos e aumentam receitas podem afetar setores ligados ao gasto público e à tributação.",
-  "entenda": "A dívida pública mede o total de compromissos financeiros do governo diante do PIB. A PEC propõe gatilhos para limitar gastos se a dívida subir, buscando garantir o equilíbrio fiscal. Quanto menores as despesas no crescimento real, menor a pressão sobre a dívida e a economia.",
-  "observar": "Acompanhe os debates no Congresso sobre a PEC, dados mensais da dívida pública e medidas fiscais, pois ajustes futuros podem afetar o ritmo de gastos e políticas sociais.",
-  "publico": [
-   "Iniciantes",
-   "Investidores",
-   "Day traders",
-   "Empresários"
-  ],
-  "angulo": "A notícia explica como o governo pretende manter a saúde fiscal do país ao limitar gastos em alta da dívida, trazendo clareza ao funcionamento das regras orçamentárias para interessados no mercado e no dia a dia financeiro.",
-  "gancho": "*PEC* limita gastos se dívida subir",
-  "ideias": [
-   "Entenda o gatilho da PEC contra alta da dívida pública",
-   "Como o limite de gastos pode afetar o mercado financeiro",
-   "O que a PEC do ajuste significa para investidores e a economia"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Política monetária",
-  "icone": "cadeado",
-  "fonte": "Folha Mercado",
-  "impacto": "medio",
-  "ordem": 3,
-  "status": "nova",
-  "coletadoEm": "2026-12-06T15:17:43-03:00",
-  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/pec-do-ajuste-vai-prever-expansao-real-de-gastos-abaixo-de-2-se-divida-publica-subir.shtml",
-  "publicadoEm": "2026-12-05T23:00:00-03:00",
-  "data": "2026-12-05",
-  "id": "2026-12-06-02"
- },
- {
   "titulo": "Última Superquarta de 2026 traz Copom, Fed e IPCA na agenda",
   "resumo": "Na semana de 6 a 11 de dezembro, Copom define Selic e Fed anuncia juros; IPCA e PIB também são destaques.",
   "fatos": [
@@ -12099,1585 +12700,5 @@
   "publicadoEm": "2026-12-06T11:45:00-03:00",
   "data": "2026-12-06",
   "id": "2026-12-06-03"
- },
- {
-  "titulo": "Lula fecha PEC com gatilhos para conter despesas e dívida pública",
-  "resumo": "Presidente Lula definiu PEC que prevê gatilhos para controlar gastos e dívida, com potencial de economia de R$ 80 bilhões em 2027.",
-  "fatos": [
-   "Presidente Lula finalizou a PEC no dia 5 de dezembro de 2026.",
-   "PACOTE deve gerar R$ 80 bilhões de economia em 2027.",
-   "Corte de 30% em emendas parlamentares e custeio do governo estão previstos.",
-   "Alterações nos pisos de saúde e educação foram descartadas.",
-   "Senador Camilo Santana será relator da PEC no Senado.",
-   "Medidas incluem 'pente fino' permanente na Previdência e BPC.",
-   "Futuro ministro da Fazenda Luiz Carlos Trabuco acompanhou as negociações.",
-   "PEC inclui restrições em gastos tributários e em compensações tributárias.",
-   "Proposta passou por articulação com presidentes da Câmara e Senado.",
-   "Anúncio oficial da PEC marcado para 7 de dezembro de 2026."
-  ],
-  "explicacao": [
-   "O presidente Luiz Inácio Lula da Silva finalizou uma Proposta de Emenda à Constituição (PEC) focada em medidas de ajuste das contas públicas, que inclui gatilhos de contenção de despesas atrelados ao crescimento da dívida pública. A proposta prevê uma economia estimada em R$ 80 bilhões para 2027.",
-   "Essa decisão surge após intensas negociações entre os ministérios da Fazenda e do Planejamento. Enquanto a Fazenda pedia mudanças nas despesas obrigatórias, o Planejamento defendeu ajustes viáveis dentro dos compromissos de campanha de Lula, rejeitando alterações nos pisos constitucionais de saúde e educação.",
-   "A PEC não inclui mudanças nos pisos constitucionais da saúde, educação, Previdência, BPC e salário mínimo, mas contempla cortes como 30% nas emendas parlamentares e no custeio administrativo, além de revisões permanentes em gastos previdenciários. Também prevê medidas para aumentar eficiência fiscal e controle de receitas.",
-   "O texto, pacificado com o presidente e articulado com líderes do Congresso, será anunciado em 7 de dezembro. A tramitação visa aprovação ainda este ano, com o senador Camilo Santana como relator no Senado, abrindo espaço para futuras medidas caso necessário."
-  ],
-  "detalhes": [
-   "Negociações ocorreram entre ministérios da Fazenda e Planejamento, com divergências.",
-   "Fazenda queria limitar crescimento dos pisos constitucionais, mas presidente vetou para evitar desgaste político.",
-   "Planejamento defende foco em eficiência e gestão para conter crescimento dos gastos.",
-   "Medidas de controle englobam cortes administrativos e em fundos partidários e eleitorais.",
-   "Inclusão de medidas para aumento de tributação de big techs e bancos foi debatida, mas não adotada pela Fazenda.",
-   "PEC busca aferir efeitos imediatos sobre as contas públicas com instrumentos permanentes.",
-   "Estratégia incluiu prévia aprovação política para facilitar aprovação no Congresso."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Fontes do governo",
-    "oque": "PEC tem potencial de produzir efeitos fiscais mais imediatos do que medidas estruturais."
-   },
-   {
-    "quem": "Ministério do Planejamento",
-    "oque": "Ainda há margem para conter gastos públicos por eficiência, sem grandes mudanças paramétricas."
-   },
-   {
-    "quem": "Gabinete do presidente Lula",
-    "oque": "Mudança nos pisos de saúde e educação provocaria desgaste político desproporcional."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "3 de dezembro de 2026",
-    "oque": "Governo descarta alterações em pisos constitucionais e principais gastos obrigatórios."
-   },
-   {
-    "quando": "5 de dezembro de 2026",
-    "oque": "Conteúdo da PEC fechado e aprovado por Lula após negociações."
-   },
-   {
-    "quando": "7 de dezembro de 2026",
-    "oque": "Anúncio oficial da PEC previsto."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "Gatilhos de contenção de despesas",
-    "significado": "Mecanismos que limitam gastos públicos automaticamente conforme dívida cresce"
-   },
-   {
-    "termo": "Pisos constitucionais",
-    "significado": "Valores mínimos que estados e municípios devem aplicar em saúde e educação"
-   },
-   {
-    "termo": "BPC",
-    "significado": "Benefício de Prestação Continuada concedido a idosos e pessoas com deficiência"
-   }
-  ],
-  "pergunta": "Como você acha que a PEC vai influenciar a economia em 2027?",
-  "tamanhoTexto": 9550,
-  "numeros": [
-   {
-    "valor": "R$ 80 bilhões",
-    "rotulo": "Economia potencial da PEC para 2027"
-   },
-   {
-    "valor": "30%",
-    "rotulo": "Corte em emendas parlamentares e custeio administrativo"
-   },
-   {
-    "valor": "R$ 20,7 bilhões",
-    "rotulo": "Impacto estimado em quatro anos das mudanças nos pisos, que foram vetadas"
-   }
-  ],
-  "comparativo": [],
-  "destaque": "R$ 80 bilhões",
-  "porQueImporta": "Essa PEC redefine a gestão fiscal do governo com gatilhos automáticos para controlar despesas diante do aumento da dívida pública. Para quem investe, entender esse ajuste é crucial, pois ele influencia as expectativas sobre estabilidade econômica e os rumos da política fiscal brasileira.",
-  "impactoMercado": "O anúncio da PEC pode influenciar os mercados ao sinalizar controle da dívida e redução de riscos fiscais, afetando juros futuros e confiança no crédito do governo. Setores sensíveis a cortes no orçamento público e políticas tributárias podem ser impactados, assim como a percepção do risco-país.",
-  "entenda": "PEC é uma Proposta de Emenda à Constituição que altera regras fiscais permanentes. Os gatilhos são mecanismos automáticos que limitam gastos se a dívida subir demais, ajudando a controlar o endividamento e equilibrar as contas públicas sem necessidade de decisões políticas imediatas.",
-  "observar": "Fique atento ao anúncio oficial da PEC em 7 de dezembro e à tramitação no Congresso neste fim de ano para acompanhar possíveis impactos na política fiscal.",
-  "publico": [
-   "Iniciantes",
-   "Investidores",
-   "Day traders",
-   "Empresários",
-   "CLT",
-   "Aposentados"
-  ],
-  "angulo": "Explique para seus seguidores como a política fiscal e os gatilhos automáticos podem afetar a economia e por que entender essas reformas é essencial para quem quer operar ou investir com fundamentos sólidos no mercado.",
-  "gancho": "*PEC* de ajuste e *gatilhos* fiscais",
-  "ideias": [
-   "O que são gatilhos fiscais? Explicação simples",
-   "Como a PEC de Lula pode impactar o mercado em 2027",
-   "Entenda os cortes e medidas da nova PEC anunciada"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Política monetária",
-  "icone": "escudo",
-  "fonte": "Valor Econômico",
-  "impacto": "alto",
-  "ordem": 1,
-  "status": "nova",
-  "coletadoEm": "2026-12-05T23:44:57-03:00",
-  "url": "https://valor.globo.com/brasil/noticia/2026/12/05/lula-bate-o-martelo-sobre-pec-de-ajuste-fiscal-com-foco-na-reduo-de-despesas.ghtml",
-  "publicadoEm": "2026-12-05T14:48:45-03:00",
-  "data": "2026-12-05",
-  "id": "2026-12-05-12"
- },
- {
-  "titulo": "Economia brasileira recua 0,4% no 3º trimestre de 2026, diz IBGE",
-  "resumo": "No 3º trimestre de 2026, economia caiu 0,4% frente ao 2º trimestre. Investimento recuou 0,7%, consumo caiu 0,1%.",
-  "fatos": [
-   "Economia recuou 0,4% no 3º trimestre de 2026 em comparação ao 2º trimestre.",
-   "Consumo das famílias caiu 0,1% no período.",
-   "Investimento caiu 0,7%, mas esperava-se queda de 2,1%.",
-   "Construção civil cresceu 2% e sustentou o investimento.",
-   "Programa Minha Casa, Minha Vida e infraestrutura impulsionaram investimentos.",
-   "Indicadores de confiança em novembro caíram até 9,3% em setores como comércio e construção.",
-   "Índice PMI para serviços caiu para 44,5 em outubro, indicando contração.",
-   "Despesas primárias reais cresceram 5,8% em 2026, ante 1,9% em 2025.",
-   "Previsão de crescimento do PIB para 2026 é cerca de 1,6%.",
-   "Banco Central poderá iniciar redução da Selic em 2027 se houver ajuste fiscal."
-  ],
-  "explicacao": [
-   "O IBGE divulgou que a economia brasileira teve uma queda de 0,4% no terceiro trimestre de 2026 em relação ao segundo. O consumo das famílias caiu 0,1% e o investimento retraiu 0,7%, mostrando desaceleração econômica no período.",
-   "Apesar do investimento recuar 0,7%, este resultado foi melhor do que a expectativa de uma retração de 2,1%. A construção civil sustentou o investimento, com crescimento de 2%, principalmente devido ao programa Minha Casa, Minha Vida e investimentos em infraestrutura como estradas e saneamento.",
-   "Essa desaceleração indica uma reversão cíclica da economia, que já vinha em um ritmo de crescimento impulsionado pelo gasto público. Sinais de piora na confiança dos setores de comércio, serviços e construção refletem expectativas negativas para o futuro próximo.",
-   "Para o quarto trimestre, as projeções indicam crescimento próximo de zero e para o ano o PIB deve crescer cerca de 1,6% em relação a 2025. A desaceleração pode permitir que o Banco Central inicie um ciclo de queda da taxa de juros em 2027, dependendo do ajuste fiscal estrutural realizado."
-  ],
-  "detalhes": [
-   "Dados divulgados pelo IBGE em 12 de maio de 2026.",
-   "Revisão do investimento explica desaceleração menor do que a esperada.",
-   "Confiança do comércio caiu 8,2%; serviços 3,9%; construção 4,9%.",
-   "Expectativas para futuro pioraram significativamente em novembro.",
-   "PMI abaixo de 50 indica contração na atividade de serviços.",
-   "Desaceleração ocorre após ciclo de crescimento fiscal iniciado pós-pandemia.",
-   "Possível espaço para corte de juros dependerá do ajuste fiscal proposto pelo ministro Trabuco."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Pesquisador do BTG Pactual e do FGV IBRE",
-    "oque": "Surpreendeu positivamente a retração menor do investimento, sustentada por infraestrutura e construção civil."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "3º trimestre de 2026",
-    "oque": "Economia brasileira recuou 0,4%"
-   },
-   {
-    "quando": "Novembro de 2026",
-    "oque": "Queda acentuada nos indicadores de confiança dos setores econômicos"
-   },
-   {
-    "quando": "4º trimestre de 2026",
-    "oque": "Previsão de crescimento próximo de zero"
-   },
-   {
-    "quando": "2027",
-    "oque": "Possível início da redução da taxa Selic pelo Banco Central"
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "PIB",
-    "significado": "Produto Interno Bruto: total de bens e serviços produzidos no país"
-   },
-   {
-    "termo": "PMI",
-    "significado": "Índice que mede a atividade econômica do setor de serviços e indústria"
-   },
-   {
-    "termo": "Selic",
-    "significado": "Taxa básica de juros da economia brasileira, usada para controlar inflação"
-   }
-  ],
-  "pergunta": "Você percebe sinais dessa desaceleração na economia do seu dia a dia?",
-  "tamanhoTexto": 7180,
-  "numeros": [
-   {
-    "valor": "0,4%",
-    "rotulo": "Queda do PIB no 3º trimestre de 2026"
-   },
-   {
-    "valor": "0,1%",
-    "rotulo": "Queda do consumo das famílias"
-   },
-   {
-    "valor": "0,7%",
-    "rotulo": "Queda do investimento"
-   },
-   {
-    "valor": "2%",
-    "rotulo": "Crescimento da construção civil"
-   },
-   {
-    "valor": "5,8%",
-    "rotulo": "Crescimento da despesa primária real em 2026"
-   },
-   {
-    "valor": "1,6%",
-    "rotulo": "Crescimento do PIB previsto para 2026 ante 2025"
-   }
-  ],
-  "comparativo": [],
-  "destaque": "0,4% queda do",
-  "porQueImporta": "Essa desaceleração mostra que o ciclo de crescimento da economia brasileira está chegando ao fim, influenciando a percepção de risco e as decisões de investidores sobre consumo, investimentos e juros. Entender essa fase é vital para ajustar estratégias financeiras.",
-  "impactoMercado": "O sinal de reversão cíclica e menor crescimento pode afetar o desempenho de setores como construção e serviços, além de abrir espaço para cortes na taxa Selic em 2027, influenciando a rentabilidade de renda fixa e o comportamento do mercado de ações.",
-  "entenda": "O PIB mede a soma de bens e serviços produzidos no país, refletindo a saúde da economia. Quando o PIB cai, como neste trimestre, indica que a atividade econômica desacelerou, o que pode impactar investimento, consumo e o cenário de juros.",
-  "observar": "Fique atento às próximas divulgações do PIB e indicadores de confiança e PMI para avaliar a continuidade da desaceleração e possíveis decisões do Banco Central sobre juros em 2027.",
-  "publico": [
-   "Iniciantes",
-   "Investidores",
-   "Day traders"
-  ],
-  "angulo": "Explicamos como a desaceleração econômica recente, sinalizada pelo IBGE, afeta investimentos e juros. Conhecer esses ciclos ajuda o investidor a entender o contexto do mercado e o impacto nas decisões financeiras.",
-  "gancho": "*Reversão* econômica na *prática*",
-  "ideias": [
-   "O que significa queda de 0,4% do PIB para você?",
-   "Entenda o impacto da desaceleração na taxa Selic em 2027",
-   "Por que a construção civil resistiu à crise econômica no 3º tri/2026?"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Economia",
-  "icone": "queda",
-  "fonte": "Folha Mercado",
-  "impacto": "medio",
-  "ordem": 4,
-  "status": "nova",
-  "coletadoEm": "2026-12-05T23:44:57-03:00",
-  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/samuelpessoa/2026/12/a-reversao-ciclica-chegou.shtml",
-  "publicadoEm": "2026-12-05T23:00:00-03:00",
-  "data": "2026-12-05",
-  "id": "2026-12-05-13"
- },
- {
-  "titulo": "OpenAI e Anthropic antecipam segurança digital para primeiro semestre de 2027",
-  "resumo": "OpenAI e Anthropic aceleram migração para criptografia pós-quântica e reforçam segurança de IA. A mudança visa evitar ataques futuros à criptografia da internet, projetada para resistir a computadores quânticos.",
-  "fatos": [
-   "OpenAI e Anthropic identificaram vulnerabilidades na criptografia durante testes internos.",
-   "A migração para criptografia pós-quântica será antecipada para o primeiro semestre de 2027.",
-   "As vulnerabilidades atuais não representam ameaça imediata ao público.",
-   "A Agência de Segurança Nacional dos EUA alertou para ameaças significativas a sistemas criptográficos.",
-   "Cloudflare também antecipou a migração prevista para 2029 para 2027.",
-   "Em dezembro, 73% das conexões na rede da Cloudflare já usavam criptografia pós-quântica.",
-   "BCG estima custo da migração entre 2,5% e 5% do orçamento anual de TI de empresas.",
-   "Coalizão inclui OpenAI, Anthropic, Apple, Google, Oracle e Cloudflare.",
-   "NIST publicou os três primeiros padrões de criptografia pós-quântica em 2024.",
-   "Migração inclui trocar métodos que estabelecem chaves e verificam assinaturas digitais."
-  ],
-  "explicacao": [
-   "OpenAI e Anthropic anunciaram que vão acelerar a implementação de medidas de segurança em seus modelos de inteligência artificial (IA) para impedir que esses sejam usados para atacar sistemas de criptografia que protegem a internet.",
-   "A iniciativa surge após testes internos revelarem vulnerabilidades em técnicas criptográficas atuais, que são essenciais para manter dados seguros em transações digitais e comunicação online.",
-   "Em conjunto com orientações do governo dos EUA, as empresas apoiam e vão migrar seus sistemas para padrões de criptografia pós-quântica, baseados em princípios matemáticos diferentes, que são resistentes a ataques de computadores quânticos futuros.",
-   "A previsão anterior de migração para esses novos padrões estava para anos mais distantes, mas agora foi antecipada para o primeiro semestre de 2027, com sistemas críticos sendo atualizados antes dessa data."
-  ],
-  "detalhes": [
-   "Anthropic e OpenAI comunicaram descobertas ao governo dos EUA.",
-   "A criptografia pós-quântica usa matemática diferente para ser resistente a ataques futuros.",
-   "A mudança protege conexões, dados e assinaturas digitais importantes para segurança online.",
-   "Empresas restringem detalhes sobre vulnerabilidades e reforçam segurança de seus modelos de IA.",
-   "Adaptação pode envolver atualização de software ou troca de equipamentos antigos.",
-   "Reguladores britânicos recomendam que instituições avaliem fornecedores e dependências na migração.",
-   "O custo estimado reflete despesas únicas, não custos anuais fixos."
-  ],
-  "declaracoes": [
-   {
-    "quem": "OpenAI e Anthropic, em comunicado conjunto",
-    "oque": "Adoção da criptografia pós-quântica é essencial para evitar vulnerabilidades futuras."
-   },
-   {
-    "quem": "Agência de Segurança Nacional dos EUA",
-    "oque": "Descobertas recentes indicam ameaça significativa aos sistemas criptográficos atuais."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "2024",
-    "oque": "NIST publicou os três primeiros padrões de criptografia pós-quântica."
-   },
-   {
-    "quando": "5 de dezembro de 2026",
-    "oque": "OpenAI e Anthropic anunciam a antecipação da migração para criptografia pós-quântica."
-   },
-   {
-    "quando": "Primeiro semestre de 2027",
-    "oque": "Prazo para conclusão da migração dos sistemas críticos das empresas."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "Criptografia pós-quântica",
-    "significado": "Métodos de segurança digital resistentes a ataques de computadores quânticos."
-   },
-   {
-    "termo": "Computadores quânticos",
-    "significado": "Tecnologia avançada capaz de processar informações muito rapidamente."
-   },
-   {
-    "termo": "NIST",
-    "significado": "Instituto dos EUA que define padrões técnicos e científicos."
-   }
-  ],
-  "pergunta": "Você já conhece a criptografia pós-quântica e sua importância para a segurança digital?",
-  "tamanhoTexto": 7603,
-  "numeros": [
-   {
-    "valor": "73%",
-    "rotulo": "conexões usando criptografia pós-quântica na rede da Cloudflare em dezembro de 2026"
-   },
-   {
-    "valor": "2,5% a 5%",
-    "rotulo": "estimativa de custo da migração em porcentagem do orçamento anual de TI"
-   },
-   {
-    "valor": "2027",
-    "rotulo": "ano previsto para migração antecipada dos sistemas para criptografia pós-quântica"
-   },
-   {
-    "valor": "2024",
-    "rotulo": "ano de publicação dos primeiros padrões de criptografia pós-quântica pelo NIST"
-   }
-  ],
-  "comparativo": [
-   {
-    "item": "Migração para criptografia pós-quântica",
-    "antes": "prevista para anos após 2027",
-    "depois": "antecipada para primeiro semestre de 2027"
-   },
-   {
-    "item": "Migração da Cloudflare",
-    "antes": "prevista para 2029",
-    "depois": "antecipada para 2027"
-   }
-  ],
-  "destaque": "Migração para criptografia",
-  "porQueImporta": "A antecipação da migração para criptografia pós-quântica é crucial porque as vulnerabilidades descobertas podem comprometer a segurança digital que protege dados e transações financeiras na internet. Para quem investe, isso significa que tecnologias usadas em operações financeiras digitais precisam se adaptar para evitar riscos e garantir a confiança nas transações.",
-  "impactoMercado": "Essa notícia reforça a necessidade de atualização tecnológica em setores que dependem de criptografia, como bancos e fintechs. Empresas de tecnologia e provedores de infraestrutura devem acelerar investimentos em segurança digital, o que pode impactar custos e influenciar decisões sobre ativos ligados a tecnologia e cibersegurança.",
-  "entenda": "Criptografia pós-quântica é um conjunto de técnicas que protegem dados contra ataques de computadores quânticos, que são muito mais poderosos que os computadores atuais. Como a internet usa criptografia para proteger informações sensíveis, atualizar esses sistemas evita que futuras tecnologias quebrem essa proteção, mantendo tudo mais seguro.",
-  "observar": "Fique atento ao desenvolvimento da computação quântica, novas diretrizes do governo dos EUA e dos reguladores europeus, além da implementação de padrões pós-quânticos pelas grandes empresas de tecnologia até 2027.",
-  "publico": [
-   "Iniciantes",
-   "Investidores",
-   "Empresários",
-   "Day traders"
-  ],
-  "angulo": "Explicar como avanços em IA e criptografia impactam diretamente a segurança digital e a proteção dos investimentos, mostrando a importância da atualização tecnológica para evitar riscos futuros.",
-  "gancho": "*Criptografia* e *IA*: futuro seguro",
-  "ideias": [
-   "Por que OpenAI e Anthropic antecipam nova criptografia?",
-   "Entenda a criptografia pós-quântica e seus impactos",
-   "Segurança digital em 2027: o desafio da IA e computadores quânticos"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Economia",
-  "icone": "escudo",
-  "fonte": "InfoMoney; Exame",
-  "impacto": "medio",
-  "ordem": 5,
-  "status": "nova",
-  "coletadoEm": "2026-12-05T23:44:57-03:00",
-  "url": "https://www.infomoney.com.br/mercados/openai-anthropic-criptografia-pos-quantica/",
-  "publicadoEm": "2026-12-05T17:51:30-03:00",
-  "data": "2026-12-05",
-  "id": "2026-12-05-14"
- },
- {
-  "titulo": "CVM aprova redes de teste ABToken no Programa Piloto DLT",
-  "resumo": "CVM autorizou redes de teste da ABToken para avaliar tecnologia DLT na liquidação de ativos digitais. Testes incluem supervisão de operações confidenciais com relatórios quinzenais à autarquia.",
-  "fatos": [
-   "CVM admitiu redes de teste da ABToken para o Programa Piloto DLT.",
-   "A autorização segue a Resolução CVM nº 249/2026.",
-   "As redes de teste envolvem Propostas 1 e 2 da ABToken.",
-   "Testes contemplam a entrega contra pagamento (DvP).",
-   "Relatórios quinzenais deverão ser enviados à CVM.",
-   "Supervisão de operações confidenciais será possibilitada via chave de auditoria da CVM.",
-   "Teste permite verificar saldos antes e depois da liquidação.",
-   "Operações podem ser rejeitadas por insuficiência de saldo e isso será monitorado.",
-   "ABToken busca desenvolver infraestrutura de tokenização no Brasil."
-  ],
-  "explicacao": [
-   "A Comissão de Valores Mobiliários (CVM) admitiu as redes de teste das Propostas 1 e 2, da Associação Brasileira de Tokenização e Ativos Digitais (ABToken), no Programa Piloto DLT, conforme a Resolução CVM nº 249/2026. Isso permite testar a tecnologia de registro distribuído no mercado de capitais brasileiro.",
-   "Esses testes visam avaliar operações como entrega contra pagamento (DvP), permitindo à CVM verificar saldos antes e depois da liquidação, e examinar rejeição de operações por saldo insuficiente. Também avaliariam mecanismos para supervisão de operações confidenciais pela autarquia.",
-   "O objetivo é comprovar, com evidências e em ambiente controlado, que a tokenização pode aumentar a eficiência das operações financeiras sem comprometer a confidencialidade dos dados ou a capacidade de supervisão regulatória.",
-   "A etapa contempla o envio de relatórios quinzenais para a CVM, garantindo monitoramento independente dos testes. Para o futuro, esse avanço pode modernizar o mercado financeiro, fortalecendo a segurança e transparência em operações com ativos digitais."
-  ],
-  "detalhes": [
-   "A ABToken é a Associação Brasileira de Tokenização e Ativos Digitais responsável pelos projetos.",
-   "Programa Piloto DLT é uma iniciativa para testar DLT no mercado brasileiro.",
-   "Relatórios quinzenais são documentos oficiais que mostram os resultados dos testes à CVM.",
-   "Entrega contra pagamento (DvP) é mecanismo que garante troca simultânea entre ativo e pagamento.",
-   "Supervisão com chave de auditoria permite acesso da CVM a dados cifrados sem violar a confidencialidade.",
-   "A Resolução CVM nº 249/2026 regula o Programa Piloto DLT.",
-   "A etapa aprovada permite que a CVM valide, com evidências, a efetividade dos testes."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Regina Pedroso, diretora executiva da ABToken",
-    "oque": "Nosso objetivo é demonstrar a eficiência da tecnologia sem comprometer a confidencialidade e supervisão da CVM."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "2026",
-    "oque": "CVM publica Resolução nº 249 autorizando Programa Piloto DLT"
-   },
-   {
-    "quando": "atualidade",
-    "oque": "CVM admite redes de teste da ABToken para execução no Programa Piloto DLT"
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "DLT",
-    "significado": "Tecnologia que registra dados distribuídos em várias redes simultaneamente"
-   },
-   {
-    "termo": "Tokenização",
-    "significado": "Transformar ativos tradicionais em digitais para facilitar negociação"
-   },
-   {
-    "termo": "Entrega contra pagamento (DvP)",
-    "significado": "Garantia de troca simultânea entre ativo e pagamento"
-   }
-  ],
-  "pergunta": "Como você vê o papel da tecnologia DLT para o futuro do mercado financeiro brasileiro?",
-  "tamanhoTexto": 5102,
-  "numeros": [
-   {
-    "valor": "249/2026",
-    "rotulo": "Número e ano da Resolução da CVM que autoriza o programa"
-   },
-   {
-    "valor": "quinzenais",
-    "rotulo": "Periodicidade de envio dos relatórios à CVM"
-   }
-  ],
-  "comparativo": [],
-  "destaque": "Redes de teste",
-  "porQueImporta": "Essa autorização da CVM é crucial para quem opera ou pretende operar com ativos digitais, pois abre caminho para a adoção segura e regulada da tokenização no mercado brasileiro, equilibrando eficiência e supervisão. O projeto também demonstra como a regulação avança para acompanhar inovações tecnológicas.",
-  "impactoMercado": "A execução dos testes no Programa Piloto DLT pode acelerar a modernização do mercado de capitais, favorecendo a liquidação de ativos digitais com maior transparência e segurança. Investidores e instituições poderão contar com processos mais eficientes e fiscalização aprimorada.",
-  "entenda": "DLT é a sigla para tecnologia de registro distribuído, que registra operações em múltiplos computadores para garantir segurança e transparência. A entrega contra pagamento (DvP) assegura que a transferência de ativos só ocorra se o pagamento for efetivado, evitando riscos nas transações.",
-  "observar": "Acompanhar os relatórios quinzenais da ABToken enviados à CVM pode mostrar avanços e desafios nos testes, assim como futuras regulamentações que ampliem o uso da tecnologia DLT no mercado de capitais.",
-  "publico": [
-   "Iniciantes",
-   "Investidores",
-   "Day traders"
-  ],
-  "angulo": "Explicamos como a autorização da CVM para testes com tecnologia DLT aproxima o mercado financeiro brasileiro das inovações digitais seguras, estimulando o aprendizado e a prática para operadores e interessados.",
-  "gancho": "*DLT* no mercado de capitais",
-  "ideias": [
-   "O que é o Programa Piloto DLT da CVM?",
-   "Como funciona a entrega contra pagamento em ativos digitais?",
-   "Por que a supervisão confidencial é importante para o mercado financeiro?"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Cripto",
-  "icone": "cadeado",
-  "fonte": "Livecoins (cripto); InfoMoney",
-  "impacto": "alto",
-  "ordem": 1,
-  "status": "nova",
-  "coletadoEm": "2026-12-05T19:28:15-03:00",
-  "url": "https://livecoins.com.br/cvm-admite-redes-de-teste-da-abtoken-no-programa-piloto-dlt/",
-  "publicadoEm": "2026-12-05T19:15:17-03:00",
-  "data": "2026-12-05",
-  "id": "2026-12-05-10"
- },
- {
-  "titulo": "Lula critica sócios do Mercosul e ameaça rever acordos comerciais",
-  "resumo": "Na cúpula de 4/12 em Montevidéu, Lula acusou membros do Mercosul de violar regras ao negociar separadamente e anunciou que Brasil poderá fechar acordos sozinho.",
-  "fatos": [
-   "Cúpula do Mercosul foi em 4 de dezembro de 2026, em Montevidéu, Uruguai.",
-   "Brasil acusa sócios de violar o artigo 1º do Tratado de Assunção.",
-   "Argentina fechou acordo comercial com os EUA no início de 2026.",
-   "Negociações conjuntas do Mercosul com Canadá, Índia, Coreia e Japão estão paralisadas.",
-   "Presidência do Mercosul passa do Uruguai para a Argentina por seis meses.",
-   "Lula anunciou que Brasil pode negociar acordos comerciais sozinho.",
-   "Presidente do Uruguai defende flexibilidade para acordos individuais.",
-   "Lula criticou medidas europeias contra carne, frango e aço do Mercosul.",
-   "Lula propõe revisar regras de origem e tarifa externa comum do bloco.",
-   "Javier Milei defende direito da Argentina negociar sem o Mercosul."
-  ],
-  "explicacao": [
-   "Durante a 69ª cúpula do Mercosul em Montevidéu no dia 4 de dezembro de 2026, o presidente Lula criticou sócios do bloco por negociações comerciais independentes, violando a união aduaneira prevista no Tratado de Assunção. Ele ressaltou que acordos externos devem ser feitos de forma conjunta e anunciou que o Brasil poderá passar a negociar com terceiros isoladamente.",
-   "O motivo das críticas é o recente acordo da Argentina com os EUA, que ainda aguarda aprovação no Congresso. Lula afirmou que essas negociações paralelas abrem espaço para a triangulação comercial, comprometendo a proteção do mercado interno e a política comum do bloco.",
-   "Esse cenário indica um desgaste da coesão do Mercosul, com tensões internas evidentes, sobretudo entre Brasil e Argentina. Ouro sócio, o Uruguai, sugere maior flexibilidade para casos de falta de consenso, mas Lula defende o fortalecimento das regras e pressiona para manter a união aduaneira intacta.",
-   "Com a presidência do bloco passando ao governo argentino, a disputa sobre o formato das negociações pode provocar revisões nas regras de origem e tarifas. Caso os acordos paralelos persistam, o Brasil considera adotar retaliações e negociar isoladamente, mantendo portas abertas a outros parceiros."
-  ],
-  "detalhes": [
-   "A cúpula reuniu os presidentes Lula (Brasil), Javier Milei (Argentina), Yamandú Orsi (Uruguai), Pedro Alliana (Paraguai) e Rodrigo Paz (Bolívia).",
-   "O Tratado de Assunção obriga negociações comerciais com terceiros a serem feitas conjuntamente.",
-   "A decisão número 32 de 2000 reforça essa política comercial comum no Mercosul.",
-   "Lula não citou nomes diretamente, mas apontou possíveis violações pela Argentina.",
-   "O acordo Argentina-EUA ainda depende de aprovação do Congresso argentino.",
-   "Mercosul negocia acordos de livre comércio com países como Canadá, Índia, Coreia do Sul e Japão.",
-   "Javier Milei afirma que o tratado não exige unanimidade a cada negociação."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Luiz Inácio Lula da Silva, presidente do Brasil",
-    "oque": "Alguns sócios violam regras e abrem mão do Mercosul, fragilizando a união aduaneira."
-   },
-   {
-    "quem": "Javier Milei, presidente da Argentina",
-    "oque": "Tratado não obriga que todas as negociações sejam feitas em bloco e com unanimidade."
-   },
-   {
-    "quem": "Yamandú Orsi, presidente do Uruguai",
-    "oque": "Flexibilidade é necessária para negociar quando não há consenso no Mercosul."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "Início de 2026",
-    "oque": "Argentina fechou acordo comercial com os EUA"
-   },
-   {
-    "quando": "4 de dezembro de 2026",
-    "oque": "69ª cúpula do Mercosul em Montevidéu com críticas e ameaças de revisão"
-   },
-   {
-    "quando": "Após cúpula de dezembro de 2026",
-    "oque": "Brasil anuncia possibilidade de negociar acordos sozinho"
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "União aduaneira",
-    "significado": "Zona com tarifa externa comum entre países membros para comércio com o resto do mundo."
-   },
-   {
-    "termo": "Tratado de Assunção",
-    "significado": "Acordo que criou o Mercosul e regula suas políticas e funcionamento."
-   },
-   {
-    "termo": "Triangulação comercial",
-    "significado": "Quando produtos entram por país do bloco com tarifa menor que o país real destinatário."
-   }
-  ],
-  "pergunta": "Você acha que o Mercosul deve permitir acordos comerciais individuais?",
-  "tamanhoTexto": 6151,
-  "numeros": [
-   {
-    "valor": "69ª",
-    "rotulo": "cúpula do Mercosul realizada"
-   },
-   {
-    "valor": "2000",
-    "rotulo": "decisão que reafirma negociacões conjuntas no Mercosul"
-   },
-   {
-    "valor": "6 meses",
-    "rotulo": "duração da presidência argentina no Mercosul"
-   },
-   {
-    "valor": "35 anos",
-    "rotulo": "existência do Mercosul até 2026"
-   }
-  ],
-  "comparativo": [],
-  "destaque": "Brasil ameaça negociar",
-  "porQueImporta": "A coesão do Mercosul impacta diretamente o comércio regional e as políticas tarifárias, afetando as condições de mercado para importadores e exportadores. Para quem investe, acompanhar essas tensões ajuda a entender riscos políticos e possíveis mudanças nas regras comerciais do bloco.",
-  "impactoMercado": "A possibilidade de negociações individuais pode alterar dinâmica competitiva e tarifas entre os países do Mercosul, influenciando setores como agronegócio e indústria. A instabilidade no bloco e retaliações tarifárias também afetam o ambiente de negócios e investimentos na região.",
-  "entenda": "O Mercosul é uma união aduaneira formada por países do Mercosul que devem negociar acordos comerciais em comum. Isso significa que os sócios devem acertar tratados com terceiros juntos, mantendo uma política única para tarifas e comércio exterior, evitando triangulação comercial e conflitos internos.",
-  "observar": "Fique de olho na evolução das negociações entre Mercosul e Canadá, Índia, Coreia e Japão, e se realmente o Brasil começará a negociar sozinho. A próxima avaliação da presidência argentina e os posicionamentos políticos são decisivos para o futuro do bloco.",
-  "publico": [
-   "Iniciantes",
-   "Investidores",
-   "Empresários"
-  ],
-  "angulo": "A notícia mostra as tensões internas do Mercosul e seus efeitos sobre o comércio regional, ajudando a entender como políticas comerciais impactam mercados e oportunidades, e mostra a importância de conhecer o funcionamento do mercado financeiro e seus blocos.",
-  "gancho": "*Mercosul* em risco: acordos e tensões",
-  "ideias": [
-   "Como o Mercosul pode mudar após a cúpula de 2026?",
-   "Entenda as regras para acordos comerciais no Mercosul",
-   "O que a disputa entre Brasil e Argentina significa para o mercado?"
-  ],
-  "formatos": [
-   "Carrossel"
-  ],
-  "categoria": "Política monetária",
-  "icone": "globo",
-  "fonte": "InfoMoney",
-  "impacto": "alto",
-  "ordem": 3,
-  "status": "nova",
-  "coletadoEm": "2026-12-05T19:28:15-03:00",
-  "url": "https://www.infomoney.com.br/mundo/lula-acusa-paises-do-mercosul-de-violar-acordo-e-ameaca-revisar-regras/",
-  "publicadoEm": "2026-12-05T17:44:10-03:00",
-  "data": "2026-12-05",
-  "id": "2026-12-05-11"
- },
- {
-  "tipo": "sinal",
-  "slug": "fed-decision-in-january-20260729233815502",
-  "titulo": "Mercado de previsões vê 74.5% de chance de aumento de 25 bps pelo Fed em janeiro!",
-  "resumo": "Os apostadores apostam que o Fed aumentará as taxas em 25 bps, avaliado em 74.5%.",
-  "probs": [
-   {
-    "opcao": "Aumento de 25 bps",
-    "prob": 74.5
-   },
-   {
-    "opcao": "Sem alteração",
-    "prob": 23.5
-   },
-   {
-    "opcao": "Aumento de 50+ bps",
-    "prob": 1.5
-   },
-   {
-    "opcao": "Redução de 50+ bps",
-    "prob": 0.9
-   }
-  ],
-  "prazo": "2027-01-28",
-  "volume24h": "US$ 1,3 mi",
-  "fatos": [
-   "Aumento de 25 bps: 74,5%",
-   "Sem alteração: 23,5%",
-   "Aumento de 50+ bps: 1,5%",
-   "Redução de 50+ bps: 0,9%"
-  ],
-  "numeros": [
-   {
-    "valor": "74,5%",
-    "rotulo": "Aumento de 25 bps"
-   },
-   {
-    "valor": "23,5%",
-    "rotulo": "Sem alteração"
-   },
-   {
-    "valor": "1,5%",
-    "rotulo": "Aumento de 50+ bps"
-   },
-   {
-    "valor": "0,9%",
-    "rotulo": "Redução de 50+ bps"
-   }
-  ],
-  "destaque": "74,5%",
-  "gancho": "*O que esperar* em janeiro?",
-  "entenda": "Decisões do Fed sobre taxas podem alterar a confiança do consumidor e o cenário econômico mais amplo.",
-  "categoria": "Previsões",
-  "icone": "alvo",
-  "impacto": "medio",
-  "ordem": 50,
-  "fonte": "Polymarket (mercado de previsões)",
-  "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
-  "publicadoEm": "2026-12-05T19:28:15-03:00",
-  "horaEstimada": true,
-  "coletadoEm": "2026-12-05T19:28:15-03:00",
-  "data": "2026-12-05",
-  "status": "atualizada",
-  "id": "2026-12-05-p2",
-  "atualizadoEm": "2026-12-11T23:53:04-03:00"
- },
- {
-  "titulo": "Mercado cripto perde US$ 242 bi após alerta dos EUA sobre segurança digital",
-  "resumo": "Criptomoedas recuam US$ 242 bilhões em 24h com bitcoin caindo 14,4%. Alerta da NSA sobre vulnerabilidade cripto alimenta incertezas.",
-  "fatos": [
-   "Mercado cripto perdeu US$ 242 bilhões em menos de 24 horas.",
-   "Bitcoin caiu 14,4% em 5 de dezembro, valendo US$ 43.296,32.",
-   "Valor total do mercado caiu de US$ 1,917 trilhão para US$ 1,675 trilhão.",
-   "NSA alertou sobre vulnerabilidade das técnicas de criptografia para ataques quânticos.",
-   "Desenvolvedores propuseram atualização de software do bitcoin para segurança.",
-   "Retiradas líquidas em ETFs de bitcoin somaram US$ 716 milhões em um dia.",
-   "Liquidações em contratos futuros de cripto ultrapassaram US$ 4 bilhões.",
-   "Ethereum caiu 12%, Solana 14,29% e XRP 6,47% no mesmo período.",
-   "Índice de medo e ganância permanece em zona de extremo medo."
-  ],
-  "explicacao": [
-   "O mercado de criptomoedas sofreu uma queda expressiva de US$ 242 bilhões em menos de 24 horas, após alerta da Agência de Segurança Nacional dos Estados Unidos (NSA) sobre vulnerabilidades nas técnicas de criptografia usadas para proteger dados online. Em 5 de dezembro de 2026, o bitcoin caiu 14,4%, chegando a US$ 43.296,32.",
-   "O alerta da NSA chamou a atenção para o risco futuro de ataques por computadores quânticos, que podem quebrar as proteções atuais das chaves privadas usadas nas transações de bitcoin e outras criptomoedas. Essa ameaça tecnológica gera temor de roubo irreversível pelos investidores.",
-   "Diante da descentralização do bitcoin, a atualização de segurança exigiria coordenação global e migração dos investidores para carteiras mais seguras, o que é complexo. Enquanto isso, a incerteza prejudica o sentimento do mercado, que reage com liquidações e retiradas de fundos.",
-   "No curto prazo, investidores monitoram o desdobramento da atualização técnica, fluxos em ETFs e decisões do Federal Reserve americano que influenciam o apetite por risco e a volatilidade das criptomoedas."
-  ],
-  "detalhes": [
-   "A queda se deu em 5 de dezembro de 2026, com bitcoin próximo aos US$ 43 mil.",
-   "O alerta da NSA não indica ameaça imediata, mas estimula acelerar novas proteções.",
-   "Computadores quânticos podem resolver problemas matemáticos inacessíveis hoje.",
-   "Proposta de atualização envolveria migração para carteiras digitais mais seguras.",
-   "O mercado cripto reagiu também a saídas expressivas de ETFs e revisões negativas de projeções.",
-   "Pressões macroeconômicas, como esperado aumento de juros pelo Fed, agravam cenário.",
-   "Bitcoin foi cotado perto de R$ 250–260 mil, com impacto do dólar frente ao real."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Agência de Segurança Nacional dos EUA (NSA)",
-    "oque": "Alertou que criptografia atual pode ser vulnerável a ataques de computadores quânticos."
-   },
-   {
-    "quem": "Desenvolvedores do bitcoin (sugerido pela Associated Press)",
-    "oque": "Propuseram atualização de software para reforçar a segurança das carteiras digitais."
-   },
-   {
-    "quem": "Analistas do mercado (citação geral)",
-    "oque": "Descreveram o dia como de capitulação em larga escala nas criptomoedas."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "4 de dezembro de 2026",
-    "oque": "Bitcoin valia US$ 50.562,79 antes da queda."
-   },
-   {
-    "quando": "5 de dezembro de 2026",
-    "oque": "Bitcoin caiu 14,4%, influenciado por alerta da NSA e saídas de ETFs."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "Criptografia",
-    "significado": "Técnica que protege dados digitais tornando-os ilegíveis para quem não tem a chave."
-   },
-   {
-    "termo": "Computador quântico",
-    "significado": "Máquina que processa informações em nível quântico para resolver problemas complexos."
-   },
-   {
-    "termo": "Chave privada",
-    "significado": "Senha digital que autoriza movimentações em carteiras de criptomoedas."
-   }
-  ],
-  "pergunta": "Você acha que a criptografia atual das criptomoedas ainda é segura diante da tecnologia quântica?",
-  "tamanhoTexto": 15648,
-  "numeros": [
-   {
-    "valor": "242 bilhões",
-    "rotulo": "Perda do mercado cripto em dólares em 24 horas"
-   },
-   {
-    "valor": "14,4%",
-    "rotulo": "Queda do bitcoin em 5 de dezembro"
-   },
-   {
-    "valor": "1,675 trilhão",
-    "rotulo": "Valor total do mercado cripto após queda (em dólares)"
-   },
-   {
-    "valor": "716 milhões",
-    "rotulo": "Retiradas líquidas em ETFs de bitcoin em um dia, em dólares"
-   },
-   {
-    "valor": "4 bilhões",
-    "rotulo": "Liquidações em contratos futuros de criptomoedas, em dólares"
-   },
-   {
-    "valor": "43.296,32",
-    "rotulo": "Cotação do bitcoin em dólares em 5 de dezembro"
-   }
-  ],
-  "comparativo": [
-   {
-    "item": "Bitcoin",
-    "antes": "US$ 50.562,79 em 4/12/2026",
-    "depois": "US$ 43.296,32 em 5/12/2026"
-   },
-   {
-    "item": "Valor total do mercado cripto",
-    "antes": "US$ 1,917 trilhão em 4/12/2026",
-    "depois": "US$ 1,675 trilhão em 5/12/2026"
-   }
-  ],
-  "destaque": "US$ 242 bilhões",
-  "porQueImporta": "Alerta da NSA expõe fragilidades futuras na segurança de criptomoedas, afetando a confiança e a percepção de risco dos investidores, a base para a proteção do ativo digital, que depende da criptografia para garantir a posse e transações sem intermediários.",
-  "impactoMercado": "A queda generalizada nas criptomoedas indica volatilidade elevada, impactando fundos, ETFs e contratos futuros. O cenário reforça a atenção em setores tecnológicos e pode influenciar ativos relacionados à inovação, além de manter investidores cautelosos em relação ao risco e liquidez no mercado digital.",
-  "entenda": "Bitcoin e outras criptomoedas usam criptografia para proteger as transações e assegurar que apenas o dono da chave privada possa movimentar os recursos. Computadores quânticos podem quebrar essas proteções no futuro, exigindo melhorias no software para garantir segurança e evitar roubos irreversíveis.",
-  "observar": "Acompanhe futuras discussões sobre atualizações no software do bitcoin, fluxos de ETFs, liquidações nos mercados futuros e decisões do Federal Reserve, que podem influenciar o sentimento e a direção dos preços das criptomoedas.",
-  "publico": [
-   "Iniciantes",
-   "Investidores",
-   "Day traders"
-  ],
-  "angulo": "Essa notícia explica o impacto de avanços tecnológicos e alertas oficiais na segurança das criptomoedas, despertando o interesse em entender riscos, segurança digital e o funcionamento do mercado cripto, tema fundamental na faculdade de mercado financeiro.",
-  "gancho": "*Criptomoedas* em alerta: queda e segurança",
-  "ideias": [
-   "Por que o bitcoin caiu 14% em um dia?",
-   "Como a criptografia protege as suas moedas digitais",
-   "O que são computadores quânticos e o risco para o cripto"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Cripto",
-  "icone": "cadeado",
-  "fonte": "G1 Economia; Seu Dinheiro; boca.com.br",
-  "impacto": "alto",
-  "ordem": 1,
-  "status": "nova",
-  "coletadoEm": "2026-12-05T15:26:11-03:00",
-  "url": "https://g1.globo.com/economia/noticia/2026/12/05/mercado-de-criptomoedas-derrete-e-perde-mais-de-us-200-bilhoes-em-um-dia-apos-alerta-dos-eua-sobre-seguranca-digital.ghtml",
-  "publicadoEm": "2026-12-05T14:51:06-03:00",
-  "data": "2026-12-05",
-  "id": "2026-12-05-01"
- },
- {
-  "titulo": "Risco de recessão cresce com perda do poder de compra das famílias",
-  "resumo": "Economistas alertam que endividamento e alta dos preços devem limitar consumo em 2027, ameaçando a economia. Projeções indicam possível retração do PIB de até 0,3% no próximo ano.",
-  "fatos": [
-   "Elevada pressão sobre preços reduz poder de compra das famílias.",
-   "Endividamento e juros altos limitam o consumo da população.",
-   "Expectativa de menor geração de empregos para 2027.",
-   "Crescimento da renda deverá ser mais moderado no próximo ano.",
-   "Redução de estímulos fiscais afeta a atividade econômica.",
-   "Restrições ao crédito dificultam o consumo das famílias.",
-   "Instituições financeiras projetam queda de até 0,3% do PIB em 2027.",
-   "IBGE mostrou recuo de 0,4% do PIB no 3º trimestre de 2026.",
-   "Consumo das famílias caiu 0,1% no 3º trimestre de 2026."
-  ],
-  "explicacao": [
-   "Economistas apontam que o aumento dos preços, aliado ao endividamento das famílias e juros elevados, compromete o poder de compra dos brasileiros. Isso deve reduzir o consumo em 2027, impactando a atividade econômica nacional.",
-   "O cenário econômico também é influenciado pela expectativa de menor geração de empregos, crescimento mais lento da renda, fim de estímulos fiscais e restrições ao crédito para as famílias, limitando ainda mais o consumo.",
-   "Embora uma recessão técnica — dois trimestres seguidos de queda do PIB — não seja o cenário mais provável, algumas instituições financeiras preveem uma retração de até 0,3% do PIB para 2027, sinalizando preocupação com o desempenho da economia.",
-   "Recentemente, o IBGE divulgou que no terceiro trimestre de 2026 o PIB brasileiro caiu 0,4% e o consumo das famílias caiu 0,1%, reforçando os sinais de desaceleração econômica observados pelos especialistas."
-  ],
-  "detalhes": [
-   "O estudo se baseia em estimativas enviadas ao Banco Central por instituições financeiras.",
-   "Recessão técnica seria definida por queda do PIB em dois trimestres consecutivos.",
-   "Dados do IBGE são fundamentais para acompanhar o desempenho recente da economia.",
-   "A perda do poder de compra está relacionada à inflação e juros elevados.",
-   "Redução dos estímulos fiscais limita o apoio do governo ao consumo.",
-   "Endividamento das famílias afeta a capacidade de consumir no futuro.",
-   "Restrições ao crédito significam menos acesso a empréstimos e financiamentos."
-  ],
-  "declaracoes": [],
-  "cronologia": [
-   {
-    "quando": "02/12/2026",
-    "oque": "IBGE divulgou queda de 0,4% do PIB e 0,1% no consumo das famílias"
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "PIB",
-    "significado": "Produto interno bruto, soma dos bens e serviços produzidos"
-   },
-   {
-    "termo": "Recessão técnica",
-    "significado": "Queda do PIB por dois trimestres consecutivos"
-   },
-   {
-    "termo": "Estímulos fiscais",
-    "significado": "Medidas do governo para incentivar a economia"
-   }
-  ],
-  "pergunta": "Você acha que o consumo das famílias vai melhorar em 2027?",
-  "tamanhoTexto": 1859,
-  "numeros": [
-   {
-    "valor": "-0,4%",
-    "rotulo": "queda do PIB no 3º trimestre de 2026"
-   },
-   {
-    "valor": "-0,1%",
-    "rotulo": "redução do consumo das famílias no 3º trimestre de 2026"
-   },
-   {
-    "valor": "-0,3%",
-    "rotulo": "projeção máxima de queda do PIB em 2027 por algumas instituições"
-   }
-  ],
-  "comparativo": [],
-  "destaque": "-0,3% PIB projetado",
-  "porQueImporta": "A queda no poder de compra impacta diretamente o consumo, que representa grande parte do PIB. Isso indica menor crescimento econômico, afetando investimentos, empregos e a rentabilidade de empresas que dependem da demanda das famílias.",
-  "impactoMercado": "O cenário de consumo limitado e risco de recessão pode influenciar negativamente setores ligados ao varejo e serviços, enquanto juros elevados e crédito restrito afetam o mercado de crédito e investimentos em geral.",
-  "entenda": "Recessão técnica ocorre quando o PIB cai por dois trimestres seguidos. O PIB mede a soma de bens e serviços produzidos no país, enquanto o consumo das famílias é o gasto delas, que move grande parte da economia.",
-  "observar": "Acompanhe os próximos dados trimestrais do IBGE e comunicados do Banco Central para verificar se a retração da economia se confirma ou melhora em 2027.",
-  "publico": [
-   "Iniciantes",
-   "Investidores",
-   "CLT"
-  ],
-  "angulo": "Essa notícia ajuda a entender como fatores econômicos reais afetam o mercado financeiro e o dia a dia dos investidores e operadores. Compreender esses cenários é essencial para quem quer estudar e atuar no mercado financeiro.",
-  "gancho": "*Risco* de recessão cresce",
-  "ideias": [
-   "Como o endividamento das famílias afeta a economia",
-   "Entenda o que é recessão técnica e seus impactos",
-   "O que esperar do consumo das famílias em 2027"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Economia",
-  "icone": "queda",
-  "fonte": "Times Brasil",
-  "impacto": "medio",
-  "ordem": 3,
-  "status": "nova",
-  "coletadoEm": "2026-12-05T15:26:11-03:00",
-  "url": "https://timesbrasil.com.br/brasil/mercado-ve-aumento-do-risco-de-recessao-com-perda-do-poder-de-compra-das-familias/",
-  "publicadoEm": "2026-12-05T13:40:00-03:00",
-  "data": "2026-12-05",
-  "id": "2026-12-05-03"
- },
- {
-  "titulo": "Ibovespa cai 3,6% na primeira semana de dezembro com dólar em alta",
-  "resumo": "Ibovespa recuou 3,56% na semana até 170.284 pontos, com dólar subindo 3,5% a R$ 5,7084. Incertezas fiscais e dados fracos do PIB influenciaram o mercado.",
-  "fatos": [
-   "Ibovespa caiu 3,56% entre 30/11 e 4/12",
-   "Fechou a semana em 170.284,48 pontos",
-   "Dólar à vista valorizou 3,5% e fechou a R$ 5,7084",
-   "PIB brasileiro recuou 0,4% no 3º trimestre de 2026",
-   "Produto Interno Bruto cresceu 1,1% na comparação anual",
-   "Ministro Luiz Carlos Trabuco assumiu Fazenda",
-   "Governo adiou pacote fiscal para 7 de dezembro",
-   "Apenas seis ações do Ibovespa fecharam em alta na semana",
-   "Expectativa de manutenção da Selic em 13,75% ao ano",
-   "Probabilidade de alta de juros nos EUA caiu de 7,5% para 3,1%"
-  ],
-  "explicacao": [
-   "O Ibovespa iniciou dezembro com queda de 3,56% na primeira semana, fechando aos 170.284,48 pontos. O dólar valorizaram 3,5% frente ao real, chegando a R$ 5,7084 no mesmo período. O movimento reverteu ganhos expressivos de novembro, quando o índice subiu mais de 6%.",
-   "A queda foi motivada por dúvidas sobre o cenário fiscal após a posse do governo Lula 4 e dados econômicos recentes. O PIB brasileiro recuou 0,4% no terceiro trimestre de 2026, indicando desaceleração da economia. Além disso, o adiamento do pacote fiscal ao Congresso criou mais incertezas.",
-   "Esse cenário mostrou que o mercado está cauteloso quanto às reformas e medidas fiscais, apesar do discurso do novo ministro Luiz Carlos Trabuco, que enfatizou responsabilidade fiscal e diálogo com o mercado. A valorização do dólar reforçou a pressão sobre ativos locais.",
-   "Para a próxima semana, destaque para a ‘Super Quarta’, com decisões de juro no Brasil e EUA. Espera-se estabilidade da taxa Selic em 13,75%, enquanto nos EUA há grande probabilidade de alta dos juros pelo Fed, o que pode influenciar a direção do Ibovespa e do dólar."
-  ],
-  "detalhes": [
-   "O Ibovespa sofreu influência negativa em dezembro após rali superior a 6% em novembro",
-   "O governo Lula 4 enfrenta pressão fiscal que gera dúvidas no mercado",
-   "Luiz Carlos Trabuco ressaltou compromisso com responsabilidade fiscal e diálogo com setores financeiros",
-   "Pacote fiscal atrasou após reunião com líderes do Congresso e presidente Lula",
-   "O PIB teve seu primeiro recuo trimestral desde a pandemia",
-   "Dólar valorizado favoreceu ações exportadoras, únicas em alta no Ibovespa",
-   "Decisões sobre juros no Brasil e EUA devem impactar mercados na próxima semana"
-  ],
-  "declaracoes": [
-   {
-    "quem": "Bruna Sene, analista de Renda Variável da Rico",
-    "oque": "A definição de Trabuco trouxe alívio, mas mercado espera medidas fiscais detalhadas"
-   },
-   {
-    "quem": "Luiz Carlos Trabuco, ministro da Fazenda",
-    "oque": "Transmitiu mensagem de continuidade, responsabilidade fiscal e busca diálogo com mercado"
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "1º de dezembro",
-    "oque": "Trabuco participou de almoço na Febraban com mensagem fiscal"
-   },
-   {
-    "quando": "3 de dezembro",
-    "oque": "Secretaria de Comunicação do Planalto negou cogitação de teto para saúde e educação"
-   },
-   {
-    "quando": "7 de dezembro",
-    "oque": "Previsto envio da segunda etapa do pacote fiscal ao Congresso"
-   },
-   {
-    "quando": "9 de dezembro",
-    "oque": "Decisão do Fed sobre juros deve ocorrer na 'Super Quarta'"
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "Ibovespa",
-    "significado": "Índice que mede desempenho das ações mais negociadas na B3"
-   },
-   {
-    "termo": "PIB",
-    "significado": "Produto Interno Bruto, soma dos bens e serviços produzidos"
-   },
-   {
-    "termo": "Selic",
-    "significado": "Taxa básica de juros da economia brasileira"
-   }
-  ],
-  "pergunta": "Como você avalia o impacto das incertezas fiscais no seu investimento?",
-  "tamanhoTexto": 5934,
-  "numeros": [
-   {
-    "valor": "3,56%",
-    "rotulo": "Queda do Ibovespa na primeira semana de dezembro"
-   },
-   {
-    "valor": "170.284,48",
-    "rotulo": "Pontos finais do Ibovespa na última sessão da semana"
-   },
-   {
-    "valor": "3,5%",
-    "rotulo": "Valorização do dólar na semana contra o real"
-   },
-   {
-    "valor": "R$ 5,7084",
-    "rotulo": "Cotação do dólar à vista ao fechar a semana"
-   },
-   {
-    "valor": "-0,4%",
-    "rotulo": "Recuo do PIB no 3º trimestre de 2026"
-   },
-   {
-    "valor": "13,75%",
-    "rotulo": "Taxa Selic esperada para manutenção no Brasil"
-   }
-  ],
-  "comparativo": [
-   {
-    "item": "Ibovespa",
-    "antes": "+6% em novembro",
-    "depois": "-3,56% na primeira semana de dezembro"
-   },
-   {
-    "item": "Probabilidade alta 50 pontos-base Fed",
-    "antes": "7,5%",
-    "depois": "3,1%"
-   }
-  ],
-  "destaque": "3,56% queda do",
-  "porQueImporta": "O desempenho do Ibovespa na primeira semana de dezembro reflete como as incertezas fiscais e dados econômicos impactam o mercado. Investidores e traders devem acompanhar essas influências para entender a volatilidade e ajustar suas análises diante das medidas do governo e decisões de juros internacionais.",
-  "impactoMercado": "A valorização do dólar e a alta da taxa Selic mantida indicam maior custo de crédito e pressão sobre ações locais. O movimento influi em setores exportadores e pode impactar fundos e investidores focados no mercado brasileiro, enquanto decisões externas como a do Fed permeiam o sentimento global.",
-  "entenda": "O Ibovespa é o principal índice de ações da bolsa brasileira, representando o desempenho das empresas listadas. Alterações no cenário fiscal e dados do PIB influenciam a confiança dos investidores, afetando o valor das ações. A taxa Selic é o juro básico e influencia empréstimos, investimentos e a economia em geral.",
-  "observar": "Fique atento às decisões de juros na 'Super Quarta' (9/12) no Brasil e EUA, e ao envio do pacote fiscal ao Congresso em 7/12, que podem alterar o rumo do mercado e a percepção sobre risco econômico.",
-  "publico": [
-   "Iniciantes",
-   "Day traders",
-   "Investidores",
-   "Empresários",
-   "CLT"
-  ],
-  "angulo": "Compreender as variações do Ibovespa e o impacto das decisões fiscais e de juros é essencial para quem quer operar ou investir, conectando notícias atuais a conceitos básicos de economia e mercado.",
-  "gancho": "*Ibovespa* cai, dólar *sobe* e cenário fiscal preocupa",
-  "ideias": [
-   "Entenda a queda do Ibovespa em dezembro",
-   "Dólar em alta: o que isso significa para o investidor?",
-   "Cenário fiscal do governo Lula e o impacto no mercado"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Bolsa",
-  "icone": "queda",
-  "fonte": "Money Times",
-  "impacto": "medio",
-  "ordem": 4,
-  "status": "nova",
-  "coletadoEm": "2026-12-05T15:26:11-03:00",
-  "url": "https://www.moneytimes.com.br/ibovespa-destaques-da-semana-dezembro-26-lils/",
-  "publicadoEm": "2026-12-05T08:30:00-03:00",
-  "data": "2026-12-05",
-  "id": "2026-12-05-04"
- },
- {
-  "titulo": "Ibovespa tem pior semana global e Natura cai 17%, liderando perdas",
-  "resumo": "Ibovespa caiu 6% em dólar e 3,6% em reais na última semana, a pior entre bolsas globais. Natura despencou 17,5%, pressionada por corte de preço-alvo e ambiente desfavorável ao varejo.",
-  "fatos": [
-   "Ibovespa caiu 3,6% em reais na semana, fechando em 170.284,48 pontos.",
-   "Queda de 6% em dólar para o Ibovespa na semana.",
-   "Dólar subiu 2,8% frente ao real no mesmo período.",
-   "Setores mais afetados: varejo, construção civil e locação de veículos.",
-   "Natura (NATU3) despencou 17,5%, liderando perdas do índice.",
-   "Embraer (EMBJ3) avançou 8,9%, melhor desempenho da semana.",
-   "PIB do terceiro trimestre recuou 0,4% em relação ao trimestre anterior.",
-   "Criação líquida de empregos formais em outubro foi 3,3 mil, menor do ano.",
-   "Expectativa dos agentes por aumento de 0,25 ponto percentual na taxa de juros dos EUA pelo Fed.",
-   "FTSE 100 (Reino Unido) subiu 1,8%, Nikkei 225 (Japão) +1,4%, Nasdaq 100 +0,6%."
-  ],
-  "explicacao": [
-   "Nesta semana, o Ibovespa recuou 3,6% em reais, fechando a 170.284 pontos, e 6% em dólar, enfrentando a pior performance entre bolsas globais. O dólar subiu 2,8% frente ao real, ampliando perdas para investidores estrangeiros. A queda reflete dúvidas sobre ajuste fiscal e dados econômicos negativos.",
-   "A falta de respostas claras sobre o ajuste das contas públicas, a desaceleração da economia brasileira e expectativas crescentes de juros pressionaram os ativos locais. Setores ligados ao consumo interno, como varejo, construção e locação de veículos, foram os mais impactados, enquanto exportadoras resistiram melhor devido ao dólar forte.",
-   "Esse cenário indica um ambiente desafiador para o mercado doméstico, especialmente para empresas sensíveis aos juros e à economia interna. Dentre as ações, a Natura teve a maior perda, caindo 17,5% após corte de preço-alvo e observações negativas sobre a concorrência no e-commerce e o contexto do varejo.",
-   "Para o futuro próximo, o mercado aguarda a última reunião do Copom para definição da Selic, dados de inflação e atividade, além do avanço nas discussões do pacote fiscal e decisões nos EUA e China, que podem influenciar o comportamento dos ativos brasileiros."
-  ],
-  "detalhes": [
-   "Ibovespa recuou 3,6% em reais, mas queda foi maior em dólar devido à alta da moeda americana.",
-   "Pressão no Ibovespa vem da falta de medidas claras para o ajuste fiscal do Brasil.",
-   "PIB brasileiro desacelerou no 3º trimestre, com queda na indústria e serviços.",
-   "Dados do Caged mostram menor geração de empregos formais mensal do ano em outubro.",
-   "Setores ligados ao consumo interno foram os mais impactados negativamente na bolsa.",
-   "Natura sofreu impacto extra do corte de preço-alvo pelo Santander, destacando desafios operacionais.",
-   "Investidores ficam atentos à reunião do Copom e dados econômicos da próxima semana."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Santander",
-    "oque": "Corte de preço-alvo para Natura destacou desafios operacionais e aumento da concorrência."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "última semana",
-    "oque": "Ibovespa registrou queda semanal de 3,6% em reais e 6% em dólar."
-   },
-   {
-    "quando": "terceiro trimestre",
-    "oque": "PIB brasileiro recuou 0,4% em relação ao trimestre anterior."
-   },
-   {
-    "quando": "outubro",
-    "oque": "Criação líquida de empregos formais caiu para 3,3 mil, menor do ano."
-   },
-   {
-    "quando": "próxima semana",
-    "oque": "Reunião do Copom definirá a taxa Selic de fim de ano."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "Ibovespa",
-    "significado": "Índice que representa as ações mais negociadas na bolsa brasileira."
-   },
-   {
-    "termo": "Copom",
-    "significado": "Comitê do Banco Central que define a taxa básica de juros."
-   },
-   {
-    "termo": "PIB",
-    "significado": "Produto Interno Bruto, soma de bens e serviços produzidos no país."
-   }
-  ],
-  "pergunta": "Como você vê o impacto da crise fiscal no seu investimento?",
-  "tamanhoTexto": 9051,
-  "numeros": [
-   {
-    "valor": "6%",
-    "rotulo": "queda do Ibovespa em dólar na semana"
-   },
-   {
-    "valor": "3,6%",
-    "rotulo": "queda do Ibovespa em reais na semana"
-   },
-   {
-    "valor": "2,8%",
-    "rotulo": "alta do dólar frente ao real na semana"
-   },
-   {
-    "valor": "17,5%",
-    "rotulo": "queda das ações da Natura na semana"
-   },
-   {
-    "valor": "0,4%",
-    "rotulo": "retração do PIB no 3º trimestre"
-   },
-   {
-    "valor": "3,3 mil",
-    "rotulo": "criação líquida de empregos formais em outubro"
-   }
-  ],
-  "comparativo": [
-   {
-    "item": "Ibovespa em reais",
-    "antes": "nível prévio da semana",
-    "depois": "queda de 3,6% para 170.284,48 pontos"
-   }
-  ],
-  "destaque": "6% queda em",
-  "porQueImporta": "A queda do Ibovespa indica maior aversão a riscos locais, ampliada pelo dólar mais alto, o que afeta estrangeiros e setores internos. Com a economia desacelerando e dúvidas fiscais maiores, investidores precisam acompanhar esse cenário para entender a volatilidade e ajustar estratégias sem buscar ganhos fáceis.",
-  "impactoMercado": "Setores ligados ao consumo e juros sofrem mais, enquanto exportadoras ganham relativa força com o dólar. A alta da moeda e juros futuros pode influenciar custos de empréstimos e retorno esperado, afetando ações e fundos, principalmente os mais sensíveis ao ambiente econômico doméstico.",
-  "entenda": "O Ibovespa é o principal índice da bolsa brasileira, refletindo o desempenho das ações mais negociadas. Quedas indicam pessimismo no mercado, influenciado aqui pelas dúvidas sobre o controle das contas públicas e sinais de fraqueza na economia, o que pode elevar juros e pressiona o real contra o dólar.",
-  "observar": "Fique atento à reunião do Copom, divulgação do IPCA e dados de vendas e serviços, além das definições do pacote fiscal e movimentos do Fed nos EUA, que podem movimentar o mercado brasileiro.",
-  "publico": [
-   "Iniciantes",
-   "Investidores",
-   "Day traders"
-  ],
-  "angulo": "Essa notícia explica de forma clara como o cenário fiscal e econômico local influencia a bolsa, mostrando que é essencial entender dados e políticas para operar melhor e se preparar para mudanças no mercado.",
-  "gancho": "*Ibovespa* e dólar em queda",
-  "ideias": [
-   "Entenda por que o Ibovespa caiu 6% em dólar",
-   "Natura afunda 17%: o que isso significa para o varejo?",
-   "Como a desaceleração econômica brasileira afeta seu investimento"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Bolsa",
-  "icone": "queda",
-  "fonte": "Seu Dinheiro",
-  "impacto": "medio",
-  "ordem": 7,
-  "status": "nova",
-  "coletadoEm": "2026-12-05T15:26:11-03:00",
-  "url": "https://www.seudinheiro.com/2026/bolsa-dolar/ibovespa-cai-6-em-dolar-na-semana-natura-tomba-17-e-lidera-perdas-mlim/",
-  "publicadoEm": "2026-12-05T10:56:00-03:00",
-  "data": "2026-12-05",
-  "id": "2026-12-05-05"
- },
- {
-  "titulo": "Bitcoin cai abaixo de US$ 42 mil por risco de IA à sua segurança",
-  "resumo": "O bitcoin despencou para menos de US$ 42 mil em meio à preocupação de que a inteligência artificial possa quebrar sua criptografia. Especialistas pedem atualizações urgentes para proteger a moeda digital.",
-  "fatos": [
-   "O bitcoin caiu 11,6% na sexta-feira (4) para cerca de US$ 47.452.",
-   "No sábado, o preço recuou para menos de US$ 42 mil, o menor desde fevereiro de 2024.",
-   "O valor de mercado do bitcoin é próximo de US$ 850 bilhões.",
-   "No último mês, o bitcoin acumulou queda de quase 50%.",
-   "NSA alertou que IA representa ameaça significativa à criptografia.",
-   "Criptografia atual do bitcoin usa curvas elípticas.",
-   "Propostas como BIP 361 e Shrincs buscam atualizar a segurança do bitcoin.",
-   "Bitcoin Security Consortium foi criado para financiar pesquisas sobre segurança.",
-   "Última atualização do bitcoin (Taproot) ocorreu em 2021 após anos de debate.",
-   "Some atualizações podem gerar debates conturbados por afetarem moedas antigas de Satoshi Nakamoto."
-  ],
-  "explicacao": [
-   "O bitcoin sofreu uma queda significativa, atingindo seu menor valor em quase três anos, abaixo de US$ 42 mil (cerca de R$ 240 mil), após alertas da NSA sobre riscos à segurança causados pela inteligência artificial. Na sexta (4), chegou a cair 11,6% para cerca de US$ 47.452 e no sábado recuou ainda mais.",
-   "Esse movimento ocorreu após a NSA declarar que avanços recentes em IA representam uma ameaça significativa aos sistemas criptográficos que protegem moedas digitais, incluindo o bitcoin, que usa criptografia de curvas elípticas para garantir transações.",
-   "A criptomoeda é descentralizada e baseada em código aberto, uma característica que facilita sua operação, mas também a torna vulnerável a tecnologias disruptivas como IA e computação quântica. Sem atualizações, especialistas alertam para um risco existencial, podendo inclusive levar à 'morte do bitcoin'.",
-   "Atualmente, desenvolvedores e empresas de cripto trabalham em propostas para migrar o bitcoin para criptografia pós-quântica mais segura, mas há desafios de consenso e implementação que podem levar anos, enquanto a comunidade é pressionada a agir urgentemente."
-  ],
-  "detalhes": [
-   "NSA (Agência Nacional de Segurança dos EUA) alertou recentemente o governo sobre riscos da IA.",
-   "A criptografia de curvas elípticas é base para as chaves públicas e privadas do bitcoin.",
-   "Chaves privadas podem ser vulneráveis se IA conseguir decifrá-las.",
-   "Algumas empresas como Circle, Ethereum e Solana já investem em criptografia pós-quântica.",
-   "No bitcoin, não existe um comando central para tomar decisões de segurança.",
-   "Bitcoin Security Consortium inclui Coinbase, BlackRock e Strategy.",
-   "Pesquisadores e desenvolvedores propõem atualizações em fóruns e conferências da comunidade."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Christian Papathanasiou, especialista em segurança cibernética",
-    "oque": "Sem atualização, o bitcoin sofre ameaça existencial e pode 'morrer'."
-   },
-   {
-    "quem": "Justin Drake, pesquisador de segurança do bitcoin",
-    "oque": "Agora a criptografia pode ser quebrada pela computação comum, não só quântica."
-   },
-   {
-    "quem": "Jihan Wu, presidente-executivo da mineradora Bitdeer",
-    "oque": "Precisamos agir imediatamente; o risco chega antes do esperado."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "quinta-feira (3)",
-    "oque": "Queda de 14% do bitcoin após aviso da NSA."
-   },
-   {
-    "quando": "sexta-feira (4)",
-    "oque": "Queda de 11,6% para US$ 47.452."
-   },
-   {
-    "quando": "sábado",
-    "oque": "Bitcoin cai para menos de US$ 42 mil, menor desde 2024."
-   },
-   {
-    "quando": "2021",
-    "oque": "Última atualização do bitcoin chamada Taproot foi implementada."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "Criptografia de curvas elípticas",
-    "significado": "Método matemático usado para proteger chaves e transações no bitcoin."
-   },
-   {
-    "termo": "Criptografia pós-quântica",
-    "significado": "Algoritmos resistentes a ataques de computadores quânticos e avançados."
-   },
-   {
-    "termo": "Chaves públicas e privadas",
-    "significado": "Códigos que permitem endereço e acesso seguro às moedas digitais."
-   }
-  ],
-  "pergunta": "Como você acha que a inteligência artificial vai impactar o bitcoin?",
-  "tamanhoTexto": 10979,
-  "numeros": [
-   {
-    "valor": "US$ 42 mil",
-    "rotulo": "Menor preço do bitcoin em quase 3 anos"
-   },
-   {
-    "valor": "US$ 850 bilhões",
-    "rotulo": "Valor de mercado aproximado do bitcoin"
-   },
-   {
-    "valor": "11,6%",
-    "rotulo": "Queda de preço na sexta-feira (4)"
-   },
-   {
-    "valor": "14%",
-    "rotulo": "Queda de preço na quinta-feira (3)"
-   },
-   {
-    "valor": "50%",
-    "rotulo": "Queda acumulada do bitcoin no último mês"
-   }
-  ],
-  "comparativo": [],
-  "destaque": "US$ 42 mil",
-  "porQueImporta": "Essa queda e alerta mostram que avanços da inteligência artificial podem impactar a segurança do bitcoin, colocando em risco investimentos e operações que dependem da confiança na criptografia da moeda digital.",
-  "impactoMercado": "A vulnerabilidade da criptografia pode gerar mais volatilidade no preço do bitcoin e abrir espaço para discussões sobre atualizações tecnológicas, afetando mineradores, seguradoras e investidores do setor de criptomoedas.",
-  "entenda": "O bitcoin usa criptografia para garantir a segurança das transações e das chaves privadas dos usuários. Se a inteligência artificial conseguir quebrar essa criptografia, ativos podem ser roubados, e a confiança no mercado pode ruir, por isso atualizações para criptografia pós-quântica são essenciais.",
-  "observar": "Acompanhe debates na comunidade bitcoin sobre atualizações de segurança e próximos lançamentos de BIPs, além de novas análises sobre impacto da IA no mercado de criptomoedas.",
-  "publico": [
-   "Iniciantes",
-   "Day traders",
-   "Investidores"
-  ],
-  "angulo": "A notícia destaca o desafio tecnológico do bitcoin frente à IA, despertando interesse para entender segurança digital e o processo de atualizações na moeda, aproximando o público da cultura e inovação do mercado financeiro.",
-  "gancho": "*Bitcoin* ameaça: queda e risco de *IA*",
-  "ideias": [
-   "Por que o bitcoin caiu tanto com o avanço da IA?",
-   "Entenda a ameaça da inteligência artificial à segurança do bitcoin",
-   "Como o bitcoin pode se proteger contra ameaças de IA e computação quântica"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Cripto",
-  "icone": "cadeado",
-  "fonte": "Folha Mercado",
-  "impacto": "medio",
-  "ordem": 8,
-  "status": "nova",
-  "coletadoEm": "2026-12-05T15:26:11-03:00",
-  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/bitcoin-despenca-abaixo-de-us-42-mil-em-meio-a-temor-de-que-ia-possa-comprometer-sua-seguranca.shtml",
-  "publicadoEm": "2026-12-05T13:00:00-03:00",
-  "data": "2026-12-05",
-  "id": "2026-12-05-06"
- },
- {
-  "titulo": "Binance cria fundo de US$ 10 mi e reforça segurança contra ameaça quântica",
-  "resumo": "Binance investirá US$ 10 milhões para mitigar riscos da computação quântica em criptomoedas. Empresa fará ajustes preventivos nas carteiras frias e não vê necessidade de movimentação imediata de ativos.",
-  "fatos": [
-   "Binance declarou não haver evidências públicas de máquinas quânticas quebrarem algoritmos do Bitcoin ou Ethereum.",
-   "Computadores quânticos atuais ainda estão longe de ameaçar criptomoedas.",
-   "Usuários da Binance não precisam movimentar seus ativos imediatamente.",
-   "Carteiras frias serão ajustadas gradualmente para novos endereços com chaves públicas inéditas na blockchain.",
-   "Programa pós-quântico da Binance terá aporte inicial de ao menos US$ 10 milhões.",
-   "Beneficiários do fundo serão escolhidos por comitê independente com auditoria anual externa.",
-   "Medidas foram anunciadas em 5 de abril, após EUA defenderem acelerar segurança digital.",
-   "Binance pretende complementar iniciativas como as da Fundação Ethereum.",
-   "São previstas análises técnicas, substituição de algoritmos, transferência de chaves e adaptação de carteiras."
-  ],
-  "explicacao": [
-   "A Binance anunciou em 5 de abril que está adotando medidas para proteger seus ativos digitais contra possíveis ameaças futuras da computação quântica. A empresa ressaltou que atualmente não existem evidências que CPUs quânticas quebrem a criptografia do Bitcoin ou Ethereum.",
-   "Essa iniciativa preventiva ocorre após os EUA defenderem acelerar a modernização da segurança digital, motivada pelos avanços na inteligência artificial e computação quântica, que levantam dúvidas sobre a segurança dos algoritmos criptográficos atuais.",
-   "Para garantir segurança a longo prazo, a Binance fará ajustes em suas carteiras frias, transferindo ativos para novos endereços cujas chaves públicas nunca estiveram na blockchain, ao longo de várias etapas, como parte do processo de migração pós-quântica.",
-   "Além disso, a empresa criou um fundo inicial de pelo menos US$ 10 milhões para financiar pesquisas e suporte técnico em criptografia pós-quântica, com beneficiários escolhidos por comitê independente e auditoria anual, convidando parceiros do setor a colaborarem."
-  ],
-  "detalhes": [
-   "As carteiras frias armazenam ativos digitais offline para maior segurança.",
-   "Novos endereços usados nunca terão suas chaves públicas aparecido antes na blockchain.",
-   "Fundo de US$ 10 milhões é para financiar pesquisas e desenvolvimento técnico pós-quântico.",
-   "Comitê independente definirá projetos apoiados, garantindo transparência ao processo.",
-   "Auditoria anual verificará uso dos recursos e resultados das iniciativas.",
-   "Medida preventiva visa garantir segurança a longo prazo, mesmo sem ameaça atual.",
-   "Binance convida parceiros do setor a participarem da migração pós-quântica."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Binance",
-    "oque": "Computação quântica não representa ameaça imediata às criptomoedas."
-   },
-   {
-    "quem": "Binance",
-    "oque": "A migração pós-quântica é um esforço de longo prazo que envolve todo o sistema."
-   },
-   {
-    "quem": "Binance",
-    "oque": "Transparência é parte essencial do processo para segurança futura."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "5 de abril de 2024",
-    "oque": "Binance anuncia medidas preventivas e cria fundo de US$ 10 milhões."
-   },
-   {
-    "quando": "dias antes de 5 de abril",
-    "oque": "Governo dos EUA defende acelerar modernização da segurança digital."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "Carteira fria",
-    "significado": "Dispositivo que armazena criptomoedas offline para maior segurança."
-   },
-   {
-    "termo": "Computação quântica",
-    "significado": "Tecnologia que utiliza qubits para processar informações de forma diferente do computador comum."
-   },
-   {
-    "termo": "Migração pós-quântica",
-    "significado": "Atualização dos sistemas de segurança para resistir a ataques quânticos futuros."
-   }
-  ],
-  "pergunta": "Você já sabia dessa ameaça da computação quântica para criptomoedas?",
-  "tamanhoTexto": 5036,
-  "numeros": [
-   {
-    "valor": "US$ 10 milhões",
-    "rotulo": "investimento inicial no programa pós-quântico"
-   },
-   {
-    "valor": "5 de abril de 2024",
-    "rotulo": "data do comunicado da Binance"
-   }
-  ],
-  "comparativo": [],
-  "destaque": "US$ 10 milhões",
-  "porQueImporta": "Essa notícia é relevante para investidores e traders pois antecipa adaptações necessárias para proteger criptomoedas frente a futuras tecnologias como a computação quântica, impactando a segurança dos ativos digitais no longo prazo.",
-  "impactoMercado": "A Binance reforçar a segurança e criar fundos para pesquisa pós-quântica pode aumentar a confiança no mercado cripto e influenciar a adoção de novas práticas de segurança, com possíveis efeitos em carteiras, protocolos e em investidores cautelosos.",
-  "entenda": "Computação quântica é uma tecnologia que pode, no futuro, quebrar os códigos criptográficos usados para proteger criptomoedas. Carteiras frias guardam moedas offline para evitar ataques. A migração pós-quântica adapta essas proteções para resistir a esses avanços.",
-  "observar": "Fique atento a atualizações do programa pós-quântico da Binance e anúncios de resultados da auditoria anual, além de novas recomendações sobre movimentação de ativos.",
-  "publico": [
-   "Iniciantes",
-   "Day traders",
-   "Investidores"
-  ],
-  "angulo": "Explicamos como a Binance se antecipa a um risco tecnológico futuro e o que isso significa para proteger seus ativos digitais, conectando novidades do mercado digital à educação financeira.",
-  "gancho": "Segurança *cripto* e ameaça *quântica*",
-  "ideias": [
-   "O que é computação quântica e por que importa para criptomoedas?",
-   "Binance e a segurança das carteiras frias: como funciona na prática",
-   "Fundo de US$ 10 milhões para inovação em segurança cripto: o que esperar?"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Cripto",
-  "icone": "cadeado",
-  "fonte": "BP Money",
-  "impacto": "medio",
-  "ordem": 9,
-  "status": "nova",
-  "coletadoEm": "2026-12-05T15:26:11-03:00",
-  "url": "https://bpmoney.com.br/mercado/cripto/binance-medidas-ciberseguranca-computacao-quantica/",
-  "publicadoEm": "2026-12-05T12:30:00-03:00",
-  "data": "2026-12-05",
-  "id": "2026-12-05-07"
- },
- {
-  "titulo": "Isack Hadjar conquista primeira pole na F1 em Abu Dhabi",
-  "resumo": "Isack Hadjar, da Red Bull, garantiu sua primeira pole position no GP de Abu Dhabi. Max Verstappen, seu companheiro, ficou em quarto lugar na classificação realizada em 5 de dezembro de 2026.",
-  "fatos": [
-   "Isack Hadjar tem 22 anos e é piloto da Red Bull.",
-   "Hadjar conquistou a primeira pole position da carreira em Abu Dhabi.",
-   "Data da classificação: 5 de dezembro de 2026.",
-   "Hadjar superou Kimi Antonelli e George Russell, da Mercedes.",
-   "Max Verstappen, companheiro de equipe de Hadjar, terminou em quarto.",
-   "Lando Norris, campeão de 2025, teve o sétimo tempo e decepcionou.",
-   "McLaren está empatada em pontos com Red Bull no campeonato de construtores.",
-   "Rafael Câmara foi 18º na classificação e eliminado no Q1.",
-   "Gabriel Bortoleto abandonou no Q2 por falha mecânica e largará em 16º.",
-   "Circuito da prova: Yas Marina, Abu Dhabi."
-  ],
-  "explicacao": [
-   "No dia 5 de dezembro de 2026, Isack Hadjar fez a melhor volta na classificação do Grande Prêmio de Abu Dhabi e conquistou sua primeira pole position na Fórmula 1. Com 22 anos, o piloto francês da Red Bull superou rivais da Mercedes e seus próprios companheiros de equipe.",
-   "Hadjar superou os pilotos da Mercedes Kimi Antonelli, que já é campeão mundial, e George Russell. Seu colega de equipe, Max Verstappen, ficou em quarto lugar. A classificação foi realizada no circuito de Yas Marina e colocou Hadjar em ótima posição para tentar sua primeira vitória na categoria.",
-   "O britânico Lando Norris, campeão mundial de 2025, liderava treinos livres, mas teve desempenho abaixo do esperado na classificação, ficando apenas com o sétimo melhor tempo. Isso prejudica a McLaren, que empata em pontos com a Red Bull no campeonato de construtores.",
-   "Dois brasileiros participaram: Rafael Câmara, da Haas, ficou em 18º e foi eliminado ainda no Q1. Gabriel Bortoleto, da Audi, abandonou a classificação no Q2 por falha mecânica e largará em 16º. O sábado em Abu Dhabi definiu posições importantes para a corrida final da temporada."
-  ],
-  "detalhes": [
-   "Classificação realizada no sábado, 5 de dezembro de 2026.",
-   "Hadjar é o 11º piloto francês a conquistar pole na F1.",
-   "Kimi Antonelli, italiano, é já campeão mundial.",
-   "Lando Norris liderou treinos livres, mas caiu na classificação.",
-   "Oscar Piastri, companheiro de Norris, ficou à frente dele na classificação.",
-   "Lewis Hamilton, da Ferrari, também superou Norris na classificação.",
-   "Top 10 ainda inclui Charles Leclerc e dois pilotos da Racing Bull."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Isack Hadjar, piloto da Red Bull",
-    "oque": "Sentimento positivo ao melhorar com o carro e alegria pela pole na última etapa do ano"
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "5 de dezembro de 2026",
-    "oque": "Classificação para o GP de Abu Dhabi com Hadjar em pole"
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "Pole position",
-    "significado": "Melhor tempo no qualifying, vale largar na frente na corrida"
-   },
-   {
-    "termo": "Classificação (qualifying)",
-    "significado": "Sessão para definir ordem de largada da corrida"
-   },
-   {
-    "termo": "Campeonato de construtores",
-    "significado": "Classificação das equipes na temporada de F1"
-   }
-  ],
-  "pergunta": "Quem você acha que vai vencer a corrida em Abu Dhabi depois dessa pole histórica?",
-  "tamanhoTexto": 2857,
-  "numeros": [
-   {
-    "valor": "22",
-    "rotulo": "idade de Isack Hadjar"
-   },
-   {
-    "valor": "11º",
-    "rotulo": "piloto francês a conquistar pole na F1"
-   },
-   {
-    "valor": "18º",
-    "rotulo": "posição de Rafael Câmara na classificação"
-   },
-   {
-    "valor": "16º",
-    "rotulo": "posição de largada de Gabriel Bortoleto após falha"
-   },
-   {
-    "valor": "7º",
-    "rotulo": "posição de Lando Norris na classificação"
-   },
-   {
-    "valor": "4º",
-    "rotulo": "posição de Max Verstappen na classificação"
-   }
-  ],
-  "comparativo": [
-   {
-    "item": "Lando Norris",
-    "antes": "liderava treinos livres",
-    "depois": "ficou em 7º na classificação"
-   }
-  ],
-  "destaque": "primeira pole position",
-  "porQueImporta": "A primeira pole position de um piloto jovem como Hadjar é um marco na carreira, mostrando evolução e potencial de competitividade na F1. Isso mexe com as expectativas para a corrida final, influenciando estratégias e atenção do mercado para o futuro da categoria.",
-  "impactoMercado": "O desempenho da Red Bull com Hadjar na pole e Verstappen em boa posição reforça a força da equipe no campeonato. A decepção da McLaren pode alterar as apostas na corrida por posições no campeonato de construtores e pilotos, afetando interesses e patrocinadores.",
-  "entenda": "Pole position é o melhor tempo entre os pilotos na classificação, que define quem largará na frente da corrida. Conquistar a pole é importante porque oferece vantagem estratégica e simboliza alto desempenho, essencial para bons resultados na Fórmula 1.",
-  "observar": "A corrida de Abu Dhabi será decisiva para pilotos e equipes. Vale acompanhar estratégias que podem mudar com a largada e o desempenho dos brasileiros Rafael Câmara e Gabriel Bortoleto.",
-  "publico": [
-   "Iniciantes",
-   "Investidores",
-   "Day traders",
-   "Empresários"
-  ],
-  "angulo": "A notícia torna interessante ver como um jovem piloto quebra a ordem esperada e impacta o campeonato, despertando curiosidade sobre o mercado de patrocínios e resultados esportivos.",
-  "gancho": "Primeira *pole* de *Hadjar* em Abu Dhabi",
-  "ideias": [
-   "Primeira pole de Isack Hadjar: o que isso significa?",
-   "Impacto da pole de Hadjar no campeonato de construtores",
-   "Brasileiros no GP de Abu Dhabi: desempenho e posições"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Empresas",
-  "icone": "foguete",
-  "fonte": "Exame",
-  "impacto": "medio",
-  "ordem": 14,
-  "status": "nova",
-  "coletadoEm": "2026-12-05T15:26:11-03:00",
-  "url": "https://exame.com/esporte/isack-hadjar-conquista-a-primeira-pole-da-carreira-no-gp-de-abu-dhabi/",
-  "publicadoEm": "2026-12-05T11:06:37-03:00",
-  "data": "2026-12-05",
-  "id": "2026-12-05-09"
  }
 ]
