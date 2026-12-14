@@ -1,5 +1,675 @@
 [
  {
+  "titulo": "Empresas brasileiras enfrentam R$ 550 bi em dívidas a vencer até 2028",
+  "resumo": "Segundo a Fitch Ratings, dívida a vencer em 2027-28 atinge R$ 550 bilhões, com juros altos afetando crédito.",
+  "fatos": [
+   "Dívida total a vencer em 2027 e 2028 chega a R$ 550 bilhões segundo Fitch Ratings.",
+   "Em 2027, a dívida a refinanciar é estimada em R$ 210 bilhões.",
+   "Levantamento da plataforma Vitrify aponta R$ 253 bilhões em debêntures a vencer ou amortizar nos próximos dois anos.",
+   "Para cada companhia que teve nota de crédito elevada em 2026, 2,5 foram rebaixadas.",
+   "Selic deve continuar em dois dígitos no horizonte previsto e impacta o custo do crédito.",
+   "Debêntures registram queda de 25% em emissões de janeiro a outubro de 2026, conforme dados da Anbima.",
+   "Emissão externa de títulos manteve-se estável com US$ 22 bilhões até agosto, puxada por operações do Tesouro.",
+   "Grupo Simpar concentra R$ 7,1 bilhões em debêntures a vencer nos próximos dois anos.",
+   "CSN vendeu sua unidade de cimento por R$ 12,7 bilhões para grupo chinês em novembro.",
+   "Cosan vendeu participação na Rumo Logística por R$ 3,4 bilhões também para grupo chinês."
+  ],
+  "explicacao": [
+   "Empresas brasileiras terão que refinanciar R$ 550 bilhões em dívidas que vencem em 2027 e 2028, com base em um levantamento da Fitch Ratings envolvendo 300 companhias. Em 2027, o montante chega a R$ 210 bilhões, entre debêntures, bonds e linhas bancárias.",
+   "O refinanciamento ocorrerá em um cenário desfavorável, com juros altos, Selic em dois dígitos, desaceleração econômica e pressões inflacionárias decorrentes da alta do dólar. Isso torna o mercado de crédito mais restrito e cauteloso, dificultando acesso para empresas mais endividadas.",
+   "O efeito é maior para companhias com finanças debilitadas, enquanto as mais sólidas ainda conseguem captar crédito, porém pagando spreads maiores. Há concentração de crédito nas maiores e menos endividadas, indicando maior seletividade do mercado.",
+   "No horizonte, destaca-se que os vencimentos de debêntures somam R$ 210 bilhões em 2029, aumentando o desafio para rolagem das dívidas. Empresas têm buscado vender ativos para obter caixa e refinanciar compromissos, enquanto o crédito corporativo segue pressionado pelos juros elevados."
+  ],
+  "detalhes": [
+   "Dados da Fitch baseiam-se em análise de um grupo de 300 empresas brasileiras.",
+   "Incluem dívidas em debêntures, bonds no exterior e linhas bancárias de capital de giro.",
+   "Mercado está mais seletivo para empréstimos, preferindo empresas com finanças saudáveis.",
+   "Recuperações judiciais recentes expuseram dificuldades de grupos como Braskem, Raízen e Pão de Açúcar.",
+   "Spread médio das debêntures tem variado conforme percepção de risco; exemplo Localiza pagou CDI+0,65% em outubro.",
+   "Juros elevados são determinantes para o custo, mesmo com spreads mais baixos para boas pagadoras.",
+   "Venda de ativos tem sido uma estratégia para aumentar liquidez e evitar inadimplência."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Renato Donatti, diretor da Fitch",
+    "oque": "O mercado está extremamente cauteloso e seletivo na emissão e rolagem de dívida."
+   },
+   {
+    "quem": "Ulisses Nehme, CEO da Sparta",
+    "oque": "Para emissores com bom balanço, o mercado continua aberto com bons spreads."
+   },
+   {
+    "quem": "Alexandre Muller, sócio-fundador da Leto Capital",
+    "oque": "Selic alta não quebra empresa grande; problemas são de decisões ruins ou fraudes."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "início de 2022",
+    "oque": "Selic passou a operar em dois dígitos."
+   },
+   {
+    "quando": "março de 2026",
+    "oque": "Spreads de crédito dispararam após calotes de grandes empresas."
+   },
+   {
+    "quando": "janeiro a outubro de 2026",
+    "oque": "Emissões de debêntures caíram 25% no mercado local."
+   },
+   {
+    "quando": "novembro de 2026",
+    "oque": "Venda da unidade de cimento da CSN por R$ 12,7 bilhões."
+   },
+   {
+    "quando": "referente a 2027 e 2028",
+    "oque": "Vencimento de R$ 550 bilhões em dívidas nas empresas brasileiras."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Debênture",
+    "significado": "Título de dívida emitido por empresas para captar recursos no mercado."
+   },
+   {
+    "termo": "Spread",
+    "significado": "Taxa paga acima da taxa básica (CDI ou IPCA) para empréstimo."
+   },
+   {
+    "termo": "Selic",
+    "significado": "Taxa básica de juros da economia brasileira."
+   }
+  ],
+  "pergunta": "Como você acha que juros altos impactam a capacidade das empresas refinanciarem suas dívidas?",
+  "tamanhoTexto": 13483,
+  "numeros": [
+   {
+    "valor": "R$ 550 bilhões",
+    "rotulo": "Dívidas corporativas a vencer em 2027 e 2028"
+   },
+   {
+    "valor": "R$ 210 bilhões",
+    "rotulo": "Dívidas a vencer só em 2027"
+   },
+   {
+    "valor": "R$ 253 bilhões",
+    "rotulo": "Debêntures a vencer ou amortizar em 2 anos"
+   },
+   {
+    "valor": "25%",
+    "rotulo": "Queda nas emissões de debêntures em 2026"
+   },
+   {
+    "valor": "R$ 7,1 bilhões",
+    "rotulo": "Dívida do Grupo Simpar a vencer"
+   },
+   {
+    "valor": "R$ 12,7 bilhões",
+    "rotulo": "Venda de unidade de cimento da CSN"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "R$ 550 bilhões",
+  "porQueImporta": "Essa situação expõe o risco financeiro das empresas diante do cenário de juros altos e crédito restrito, impactando a capacidade de rolagem das dívidas e pressão sobre a economia e o mercado financeiro. Para investidores e operadores, entender esse contexto é essencial para avaliar riscos setoriais e o ambiente de crédito.",
+  "impactoMercado": "A pressão para rolagem de dívidas pode afetar a liquidez e o custo do crédito, beneficiando empresas sólidas e penalizando as mais frágeis. Setores como logística e industrial, expostos a dívidas elevadas, podem enfrentar ajustes. A demanda por ativos conservadores e o aumento dos spreads podem influenciar negociações no mercado de capitais.",
+  "entenda": "Refinanciamento, ou rolagem, é a operação por meio da qual empresas renovam suas dívidas que estão vencendo, emitindo novos títulos ou negociando prazos. Adversidades como juros altos e cautela dos investidores tornam esse processo mais caro e seletivo, principalmente para quem está mais endividado ou com finanças frágeis.",
+  "observar": "Fique atento ao comportamento da Selic, às próximas emissões de debêntures e dados do Boletim Focus para entender o ambiente de juros e crédito. Monitorar notícias sobre recuperações judiciais e vendas de ativos pode indicar o cenário das empresas endividadas.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders",
+   "Empresários",
+   "CLT"
+  ],
+  "angulo": "Essa notícia permite explicar como o cenário de juros e dívida influencia o mercado corporativo, mostrando desafios para empresas e oportunidades para quem quer entender crédito e mercado de capitais, tema essencial na faculdade de mercado financeiro.",
+  "gancho": "*Dívidas* corporativas e *juros* altos",
+  "ideias": [
+   "O que é refinanciamento e por que juros impactam empresas",
+   "Como a Selic em dois dígitos dificulta crédito corporativo",
+   "Principais setores e empresas na rota de vencimento de dívidas"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Economia",
+  "icone": "cadeado",
+  "fonte": "Folha Mercado",
+  "impacto": "alto",
+  "ordem": 1,
+  "status": "nova",
+  "coletadoEm": "2026-12-14T02:54:42-03:00",
+  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/com-r-550-bilhoes-em-dividas-a-vencer-ate-2028-empresas-enfrentarao-credito-mais-caro-e-restrito.shtml",
+  "publicadoEm": "2026-12-13T23:00:00-03:00",
+  "data": "2026-12-13",
+  "id": "2026-12-14-01"
+ },
+ {
+  "titulo": "Japão testa depósitos tokenizados com 41 bancos para acelerar liquidações",
+  "resumo": "Banco do Japão lidera projeto-piloto com 41 bancos para tokenizar depósitos e testar transferências. Operação plena começa em janeiro com uso de blockchain para facilitar pagamentos instantâneos.",
+  "fatos": [
+   "Projeto-piloto conta com a participação de 41 bancos japoneses.",
+   "Operação plena do sistema está prevista para janeiro de 2027.",
+   "Tecnologia blockchain será usada para tokenizar depósitos bancários.",
+   "GMO Aozora Net Bank hospedará contas de tokens para os bancos participantes.",
+   "O sistema permitirá transferências entre correntistas na forma de tokens.",
+   "Tokenização permite que pagamento acompanhe eletronicamente a confirmação do recebimento de bens.",
+   "Banco do Japão quer evitar formatos diferentes entre bancos para manter fluidez.",
+   "Presidente do BoJ, Kazuo Ueda, anunciou experimentos com moeda de banco central tokenizada.",
+   "Governo japonês criou conselho público-privado para promover finanças 'on-chain'.",
+   "No Japão, a liquidação de ações ocorre em dois dias e de títulos públicos em um dia."
+  ],
+  "explicacao": [
+   "O Banco do Japão, junto a 41 bancos comerciais, iniciou um projeto-piloto para tokenizar parte dos depósitos bancários utilizando tecnologia blockchain. A expectativa é que o sistema entre em operação plena em janeiro de 2027, facilitando transferências interbancárias via tokens.",
+   "Essa iniciativa responde à demanda por liquidações financeiras mais rápidas, alinhadas à era de transações 24 horas. A ideia é que transferências e pagamentos ocorram simultaneamente, reduzindo riscos de atrasos e aumentando a estabilidade financeira para empresas.",
+   "A tokenização possibilita vincular transferências de bens e dinheiro, acelerando pagamentos conforme confirmação eletrônica do recebimento de produtos. Essa melhoria pode tornar o mercado japonês mais competitivo em um cenário global onde liquidações digitais ganham espaço.",
+   "Para que o sistema funcione de forma integrada, o Banco do Japão busca padronizar formatos, evitando fragmentação que dificulte transferências. Em paralelo, o governo criou um conselho público-privado para definir um roteiro que deve ser divulgado em janeiro."
+  ],
+  "detalhes": [
+   "Quem: Banco do Japão e 41 bancos comerciais japoneses.",
+   "Quando: projeto-piloto começa em janeiro de 2027.",
+   "Como: uso de tecnologia blockchain para tokenizar depósitos e facilitar transferências.",
+   "Onde: sistema hospedado pelo GMO Aozora Net Bank.",
+   "Contexto: Japão busca acelerar liquidações financeiras em meio a avanço global da tokenização.",
+   "Comparação: liquidações japonêsas são mais lentas que o ideal para o mercado atual.",
+   "Meta: criar infraestrutura padronizada para liquidações instantâneas e seguras."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Sakae Hamasaki, diretor executivo da DCP",
+    "oque": "Projeto-piloto é o primeiro passo para incentivar depósitos tokenizados."
+   },
+   {
+    "quem": "Kazuo Ueda, presidente do Banco do Japão",
+    "oque": "BoJ conduzirá experimentos técnicos com moeda tokenizada em contas correntes."
+   },
+   {
+    "quem": "Alto funcionário do Banco do Japão",
+    "oque": "Vamos começar pequeno e aumentar gradualmente o volume das transações."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "março de 2026",
+    "oque": "Kazuo Ueda anuncia experimentos com moeda tokenizada do banco central."
+   },
+   {
+    "quando": "setembro de 2026",
+    "oque": "Governo japonês cria conselho público-privado para finanças 'on-chain'."
+   },
+   {
+    "quando": "janeiro de 2027",
+    "oque": "Início da operação plena do projeto-piloto de depósitos tokenizados."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Tokenização",
+    "significado": "Conversão de ativos em unidades digitais gerenciadas por blockchain."
+   },
+   {
+    "termo": "Blockchain",
+    "significado": "Tecnologia que registra transações em blocos seguros e descentralizados."
+   },
+   {
+    "termo": "Liquidação",
+    "significado": "Confirmação final e pagamento de uma transação financeira."
+   }
+  ],
+  "pergunta": "Como você acredita que a tokenização pode mudar a forma de fazer transferências bancárias?",
+  "tamanhoTexto": 4282,
+  "numeros": [
+   {
+    "valor": "41",
+    "rotulo": "bancos japoneses no projeto-piloto"
+   },
+   {
+    "valor": "janeiro de 2027",
+    "rotulo": "data prevista para operação plena"
+   },
+   {
+    "valor": "US$ 40 bilhões",
+    "rotulo": "volume global tokenizado em ativos financeiros"
+   },
+   {
+    "valor": "2 dias",
+    "rotulo": "tempo de liquidação de ações no Japão"
+   },
+   {
+    "valor": "1 dia",
+    "rotulo": "tempo de liquidação de títulos públicos japoneses"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "41 bancos no",
+  "porQueImporta": "A iniciativa do Banco do Japão para tokenizar depósitos é crucial para modernizar o sistema financeiro e acompanhar a velocidade de transações 24/7. Isso reduz riscos de atrasos e traz mais segurança e rapidez nas liquidações, pontos importantes para investidores e empresas que dependem de agilidade financeira.",
+  "impactoMercado": "A tokenização deve melhorar a infraestrutura de pagamentos e transferências no Japão, potencialmente atraindo mais investidores ao reduzir riscos e prazos das liquidações. Setores ligados a importação, exportação e mercado financeiro podem se beneficiar com processos mais simples e com maior estabilidade.",
+  "entenda": "Tokenização de depósitos é transformar o dinheiro guardado nos bancos em unidades digitais chamadas tokens, que são negociadas e transferidas via blockchain. Isso permite pagamentos mais rápidos e automáticos, conectando a compra de bens ao pagamento de forma segura e instantânea.",
+  "observar": "Fique atento à divulgação do roteiro público-privado em janeiro, que detalhará os próximos passos para expansão da tokenização no país.",
+  "publico": [
+   "Investidores",
+   "Day traders",
+   "Iniciantes"
+  ],
+  "angulo": "Explicar como o uso da tokenização para depósitos bancários no Japão mostra a evolução tecnológica do sistema financeiro, preparando os seguidores para entender as transformações do mercado.",
+  "gancho": "*Tokenização* muda transferências bancárias",
+  "ideias": [
+   "O que é tokenização e por que o Japão aposta nela?",
+   "Como a blockchain acelera transferências entre bancos no Japão?",
+   "O que muda para investidores com depósitos tokenizados?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Economia",
+  "icone": "grafico",
+  "fonte": "Valor Econômico",
+  "impacto": "medio",
+  "ordem": 2,
+  "status": "nova",
+  "coletadoEm": "2026-12-14T02:54:42-03:00",
+  "url": "https://valor.globo.com/financas/noticia/2026/12/14/japo-testa-depsitos-tokenizados-com-41-bancos-para-acelerar-liquidaes.ghtml",
+  "publicadoEm": "2026-12-14T01:47:06-03:00",
+  "data": "2026-12-14",
+  "id": "2026-12-14-02"
+ },
+ {
+  "titulo": "Confiança das grandes indústrias do Japão sobe pelo 7º trimestre, puxada por IA",
+  "resumo": "O índice de confiança das grandes indústrias japonesas subiu para 27 pontos no terceiro trimestre consecutivo, impulsionado pela forte demanda em setores ligados à inteligência artificial.",
+  "fatos": [
+   "Índice de difusão das grandes indústrias subiu para 27 pontos em outubro a dezembro.",
+   "Trata-se do 7º trimestre consecutivo de alta.",
+   "Índice anterior era 24 pontos.",
+   "Mediana das projeções do mercado era 26 pontos.",
+   "Setores de IA, como semicondutores, apresentaram demanda forte.",
+   "Próxima reunião de política monetária do BoJ será em 17 e 18 de dezembro.",
+   "Índice das grandes empresas não industriais subiu de 35 para 36 pontos.",
+   "Preços altos de energia e tensão EUA-Irã elevam custos.",
+   "Iene mais fraco ajudou a melhorar o sentimento empresarial.",
+   "Bolsas globais enfrentam pressão, mas demanda por IA permanece sólida."
+  ],
+  "explicacao": [
+   "A pesquisa trimestral Tankan do Banco do Japão, divulgada em 14 de dezembro de 2026, mostrou que a confiança dos grandes fabricantes japoneses melhorou pelo sétimo trimestre consecutivo, com o índice de difusão atingindo 27 pontos, acima dos 24 no período anterior.",
+   "A alta foi puxada principalmente pela robusta demanda em setores ligados à inteligência artificial, como data centers e semicondutores, mesmo diante de preços elevados de energia e custos crescentes de insumos que impactam a indústria.",
+   "Esse índice, que é um termômetro importante da economia japonesa, influencia decisões de política monetária e fortalece argumentos para uma possível terceira alta dos juros pelo Banco do Japão na reunião marcada para 17 e 18 de dezembro de 2026.",
+   "Para as grandes empresas não industriais, o índice também melhorou, passando de 35 para 36 pontos, mas permanece um cenário mais frágil devido a custos elevados e consumo enfraquecido pela inflação."
+  ],
+  "detalhes": [
+   "Pesquisa Tankan é realizada trimestralmente pelo Banco do Japão.",
+   "Índice de difusão é calculado subtraindo pessimismo do otimismo nas perspectivas de negócios.",
+   "O aumento do índice demonstra a confiança crescente na economia japonesa.",
+   "Mesmo com custos elevados, setores ligados à tecnologia crescem.",
+   "A pesquisa influencia decisões do BoJ sobre política de juros.",
+   "A reunião do BoJ em dezembro pode levar a uma terceira alta dos juros no ano.",
+   "Tensões geopolíticas, como entre EUA e Irã, impactam preços do petróleo."
+  ],
+  "declaracoes": [
+   {
+    "quem": "analistas do mercado",
+    "oque": "a demanda real por IA continua forte, sustentando a confiança dos setores relacionados"
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "14 de dezembro de 2026",
+    "oque": "divulgação da pesquisa Tankan pelo Banco do Japão"
+   },
+   {
+    "quando": "17 e 18 de dezembro de",
+    "oque": "próxima reunião de política monetária do Banco do Japão"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Índice de difusão",
+    "significado": "Medida que subtrai percentual de pessimismo do de otimismo entre empresas"
+   },
+   {
+    "termo": "Pesquisa Tankan",
+    "significado": "Levantamento trimestral do Banco do Japão sobre confiança empresarial"
+   },
+   {
+    "termo": "Setores ligados à IA",
+    "significado": "Indústrias como semicondutores e data centers que usam inteligência artificial"
+   }
+  ],
+  "pergunta": "Você já conhecia o impacto da IA na confiança das indústrias japonesas?",
+  "tamanhoTexto": 2372,
+  "numeros": [
+   {
+    "valor": "27",
+    "rotulo": "índice de difusão das grandes indústrias no último trimestre"
+   },
+   {
+    "valor": "24",
+    "rotulo": "índice do trimestre anterior"
+   },
+   {
+    "valor": "36",
+    "rotulo": "índice das grandes empresas não industriais no último trimestre"
+   },
+   {
+    "valor": "35",
+    "rotulo": "índice das grandes empresas não industriais no trimestre anterior"
+   },
+   {
+    "valor": "7",
+    "rotulo": "quantidade de trimestres consecutivos de alta da confiança"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "Índice de difusão das grandes indústrias",
+    "antes": "24 pontos",
+    "depois": "27 pontos"
+   },
+   {
+    "item": "Índice das grandes empresas não industriais",
+    "antes": "35 pontos",
+    "depois": "36 pontos"
+   }
+  ],
+  "destaque": "27 pontos",
+  "porQueImporta": "Essa melhora na confiança indica que grandes indústrias do Japão estão num momento positivo, impulsionadas pela inovação em IA, o que pode afetar decisões de investimento e políticas econômicas do país, influenciando o cenário mundial e os mercados globais.",
+  "impactoMercado": "O fortalecimento da confiança industrial japonesa, principalmente em tecnologia e IA, pode favorecer setores ligados a semicondutores e data centers, além de pressionar o Banco do Japão a aumentar juros, o que impacta câmbio, bolsas e juros futuros internacionais.",
+  "entenda": "A pesquisa Tankan mede a confiança das indústrias japonesas em suas perspectivas de negócios, ajudando a prever a saúde econômica do país e orientar as decisões do Banco do Japão sobre juros e política monetária.",
+  "observar": "Acompanhe a reunião do Banco do Japão em 17 e 18 de dezembro; dados e decisões podem mudar expectativas de juros e afetar o mercado global.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders"
+  ],
+  "angulo": "Essa notícia mostra como a tecnologia em IA influencia a confiança econômica e a política monetária, aproximando o investidor de conceitos econômicos e do que a faculdade Trader School Wendell Guimarães oferece.",
+  "gancho": "*Confiança* das indústrias e *IA* em alta",
+  "ideias": [
+   "Como a IA impulsiona a confiança industrial no Japão",
+   "O que a pesquisa Tankan revela sobre a economia japonesa",
+   "Banco do Japão e as decisões de juros em 2026"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Economia",
+  "icone": "grafico",
+  "fonte": "Valor Econômico",
+  "impacto": "medio",
+  "ordem": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-14T02:54:42-03:00",
+  "url": "https://valor.globo.com/financas/noticia/2026/12/13/confiana-de-grandes-indstrias-do-japo-sobe-pelo-7-trimestre-puxada-pela-ia.ghtml",
+  "publicadoEm": "2026-12-13T22:05:45-03:00",
+  "data": "2026-12-13",
+  "id": "2026-12-14-03"
+ },
+ {
+  "titulo": "Fundo ativista processa ex-executivos da Nidec por US$ 2,7 bilhões",
+  "resumo": "O Oasis Management entrou com ação derivada de acionistas contra o fundador e dois ex-executivos da Nidec, pedindo indenização de US$ 2,74 bilhões por prejuízos e fraudes contábeis.",
+  "fatos": [
+   "A ação foi protocolada no Tribunal Distrital de Kyoto em 27 de outubro.",
+   "O valor pedido de indenização é de cerca de 441,6 bilhões de ienes (US$ 2,74 bilhões).",
+   "Réus são o fundador Shigenobu Nagamori, o ex-presidente Hiroshi Kobe e a ex-conselheira Takako Sakai.",
+   "Oasis Management possui mais de 9% das ações da Nidec.",
+   "O maior componente do pedido, 243,4 bilhões de ienes, refere-se a dividendos pagos ilegalmente.",
+   "São pedidos também 150 bilhões de ienes por danos à reputação e 30,5 bilhões de ienes por despesas com investigações.",
+   "Nidec planeja processar outros nove ex-executivos separadamente por danos.",
+   "Relatório apontou prejuízo de cerca de 27,6 bilhões de ienes por violações de nove executivos.",
+   "A PwC Japan ainda emite abstenções de opinião sobre as demonstrações financeiras da Nidec."
+  ],
+  "explicacao": [
+   "O fundo ativista Oasis Management, com sede em Hong Kong, ajuizou em 27 de outubro uma ação derivada no Tribunal Distrital de Kyoto contra três ex-executivos da fabricante japonesa de motores Nidec.",
+   "A ação pede cerca de 441,6 bilhões de ienes (US$ 2,74 bilhões) de indenização por prejuízos causados por falhas na supervisão e controle interno, centrando responsabilidade no fundador Shigenobu Nagamori e outros dois ex-executivos.",
+   "O processo destaca dividendos pagos acima dos valores legais, danos à reputação e custos de investigação, apontando para um escândalo de fraude contábil e a concentração excessiva de poder do fundador na empresa.",
+   "Enquanto a Nidec ainda não comentou oficialmente e segue lidando com auditorias pendentes, espera-se que o caso evolua, impactando a governança corporativa e demais processos judiciais envolvendo os executivos."
+  ],
+  "detalhes": [
+   "A Nidec é fabricante japonesa de motores envolvida em crise por fraude contábil.",
+   "A Nidec não comentou a ação judicial até o momento.",
+   "A ação derivada permite que acionistas processem administradores em nome da empresa.",
+   "A petição alega concentração total de poder no fundador, anulando controles internos.",
+   "Os dividendos contestados foram pagos acima do permitido pela Lei das Sociedades Empresariais do Japão.",
+   "O fundo Oasis declarou que o valor do processo pode aumentar durante o andamento do caso.",
+   "O comitê que investigou a empresa não identificou irregularidades entre conselheiros externos."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Seth Fischer, diretor de investimentos da Oasis Management",
+    "oque": "É importante responsabilizar os ex-executivos pela quantia pesada que a Nidec deve recuperar."
+   },
+   {
+    "quem": "Seth Fischer, diretor de investimentos da Oasis Management",
+    "oque": "Nagamori e Kobe sabiam ou deveriam saber dos problemas, assumindo responsabilidade principal."
+   },
+   {
+    "quem": "Seth Fischer, diretor de investimentos da Oasis Management",
+    "oque": "Takako Sakai tinha obrigação de investigar erros como membro do comitê de auditoria."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "27 de outubro de 2026",
+    "oque": "Fundo Oasis ajuizou ação derivada contra ex-executivos da Nidec."
+   },
+   {
+    "quando": "Outubro de 2026",
+    "oque": "Relatório de comitê avaliou prejuízos e responsabilidades dos executivos."
+   },
+   {
+    "quando": "12 de dezembro de 2026",
+    "oque": "Notícia da ação foi divulgada pelo Nikkei Asia."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Ação derivada de acionistas",
+    "significado": "Processo judicial movido por acionistas em nome da empresa contra executivos."
+   },
+   {
+    "termo": "Dividendos ilegais",
+    "significado": "Distribuição maior que o permitido por lei aos acionistas."
+   },
+   {
+    "termo": "Controle interno",
+    "significado": "Conjunto de processos para garantir integridade das operações e finanças."
+   }
+  ],
+  "pergunta": "Como você avalia o impacto de falhas de governança em grandes empresas?",
+  "tamanhoTexto": 3694,
+  "numeros": [
+   {
+    "valor": "441,6 bilhões de ienes",
+    "rotulo": "Valor total da indenização pedida na ação"
+   },
+   {
+    "valor": "US$ 2,74 bilhões",
+    "rotulo": "Equivalente em dólares da indenização pedida"
+   },
+   {
+    "valor": "9%",
+    "rotulo": "Percentual de ações da Nidec possuído pela Oasis"
+   },
+   {
+    "valor": "243,4 bilhões de ienes",
+    "rotulo": "Dividendos ilegais pagos acima do valor permitido"
+   },
+   {
+    "valor": "150 bilhões de ienes",
+    "rotulo": "Danos à reputação da empresa"
+   },
+   {
+    "valor": "30,5 bilhões de ienes",
+    "rotulo": "Despesas com investigações e custos"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "US$ 2,74 bilhões",
+  "porQueImporta": "Essa ação mostra como investidores ativistas podem buscar responsabilizar administradores por falhas de governança e prejuízos, reforçando a importância da transparência e controle interno para preservar valor da empresa e proteger acionistas.",
+  "impactoMercado": "O processo pode aumentar a pressão sobre a governança da Nidec e afetar a confiança do mercado na empresa e em ações de companhias com problemas internos, especialmente onde há dúvidas sobre a confiabilidade das demonstrações financeiras.",
+  "entenda": "A ação derivada de acionistas permite que investidores processem executivos em nome da empresa para recuperar recursos perdidos por má gestão ou fraudes, com o objetivo de proteger o patrimônio societário e reforçar o controle interno.",
+  "observar": "Fique atento à evolução do processo judicial e novos relatórios financeiros da Nidec, além de comunicados oficiais sobre processos contra executivos da empresa.",
+  "publico": [
+   "Investidores",
+   "Iniciantes",
+   "Day traders"
+  ],
+  "angulo": "Entenda como erros de governança e fraudes podem gerar processos bilionários e afetar investidores, mostrando a importância de conhecer mecanismos de controle e transparência no mercado.",
+  "gancho": "*Governança* e *responsabilidade* na Nidec",
+  "ideias": [
+   "O que é uma ação derivada de acionistas?",
+   "Como a concentração de poder afeta empresas no mercado financeiro?",
+   "Impactos de fraudes contábeis para investidores"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Empresas",
+  "icone": "escudo",
+  "fonte": "Valor Econômico",
+  "impacto": "medio",
+  "ordem": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-14T02:54:42-03:00",
+  "url": "https://valor.globo.com/empresas/noticia/2026/12/14/ex-executivos-da-nidec-so-alvo-de-ao-de-us-27-bilhes-de-investidor-ativista.ghtml",
+  "publicadoEm": "2026-12-14T01:49:09-03:00",
+  "data": "2026-12-14",
+  "id": "2026-12-14-04"
+ },
+ {
+  "titulo": "Pedágio Digital cresce após volta de multas em free flow no Brasil",
+  "resumo": "Pedágio Digital, joint venture da Motiva e EcoRodovias, viu base de clientes subir 25% após fim da suspensão de multas. A cobertura de free flow deve chegar a 80% dos pórticos até o fim de 2026.",
+  "fatos": [
+   "Pedágio Digital é uma joint venture entre Motiva (ex-CCR) e EcoRodovias.",
+   "Suspensão das multas durou 200 dias, terminando em 16 de novembro de 2026.",
+   "Base de clientes pagantes aumentou mais de 25% nos últimos três meses (set, out, nov) comparado a junho-agosto.",
+   "Cobertura atual dos pórticos free flow é de 74%, com meta de 80% até o fim do ano.",
+   "Plataforma abrange 11 estados brasileiros, incluindo SP, RJ e MG.",
+   "Cinco concessionárias já aderiram: EcoRodovias, Motiva, CNL, Tamoios e Elovias.",
+   "Volume financeiro na plataforma cresceu 81% em um ano.",
+   "Pix é usado em 97% das transações na plataforma.",
+   "Tempo médio para quitar débitos é de 21 dias.",
+   "Após o Réveillon 2025/2026, aumentou 44% o volume de pagamentos."
+  ],
+  "explicacao": [
+   "A Pedágio Digital, criada pela Motiva e EcoRodovias, registrou aumento na base de clientes pagantes após o término da suspensão de multas em pedágios free flow, vigente até 16 de novembro de 2026.",
+   "A suspensão de multas, iniciada em abril e durando 200 dias, foi motivada pelos desafios técnicos enfrentados na implantação do free flow e pela dificuldade dos motoristas em identificar e pagar as passagens.",
+   "Além do fim da suspensão, a criação da carteira digital para pagamento automático e campanhas publicitárias digitais e out-of-home impulsionaram o crescimento da plataforma, que já cobre 11 estados e cinco concessionárias.",
+   "A companhia projeta alcançar 80% dos pórticos free flow até o fim de 2026 e estima processar cerca de R$ 1 bilhão em passagens no próximo ano, com o Pix representando 97% das transações."
+  ],
+  "detalhes": [
+   "A empresa não revela o número absoluto de usuários atualmente.",
+   "Suspensão das multas foi anunciada pelo ministro dos Transportes, George Santoro.",
+   "Carteira digital lançada em outubro permite saldo e pagamento automático.",
+   "Campanhas publicitárias focaram em mídia digital e outdoors em praças de pedágio.",
+   "Pedágio Digital foi criada no fim de 2025.",
+   "Parceria com Eletromidia explora publicidade em rodovias importantes como a Dutra.",
+   "Principais concorrentes são Movvia, Sem Parar, Veloe e ConnectCar."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Rodrigo Zambon, CEO da Pedágio Digital",
+    "oque": "A base de clientes cresceu mais de 25% após fim da suspensão de multas e com a carteira digital."
+   },
+   {
+    "quem": "Rodrigo Zambon, CEO da Pedágio Digital",
+    "oque": "O sucesso se deve à interoperabilidade da plataforma entre todas as concessionárias."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "Abril de 2026",
+    "oque": "Ministro anuncia suspensão das multas por 200 dias."
+   },
+   {
+    "quando": "16 de novembro de 2026",
+    "oque": "Suspensão das multas termina, retomando multas para inadimplentes."
+   },
+   {
+    "quando": "Outubro de 2026",
+    "oque": "Lançamento da carteira digital para pagamento automático."
+   },
+   {
+    "quando": "Fim de 2025",
+    "oque": "Criação da Pedágio Digital."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Free flow",
+    "significado": "Modelo de pedágio eletrônico sem necessidade de parar o veículo"
+   },
+   {
+    "termo": "Carteira digital",
+    "significado": "Aplicativo que armazena saldo para pagamentos automáticos"
+   },
+   {
+    "termo": "Pix",
+    "significado": "Sistema brasileiro de transferência e pagamento instantâneo"
+   }
+  ],
+  "pergunta": "Você já usou pedágio free flow? Como foi sua experiência?",
+  "tamanhoTexto": 4863,
+  "numeros": [
+   {
+    "valor": "74%",
+    "rotulo": "cobertura atual dos pórticos free flow no país"
+   },
+   {
+    "valor": "80%",
+    "rotulo": "meta de cobertura dos pórticos free flow no fim de 2026"
+   },
+   {
+    "valor": "25%",
+    "rotulo": "crescimento da base de clientes pagantes em três meses"
+   },
+   {
+    "valor": "R$ 1 bilhão",
+    "rotulo": "previsão de volume financeiro processado em 2027"
+   },
+   {
+    "valor": "11",
+    "rotulo": "estados com rodovias na plataforma"
+   },
+   {
+    "valor": "5",
+    "rotulo": "concessionárias integradas na plataforma"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "25%",
+  "porQueImporta": "O aumento de clientes da Pedágio Digital mostra como mudanças regulatórias e inovações tecnológicas impactam o uso de pedágios free flow. Investidores e operadores devem entender a evolução da infraestrutura digital e adesão a sistemas interoperáveis no setor de transporte rodoviário.",
+  "impactoMercado": "O crescimento da Pedágio Digital pode influenciar receitas das concessionárias envolvidas e movimentar o mercado de pagamentos eletrônicos. Setores ligados a infraestrutura e tecnologia de transportes tendem a observar aumentos nas transações e na adoção de meios digitais como Pix e carteiras digitais.",
+  "entenda": "O free flow é um sistema de pedágio eletrônico sem barreiras que cobra o motorista pela passagem automaticamente. A cobrança é feita via pórticos com sensores e leitores, facilitando o trânsito. A suspensão das multas acontece para ajustar sistemas e instruir usuários, mas seu fim pode aumentar a regularização dos pagamentos.",
+  "observar": "Acompanhe novembro e dezembro de 2026 para evolução da base de clientes e cobertura dos pórticos. Também fique atento ao volume financeiro processado em 2027 e eventuais novas medidas regulatórias no setor de free flow.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders"
+  ],
+  "angulo": "Explique como a inovação em pedágios eletrônicos e o fim da suspensão das multas afetam a digitalização do setor e a relação entre investidores e tecnologias com impacto real na mobilidade.",
+  "gancho": "*Free flow* impulsiona pagamentos digitais",
+  "ideias": [
+   "Como funciona o pedágio free flow e seu impacto no trânsito",
+   "Fim da suspensão das multas: o que muda para motoristas e investidores",
+   "Carteira digital de pedágio: inovação para pagamentos automáticos"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Produtos",
+  "icone": "moeda",
+  "fonte": "Folha Mercado",
+  "impacto": "medio",
+  "ordem": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-14T02:54:42-03:00",
+  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/infraestrutura/2026/12/empresa-de-pagamento-de-free-flow-ve-base-de-clientes-aumentar-apos-fim-de-suspensao-de-multas.shtml",
+  "publicadoEm": "2026-12-13T23:00:00-03:00",
+  "data": "2026-12-13",
+  "id": "2026-12-14-05"
+ },
+ {
   "titulo": "Ibovespa cai 7,4% em dezembro diante de juros e ajuste fiscal",
   "resumo": "Ibovespa fechou em 165.174,38 pontos após queda de 7,4% desde novembro. Mercado aguarda ata do Copom e avaliação do pacote fiscal para movimentos finais do ano.",
   "fatos": [
@@ -14941,1019 +15611,5 @@
   "publicadoEm": "2026-12-07T19:41:57-03:00",
   "data": "2026-12-07",
   "id": "2026-12-07-03"
- },
- {
-  "titulo": "Copom decide Selic e IPCA de novembro sai nesta semana",
-  "resumo": "Na última Super Quarta de 2026, Copom define a Selic em 9 de dezembro; IPCA e IBC-Br saem na sexta, dia 11.",
-  "fatos": [
-   "Copom define a taxa Selic em 9 de dezembro, às 18h30.",
-   "Selic está atualmente em 13,75% ao ano.",
-   "IPCA de novembro e IBC-Br de outubro serão divulgados em 11 de dezembro, sexta-feira.",
-   "Federal Reserve anuncia decisão sobre taxa de juros e projeções no dia 9.",
-   "CPI dos EUA de novembro sai no dia 10 de dezembro.",
-   "Indicadores econômicos da China são esperados para 8 de dezembro, terça-feira.",
-   "Exportações da indústria brasileira cresceram 12,3%, segundo a matéria.",
-   "B3 e Ministério da Fazenda avançam em estudos para mercado de carbono com duração prevista de dois anos.",
-   "Alta do combustível de aviação acumulou 70% até outubro de 2026.",
-   "Venda de casas usadas e dados de emprego dos EUA também estão na agenda."
-  ],
-  "explicacao": [
-   "Nesta semana entre 6 e 11 de dezembro, destaca-se a Super Quarta, com o Copom definindo a taxa Selic atual de 13,75% ao ano na quarta-feira, dia 9, às 18h30. O Federal Reserve dos EUA também anuncia decisões na mesma data.",
-   "Além da Selic, na sexta-feira, dia 11, serão divulgados o IPCA de novembro e o IBC-Br de outubro, indicadores importantes para acompanhar a inflação e a atividade econômica no Brasil.",
-   "Nos EUA, além da decisão do Fed sobre juros, saem dados do CPI de novembro, projeções econômicas e discursos de autoridades, enquanto na China, indicadores econômicos importantes serão conhecidos na terça, dia 8.",
-   "Esse conjunto de dados e decisões influencia o mercado financeiro nacional e global, apoiando investidores na atualização de expectativas para juros, inflação e crescimento, o que é essencial para quem opera ou investe."
-  ],
-  "detalhes": [
-   "A decisão do Copom ocorre às 18h30 no dia 9 de dezembro.",
-   "IPCA indica a inflação oficial no Brasil, importante para entender o custo de vida e ajustes de juros.",
-   "IBC-Br é um indicador aproximado da atividade econômica brasileira.",
-   "Data do CPI dos EUA é dia 10, refletindo a inflação ao consumidor norte-americano.",
-   "O Fed divulga novas projeções no mesmo dia do Copom: 9 de dezembro.",
-   "Exportações da indústria tiveram crescimento importante e trazem desafios para 2027.",
-   "Estudos para mercado de carbono devem durar dois anos, ligados à B3 e Fazenda."
-  ],
-  "declaracoes": [],
-  "cronologia": [
-   {
-    "quando": "2026-12-08",
-    "oque": "Saem indicadores econômicos da China."
-   },
-   {
-    "quando": "2026-12-09",
-    "oque": "Copom define a taxa Selic e Fed anuncia decisões de juros."
-   },
-   {
-    "quando": "2026-12-10",
-    "oque": "Divulgação do CPI dos EUA de novembro."
-   },
-   {
-    "quando": "2026-12-11",
-    "oque": "Saem IPCA de novembro e IBC-Br de outubro no Brasil."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "Copom",
-    "significado": "Comitê responsável por definir a taxa básica de juros (Selic)."
-   },
-   {
-    "termo": "Selic",
-    "significado": "Taxa básica de juros usada como referência na economia brasileira."
-   },
-   {
-    "termo": "IPCA",
-    "significado": "Índice que mede a inflação oficial do Brasil."
-   }
-  ],
-  "pergunta": "Como você acha que a definição da Selic impacta seus investimentos?",
-  "tamanhoTexto": 4100,
-  "numeros": [
-   {
-    "valor": "13,75%",
-    "rotulo": "Selic atual definida pelo Copom"
-   },
-   {
-    "valor": "9",
-    "rotulo": "Data da decisão da Selic em dezembro"
-   },
-   {
-    "valor": "11",
-    "rotulo": "Data da divulgação do IPCA e IBC-Br"
-   },
-   {
-    "valor": "12,3%",
-    "rotulo": "Crescimento das exportações da indústria brasileira"
-   },
-   {
-    "valor": "70%",
-    "rotulo": "Alta do querosene de aviação até outubro de 2026"
-   },
-   {
-    "valor": "2",
-    "rotulo": "Anos previstos para estudos do mercado de carbono"
-   }
-  ],
-  "comparativo": [],
-  "destaque": "13,75% da Selic",
-  "porQueImporta": "A definição da Selic é fundamental para o custo do dinheiro no Brasil, impactando crédito, investimentos e preços na economia. Enquanto o IPCA revela a inflação, importante para reajustes e decisões financeiras. Juntos, esses indicadores guiam a estratégia de investidores e traders no curto e médio prazo.",
-  "impactoMercado": "Decisões do Copom e dados de inflação influenciam juros futuros, mercado de renda fixa e ações. Anúncios do Fed afetam o dólar e ativos internacionais. Indicadores como IBC-Br ajudam a entender o ritmo da economia, ajustando as expectativas dos investidores sobre crescimento e risco.",
-  "entenda": "A Selic é a taxa básica de juros que influencia todos os empréstimos e investimentos no país. O IPCA mede a inflação oficial, ou seja, o aumento médio dos preços no varejo. O IBC-Br é um indicador mensal que aponta a atividade econômica do Brasil, algo parecido com o PIB, só que mais rápido.",
-  "observar": "Acompanhe a decisão da Selic na quarta (9), seguida pela divulgação do IPCA e do IBC-Br na sexta (11). Nos EUA, o CPI sai na quinta (10), e o Fed faz coletiva na quarta. Dados chineses importantes saem na terça (8).",
-  "publico": [
-   "Iniciantes",
-   "Day traders",
-   "Investidores"
-  ],
-  "angulo": "Entender a Super Quarta e os principais indicadores da semana ajuda a desvendar como juros, inflação e atividade econômica afetam diretamente suas operações e decisões financeiras no mercado brasileiro e global.",
-  "gancho": "*Super Quarta* e *Selic* em foco",
-  "ideias": [
-   "O que esperar da decisão do Copom nesta semana?",
-   "Entenda o impacto do IPCA no seu bolso em novembro",
-   "Super Quarta: como os juros influenciam o mercado financeiro"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Agenda",
-  "icone": "relogio",
-  "fonte": "BP Money",
-  "impacto": "medio",
-  "ordem": 1,
-  "status": "nova",
-  "coletadoEm": "2026-12-06T23:53:11-03:00",
-  "url": "https://bpmoney.com.br/economia/ultima-super-quarta-2026-copom-fed-ipca-agenda-semana/",
-  "publicadoEm": "2026-12-06T18:00:00-03:00",
-  "data": "2026-12-06",
-  "id": "2026-12-06-08"
- },
- {
-  "titulo": "Mais de 70% dos autônomos sem CNPJ planejam se formalizar em 12 meses",
-  "resumo": "Pesquisa da GetNinjas mostra que 72% dos autônomos sem CNPJ pretendem abrir empresa no próximo ano. Setor de limpeza lidera informalidade com 73% sem registro formal.",
-  "fatos": [
-   "72% dos autônomos sem CNPJ consideram se formalizar em até um ano",
-   "51% dos profissionais ainda atuam sem CNPJ",
-   "39% já estão registrados como MEIs",
-   "73% dos profissionais de limpeza e diaristas trabalham sem CNPJ",
-   "Pesquisa foi feita online entre 22/10 e 13/12",
-   "GetNinjas tem mais de 6 milhões de profissionais cadastrados",
-   "A plataforma oferece mais de 500 tipos de serviços",
-   "Formalização permite emissão de notas fiscais e acesso a benefícios previdenciários para MEIs"
-  ],
-  "explicacao": [
-   "Entre 22 de outubro e 13 de dezembro, a plataforma GetNinjas realizou uma pesquisa online com autônomos brasileiros cadastrados. O levantamento revelou que 51% dos entrevistados ainda atuam sem CNPJ e 39% são microempreendedores individuais (MEIs).",
-   "O interesse pela formalização é grande: 72% dos profissionais que não têm empresa aberta afirmaram que pretendem ou consideram se formalizar nos próximos 12 meses. A informalidade é ainda maior em serviços de limpeza e diaristas, onde 73% trabalham sem CNPJ.",
-   "A formalização dá a esses profissionais a capacidade de emitir notas fiscais e atender clientes corporativos, além de garantir benefícios previdenciários para os MEIs, desde que cumpram as regras. Isso pode ajudar a estruturar melhor suas atividades e ampliar oportunidades.",
-   "Segundo Pedro Nazareth, CEO da GetNinjas, a plataforma busca conectar esses profissionais a mais oportunidades de trabalho para que possam crescer no mercado. A pesquisa não divulgou a quantidade exata de entrevistados, mas a base da plataforma tem mais de 6 milhões de profissionais."
-  ],
-  "detalhes": [
-   "Pesquisa realizada pela plataforma GetNinjas",
-   "Levantamento feito entre 22 de outubro e 13 de dezembro de 2026",
-   "51% dos entrevistados atuam ainda sem CNPJ formalizado",
-   "39% dos pesquisados são microempreendedores individuais (MEIs)",
-   "73% de profissionais de limpeza atuam informalmente, sem CNPJ",
-   "Formalização permite negociar com clientes corporativos e emitir nota fiscal",
-   "A pesquisa não informou o número total de entrevistados"
-  ],
-  "declaracoes": [
-   {
-    "quem": "Pedro Nazareth, CEO da GetNinjas",
-    "oque": "72% dos profissionais sem CNPJ querem se formalizar para ampliar sua atuação no mercado"
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "22 de outubro a 13 de",
-    "oque": "Pesquisa realizada pela GetNinjas com autônomos brasileiros"
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "CNPJ",
-    "significado": "Cadastro Nacional da Pessoa Jurídica, identificação fiscal de empresas no Brasil"
-   },
-   {
-    "termo": "MEI",
-    "significado": "Microempreendedor Individual, regime simplificado para pequenos negócios"
-   },
-   {
-    "termo": "Informalidade",
-    "significado": "Atuação profissional sem registro formal nem CNPJ"
-   }
-  ],
-  "pergunta": "Você conhece alguém que pretende se formalizar como MEI neste ano?",
-  "tamanhoTexto": 5294,
-  "numeros": [
-   {
-    "valor": "72%",
-    "rotulo": "autônomos sem CNPJ que pensam em se formalizar"
-   },
-   {
-    "valor": "51%",
-    "rotulo": "autônomos que atuam sem CNPJ"
-   },
-   {
-    "valor": "39%",
-    "rotulo": "autônomos registrados como MEIs"
-   },
-   {
-    "valor": "73%",
-    "rotulo": "profissionais de limpeza e diaristas que trabalham sem CNPJ"
-   },
-   {
-    "valor": "6 milhões",
-    "rotulo": "profissionais cadastrados na plataforma GetNinjas"
-   }
-  ],
-  "comparativo": [],
-  "destaque": "72%",
-  "porQueImporta": "A intenção majoritária de autônomos sem CNPJ se formalizarem revela uma movimentação importante para a organização e segurança jurídica destes profissionais, impactando seu acesso a benefícios e a ampliação do mercado atendido.",
-  "impactoMercado": "Essa tendência pode impulsionar o crescimento de micro e pequenas empresas, aumentar a emissão de notas fiscais e favorecer setores que atendem a MEIs, além de fortalecer a formalização e tributação no país.",
-  "entenda": "Ser MEI significa ser microempreendedor individual com CNPJ próprio, podendo emitir notas fiscais e ter acesso a benefícios previdenciários. Formalizar um negócio ajuda na profissionalização e permite maiores oportunidades no mercado.",
-  "observar": "Acompanhe dados futuros sobre formalização de autônomos e possíveis mudanças na legislação que podem tornar esse processo mais acessível.",
-  "publico": [
-   "Iniciantes",
-   "Investidores",
-   "Empresários",
-   "CLT"
-  ],
-  "angulo": "Mostramos como a formalização impacta a vida dos autônomos e reforçamos a importância de entender o mercado para crescer na área, incentivando o aprendizado financeiro e empresarial.",
-  "gancho": "*Formalização* e *mercado* em foco",
-  "ideias": [
-   "Por que mais autônomos querem se formalizar?",
-   "Vantagens e desafios de ser MEI",
-   "Impacto da formalização no mercado de trabalho autônomo"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Comportamento do investidor",
-  "icone": "grafico",
-  "fonte": "Folha Mercado",
-  "impacto": "medio",
-  "ordem": 1,
-  "status": "nova",
-  "coletadoEm": "2026-12-06T23:53:11-03:00",
-  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/mais-de-70-dos-autonomos-sem-cnpj-consideram-se-formalizar-em-ate-um-ano-diz-levantamento.shtml",
-  "publicadoEm": "2026-12-06T19:00:00-03:00",
-  "data": "2026-12-06",
-  "id": "2026-12-06-09"
- },
- {
-  "tipo": "sinal",
-  "slug": "bank-of-japan-decision-in-december-20260918",
-  "titulo": "Mercado de previsões vê 98.7% de chance de aumento de 25 bps pelo Banco do Japão.",
-  "resumo": "A alta probabilidade sugere um movimento significativo na política monetária do Japão.",
-  "probs": [
-   {
-    "opcao": "Aumento de 25 bps",
-    "prob": 98.7
-   },
-   {
-    "opcao": "Aumento de 50+ bps",
-    "prob": 0.9
-   },
-   {
-    "opcao": "Sem mudança",
-    "prob": 0.6
-   },
-   {
-    "opcao": "Diminuição de 50+ bps",
-    "prob": 0.1
-   }
-  ],
-  "prazo": "2026-12-18",
-  "volume24h": "US$ 38 mil",
-  "fatos": [
-   "Aumento de 25 bps: 98,7%",
-   "Aumento de 50+ bps: 0,9%",
-   "Sem mudança: 0,6%",
-   "Diminuição de 50+ bps: 0,1%"
-  ],
-  "numeros": [
-   {
-    "valor": "98,7%",
-    "rotulo": "Aumento de 25 bps"
-   },
-   {
-    "valor": "0,9%",
-    "rotulo": "Aumento de 50+ bps"
-   },
-   {
-    "valor": "0,6%",
-    "rotulo": "Sem mudança"
-   },
-   {
-    "valor": "0,1%",
-    "rotulo": "Diminuição de 50+ bps"
-   }
-  ],
-  "destaque": "98,7%",
-  "gancho": "Possível *aumento* do *Banco do Japão*",
-  "entenda": "Mudanças nas taxas do Banco do Japão têm impacto nas moedas e nos mercados globais devido à relevância da economia japonesa.",
-  "categoria": "Previsões",
-  "icone": "alvo",
-  "impacto": "medio",
-  "ordem": 50,
-  "fonte": "Polymarket (mercado de previsões)",
-  "url": "https://polymarket.com/event/bank-of-japan-decision-in-december-20260918",
-  "publicadoEm": "2026-12-06T23:53:11-03:00",
-  "horaEstimada": true,
-  "coletadoEm": "2026-12-06T23:53:11-03:00",
-  "data": "2026-12-06",
-  "status": "nova",
-  "id": "2026-12-06-p2"
- },
- {
-  "titulo": "Trabuco anuncia PEC fiscal e conselho para ajuste das contas públicas",
-  "resumo": "Ministro da Fazenda Luiz Carlos Trabuco apresenta PEC que limita gastos e cria conselho fiscal para controlar a dívida pública.",
-  "fatos": [
-   "Anúncio da PEC marcado para 7 de dezembro de 2026.",
-   "Gatilho que limita expansão real de gastos públicos a abaixo de 2% se dívida pública cresce.",
-   "Proibição de novas vinculações orçamentárias até 2030.",
-   "Criação de conselho de governança fiscal com Executivo, Legislativo e Judiciário.",
-   "Redução de 30% no custeio administrativo, fundos eleitoral e partidário.",
-   "Revisão de gastos com benefícios previdenciários e Benefício de Prestação Continuada (BPC).",
-   "Medidas para reduzir gastos com precatórios, com impacto aproximado de R$ 100 bilhões ao ano.",
-   "Plano Moretti, projeto de lei aprovado no Congresso, complementa as medidas fiscais.",
-   "Trabuco participou intensamente das discussões desde o início da transição após eleições."
-  ],
-  "explicacao": [
-   "O futuro ministro da Fazenda, Luiz Carlos Trabuco, anunciou para o dia 7 de dezembro de 2026 a Proposta de Emenda à Constituição (PEC) que visa ajustar as contas públicas brasileiras. A medida principal é um gatilho que limita a expansão real dos gastos públicos a menos de 2%, caso a dívida cresça.",
-   "Essa iniciativa busca conter o aumento crescente da dívida pública, proibindo novas vinculações orçamentárias até 2030 e implementando uma 'correia de transmissão' para controlar as despesas. Trabuco também propõe a criação de um conselho fiscal integrado pelos três Poderes para debater a situação fiscal do país.",
-   "A PEC prevê cortes significativos, como redução de 30% no custeio administrativo e nos fundos eleitoral e partidário, além de revisar gastos previdenciários e com precatórios, e reduzir benefícios tributários. O objetivo é garantir equilíbrio fiscal e transmitir confiança ao mercado financeiro.",
-   "Para o futuro, o ministro entende a importância da convergência entre as políticas fiscal e monetária, sugerindo que a Fazenda entregue 'fatos fiscais' para permitir uma possível queda dos juros pelo Banco Central, após a avaliação técnica e autônoma da autoridade monetária."
-  ],
-  "detalhes": [
-   "Luiz Carlos Trabuco é o futuro ministro da Fazenda, escolhido pelo presidente Lula.",
-   "O gatilho fiscal age como uma 'correia de transmissão' para controlar as despesas do governo.",
-   "O conselho de governança fiscal reunirá membros dos três Poderes para debate frequente das finanças públicas.",
-   "A PEC não altera os pisos constitucionais da saúde e educação, mas prevê 'desvinculação interna' via controle de gastos.",
-   "Reduções propostas incluem emendas parlamentares, comissões e benefícios tributários.",
-   "Medidas levam em conta o atual cenário de desaceleração do PIB e juros altos.",
-   "O objetivo é criar um ambiente fiscal que permita queda futura dos juros pelo Banco Central."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Luiz Carlos Trabuco, futuro ministro da Fazenda",
-    "oque": "Enfatiza que a PEC tem potência fiscal, mas não esgota as soluções para o equilíbrio da dívida pública."
-   },
-   {
-    "quem": "Luiz Carlos Trabuco, futuro ministro da Fazenda",
-    "oque": "Demonstra entusiasmo pela criação do conselho fiscal envolvendo Executivo, Legislativo e Judiciário."
-   },
-   {
-    "quem": "Luiz Carlos Trabuco, futuro ministro da Fazenda",
-    "oque": "Defende a harmonia entre políticas fiscal e monetária para permitir redução dos juros."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "Semana anterior ao anúncio",
-    "oque": "Trabuco iniciou participação em discussões internas da equipe econômica."
-   },
-   {
-    "quando": "7 de dezembro de 2026",
-    "oque": "Data prevista para o anúncio oficial da PEC de ajuste fiscal."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "PEC",
-    "significado": "Proposta de Emenda à Constituição que altera regras fiscais."
-   },
-   {
-    "termo": "Gatilho fiscal",
-    "significado": "Mecanismo que limita gastos governamentais quando dívida sobe."
-   },
-   {
-    "termo": "Precatórios",
-    "significado": "Dívidas judiciais que o governo deve pagar."
-   }
-  ],
-  "pergunta": "Você entende como o gatilho fiscal pode impactar o controle da dívida pública?",
-  "tamanhoTexto": 21263,
-  "numeros": [
-   {
-    "valor": "2%",
-    "rotulo": "Limite máximo de expansão real dos gastos públicos com gatilho fiscal"
-   },
-   {
-    "valor": "30%",
-    "rotulo": "Redução prevista no custeio administrativo e fundos políticos"
-   },
-   {
-    "valor": "R$ 100 bilhões",
-    "rotulo": "Valor aproximado anual gasto com precatórios, alvo de medidas"
-   },
-   {
-    "valor": "2030",
-    "rotulo": "Ano até o qual são proibidas novas vinculações orçamentárias"
-   }
-  ],
-  "comparativo": [],
-  "destaque": "Gatilho limita gastos",
-  "porQueImporta": "Essa PEC é importante porque busca controlar o crescimento das despesas públicas para evitar a escalada da dívida, o que impacta diretamente as condições econômicas, a confiança do mercado e o custo de captação do governo e empresas no setor financeiro.",
-  "impactoMercado": "A expectativa de um ajuste fiscal robusto deve gerar maior confiança na capacidade do governo em conter déficits, influenciando positivamente as taxas de juros futuras e a estabilidade do real, condição essencial para investidores e operadores de mercado.",
-  "entenda": "A PEC é uma proposta para ajustar a Constituição visando limitar gastos públicos conforme indicadores da dívida. O gatilho fiscal restringe o aumento das despesas e prevê mecanismos para manter equilíbrio orçamentário, importante para manter a saúde financeira do país e estimular a economia.",
-  "observar": "Acompanhe o anúncio oficial da PEC em 07/12/2026, além das discussões no Congresso e as reações do mercado financeiro sobre as medidas propostas e sua implementação futura.",
-  "publico": [
-   "Iniciantes",
-   "Investidores",
-   "Day traders",
-   "Empresários"
-  ],
-  "angulo": "Essa notícia explica o funcionamento de medidas fiscais avançadas e o papel do ministro na gestão da economia, despertando interesse em entender finanças públicas para operar melhor no mercado e conhecer a faculdade de mercado financeiro.",
-  "gancho": "*PEC* e *controle fiscal* em debate",
-  "ideias": [
-   "O que é o gatilho fiscal da PEC anunciada por Trabuco?",
-   "Como o conselho fiscal pode ajudar no equilíbrio das contas públicas?",
-   "Impactos da redução de gastos públicos no cenário econômico"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Política monetária",
-  "icone": "escudo",
-  "fonte": "Folha Mercado; InvestNews; InvestNews",
-  "impacto": "alto",
-  "ordem": 1,
-  "status": "nova",
-  "coletadoEm": "2026-12-06T19:28:49-03:00",
-  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/trabuco-deve-sinalizar-que-pec-de-ajuste-nao-esgota-medidas-e-prepara-conselho-fiscal.shtml",
-  "publicadoEm": "2026-12-06T19:22:00-03:00",
-  "data": "2026-12-06",
-  "id": "2026-12-06-04"
- },
- {
-  "titulo": "Wall Street amplia pregão para 23 horas diárias a partir de domingo",
-  "resumo": "Nasdaq e NYSE Arca passam a operar 23 horas por dia para atender demanda global; expansão inicia em 6/12/2026.",
-  "fatos": [
-   "Nasdaq e NYSE Arca ampliam pregão para 23 horas por dia.",
-   "Mudança começa na noite de domingo, 6 de dezembro de 2026.",
-   "Horário de negociação passa a ser cinco dias por semana, quase ininterrupto.",
-   "Demanda reforçada principalmente por investidores na Ásia.",
-   "A medida aproxima o mercado acionário dos 24 horas das criptomoedas.",
-   "Kevin Tyrrell, diretor da NYSE, afirmou que o acesso ampliado é positivo.",
-   "Bolsas americanas são as que mais atraem investidores globais por ações de grandes empresas.",
-   "Especialistas alertam para riscos de operar em horários de baixa liquidez."
-  ],
-  "explicacao": [
-   "A partir da noite de domingo, 6 de dezembro de 2026, as bolsas Nasdaq e NYSE Arca ampliarão seu horário de negociação para 23 horas diárias, cinco dias por semana. Essa mudança é uma adaptação histórica no mercado acionário americano.",
-   "O principal motivo da extensão é o aumento da demanda global, especialmente de investidores asiáticos, que desejam negociar ações americanas durante seus horários comerciais locais. Este ajuste também aproxima o mercado tradicional ao modelo 24 horas de criptomoedas.",
-   "Essa ampliação permite que investidores de varejo tenham mais flexibilidade para acessar os ativos americanos, que são líderes globais em valor de mercado. Especialistas, porém, alertam sobre riscos de negociar em horários com menor liquidez.",
-   "O passo futuro envolve observar o impacto dessa mudança na dinâmica de liquidez e volatilidade, assim como a adaptação dos participantes do mercado ao modelo estendido. A expectativa é que outras bolsas possam seguir esse movimento."
-  ],
-  "detalhes": [
-   "Quem: Nasdaq e NYSE Arca, pertencentes ao grupo NYSE.",
-   "Quando: Início da ampliação na noite de 6/12/2026.",
-   "Quanto: Aumento para 23 horas diárias de negociação.",
-   "Onde: Mercados acionários norte-americanos, atendendo investidores globais.",
-   "Como: Extensão do horário de pregão para quase 24h.",
-   "Por que: Demanda crescente da Ásia e global para negociar no horário local.",
-   "Comparação: Antes, o pregão era limitado a horas específicas do dia."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Kevin Tyrrell, diretor de produtos da Bolsa de Valores de",
-    "oque": "Ampliar o pregão reflete a demanda global e é positivo para os mercados americanos."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "6 de dezembro de 2026",
-    "oque": "Início do pregão estendido para 23 horas por dia nas bolsas Nasdaq e NYSE Arca."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "Pregão",
-    "significado": "Período em que a bolsa aceita negociação de ativos."
-   },
-   {
-    "termo": "Liquidez",
-    "significado": "Facilidade para comprar ou vender ativos sem grandes variações de preço."
-   },
-   {
-    "termo": "NYSE Arca",
-    "significado": "Bolsa eletrônica do grupo NYSE, voltada para negociações eletrônicas."
-   }
-  ],
-  "pergunta": "Você acha que o pregão mais longo vai beneficiar sua estratégia de investimento?",
-  "tamanhoTexto": 1600,
-  "numeros": [
-   {
-    "valor": "23 horas por dia",
-    "rotulo": "duração do novo pregão diário"
-   },
-   {
-    "valor": "5 dias por semana",
-    "rotulo": "frequência da operação do pregão estendido"
-   },
-   {
-    "valor": "6 de dezembro de 2026",
-    "rotulo": "data de início da mudança"
-   }
-  ],
-  "comparativo": [],
-  "destaque": "23 horas de",
-  "porQueImporta": "Essa ampliação dos horários na Nasdaq e NYSE Arca é importante porque oferece mais tempo para que investidores globais, especialmente da Ásia, possam negociar ações americanas durante seu horário local, aumentando o acesso e a flexibilidade no mercado.",
-  "impactoMercado": "Com o pregão quase contínuo, espera-se maior atividade e volume em horários variados, mas também potencial aumento de volatilidade e riscos em períodos com liquidez reduzida, fatores que investidores e traders devem monitorar atentamente.",
-  "entenda": "Pregão é o período em que as bolsas de valores ficam abertas para negociação de ações. Ampliação do pregão significa mais tempo para comprar e vender ativos, permitindo mais oportunidades, mas também requer cuidado pela menor liquidez em horários alternativos.",
-  "observar": "Acompanhe o desempenho das bolsas nos primeiros dias após a mudança e monitorar dados de volume e volatilidade para entender impactos futuros na negociação.",
-  "publico": [
-   "Iniciantes",
-   "Day traders",
-   "Investidores"
-  ],
-  "angulo": "Explicar a ampliação dos horários na maior bolsa do mundo gera interesse para quem quer entender como o mercado global funciona e como adaptar estratégias ao novo cenário.",
-  "gancho": "*Wall Street* e pregão *23h*",
-  "ideias": [
-   "Como negociar na Wall Street que funciona 23 horas?",
-   "Por que o pregão estendido importa para investidores globais?",
-   "Riscos e oportunidades do pregão quase 24 horas em Wall Street"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Bolsa",
-  "icone": "grafico",
-  "fonte": "InfoMoney",
-  "impacto": "medio",
-  "ordem": 3,
-  "status": "nova",
-  "coletadoEm": "2026-12-06T19:28:49-03:00",
-  "url": "https://www.infomoney.com.br/mercados/wall-street-bolsas-americanas-pregao-23-horas-negociacao/",
-  "publicadoEm": "2026-12-06T15:44:45-03:00",
-  "data": "2026-12-06",
-  "id": "2026-12-06-05"
- },
- {
-  "titulo": "Resgatar previdência privada ao atingir alíquota de 10% nem sempre compensa",
-  "resumo": "Investidores querem sacar ao alcançar alíquota de 10% no IR, mas manter pode gerar mais ganhos pela tabela regressiva. Planejador Michael Viriato explica vantagens de continuar aplicando.",
-  "fatos": [
-   "Alíquota de IR em previdência privada atinge 10% após 10 anos de aplicação.",
-   "Rendimentos após os 10 anos também são tributados em 10%, sem novo prazo.",
-   "Exemplo com R$ 1 milhão em VGBL e rendimentos de R$ 500 mil.",
-   "Se resgatar, pagará R$ 50 mil de IR e terá R$ 950 mil para reinvestir.",
-   "Se permanecer, o imposto continua aplicado, rendendo mais ao longo do tempo.",
-   "Rentabilidade simulada de 10% ao ano.",
-   "Após 20 anos, quem permaneceu na previdência teria R$ 6,10 milhões; quem resgatou, R$ 5,57 milhões.",
-   "Diferença de patrimônio líquido de mais de R$ 500 mil, cerca de 9,5%.",
-   "Possibilidade de portabilidade para mudar investimento sem resgate e preservando prazos tributários.",
-   "Benefícios sucessórios isentam planos PGBL e VGBL do ITCMD conforme STF."
-  ],
-  "explicacao": [
-   "Muitos investidores aguardam que o imposto de renda cobrado sobre a previdência privada atinja a alíquota mínima de 10%, ao completar dez anos de aplicação, para resgatar o dinheiro e transferir a outro investimento. Porém, isso pode ser uma decisão prematura que reduz ganhos futuros.",
-   "A tabela regressiva do IR reduz a alíquota conforme o tempo de aplicação, beneficiando rendimentos gerados após dez anos com essa menor tributação. Resgatar na data da alíquota mínima implica abrir mão desse benefício em aplicações futuras.",
-   "Manter o dinheiro aplicado permite postergar o pagamento do IR e continuar gerando rendimentos sobre o montante total, mesmo incluindo os valores que seriam usados para pagar o imposto, o que amplia o patrimônio ao longo do tempo.",
-   "Além disso, a previdência privada oferece vantagens sucessórias, como facilidade na transferência de recursos para beneficiários e isenção do imposto sobre heranças, o que deve ser considerado na decisão de resgatar ou não."
-  ],
-  "detalhes": [
-   "Quem escreveu: Michael Viriato, planejador patrimonial e sócio fundador da Casa do Investidor.",
-   "Tipo de previdência citada: VGBL e PGBL.",
-   "Alíquota mínima no regime regressivo do IR é alcançada após 10 anos.",
-   "O pagamento do IR pode ser postergado para o resgate final do investimento.",
-   "Exemplo prático com valores simulados para ilustrar vantagem.",
-   "Possibilidade de portabilidade permite mudar fundos sem pagar IR.",
-   "Benefícios sucessórios exclusivos para planos de previdência privada."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Michael Viriato, planejador patrimonial",
-    "oque": "Atingir a alíquota de 10% não significa o vencimento do investimento e manter os recursos traz vantagens fiscais e patrimoniais."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "Após 10 anos de contribuição",
-    "oque": "Aplicações na previdência privada atingem a alíquota mínima de 10% do IR."
-   },
-   {
-    "quando": "No resgate",
-    "oque": "Imposto é cobrado sobre o montante conforme a tabela regressiva."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "Tabela regressiva do IR",
-    "significado": "Tributação que diminui o imposto conforme envelhecimento do investimento."
-   },
-   {
-    "termo": "Portabilidade",
-    "significado": "Transferência de fundos sem cobrança de impostos."
-   },
-   {
-    "termo": "PGBL / VGBL",
-    "significado": "Tipos de previdência privada com regras de tributação distintas."
-   }
-  ],
-  "pergunta": "Você já considerou o impacto da tabela regressiva antes de resgatar sua previdência?",
-  "tamanhoTexto": 7485,
-  "numeros": [
-   {
-    "valor": "10%",
-    "rotulo": "menor alíquota da tabela regressiva do IR na previdência"
-   },
-   {
-    "valor": "R$ 1 milhão",
-    "rotulo": "exemplo de valor aplicado na previdência"
-   },
-   {
-    "valor": "R$ 50 mil",
-    "rotulo": "IR a pagar no resgate desse exemplo"
-   },
-   {
-    "valor": "R$ 950 mil",
-    "rotulo": "valor líquido após pagar IR nesse exemplo"
-   },
-   {
-    "valor": "10%",
-    "rotulo": "rentabilidade anual simulada nas comparações"
-   },
-   {
-    "valor": "R$ 6,10 milhões",
-    "rotulo": "patrimônio estimado em 20 anos permanecendo na previdência"
-   }
-  ],
-  "comparativo": [],
-  "destaque": "10% de alíquota",
-  "porQueImporta": "Essa notícia é relevante para quem investe em previdência privada porque mostra que o resgate imediato ao atingir a alíquota mínima do IR pode prejudicar ganhos futuros. Entender a vantagem da tabela regressiva e dos benefícios sucessórios ajuda a planejar melhor o uso desse produto no longo prazo.",
-  "impactoMercado": "Investidores que conhecem as regras tendem a manter recursos aplicados, beneficiando fundos de previdência. Setores ligados à previdência privada e fundos de investimento podem ser impactados pelo comportamento dos aportes e resgates, influenciando liquidez e estratégia do mercado.",
-  "entenda": "A tabela regressiva do IR na previdência privada reduz a alíquota conforme o tempo, incentivando manter o investimento para pagar menos imposto e obter maior rendimento líquido. Resgate antecipado pode gerar pagamento maior de impostos e perdas financeiras. Portabilidade permite mudar fundos sem perdas tributárias.",
-  "observar": "Acompanhe o tempo de aplicação para entender a tributação, condições de portabilidade e as decisões sobre resgate, além de analisar custos e rentabilidades de fundos alternativos antes de mexer na previdência.",
-  "publico": [
-   "Investidores",
-   "Iniciantes"
-  ],
-  "angulo": "A notícia ajuda o investidor a entender a interação entre impostos e prazos no investimento em previdência, mostrando que decisões baseadas só na alíquota podem ser equivocadas. É uma oportunidade para aprofundar a educação financeira no perfil da faculdade.",
-  "gancho": "*Previdência* e *Imposto*: entenda vantagens",
-  "ideias": [
-   "Por que não resgatar sua previdência ao chegar em 10% de IR?",
-   "Como a tabela regressiva do IR beneficia seu plano de previdência",
-   "Previdência privada e seus benefícios sucessórios explicados"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Renda fixa",
-  "icone": "escudo",
-  "fonte": "Folha Mercado",
-  "impacto": "medio",
-  "ordem": 5,
-  "status": "nova",
-  "coletadoEm": "2026-12-06T19:28:49-03:00",
-  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/blogs/de-grao-em-grao/2026/12/vale-a-pena-resgatar-sua-previdencia-privada-ao-atingir-a-aliquota-de-10.shtml",
-  "publicadoEm": "2026-12-06T18:00:00-03:00",
-  "data": "2026-12-06",
-  "id": "2026-12-06-06"
- },
- {
-  "titulo": "Medo da computação quântica derruba Bitcoin em 35% no último mês",
-  "resumo": "Bitcoin (BTC) caiu cerca de 35% em um mês, impactado por temores sobre segurança contra computação quântica e avanços em IA. Alerta da NSA e liquidações de posições alavancadas pressionaram o mercado.",
-  "fatos": [
-   "Bitcoin caiu cerca de 35% em um mês, segundo Binance.",
-   "NSA alertou sobre necessidade de códigos criptográficos mais robustos em 2 de agosto.",
-   "Empresas Anthropic e OpenAI planejam migração para criptografia pós-quântica até o primeiro semestre de 2027.",
-   "Mais de US$ 2 bilhões em posições alavancadas no Bitcoin foram liquidadas em uma hora no início de agosto.",
-   "Bitcoin acumulou queda de cerca de 60% em relação à máxima histórica de aproximadamente US$ 126 mil.",
-   "Em uma semana, liquidações de empréstimos garantidos por Bitcoin atingiram US$ 636 milhões.",
-   "Atividades de ataques hackers, como contra Binance, que perdeu cerca de US$ 6,3 bilhões, afetaram a confiança no setor.",
-   "Preço do Bitcoin teve alta de 8,3% em 6 de agosto, a US$ 47.247, após quedas profundas.",
-   "Preço equilibrado estimado do Bitcoin está em torno de US$ 37 mil, considerado um indicador para observar possíveis pontos de virada."
-  ],
-  "explicacao": [
-   "Nas últimas semanas, o Bitcoin viu uma queda de aproximadamente 35% segundo dados da Binance, refletindo uma preocupação crescente sobre os riscos que a computação quântica e a inteligência artificial trazem para a segurança dos sistemas criptográficos usados pela criptomoeda.",
-   "Essa apreensão aumentou após alertas da Agência de Segurança Nacional dos EUA (NSA) e empresas de IA como Anthropic e OpenAI, que detectaram fragilidades nas tecnologias de criptografia atuais e planejam migração para padrões pós-quânticos até 2027.",
-   "Mesmo sem evidências de ataques reais, a possibilidade da quebra dos sistemas atuais impulsionou vendas, causando liquidações milionárias e uma forte desvalorização da criptomoeda, que já acumula perdas significativas desde sua máxima histórica.",
-   "Analistas afirmam que a queda é uma reação de curto prazo e que o setor precisa acelerar a adoção de novas proteções criptográficas para preparar as redes blockchain para futuras ameaças digitais. Investidores de longo prazo veem oportunidades nesse contexto."
-  ],
-  "detalhes": [
-   "A computação quântica pode quebrar sistemas criptográficos tradicionais usados por blockchain e bancos.",
-   "A NSA emitiu alerta em 2 de agosto pedindo adoção de códigos mais seguros para proteger ferramentas de IA.",
-   "Anthropic e OpenAI anunciaram que descobriram fragilidades em criptografia da internet e vão migrar para novos padrões.",
-   "Liquidações de posições alavancadas em Bitcoin foram responsáveis por grande parte da queda recente.",
-   "O preço máximo histórico do Bitcoin foi em outubro de 2025, na faixa de US$ 126 mil.",
-   "A queda abrupta causou uma das maiores liquidações semanais nos últimos anos, segundo a empresa Dune.",
-   "Rafael Castaneda da EverValue afirma que não houve ataques reais à segurança do Bitcoin até agora."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Rafael Castaneda, líder de ecossistema da EverValue",
-    "oque": "Queda do Bitcoin é reação de curto prazo, sem comprometimento da segurança atual."
-   },
-   {
-    "quem": "Rocelo Lopes, criador da Truther by RezolvePay",
-    "oque": "Investidores venderam com medo, outros viram oportunidade na queda do preço."
-   },
-   {
-    "quem": "Kevin Voigt, CEO da Chainless",
-    "oque": "Quedas recentes são chance favorável para quem investe no longo prazo."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "2 de agosto",
-    "oque": "NSA emite alerta sobre necessidade de novas criptografias."
-   },
-   {
-    "quando": "5 de agosto",
-    "oque": "Anthropic e OpenAI anunciam migração para criptografia pós-quântica."
-   },
-   {
-    "quando": "6 de agosto",
-    "oque": "Bitcoin sobe 8,3% após queda prolongada."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "Computação quântica",
-    "significado": "Tecnologia com alta capacidade de processar informações, capaz de quebrar criptografias tradicionais."
-   },
-   {
-    "termo": "Criptografia pós-quântica",
-    "significado": "Novos códigos criados para resistir a ataques de computadores quânticos."
-   },
-   {
-    "termo": "Liquidação de posições alavancadas",
-    "significado": "Fechamento automático de apostas financeiras para evitar prejuízos maiores."
-   }
-  ],
-  "pergunta": "Você já considerou o impacto da computação quântica nas criptomoedas?",
-  "tamanhoTexto": 9320,
-  "numeros": [
-   {
-    "valor": "35%",
-    "rotulo": "queda do Bitcoin em um mês"
-   },
-   {
-    "valor": "2 bilhões de dólares",
-    "rotulo": "posições alavancadas liquidadas em uma hora"
-   },
-   {
-    "valor": "60%",
-    "rotulo": "queda do Bitcoin desde a máxima histórica"
-   },
-   {
-    "valor": "636 milhões de dólares",
-    "rotulo": "liquidações em empréstimos garantidos por Bitcoin na última semana"
-   },
-   {
-    "valor": "126 mil dólares",
-    "rotulo": "máxima histórica do Bitcoin em outubro de 2025"
-   },
-   {
-    "valor": "8,3%",
-    "rotulo": "alta do Bitcoin no dia 6 de agosto"
-   }
-  ],
-  "comparativo": [],
-  "destaque": "35% de queda",
-  "porQueImporta": "O 'risco quântico' pressiona a segurança das criptomoedas, impactando o sentimento e a valorização do Bitcoin. Investidores devem monitorar essas ameaças para entender impactos nas estratégias e na evolução da tecnologia blockchain.",
-  "impactoMercado": "A volatilidade gerada pelo medo da computação quântica pode ampliar as oscilações do Bitcoin, influenciar liquidez e volume de negociações, e acelerar a busca por soluções criptográficas mais seguras, afetando diversos ativos digitais.",
-  "entenda": "O 'risco quântico' refere-se ao potencial da computação quântica quebrar as atuais chaves criptográficas que protegem as transações de Bitcoin e outras criptomoedas, exigindo uma atualização dos protocolos para manter a segurança das redes blockchain.",
-  "observar": "Acompanhe anúncios sobre avanços na criptografia pós-quântica, relatórios da NSA e futuras movimentações do Bitcoin, incluindo níveis de preço críticos como os próximos patamares de suporte em torno de US$ 37 mil.",
-  "publico": [
-   "Iniciantes",
-   "Day traders",
-   "Investidores"
-  ],
-  "angulo": "Explicar o impacto da computação quântica no Bitcoin gera interesse em entender segurança digital e tecnologia blockchain, conectando seguidores ao curso de mercado financeiro para aprofundar conhecimento.",
-  "gancho": "*Bitcoin* e risco *quântico*",
-  "ideias": [
-   "O que é risco quântico e por que preocupa o Bitcoin?",
-   "Como a computação quântica pode afetar seu investimento em criptomoedas?",
-   "Bitcoin em queda: o que dizem especialistas sobre o futuro da segurança cripto?"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Reels",
-   "Stories"
-  ],
-  "categoria": "Cripto",
-  "icone": "cadeado",
-  "fonte": "Seu Dinheiro; Folha Mercado",
-  "impacto": "medio",
-  "ordem": 7,
-  "status": "nova",
-  "coletadoEm": "2026-12-06T19:28:49-03:00",
-  "url": "https://www.seudinheiro.com/2026/criptomoedas/temor-de-que-computacao-quantica-ponha-bitcoin-btc-em-risco-derruba-criptomoeda-em-35-em-um-mes/",
-  "publicadoEm": "2026-12-06T18:01:00-03:00",
-  "data": "2026-12-06",
-  "id": "2026-12-06-07"
- },
- {
-  "titulo": "Trump critica Fed e pede cortes agressivos nos juros dos EUA",
-  "resumo": "Donald Trump afirmou que os juros básicos americanos, entre 3,75% e 4%, estão altos demais. Ele defende cortes fortes para aliviar o serviço da dívida e criticou a política monetária do Fed.",
-  "fatos": [
-   "Donald Trump fez críticas ao Fed em 6 de dezembro de 2026 na Truth Social.",
-   "Taxa básica de juros do Fed está entre 3,75% e 4%.",
-   "Trump exige cortes agressivos e acusa a alta dos juros.",
-   "Mercado estima 95,6% de chance de alta para 4% a 4,25% em 9 de dezembro.",
-   "Expectativa é de juros entre 4,50% e 4,75% até o fim de 2027.",
-   "O relatório de emprego de novembro dos EUA mostrou fechamento líquido de 6 mil vagas.",
-   "Trump afirma que não há inflação real, mas deflação na economia americana.",
-   "Mercado imobiliário americano está ‘morto’ devido à política do Fed.",
-   "Trump pede ação rápida do Federal Reserve para cortar juros."
-  ],
-  "explicacao": [
-   "O presidente dos EUA, Donald Trump, criticou o Federal Reserve em uma postagem na rede social Truth Social no dia 6 de dezembro de 2026. Ele afirmou que a taxa básica de juros do Fed, atualmente na faixa de 3,75% a 4%, está alta e prejudica o país.",
-   "Trump argumenta que não há inflação real, mas deflação, e culpa o Fed pela fraqueza no mercado imobiliário e outros setores. Ele defendeu 'cortes gigantescos' para que os recursos públicos possam ser usados para reduzir a dívida, e não para pagar juros elevados.",
-   "A declaração vem pouco antes de uma expectativa generalizada de alta da taxa de juros para 4% a 4,25% na reunião do Fed em 9 de dezembro, com probabilidades de 95,6% segundo dados do CME Group. O mercado projeta ainda outras duas altas em 2027, elevando a taxa até 4,75%.",
-   "Apesar de dados de emprego de novembro mostrarem fechamento de 6 mil postos, recaindo pressão sobre o Fed, a expectativa segue por juros elevados no curto prazo. Trump pressiona por um ajuste monetário oposto ao previsto pelo banco central americano."
-  ],
-  "detalhes": [
-   "Quem: Donald Trump, presidente dos EUA.",
-   "Quanto: taxa de juros entre 3,75% e 4%, podendo subir para 4,25%.",
-   "Quando: críticas públicas em 6 de dezembro de 2026, antes da reunião do Fed em 9 de dezembro.",
-   "Onde: postagem na rede social Truth Social.",
-   "Como: defende cortes agressivos para aliviar a dívida pública.",
-   "Comparação: mercado espera mais duas altas de juros em 2027 após a de dezembro.",
-   "Contexto: dados recentes de mercado de trabalho mostram leve perda de vagas, diminuindo pressão por alta momentaneamente."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Donald Trump, presidente dos EUA",
-    "oque": "Os juros estão altos demais, o Fed é o culpado e deve agir rápido com cortes gigantescos."
-   },
-   {
-    "quem": "Donald Trump, presidente dos EUA",
-    "oque": "Não há inflação real, há deflação, e o mercado imobiliário está morto por causa do Fed."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "6 de dezembro de 2026",
-    "oque": "Trump publica críticas ao Fed na Truth Social."
-   },
-   {
-    "quando": "9 de dezembro de 2026 (previsto)",
-    "oque": "Fed deve anunciar alta dos juros para 4% a 4,25%."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "Federal Reserve (Fed)",
-    "significado": "Banco central dos EUA que define a política monetária."
-   },
-   {
-    "termo": "Taxa básica de juros",
-    "significado": "Percentual que determina o custo do dinheiro no mercado."
-   },
-   {
-    "termo": "Deflação",
-    "significado": "Queda generalizada e persistente dos preços."
-   }
-  ],
-  "pergunta": "Como você acha que a alta dos juros nos EUA impacta a economia brasileira?",
-  "tamanhoTexto": 3375,
-  "numeros": [
-   {
-    "valor": "3,75% a 4,00%",
-    "rotulo": "Taxa básica atual do Fed"
-   },
-   {
-    "valor": "4,00% a 4,25%",
-    "rotulo": "Alta prevista dos juros em 9/dez"
-   },
-   {
-    "valor": "95,6%",
-    "rotulo": "Chance de alta dos juros segundo CME Group"
-   },
-   {
-    "valor": "4,50% a 4,75%",
-    "rotulo": "Expectativa de juros até fim de 2027"
-   },
-   {
-    "valor": "6 mil",
-    "rotulo": "Fechamento líquido de vagas nos EUA em novembro"
-   }
-  ],
-  "comparativo": [
-   {
-    "item": "Taxa básica de juros do Fed",
-    "antes": "3,75% a 4,00%",
-    "depois": "4,00% a 4,25% previsto na reunião de 9 de dezembro"
-   }
-  ],
-  "destaque": "3,75% a 4,00%",
-  "porQueImporta": "A pressão do presidente dos EUA contra a alta de juros do Fed indica tensão política sobre a política monetária que impacta o custo do crédito, o dólar e o risco-país. Para investidores, sinais de conflito entre governo e banco central podem gerar volatilidade e desafiar expectativas de retornos em renda fixa e ações.",
-  "impactoMercado": "A previsão de altas adicionais nos juros americanos pode fortalecer o dólar, encarecer financiamentos e reduzir apetite por risco global. Os setores de crédito sensíveis a taxas, como imobiliário, devem ser afetados. Para mercado brasileiro, isso pode refletir em fluxos externos e oscilações de juros locais.",
-  "entenda": "A taxa básica de juros do Fed é a referência para o custo do dinheiro nos EUA e influencia mercados globais. Quando o Fed sobe os juros, o crédito fica mais caro e a economia pode desacelerar. Políticos e investidores observam essas decisões para planejar investimentos e avaliar riscos.",
-  "observar": "Fique atento à reunião do Fed no dia 9 de dezembro e ao relatório de emprego americano nos próximos meses. Essas divulgações podem mudar expectativas sobre juros e influenciar investimentos globais.",
-  "publico": [
-   "Iniciantes",
-   "Investidores",
-   "Day traders"
-  ],
-  "angulo": "Mostramos como decisões do Fed e críticas presidenciais podem movimentar mercados e influenciar ativos, despertando interesse em entender política monetária na prática.",
-  "gancho": "*Fed* e *Juros* em foco",
-  "ideias": [
-   "Entenda as críticas de Trump ao Fed",
-   "O que muda com a alta dos juros americanos?",
-   "Por que o Fed vai subir a taxa mesmo com críticas?"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Política monetária",
-  "icone": "seta",
-  "fonte": "Valor Econômico; InfoMoney",
-  "impacto": "alto",
-  "ordem": 2,
-  "status": "nova",
-  "coletadoEm": "2026-12-06T15:17:43-03:00",
-  "url": "https://valor.globo.com/financas/noticia/2026/12/06/trump-critica-o-fed-s-vsperas-de-provvel-alta-de-juros.ghtml",
-  "publicadoEm": "2026-12-06T14:04:35-03:00",
-  "data": "2026-12-06",
-  "id": "2026-12-06-01"
- },
- {
-  "titulo": "Última Superquarta de 2026 traz Copom, Fed e IPCA na agenda",
-  "resumo": "Na semana de 6 a 11 de dezembro, Copom define Selic e Fed anuncia juros; IPCA e PIB também são destaques.",
-  "fatos": [
-   "Copom decide taxa Selic na quarta-feira, dia 9, com Selic em 13,75% ao ano.",
-   "Fed divulga decisão de juros, projeções e coletiva de imprensa na quarta-feira, às 16h.",
-   "IPCA de novembro e IBC-Br de outubro são divulgados na sexta-feira, 11.",
-   "Zona do Euro apresenta PIB e dados do mercado de trabalho do 3º trimestre na segunda-feira, 7.",
-   "China divulga balança comercial e índices CPI e PPI de novembro na terça-feira, 8.",
-   "Reino Unido divulga PIB, produção industrial, balança comercial e setor de serviços de outubro na sexta-feira.",
-   "Japão divulga reservas internacionais em 6 de dezembro e segunda estimativa do PIB do 3º trimestre em 7 de dezembro."
-  ],
-  "explicacao": [
-   "Na semana de 6 a 11 de dezembro de 2026, ocorre a última Superquarta do ano com decisões importantes para a política monetária global. No Brasil, o Copom se reúne na quarta-feira, 9, para decidir sobre a taxa Selic, atualmente em 13,75% ao ano.",
-   "Além do Copom, o Federal Reserve (Fed) dos EUA divulga sua decisão de juros também na quarta-feira, junto com novas projeções econômicas e coletiva de imprensa. O IPCA de novembro e o IBC-Br de outubro serão divulgados na sexta-feira, acompanhados de dados de vendas no varejo e volume de serviços.",
-   "A agenda global traz dados relevantes para a zona do euro, Reino Unido, China e Japão, com divulgação de PIB, índices de preços e balanças comerciais nas primeiras datas da semana. Esses indicadores influenciam as expectativas de política monetária e atividade econômica mundial.",
-   "Essa concentração de dados e decisões impacta a análise de investidores e traders para calibrar expectativas de mercados, juros, inflação e atividade. Acompanhar a Superquarta ajuda a entender os próximos movimentos econômicos e para a formação de estratégias dentro do mercado financeiro."
-  ],
-  "detalhes": [
-   "Selic está em 13,75% ao ano antes da reunião do Copom.",
-   "Decisão do Fed prevista para quarta-feira, 16h, no horário de Brasília.",
-   "IPCA mede a inflação ao consumidor no Brasil, fundamental para política monetária.",
-   "IBC-Br é um indicador mensal do Banco Central para medir atividade econômica no país.",
-   "Dados do varejo, serviços e boletim Focus também serão divulgados durante a semana.",
-   "Na zona do euro, PIB e mercado de trabalho referentes ao terceiro trimestre são foco inicial.",
-   "Na China, dados importantes são divulgados na terça-feira, incluindo balança comercial e inflação."
-  ],
-  "declaracoes": [],
-  "cronologia": [
-   {
-    "quando": "7 de dezembro",
-    "oque": "PIB e mercado de trabalho do 3º trimestre da zona do euro divulgados"
-   },
-   {
-    "quando": "8 de dezembro",
-    "oque": "Principais indicadores da China, incluindo CPI e PPI de novembro"
-   },
-   {
-    "quando": "9 de dezembro",
-    "oque": "Reuniões do Copom e do Federal Reserve para decisões de juros"
-   },
-   {
-    "quando": "11 de dezembro",
-    "oque": "Divulgação do IPCA de novembro e IBC-Br de outubro no Brasil"
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "Copom",
-    "significado": "Comitê do Banco Central que define a taxa básica de juros no Brasil"
-   },
-   {
-    "termo": "Selic",
-    "significado": "Taxa básica de juros da economia brasileira"
-   },
-   {
-    "termo": "IPCA",
-    "significado": "Índice de Preços ao Consumidor Amplo, mede inflação no Brasil"
-   }
-  ],
-  "pergunta": "Como você acha que a decisão do Copom vai impactar o mercado brasileiro?",
-  "tamanhoTexto": 4905,
-  "numeros": [
-   {
-    "valor": "13,75%",
-    "rotulo": "Taxa Selic atual no Brasil antes do Copom"
-   }
-  ],
-  "comparativo": [],
-  "destaque": "13,75% Selic atual",
-  "porQueImporta": "Essa Superquarta reúne decisões que influenciam juros e inflação no Brasil e no mundo. Entender esses eventos ajuda investidores e traders a avaliar riscos e oportunidades em renda fixa, bolsa, câmbio e outros mercados financeiros, alinhando estratégias com o cenário econômico.",
-  "impactoMercado": "As decisões do Copom e do Fed podem alterar expectativas para juros, afetando taxas, crédito e investimentos. Dados de inflação e PIB ajudam a calibrar o cenário macro e ajustar posições em moedas, ações e títulos, pois indicam o rumo da economia global e local.",
-  "entenda": "Superquarta é um dia com várias decisões e dados econômicos importantes, impactando mercado financeiro. Selic é a taxa básica de juros no Brasil, e o IPCA mede inflação. Fed é o banco central dos EUA, que define os juros por lá, influenciando globalmente.",
-  "observar": "Acompanhe as decisões do Copom e Fed na quarta-feira e o IPCA na sexta-feira para entender possíveis mudanças em juros e inflação. Preste também atenção aos indicadores de PIB e mercados globais para contexto externo.",
-  "publico": [
-   "Iniciantes",
-   "Day traders",
-   "Investidores",
-   "Empresários"
-  ],
-  "angulo": "Explicamos a importância da última Superquarta para entender decisões de juros, inflação e indicadores econômicos, mostrando como acompanhar a agenda ajuda em estratégias financeiras. Uma porta de entrada para aprender sobre a faculdade de mercado financeiro.",
-  "gancho": "*Superquarta* decisiva nesta semana",
-  "ideias": [
-   "O que é a Superquarta e por que importa para investidores?",
-   "Entenda a reunião do Copom e seus impactos na Selic",
-   "Como o Fed influencia o mercado global e sua carteira"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Agenda",
-  "icone": "relogio",
-  "fonte": "Money Times",
-  "impacto": "medio",
-  "ordem": 5,
-  "status": "nova",
-  "coletadoEm": "2026-12-06T15:17:43-03:00",
-  "url": "https://www.moneytimes.com.br/a-ultima-superquarta-do-ano-chegou-copom-fed-e-ipca-dominam-a-agenda-da-semana-jcav/",
-  "publicadoEm": "2026-12-06T11:45:00-03:00",
-  "data": "2026-12-06",
-  "id": "2026-12-06-03"
  }
 ]
