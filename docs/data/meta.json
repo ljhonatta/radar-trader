@@ -1,15 +1,16 @@
 {
  "coleta": {
-  "ultimaColeta": "2026-12-15T04:06:16-03:00",
-  "novas": 6,
+  "ultimaColeta": "2026-12-15T09:12:51-03:00",
+  "novas": 3,
   "atualizadas": 2,
   "status": "ok",
-  "mensagem": "6 nova(s) e 2 atualizada(s): Santander prevê desaceleração 2027; Dólar em alta global; Ibovespa em queda.",
+  "mensagem": "3 nova(s) e 2 atualizada(s): Marvel e um império bilionário; Subsídios e Aquisições empresariais.",
   "falhas": [
-   "Sem cotação confiável: Ibovespa, Dólar comercial, Euro"
+   "Sem cotação confiável: Euro, Petróleo Brent"
   ],
   "manual": false,
   "historico": [
+   "2026-12-15T09:12:51-03:00",
    "2026-12-15T04:06:16-03:00",
    "2026-12-14T06:41:18-03:00",
    "2026-12-14T02:54:42-03:00",
@@ -20,20 +21,31 @@
    "2026-12-12T08:29:50-03:00",
    "2026-12-12T04:51:25-03:00",
    "2026-12-11T23:53:04-03:00",
-   "2026-12-11T08:09:07-03:00",
-   "2026-12-11T04:48:16-03:00"
+   "2026-12-11T08:09:07-03:00"
   ],
   "modelo": "gpt-4o-mini",
   "modeloEscrita": "gpt-4.1-mini",
-  "textosCompletos": 7
+  "textosCompletos": 6
  },
  "placar": {
   "itens": [
    {
+    "k": "IBOV",
+    "nome": "Ibovespa",
+    "v": "163.550",
+    "var": "-0,98%"
+   },
+   {
+    "k": "USD",
+    "nome": "Dólar comercial",
+    "v": "R$ 5,77",
+    "var": "+0,02%"
+   },
+   {
     "k": "BTC",
     "nome": "Bitcoin",
-    "v": "US$ 44,0 mil",
-    "var": "-7,29%"
+    "v": "US$ 45,5 mil",
+    "var": "-2,81%"
    },
    {
     "k": "SPX",
@@ -48,16 +60,10 @@
     "var": "-1,37%"
    },
    {
-    "k": "BRENT",
-    "nome": "Petróleo Brent",
-    "v": "US$ 83,65",
-    "var": "+0,73%"
-   },
-   {
     "k": "OURO",
     "nome": "Ouro",
-    "v": "US$ 3.716,60",
-    "var": "-0,72%"
+    "v": "US$ 3.726,50",
+    "var": "-0,46%"
    },
    {
     "k": "SELIC",
@@ -72,14 +78,14 @@
     "var": ""
    }
   ],
-  "obs": "Último fechamento",
-  "hora": "ter 4h",
+  "obs": "Fechamento",
+  "hora": "ter 9h",
   "data": "2026-12-15",
-  "atualizadoEm": "2026-12-15T04:06:16-03:00",
-  "ibov": "",
-  "ibovVar": "",
-  "dolar": "",
-  "dolarVar": "",
-  "btc": "US$ 44,0 mil"
+  "atualizadoEm": "2026-12-15T09:12:51-03:00",
+  "ibov": "163.550",
+  "ibovVar": "-0,98%",
+  "dolar": "R$ 5,77",
+  "dolarVar": "+0,02%",
+  "btc": "US$ 45,5 mil"
  }
 }
