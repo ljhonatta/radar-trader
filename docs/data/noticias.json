@@ -1,5 +1,389 @@
 [
  {
+  "titulo": "Gestores elevam caixa e apetite por risco cai ao menor nível histórico",
+  "resumo": "Pesquisa do Itaú BBA com 119 investidores revela recorde na alocação em caixa e apetite por risco em mínimo desde agosto de 2024.",
+  "fatos": [
+   "Pesquisa com 119 investidores institucionais realizada entre 7 e 11 de dezembro de 2026.",
+   "A alocação em caixa nos fundos long only subiu para 9,7%, recorde histórico.",
+   "A exposição líquida a ações em fundos multimercados caiu para 5,4% neste período.",
+   "O apetite por risco recuou para 2,82, contra 3,27 em agosto de 2024.",
+   "Apenas 29% dos investidores planejam aumentar exposição a ações brasileiras, menor desde fevereiro de 2024.",
+   "Visão neutra sobre ações brasileiras subiu para 64% em dezembro, contra 32% em agosto.",
+   "Visão positiva caiu de 51% para 22%, enquanto a negativa diminuiu de 17% para 14%.",
+   "Projeção média do Ibovespa para 2027 varia entre 177.200 e 182.900 pontos, dependendo da localidade do investidor.",
+   "67% dos gestores citaram a questão fiscal como maior incerteza para 2027, seguida por 64% que apontam os juros elevados.",
+   "Setor de serviços públicos tem 82% de recomendações compra, consumo/varejo lidera recomendações de venda com 54,6%."
+  ],
+  "explicacao": [
+   "Entre 7 e 11 de dezembro de 2026, o Itaú BBA realizou pesquisa com 119 investidores institucionais do Brasil e exterior, revelando que gestores aumentaram a alocação em caixa dos fundos long only para 9,7%, o maior patamar da série histórica.",
+   "Essa mudança ocorreu devido às incertezas fiscais e aos juros elevados no Brasil, que diminuíram a disposição dos investidores em aumentar exposição a ações brasileiras, com apenas 29% planejando ampliar posições, o menor desde fevereiro de 2024.",
+   "O apetite por risco, medido em uma escala do Itaú BBA, atingiu 2,82, menor índice desde agosto de 2024, refletindo um baixo entusiasmo e maior cautela no mercado de ações diante dos riscos econômicos locais.",
+   "Para 2027, os gestores adotam visão majoritariamente neutra sobre ações brasileiras, e as projeções para o Ibovespa indicam um patamar entre 177.200 e 182.900 pontos, com o foco em setores como serviços públicos, enquanto o consumo enfrenta recomendações negativas."
+  ],
+  "detalhes": [
+   "Participaram investidores institucionais do Brasil e exterior, totalizando 119 consultados.",
+   "A pesquisa mostra maior cautela devido às incertezas fiscais e ambiente de juros altos no Brasil.",
+   "A porcentagem de gestores que planejam manter suas posições em ações chega a 66%, e 5% planejam diminuir.",
+   "Exposição líquida em fundos multimercados caiu 4,8 pontos percentuais em três meses.",
+   "Setores recomendados e rejeitados evidenciam preferência por estabilidade e aversão ao consumo num cenário incerto.",
+   "Principais empresas citadas em destaque são Sabesp, Equatorial, Axia, Itaú e Nubank.",
+   "Para investidores estrangeiros, destaque para preferências por Embraer, Sabesp, RD Saúde e Credicorp."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Itaú BBA",
+    "oque": "A pesquisa destaca recorde de caixa em fundos e o menor apetite por risco na história."
+   },
+   {
+    "quem": "Gestores de fundos consultados",
+    "oque": "Citam incertezas fiscais e juros elevados como principais causas para o aumento do caixa."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "7 a 11 de dezembro de",
+    "oque": "Pesquisa foi realizada com 119 investidores institucionais."
+   },
+   {
+    "quando": "Agosto de 2024",
+    "oque": "Último recorde anterior do apetite por risco medido pelo Itaú BBA."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Fundo Long Only",
+    "significado": "fundo que investe majoritariamente em compra de ações, apostando na alta"
+   },
+   {
+    "termo": "Apetite por risco",
+    "significado": "nível de disposição dos investidores para assumir riscos no mercado"
+   },
+   {
+    "termo": "Exposição líquida",
+    "significado": "quantidade de capital investido em ações descontando posições vendidas"
+   }
+  ],
+  "pergunta": "Você já considera aumentar a alocação em caixa diante da alta dos juros e incertezas fiscais?",
+  "tamanhoTexto": 14055,
+  "numeros": [
+   {
+    "valor": "119",
+    "rotulo": "número de investidores institucionais pesquisados"
+   },
+   {
+    "valor": "9,7%",
+    "rotulo": "alocação em caixa nos fundos long only em dezembro de 2026"
+   },
+   {
+    "valor": "2,82",
+    "rotulo": "nível do apetite por risco, menor desde agosto de 2024"
+   },
+   {
+    "valor": "29%",
+    "rotulo": "investidores dispostos a aumentar exposição a ações brasileiras"
+   },
+   {
+    "valor": "66%",
+    "rotulo": "investidores que planejam manter posições em ações"
+   },
+   {
+    "valor": "5%",
+    "rotulo": "investidores que planejam reduzir posições em ações"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "Apetite por risco",
+    "antes": "3,27 em agosto de 2024",
+    "depois": "2,82 em dezembro de 2026"
+   },
+   {
+    "item": "Alocação em caixa fundos long only",
+    "antes": "7,6% em agosto de 2026",
+    "depois": "9,7% em dezembro de 2026"
+   },
+   {
+    "item": "Exposição líquida ações fundos multimercados",
+    "antes": "10,2% em agosto de 2026",
+    "depois": "5,4% em dezembro de 2026"
+   },
+   {
+    "item": "Visão positiva sobre ações",
+    "antes": "51% em agosto de 2026",
+    "depois": "22% em dezembro de 2026"
+   }
+  ],
+  "destaque": "9,7% caixa recorde",
+  "porQueImporta": "Esse aumento expressivo em alocação de caixa e a baixa disposição para assumir riscos indicam um momento de cautela no mercado brasileiro, reflexo das incertezas fiscais e juros altos. Com menos investidores interessados em ampliar posições em ações, a tendência é de maior volatilidade e menor liquidez nos fundos de ações.",
+  "impactoMercado": "A menor exposição aos ativos de risco pode afetar a formação de preços, especialmente em setores mais voláteis. Setores considerados defensivos, como serviços públicos, ganham destaque entre recomendações. Investidores de fundos multimercados tendem a reduzir posições em ações, influenciando o comportamento do Ibovespa e fundos locais.",
+  "entenda": "A alocação em caixa representa a parcela do capital dos fundos que não está investida em ativos de risco, ficando disponível para eventualização. O apetite por risco mede a disposição dos investidores de assumir posições em ações, que são mais voláteis. Quando o apetite cai, há maior cautela e tendência a preferir investimentos mais seguros.",
+  "observar": "Fique atento a eventos fiscais e decisões sobre juros no Brasil, assim como divulgação trimestral de resultados das empresas listadas, que poderão influenciar o apetite por risco e a alocação em ações em 2027.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders"
+  ],
+  "angulo": "Essa notícia ensina como fatores macroeconômicos, como incerteza fiscal e juros altos, influenciam o comportamento dos gestores de fundos e o apetite por risco, mostrando o que observam profissionais do mercado financeiro e incentivando o aprendizado financeiro.",
+  "gancho": "*Caixa* e *risco* no topo histórico",
+  "ideias": [
+   "Por que gestores aumentaram caixa em fundos de ações?",
+   "Como o apetite por risco influencia seus investimentos?",
+   "Setores em alta e baixa: o que dizem os gestores para 2027"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Bolsa",
+  "icone": "grafico",
+  "fonte": "Valor Econômico; BP Money; Folha Mercado",
+  "impacto": "alto",
+  "ordem": 2,
+  "status": "nova",
+  "coletadoEm": "2026-12-15T12:42:55-03:00",
+  "url": "https://valor.globo.com/financas/noticia/2026/12/15/gestores-elevam-caixa-a-nivel-recorde-e-apetite-por-risco-atinge-minima-historica-diz-itau-bba.ghtml",
+  "publicadoEm": "2026-12-15T12:20:13-03:00",
+  "data": "2026-12-15",
+  "id": "2026-12-15-07"
+ },
+ {
+  "titulo": "Estrangeiros retiram R$ 2,3 bilhões da B3 em 11 de dezembro",
+  "resumo": "No dia 11/12, investidores estrangeiros sacaram R$ 2,3 bilhões do mercado secundário da B3, décima saída seguida. Essa foi a maior retirada diária desde 28/10, acumulando déficit de R$ 12,7 bilhões só em dezembro.",
+  "fatos": [
+   "Investidores estrangeiros retiraram R$ 2,3 bilhões em 11 de dezembro.",
+   "Foi a décima sessão consecutiva de saques por estrangeiros na B3.",
+   "Ibovespa caiu 0,24% no dia 11/12/2026.",
+   "Maior saída diária desde 28 de outubro, quando saíram R$ 2,7 bilhões.",
+   "Déficit acumulado de estrangeiros em dezembro é de R$ 12,7 bilhões.",
+   "Saldo de estrangeiros no ano segue positivo em R$ 13,8 bilhões.",
+   "Investidores institucionais aportaram R$ 2,4 bilhões em 11 de dezembro.",
+   "Institucionais têm superávit de R$ 3,6 bilhões em dezembro 2026.",
+   "Investidores individuais investiram R$ 386,9 milhões em 11 de dezembro.",
+   "Individuais acumulam saldo positivo de R$ 4,3 bilhões em dezembro."
+  ],
+  "explicacao": [
+   "No dia 11 de dezembro de 2026, investidores estrangeiros retiraram R$ 2,3 bilhões do segmento secundário da B3, que inclui ações já listadas. Essa marca representou a décima sessão consecutiva de saques e contribuiu para uma queda de 0,24% do Ibovespa no dia.",
+   "Essa saída de recursos estrangeiros pode indicar uma desaceleração da atividade econômica e preocupações com mudanças no mercado local, fatores associados à necessidade das empresas se adaptarem às novas condições econômicas e jornadas de trabalho.",
+   "O significado dessa movimentação no mercado é o aumento de pressão sobre o preço das ações, já que a retirada de capital estrangeiro pode indicar menor confiança externa no mercado brasileiro no curto prazo.",
+   "Para além do segmento estrangeiro, o investidor institucional aportou R$ 2,4 bilhões na mesma data, e o investidor individual também investiu R$ 386,9 milhões, o que mostra que outras categorias de investidores mantêm interesse no mercado. É importante acompanhar como essa tendência evoluirá nas próximas sessões."
+  ],
+  "detalhes": [
+   "Dados divulgados pela B3 em 15 de dezembro de 2026.",
+   "Segmento considerado é o secundário, com ações já listadas na B3.",
+   "Saída estrangeira acumulada em dezembro chega a R$ 12,7 bilhões.",
+   "Saldo anual dos estrangeiros continua positivo, em R$ 13,8 bilhões.",
+   "Investidores institucionais e individuais mostram saldo positivo no mês.",
+   "A maior saída diária anterior foi em 28 de outubro, com R$ 2,7 bilhões.",
+   "Essa sequência de saques estrangeiros dura dez sessões seguidas."
+  ],
+  "declaracoes": [],
+  "cronologia": [
+   {
+    "quando": "11 de dezembro de 2026",
+    "oque": "Estrangeiros retiram R$ 2,3 bilhões da B3"
+   },
+   {
+    "quando": "28 de outubro de 2026",
+    "oque": "Maior saída diária anterior: R$ 2,7 bilhões"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Mercado secundário",
+    "significado": "Negociação de ações já emitidas na bolsa."
+   },
+   {
+    "termo": "Ibovespa",
+    "significado": "Índice que mede a variação das principais ações da bolsa."
+   },
+   {
+    "termo": "Investidor institucional",
+    "significado": "Entidades como fundos e bancos que investem grande volume."
+   }
+  ],
+  "pergunta": "Você acredita que a saída dos estrangeiros indica tendência de baixa na B3?",
+  "tamanhoTexto": 2579,
+  "numeros": [
+   {
+    "valor": "2,3 bilhões",
+    "rotulo": "Retirada de estrangeiros em 11 de dezembro"
+   },
+   {
+    "valor": "0,24%",
+    "rotulo": "Queda do Ibovespa em 11 de dezembro"
+   },
+   {
+    "valor": "10",
+    "rotulo": "Sessões consecutivas de saques estrangeiros"
+   },
+   {
+    "valor": "12,7 bilhões",
+    "rotulo": "Déficit estrangeiro acumulado em dezembro"
+   },
+   {
+    "valor": "13,8 bilhões",
+    "rotulo": "Saldo positivo dos estrangeiros no ano"
+   },
+   {
+    "valor": "2,4 bilhões",
+    "rotulo": "Aporte dos investidores institucionais em 11/12"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "R$ 2,3 bilhões",
+  "porQueImporta": "A saída de R$ 2,3 bilhões por investidores estrangeiros indica mudanças na percepção de risco e no apetite por ações brasileiras, impactando a liquidez e preços do mercado. Isso afeta estratégias e riscos para quem opera ou investe em ativos da B3.",
+  "impactoMercado": "A redução de capital estrangeiro pode pressionar a volatilidade das ações e influenciar o desempenho do Ibovespa. Por outro lado, a entrada dos investidores institucionais e individuais sugere interesse contínuo, equilibrando movimentos de mercado.",
+  "entenda": "A retirada de investidores estrangeiros ocorre no mercado secundário da bolsa, onde ações já negociadas mudam de mãos. Saques consecutivos podem indicar ajuste da carteira internacional, com impacto direto nos índices e no volume negociado.",
+  "observar": "Fique atento aos próximos dados da B3 e ao comportamento dos fluxos estrangeiros que podem afetar o movimento do Ibovespa e a liquidez nos próximos dias.",
+  "publico": [
+   "Iniciantes",
+   "Day traders",
+   "Investidores",
+   "CLT",
+   "Aposentados"
+  ],
+  "angulo": "Essa notícia ensina sobre fluxo de capital estrangeiro e influência nos preços da bolsa, mostrando a importância de entender os movimentos da B3 para qualquer investidor.",
+  "gancho": "*Saída* de capital na *B3*",
+  "ideias": [
+   "Como a saída de estrangeiros afeta o Ibovespa?",
+   "O que significa a sequência de saques na B3?",
+   "Investidores institucionais compensam saída dos estrangeiros?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Bolsa",
+  "icone": "seta",
+  "fonte": "Valor Econômico",
+  "impacto": "alto",
+  "ordem": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-15T12:42:55-03:00",
+  "url": "https://valor.globo.com/financas/noticia/2026/12/15/estrangeiros-retiram-r-23-bilhoes-da-b3-na-maior-saida-diaria-desde-outubro.ghtml",
+  "publicadoEm": "2026-12-15T12:12:56-03:00",
+  "data": "2026-12-15",
+  "id": "2026-12-15-08"
+ },
+ {
+  "titulo": "Wall Street tem alta com Oracle e dados recentes de inflação",
+  "resumo": "Na terça (15), Oracle impulsiona setor tech em Wall Street, enquanto dados indicam queda dos preços ao produtor nos EUA. Dow Jones cai ligeiramente, Nasdaq e S&P sobem, mostrando cenário misto.",
+  "fatos": [
+   "Dow Jones operou em leve queda de 0,04% às 11h40 de terça (15).",
+   "S&P 500 subiu 0,42% no mesmo horário.",
+   "Nasdaq apresentou alta de 0,87%.",
+   "A Oracle teve alta superior a 8% após divulgar resultados melhores que o esperado.",
+   "Oracle investe em infraestrutura de IA e aluga capacidade para OpenAI e SpaceX.",
+   "PPI dos EUA caiu 0,1% em novembro, após alta revisada para 0,1% em outubro.",
+   "Economistas previam queda de 0,2% para o PPI em novembro.",
+   "Mercado precifica 87,3% de chance de alta de juros em janeiro e 96,2% em março de 2027.",
+   "Dados são do Escritório de Estatísticas do Trabalho do Departamento do Trabalho dos EUA.",
+   "A ferramenta FedWatch do CME Group indica as probabilidades das altas nos juros."
+  ],
+  "explicacao": [
+   "Na manhã desta terça-feira, 15 de novembro, os índices de Wall Street apresentaram movimentos variados: Nasdaq subiu 0,87%, S&P 500 avançou 0,42%, mas o Dow Jones recuou 0,04%. A Oracle destacou-se com alta de mais de 8% após resultados financeiros e projeções positivas.",
+   "A Oracle anunciou melhores receitas para o segundo trimestre fiscal e previsão otimista, reforçando seu investimento em infraestrutura para inteligência artificial (IA), com parcerias para aquisição de chips Nvidia e apoio a projetos como OpenAI e SpaceX.",
+   "Dados da inflação também influenciaram o mercado: o índice de preços ao produtor (PPI) caiu 0,1% em novembro nos EUA, revendo para baixo os dados de outubro, enquanto economistas aguardavam queda maior no indicador. Essa desaceleração da inflação repercute nas expectativas de política monetária.",
+   "Os investidores analisam as declarações do Federal Reserve para avaliar futuras decisões sobre juros. O mercado precifica alta das taxas em janeiro e março de 2027, com probabilidades acima de 87% e 96%, respectivamente, refletindo cautela diante da inflação moderada."
+  ],
+  "detalhes": [
+   "A Oracle (NYSE: ORCL) anunciou resultados trimestrais e suas projeções para o próximo período.",
+   "Os investimentos da Oracle em IA envolvem compras de chips Nvidia e aluguel de capacidade computacional.",
+   "O índice de preços ao produtor (PPI) mede a inflação no nível de produtores, importante para antecipar movimentos nos custos.",
+   "O Federal Reserve é o banco central dos EUA que define taxas de juros com impacto global.",
+   "As expectativas sobre juros influenciam decisões de investidores para o médio e longo prazo.",
+   "O avanço das ações de tecnologia segue sinais de recuperação após preocupações iniciais sobre custo e infraestrutura.",
+   "A avaliação do PPI pode indicar se a inflação está desacelerando, importante para o ajuste da política monetária."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Mercado pelo FedWatch, CME Group",
+    "oque": "A ferramenta indica chances acima de 87% e 96% de alta dos juros em janeiro e março de 2027."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "15 de novembro",
+    "oque": "Mercado reage a dados recentes de inflação e à previsão da Oracle."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "PPI",
+    "significado": "Índice que mede preços ao produtor antes do consumidor final."
+   },
+   {
+    "termo": "Federal Reserve (Fed)",
+    "significado": "Banco central dos Estados Unidos que regula juros e política monetária."
+   },
+   {
+    "termo": "Infraestrutura de IA",
+    "significado": "Tecnologias e recursos que suportam inteligência artificial."
+   }
+  ],
+  "pergunta": "Como você vê a influência da Oracle na recuperação do setor de tecnologia?",
+  "tamanhoTexto": 3565,
+  "numeros": [
+   {
+    "valor": "0,87%",
+    "rotulo": "alta do Nasdaq na manhã de 15/11"
+   },
+   {
+    "valor": "0,42%",
+    "rotulo": "alta do S&P 500 na manhã de 15/11"
+   },
+   {
+    "valor": "-0,04%",
+    "rotulo": "queda do Dow Jones na manhã de 15/11"
+   },
+   {
+    "valor": "8%",
+    "rotulo": "alta das ações da Oracle no pregão"
+   },
+   {
+    "valor": "-0,1%",
+    "rotulo": "queda do índice de preços ao produtor em novembro"
+   },
+   {
+    "valor": "87,3%",
+    "rotulo": "chance de alta de juros em janeiro de 2027"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "Alta de 8%",
+  "porQueImporta": "A recuperação das ações da Oracle e a queda do índice de preços ao produtor indicam uma possível normalização no setor tecnológico e na inflação, fatores essenciais para investidores que acompanham bolsa e política monetária, afetando decisões de risco e alocação em ativos.",
+  "impactoMercado": "O desempenho forte da Oracle pode influenciar o setor tecnológico e atenua preocupações sobre investimentos em IA. A inflação ao produtor menor reforça expectativas de juros estáveis a médio prazo, impactando mercados de ações, títulos e dólar.",
+  "entenda": "O índice de preços ao produtor (PPI) mede a inflação dos preços que os produtores recebem, antecipando impacto na economia e política de juros. O Federal Reserve usa esses dados para ajustar taxas, que influenciam empréstimos, investimentos e dólar nos mercados globais.",
+  "observar": "Fique atento às próximas declarações do Fed e divulgação de dados inflacionários para entender possíveis ajustes nos juros e reações do mercado nos próximos meses.",
+  "publico": [
+   "Iniciantes",
+   "Day traders",
+   "Investidores"
+  ],
+  "angulo": "Explicamos a importância do desempenho da Oracle e dos dados de inflação para que investidores entendam movimentações e aprendizado constante na bolsa.",
+  "gancho": "*Wall Street*, Oracle e inflação",
+  "ideias": [
+   "Oracle vai liderar o setor de tecnologia em 2023?",
+   "Inflação baixa: o que muda para os juros e sua carteira?",
+   "Como dados de inflação influenciam Wall Street?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Bolsa",
+  "icone": "grafico",
+  "fonte": "Money Times",
+  "impacto": "medio",
+  "ordem": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-15T12:42:55-03:00",
+  "url": "https://www.moneytimes.com.br/wall-street-abertura-15-12-26-lils/",
+  "publicadoEm": "2026-12-15T11:49:15-03:00",
+  "data": "2026-12-15",
+  "id": "2026-12-15-09"
+ },
+ {
   "titulo": "Marvel constrói império bilionário com universo dos Vingadores",
   "resumo": "Saga dos Vingadores acumula US$ 7,9 bilhões nas bilheterias; MCU já ultrapassa US$ 35 bilhões globalmente.",
   "fatos": [
@@ -7321,42 +7705,42 @@
  {
   "tipo": "sinal",
   "slug": "fed-decision-in-january-20260729233815502",
-  "titulo": "Mercado de previsões vê 74.5% de chance de aumento de 25 bps pelo Fed",
-  "resumo": "Os apostadores acreditam fortemente em um aumento de juros na próxima reunião do Fed.",
+  "titulo": "Mercado de previsões vê 79.5% de chance de aumento de 25 bps pelo Fed",
+  "resumo": "Apostadores acreditam que o Fed pode aumentar a taxa em sua próxima reunião de janeiro.",
   "probs": [
    {
     "opcao": "Aumento de 25 bps",
-    "prob": 74.5
+    "prob": 79.5
    },
    {
-    "opcao": "Sem alteração",
-    "prob": 23.5
+    "opcao": "Sem mudança",
+    "prob": 18.5
    },
    {
     "opcao": "Aumento de 50+ bps",
     "prob": 1.2
    },
    {
-    "opcao": "Diminuição de 25 bps",
+    "opcao": "Redução de 50+ bps",
     "prob": 0.7
    }
   ],
   "prazo": "2027-01-28",
-  "volume24h": "US$ 917 mil",
+  "volume24h": "US$ 1,4 mi",
   "fatos": [
-   "Aumento de 25 bps: 74,5%",
-   "Sem alteração: 23,5%",
+   "Aumento de 25 bps: 79,5%",
+   "Sem mudança: 18,5%",
    "Aumento de 50+ bps: 1,2%",
-   "Diminuição de 25 bps: 0,7%"
+   "Redução de 50+ bps: 0,7%"
   ],
   "numeros": [
    {
-    "valor": "74,5%",
+    "valor": "79,5%",
     "rotulo": "Aumento de 25 bps"
    },
    {
-    "valor": "23,5%",
-    "rotulo": "Sem alteração"
+    "valor": "18,5%",
+    "rotulo": "Sem mudança"
    },
    {
     "valor": "1,2%",
@@ -7364,10 +7748,10 @@
    },
    {
     "valor": "0,7%",
-    "rotulo": "Diminuição de 25 bps"
+    "rotulo": "Redução de 50+ bps"
    }
   ],
-  "destaque": "74,5%",
+  "destaque": "79,5%",
   "gancho": "*Expectativa de juros em alta*",
   "entenda": "Este evento analisa a provável decisão do Federal Reserve sobre a taxa de juros, que impacta a economia e os mercados financeiros.",
   "categoria": "Previsões",
@@ -7380,8 +7764,9 @@
   "horaEstimada": true,
   "coletadoEm": "2026-12-13T06:17:18-03:00",
   "data": "2026-12-13",
-  "status": "nova",
-  "id": "2026-12-13-p2"
+  "status": "atualizada",
+  "id": "2026-12-13-p2",
+  "atualizadoEm": "2026-12-15T12:42:55-03:00"
  },
  {
   "titulo": "Reforma tributária exigirá revisão de 218 mil contratos do governo de R$ 538 bi",
@@ -16430,53 +16815,53 @@
  {
   "tipo": "sinal",
   "slug": "what-price-will-bitcoin-hit-before-2027",
-  "titulo": "Mercado de previsões vê 75.5% de chance de Bitcoin abaixo de 45,000",
-  "resumo": "Apostadores projetam que o preço do Bitcoin deve permanecer abaixo de 45 mil até o final de 2026.",
+  "titulo": "Mercado de previsões vê 44.1% de chance de Bitcoin abaixo de 40,000",
+  "resumo": "Apostadores projetam uma tendência de baixa para o Bitcoin conforme se aproxima de 2027.",
   "probs": [
    {
-    "opcao": "↓ 45,000",
-    "prob": 75.5
+    "opcao": "↓ 40.000",
+    "prob": 44.1
    },
    {
-    "opcao": "↓ 40,000",
-    "prob": 29.5
+    "opcao": "↓ 35.000",
+    "prob": 15.3
    },
    {
-    "opcao": "↑ 55,000",
-    "prob": 19.5
+    "opcao": "↑ 55.000",
+    "prob": 12.5
    },
    {
-    "opcao": "↓ 35,000",
-    "prob": 10.0
+    "opcao": "↓ 30.000",
+    "prob": 5.0
    }
   ],
   "prazo": "2027-01-01",
-  "volume24h": "US$ 632 mil",
+  "volume24h": "US$ 1,3 mi",
   "fatos": [
-   "↓ 45,000: 75,5%",
-   "↓ 40,000: 29,5%",
-   "↑ 55,000: 19,5%",
-   "↓ 35,000: 10,0%"
+   "↓ 40.000: 44,1%",
+   "↓ 35.000: 15,3%",
+   "↑ 55.000: 12,5%",
+   "↓ 30.000: 5,0%"
   ],
   "numeros": [
    {
-    "valor": "75,5%",
-    "rotulo": "↓ 45,000"
+    "valor": "44,1%",
+    "rotulo": "↓ 40.000"
    },
    {
-    "valor": "29,5%",
-    "rotulo": "↓ 40,000"
+    "valor": "15,3%",
+    "rotulo": "↓ 35.000"
    },
    {
-    "valor": "19,5%",
-    "rotulo": "↑ 55,000"
+    "valor": "12,5%",
+    "rotulo": "↑ 55.000"
    },
    {
-    "valor": "10,0%",
-    "rotulo": "↓ 35,000"
+    "valor": "5,0%",
+    "rotulo": "↓ 30.000"
    }
   ],
-  "destaque": "75,5%",
+  "destaque": "44,1%",
   "gancho": "*Volatilidade do Bitcoin* em foco!",
   "entenda": "Bitcoin é uma criptomoeda com grande variação de preço, influenciada por diversos fatores de mercado.",
   "categoria": "Previsões",
@@ -16491,7 +16876,7 @@
   "data": "2026-12-09",
   "status": "atualizada",
   "id": "2026-12-09-p3",
-  "atualizadoEm": "2026-12-14T06:41:18-03:00"
+  "atualizadoEm": "2026-12-15T12:42:55-03:00"
  },
  {
   "titulo": "Senado prioriza pacote de ajuste fiscal com corte em emendas parlamentares",
