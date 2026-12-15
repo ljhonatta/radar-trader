@@ -1,5 +1,699 @@
 [
  {
+  "titulo": "Santander prevê recessão técnica e prioriza renda fixa para 2027",
+  "resumo": "Santander projeta crescimento de 0,8% do PIB em 2027 com possível recessão técnica e inflação de 5%. Banco recomenda cautela com Bolsa e aposta em renda fixa como principal investimento.",
+  "fatos": [
+   "PIB previsto: 0,8% para 2027, ante 1,6% em 2026",
+   "Inflação projetada: IPCA de 5% para 2027",
+   "Selic prevista: 13,75% até junho, reduzindo para 12,5% no fim do ano",
+   "Dólar estimado em R$ 5,40 para 2027",
+   "Ibovespa projetado em cerca de 190 mil pontos para o fim de 2027",
+   "Dívida pública estimada em 88% do PIB em 2027",
+   "Custo do capital para empresas subiu de 14% para 16%",
+   "Crescimento dos lucros das empresas revisado de 10% para 3%",
+   "Prazo para início do corte da Selic: junho de 2027",
+   "Rali de curto prazo da bolsa esperado em torno de 10%"
+  ],
+  "explicacao": [
+   "O Santander divulgou projeções para 2027, prevendo uma desaceleração da economia brasileira com crescimento do PIB em 0,8%, contra 1,6% esperado para 2026, e uma recessão técnica possível no início do ano, marcada por dois trimestres consecutivos de queda do PIB.",
+   "Essa previsão é motivada pelo amadurecimento do ciclo econômico, elevada taxa de juros, pressões inflacionárias, impactos climáticos como El Niño e La Niña, mudanças trabalhistas (fim da escala 6x1), além de ajustes fiscais e maior seletividade na alocação de capital internacional.",
+   "O banco estima que a inflação medido pelo IPCA ficará em 5% em 2027, acima do teto da meta, e projeta a Selic estável em 13,75% até junho, com início de cortes na sequência, terminando o ano em 12,5%. Para o dólar, a estimativa é de R$ 5,40.",
+   "No mercado financeiro, o Santander mantém a renda fixa como principal aposta, com preferência por títulos pós-fixados, prefixados e atrelados à inflação. Já na Bolsa, recomenda cautela, com posição neutra no Ibovespa, que teve previsão revisada para cerca de 190 mil pontos, e aconselha diversificação internacional para reduzir riscos."
+  ],
+  "detalhes": [
+   "Economista-chefe do Santander: Marco Caruso",
+   "Estratégia de investimentos apresentada em almoço com jornalistas, São Paulo",
+   "Fatores climáticos citados: El Niño e La Niña",
+   "Fim da escala 6x1 na jornada de trabalho impacta custos e mercado",
+   "Revisão do Ibovespa leva em conta aumento do custo de capital e menor crescimento dos lucros",
+   "Setores recomendados: energia elétrica, saneamento, concessões rodoviárias e exportadoras",
+   "Renda fixa valorizada com destaque para títulos pós-fixados, prefixados e indexados à inflação"
+  ],
+  "declaracoes": [
+   {
+    "quem": "Marco Caruso, economista-chefe do Santander",
+    "oque": "Projeta crescimento fraco e possibilidade de recessão técnica em 2027, com inflação acima da meta e juros elevados por mais tempo."
+   },
+   {
+    "quem": "Alessandro Chagas, diretor de investimentos do Santander",
+    "oque": "Destaca que juros altos não excluem a necessidade de diversificação para melhor retorno ajustado ao risco."
+   },
+   {
+    "quem": "Rudolf Gschliffner, CEO da Santander Asset Management",
+    "oque": "Indica que títulos prefixados podem se beneficiar da desaceleração econômica e redução dos prêmios de risco."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "2026 terceiro trimestre",
+    "oque": "PIB do Brasil recua segundo dados oficiais."
+   },
+   {
+    "quando": "2027 primeiro semestre",
+    "oque": "Selic prevista estável em 13,75%, risco de recessão técnica no início do ano."
+   },
+   {
+    "quando": "2027 junho",
+    "oque": "Expectativa de início de corte da Selic."
+   },
+   {
+    "quando": "2027 fim do ano",
+    "oque": "Selic deve terminar em 12,5%, PIB crescendo apenas 0,8%."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Recessão técnica",
+    "significado": "Dois trimestres seguidos de queda no PIB."
+   },
+   {
+    "termo": "IPCA",
+    "significado": "Índice oficial que mede a inflação no Brasil."
+   },
+   {
+    "termo": "Selic",
+    "significado": "Taxa básica de juros da economia brasileira."
+   }
+  ],
+  "pergunta": "Como você se prepara para um cenário de juros altos e crescimento econômico fraco?",
+  "tamanhoTexto": 22233,
+  "numeros": [
+   {
+    "valor": "0,8%",
+    "rotulo": "Crescimento do PIB projetado para 2027"
+   },
+   {
+    "valor": "5%",
+    "rotulo": "Inflação medida pelo IPCA estimada para 2027"
+   },
+   {
+    "valor": "13,75%",
+    "rotulo": "Selic prevista até junho de 2027"
+   },
+   {
+    "valor": "12,5%",
+    "rotulo": "Selic esperada no fim de 2027"
+   },
+   {
+    "valor": "R$ 5,40",
+    "rotulo": "Projeção para o dólar em 2027"
+   },
+   {
+    "valor": "190 mil",
+    "rotulo": "Ibovespa projetado para final de 2027"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "PIB",
+    "antes": "1,6% em 2026",
+    "depois": "0,8% em 2027"
+   },
+   {
+    "item": "Ibovespa",
+    "antes": "206 mil pontos",
+    "depois": "190 mil pontos"
+   },
+   {
+    "item": "Custo de capital",
+    "antes": "14%",
+    "depois": "16%"
+   },
+   {
+    "item": "Crescimento dos lucros",
+    "antes": "10%",
+    "depois": "3%"
+   }
+  ],
+  "destaque": "0,8% PIB projetado",
+  "porQueImporta": "A previsão de desaceleração econômica, inflação persistente e juros elevados impacta diretamente as estratégias de investimento. Investidores precisam compreender que o cenário requer cautela, preferindo renda fixa e diversificação, já que o crescimento limitado reduz o potencial da bolsa e mantém riscos elevados.",
+  "impactoMercado": "A manutenção de juros altos favorece a renda fixa, atraindo recursos para títulos pós-fixados e prefixados. A Bolsa brasileira deve seguir volátil, com setores defensivos ganhando destaque. A diversificação internacional é recomendada para mitigar riscos do cenário doméstico e global incerto.",
+  "entenda": "O PIB mede o quanto a economia cresceu em um período; uma recessão técnica ocorre quando há queda no PIB por dois trimestres seguidos. A Selic é a taxa básica de juros, usada para controlar a inflação e influenciar investimentos. A renda fixa envolve investimentos com rentabilidade previsível, enquanto a bolsa é renda variável.",
+  "observar": "Acompanhe os dados trimestrais de PIB e inflação, decisões do Banco Central sobre a Selic, e possíveis sinais de estabilização ou continuidade da recessão técnica no início de 2027 para ajustar estratégias.",
+  "publico": [
+   "Iniciantes",
+   "Day traders",
+   "Investidores",
+   "CLT",
+   "Aposentados"
+  ],
+  "angulo": "Entender as projeções do Santander para 2027 ajuda tanto investidores iniciantes quanto experientes a adaptarem suas estratégias, valorizando a renda fixa e a diversificação, um conteúdo alinhado à formação da Trader School Wendell Guimarães.",
+  "gancho": "*Santander* prevê *desaceleração* 2027",
+  "ideias": [
+   "Entenda a projeção do PIB para 2027 pelo Santander",
+   "Renda fixa em alta: por que o Santander recomenda cautela na Bolsa?",
+   "Como se proteger em um cenário de juros altos e recessão técnica"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "categoria": "Economia",
+  "icone": "grafico",
+  "fonte": "Folha Mercado; Money Times; Seu Dinheiro",
+  "impacto": "alto",
+  "ordem": 1,
+  "status": "nova",
+  "coletadoEm": "2026-12-15T04:06:16-03:00",
+  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/santander-preve-desaceleracao-da-economia-em-2027-e-mantem-renda-fixa-como-principal-aposta.shtml",
+  "publicadoEm": "2026-12-14T19:54:00-03:00",
+  "data": "2026-12-14",
+  "id": "2026-12-15-01"
+ },
+ {
+  "titulo": "Dólar fecha em alta com pressão fiscal no Brasil e juros nos EUA",
+  "resumo": "O dólar à vista subiu 0,41%, cotado a R$ 5,7739, influenciado por dúvidas sobre dívida pública e expectativa de alta de juros nos EUA.",
+  "fatos": [
+   "Dólar à vista fechou em R$ 5,7739, alta de 0,41% em 14/12.",
+   "Índice DXY subiu 0,40%, aos 105,9020 pontos, no mesmo dia.",
+   "Projeção do IPCA para 2027 se manteve em 5,32%, para 2026 subiu de 5,18% para 5,20%.",
+   "Projeção do PIB para 2027 caiu de 0,71% para 0,70%.",
+   "Probabilidade de mais alta dos juros nos EUA em janeiro é maior que 80%.",
+   "Ibovespa fechou em queda de 0,98%, aos 163.550 pontos.",
+   "Dólar acumula alta de 3,70% em dezembro e 5,18% no ano.",
+   "Projeção de déficit primário do Brasil para 2026 é 0,50% do PIB, para 2027 passou de 0,40% para 0,31%.",
+   "Petróleo Brent fechou em US$ 84,78 e WTI em US$ 77,52 por barril."
+  ],
+  "explicacao": [
+   "Nesta segunda-feira (14), o dólar avançou 0,41% frente ao real, encerrando o pregão a R$ 5,7739, influenciado pelo cenário fiscal no Brasil e pela expectativa de aperto monetário nos Estados Unidos.",
+   "O Boletim Focus indicou que economistas mantêm projeções de inflação acima de 5% para 2026 e 2027, com crescimento econômico brasileiro em queda, o que reforçou a cautela dos investidores.",
+   "Paralelamente, o Federal Reserve sinalizou mais um aumento da taxa de juros em janeiro, com mais de 80% de probabilidade, além da expectativa de decisões semelhantes pelo BCE, BoE e BoJ nesta semana.",
+   "Com esse contexto, o dólar se valoriza globalmente, pressionando moedas emergentes e impactando o mercado brasileiro, especialmente o Ibovespa, que fechou em queda e registrou seu menor fechamento desde janeiro."
+  ],
+  "detalhes": [
+   "O dólar subiu devido a duas principais razões: perspectivas de juros mais altos nos EUA e dúvidas com a dívida pública brasileira.",
+   "O Boletim Focus é divulgado semanalmente pelo BC e apresenta projeções de economistas para indicadores econômicos.",
+   "A projeção de inflação está acima do teto da meta do BC, influenciando a percepção do risco fiscal.",
+   "O índice DXY mede a força do dólar frente a seis moedas internacionais, indicando valorização global da moeda.",
+   "O Ibovespa, principal índice da bolsa brasileira, teve queda puxada por mineradoras e bancos principalmente.",
+   "Na esfera internacional, Banco Central Europeu, Banco da Inglaterra e Banco do Japão têm reuniões de política monetária previstas para esta semana.",
+   "Tensões geopolíticas no Oriente Médio influenciaram o mercado de petróleo, com impactos discretos nos preços."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Emerson Junior, head de câmbio e contas internacionais da Convexa",
+    "oque": "O dólar se valoriza globalmente e moedas emergentes perdem atratividade diante do aperto monetário."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "14 de dezembro",
+    "oque": "Dólar fecha em alta de 0,41% e Ibovespa cai 0,98%"
+   },
+   {
+    "quando": "semana de 14/12/2026",
+    "oque": "Expectativa de decisões de juros pelo BCE, BoE e BoJ"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Boletim Focus",
+    "significado": "Relatório semanal com projeções de economistas para indicadores econômicos brasileiros."
+   },
+   {
+    "termo": "DXY",
+    "significado": "Índice que mede a força do dólar em relação a outras seis moedas fortes."
+   },
+   {
+    "termo": "PIB",
+    "significado": "Produto Interno Bruto, o total de bens e serviços produzidos no país."
+   }
+  ],
+  "pergunta": "Como você acha que a alta do dólar afeta o seu investimento?",
+  "tamanhoTexto": 7997,
+  "numeros": [
+   {
+    "valor": "5,7739",
+    "rotulo": "cotação do dólar à vista em 14/12"
+   },
+   {
+    "valor": "0,41%",
+    "rotulo": "alta percentual do dólar no dia"
+   },
+   {
+    "valor": "105,9020",
+    "rotulo": "índice DXY no fechamento do mercado"
+   },
+   {
+    "valor": "5,32%",
+    "rotulo": "projeção de inflação para 2027 pelo Focus"
+   },
+   {
+    "valor": "0,70%",
+    "rotulo": "projeção de crescimento do PIB para 2027"
+   },
+   {
+    "valor": "80%",
+    "rotulo": "probabilidade de nova alta de juros pelo Fed"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "0,41%",
+  "porQueImporta": "A alta do dólar e a pressão sobre o Brasil indicam um cenário de maior risco para investidores, aliado à expectativa de juros mais altos nos EUA. Isso influencia decisões de quem opera em renda variável, câmbio e quem acompanha a política monetária doméstica e internacional.",
+  "impactoMercado": "O fortalecimento do dólar e as dúvidas fiscais podem aumentar a volatilidade dos mercados brasileiros, afetando setores como bancos e commodities. A expectativa de aperto monetário global pressiona ativos emergentes, além de influenciar a cotação do dólar e a bolsa local.",
+  "entenda": "O Boletim Focus reúne projeções econômicas para inflação, crescimento e câmbio, ajudando investidores a antecipar o cenário. Já o índice DXY mede a força do dólar globalmente. Alta nas taxas de juros dos Estados Unidos geralmente valorizam o dólar e impactam moedas emergentes e mercados financeiros.",
+  "observar": "Fique atento às reuniões do BCE, BoE e BoJ nesta semana, assim como à divulgação de próximos dados do Boletim Focus para atualizar as expectativas econômica e fiscal.",
+  "publico": [
+   "Iniciantes",
+   "Day traders",
+   "Investidores"
+  ],
+  "angulo": "Mostra como decisões econômicas internacionais e local afetam o câmbio e os mercados, despertando interesse pelo aprendizado financeiro para operar com mais segurança.",
+  "gancho": "*Dólar* em alta global",
+  "ideias": [
+   "Por que o dólar sobe e como isso afeta o Brasil?",
+   "Entenda o Boletim Focus e o impacto no mercado cambial.",
+   "Como a política monetária dos EUA influencia o dólar e seu investimento?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Câmbio",
+  "icone": "moeda",
+  "fonte": "Money Times; Agência Brasil Economia",
+  "impacto": "alto",
+  "ordem": 2,
+  "status": "nova",
+  "coletadoEm": "2026-12-15T04:06:16-03:00",
+  "url": "https://www.moneytimes.com.br/dolar-fecha-em-alta-de-041-com-pressao-fiscal-no-brasil-e-expectativa-de-aperto-monetario-nos-eua-davs/",
+  "publicadoEm": "2026-12-14T17:26:23-03:00",
+  "data": "2026-12-14",
+  "id": "2026-12-15-02"
+ },
+ {
+  "titulo": "Ibovespa cai 1%, pressiona mínimos de 2026 com Vale em queda",
+  "resumo": "Ibovespa recuou 0,98% a 163.550 pontos, menor nível desde janeiro, pressionado por queda da Vale. Investidores reagem a dúvidas fiscais no Brasil e alta de juros nos EUA em 2027.",
+  "fatos": [
+   "Ibovespa fechou em 163.550,43 pontos em 14/12/2026, queda de 0,98%.",
+   "Vale ON (VALE3) caiu 4,33%, com minério de ferro caindo 3,05 em Dalian.",
+   "Volume financeiro na B3 foi R$ 24,41 bilhões, abaixo da média de dezembro.",
+   "Saldo líquido de saída de estrangeiros em dezembro até 10/12 foi de R$ 10,4 bilhões.",
+   "Crescimento previsto para PIB de 2027 caiu de 0,71% para 0,70%.",
+   "IPCA de 2026 aumentou previsão de 5,18% para 5,20%.",
+   "Fed elevou juros para 4,00%-4,25% e sinalizou novas elevações em 2027.",
+   "Ações do BTG Pactual (-2,46%), Banco do Brasil (-1,5%) e Itaú Unibanco (-1,19%) também caíram.",
+   "MBRF3 subiu 3,64% e recebeu recomendação de compra do Santander.",
+   "Hapvida ON (HAPV3) caiu 8,91% após forte alta em novembro."
+  ],
+  "explicacao": [
+   "Na segunda-feira, 14 de dezembro de 2026, o Ibovespa fechou em queda de 0,98%, a 163.550,43 pontos, renovando mínimas desde 13 de janeiro. O volume financeiro foi de R$ 24,41 bilhões, abaixo da média de dezembro.",
+   "A baixa foi causada principalmente pela forte queda das ações da Vale, que recuaram 4,33%, refletindo a desvalorização dos futuros do minério de ferro na China em 3,05%. Dúvidas sobre o pacote fiscal brasileiro e o anúncio do Fed sobre mais altas de juros em 2027 também pesaram.",
+   "Esse cenário indica cautela dos investidores, com saldo negativo no mês acumulado de 8,30% e crescimento reduzido para o ano, que subiu apenas 1,51%. A saída líquida de estrangeiros em dezembro contribui para a pressão sobre o índice.",
+   "Para os próximos dias, o mercado acompanhará a ata da última reunião do Copom e o Relatório de Política Monetária no Brasil, além das decisões dos principais bancos centrais globais, em um ambiente que segue volátil e atento a riscos fiscais e globais."
+  ],
+  "detalhes": [
+   "Ibovespa está no menor nível desde 13 de janeiro de 2026, em 163.550 pontos.",
+   "Queda da Vale associada à desvalorização do minério de ferro na China, principal cliente do Brasil.",
+   "Pesquisa Itaú BBA mostrou expectativa média do Ibovespa em 181,3 mil pontos para fim de 2027.",
+   "Incertezas fiscais e dúvidas sobre efeito de pacote fiscal aprovados pesam no humor local.",
+   "Fed de St. Louis reforçou possibilidade de altas de juros nos EUA devido à inflação persistente.",
+   "Agenda local segue focada em divulgação da ata do Copom e Relatório de Política Monetária no BC.",
+   "Setor financeiro brasileiro em baixa com destaque negativo para BTG Pactual e bancos privados."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Alberto Musalem, presidente do Fed de St. Louis",
+    "oque": "Reforçou expectativa de novas altas de juros nos EUA em 2027 devido à inflação e economia resiliente."
+   },
+   {
+    "quem": "Analistas do Santander Brasil",
+    "oque": "Elegeram MBRF como favorita no setor de agronegócio e elevaram recomendação para JBS."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "14/12/2026",
+    "oque": "Ibovespa fecha em queda e renova mínimas anuais"
+   },
+   {
+    "quando": "Semana anterior a 14/12",
+    "oque": "Fed elevou taxa de juros em 0,25 ponto percentual"
+   },
+   {
+    "quando": "7 a 11/12/2026",
+    "oque": "Pesquisa Itaú BBA com 119 investidores institucionais mostra expectativas para Ibovespa"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Ibovespa",
+    "significado": "Índice que representa as ações mais negociadas da Bolsa brasileira."
+   },
+   {
+    "termo": "Pacote fiscal",
+    "significado": "Medidas do governo para conter gastos e ajustar a dívida pública."
+   },
+   {
+    "termo": "Fed",
+    "significado": "Banco Central dos Estados Unidos, que define juros americanos."
+   }
+  ],
+  "pergunta": "Você acha que o pacote fiscal aprovado vai ajudar a Bolsa em 2027?",
+  "tamanhoTexto": 9351,
+  "numeros": [
+   {
+    "valor": "163.550,43",
+    "rotulo": "Fechamento do Ibovespa em 14/12/2026"
+   },
+   {
+    "valor": "-0,98%",
+    "rotulo": "Queda percentual do Ibovespa no dia"
+   },
+   {
+    "valor": "-4,33%",
+    "rotulo": "Queda das ações da Vale (VALE3)"
+   },
+   {
+    "valor": "3,05%",
+    "rotulo": "Queda do minério de ferro no mercado futuro da China"
+   },
+   {
+    "valor": "24,41 bilhões",
+    "rotulo": "Volume financeiro negociado na B3 em 14/12 (R$)"
+   },
+   {
+    "valor": "8,30%",
+    "rotulo": "Perda acumulada pelo Ibovespa no mês"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "IPCA 2026",
+    "antes": "5,18%",
+    "depois": "5,20%"
+   },
+   {
+    "item": "PIB 2027",
+    "antes": "0,71%",
+    "depois": "0,70%"
+   }
+  ],
+  "destaque": "163.550 pontos",
+  "porQueImporta": "Essa queda mostra como incertezas fiscais e tensões globais influenciam o mercado brasileiro. Investidores e traders precisam entender os impactos das políticas fiscais e monetárias no ambiente local e externo, evitando decisões impulsivas diante da volatilidade atual.",
+  "impactoMercado": "Setores como mineração, bancos e Petrobras sofrem com as dúvidas fiscais e cenário global. O Ibovespa pode manter pressão negativa, exigindo atenção aos indicadores e resultados das reuniões do BC e Fed, que influenciam juros e câmbio.",
+  "entenda": "O Ibovespa é o principal índice da Bolsa brasileira, que mede o desempenho das ações mais negociadas. Quedas no índice refletem medo dos investidores, causado por fatores internos como política fiscal e externos como juros nos EUA. Minas, bancos e petróleos impactam forte.",
+  "observar": "Acompanhe a ata do Copom na terça e o Relatório de Política Monetária na quinta, que podem mostrar a direção dos juros e ajudar a entender o humor do mercado diante do pacote fiscal e cenário externo.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders"
+  ],
+  "angulo": "Mostramos a influência de eventos fiscais e externos na Bolsa para quem quer entender como o Ibovespa reage e o que isso significa para quem quer operar ou investir no mercado financeiro.",
+  "gancho": "*Ibovespa* em queda",
+  "ideias": [
+   "Por que o Ibovespa renovou mínimas em dezembro?",
+   "Como a alta de juros dos EUA afeta a Bolsa brasileira?",
+   "Vale em queda: o papel do minério de ferro no Ibovespa"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Bolsa",
+  "icone": "queda",
+  "fonte": "InfoMoney; Money Times",
+  "impacto": "alto",
+  "ordem": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-15T04:06:16-03:00",
+  "url": "https://www.infomoney.com.br/mercados/ibovespa-14122026-recua-abaixo-de-164-mil-pontos-com-pressao-de-vale/",
+  "publicadoEm": "2026-12-14T18:43:50-03:00",
+  "data": "2026-12-14",
+  "id": "2026-12-15-03"
+ },
+ {
+  "titulo": "Vietnã e EUA firmam acordo comercial bilionário com Boeing e tarifas",
+  "resumo": "Vietnã fechou acordo multibilionário nos EUA, comprando jatos Boeing e reduzindo tarifas. Troca envolve US$ 17 bilhões em aeronaves, defesa e redução de impostos comerciais.",
+  "fatos": [
+   "A assinatura ocorreu durante a cúpula do G20 em Miami, em 14 de dezembro de 2026.",
+   "Sun PhuQuoc Airways encomendará até 20 jatos Boeing 777-9 por US$ 13,2 bilhões.",
+   "Vietnam Airlines arrendou 19 Boeing 737 MAX 8 por US$ 3,3 bilhões.",
+   "Compra de equipamentos de defesa americana por US$ 1 bilhão pelo Vietnã.",
+   "Redução das tarifas americanas sobre exportações vietnamitas de 35% para 20%.",
+   "Projeto aprovado para construir 'Trump Tower' de US$ 900 milhões em Hanói.",
+   "Memorando de entendimento entre Ministério vietnamita e Meta para tecnologia e IA.",
+   "Déficit comercial dos EUA com Vietnã recorde em outubro e supera valor do ano anterior.",
+   "Trump usa a elevação do déficit comercial como motivo para tarifas agressivas."
+  ],
+  "explicacao": [
+   "Na segunda-feira, 14 de dezembro de 2026, Vietnã e Estados Unidos assinaram um acordo comercial durante a cúpula do G20 em Miami, após mais de um ano de negociações. O presidente Donald Trump e o líder vietnamita To Lam participaram da cerimônia.",
+   "O acordo inclui encomendas de até 20 jatos Boeing 777-9 avaliados em US$ 13,2 bilhões e um contrato de arrendamento de 19 Boeing 737 MAX 8 no valor de US$ 3,3 bilhões. Além disso, o Vietnã comprará equipamentos de defesa dos EUA por US$ 1 bilhão.",
+   "Em contrapartida, os EUA reduzirão tarifas impostas às exportações vietnamitas de 35% para 20%, facilitando o comércio bilateral. O pacto também prevê eliminação de tarifas sobre muitos produtos americanos no Vietnã.",
+   "Mesmo com o acordo, especialistas indicam que disputas comerciais podem continuar, já que o Vietnã mantém superávit com os EUA. O contrato também expande conexões comerciais e tecnológicas, incluindo cooperação em inteligência artificial com a empresa Meta."
+  ],
+  "detalhes": [
+   "O acordo comercial foi fechado após mais de um ano de negociação entre as duas nações.",
+   "Participaram da cerimônia os presidentes Donald Trump (EUA) e To Lam (Vietnã).",
+   "A Sun PhuQuoc Airways e Vietnam Airlines são as principais compradoras de aeronaves Boeing.",
+   "A redução tarifária americana permitirá acesso mais barato aos mercados para exportadores vietnamitas.",
+   "O Vietnã também investe em projetos imobiliários com a marca Trump, com obras iniciadas ou previstas.",
+   "Questões negociadas incluíram segurança econômica, direitos de propriedade intelectual e transbordo de mercadorias.",
+   "Especialistas alertam que o acordo não encerra as tensões sobre o superávit comercial do Vietnã."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Wendy Cutler, vice-presidente sênior do Asia Society Policy Institute",
+    "oque": "O Vietnã pode respirar aliviado com o acordo, mas as tensões comerciais podem continuar."
+   },
+   {
+    "quem": "Wendy Cutler",
+    "oque": "Mesmo com o acordo, o Vietnã seguirá no radar de Washington por seu superávit em comércio."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "14/12/2026",
+    "oque": "Assinatura do acordo comercial entre Vietnã e EUA durante cúpula do G20."
+   },
+   {
+    "quando": "Janeiro de 2027",
+    "oque": "Audiência pública prevista para discutir tarifas sobre produtos vietnamitas."
+   },
+   {
+    "quando": "Segundo semestre de 2027",
+    "oque": "Início das obras da Trump Tower em Hanói, Vietnã."
+   },
+   {
+    "quando": "Maio de 2025",
+    "oque": "Início das obras de campo de golfe Trump no Vietnã."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Tarifa",
+    "significado": "Imposto cobrado sobre produtos importados para proteger a indústria local."
+   },
+   {
+    "termo": "Superávit comercial",
+    "significado": "Quando um país exporta mais do que importa."
+   },
+   {
+    "termo": "Arrendamento",
+    "significado": "Contrato de aluguel de bens, como aeronaves."
+   }
+  ],
+  "pergunta": "Como você vê o impacto do acordo Vietnã-EUA no comércio global?",
+  "tamanhoTexto": 3894,
+  "numeros": [
+   {
+    "valor": "13,2 bilhões",
+    "rotulo": "US$ em encomendas de Boeing 777-9 para Sun PhuQuoc Airways"
+   },
+   {
+    "valor": "3,3 bilhões",
+    "rotulo": "US$ arrendamento de Boeing 737 MAX 8 para Vietnam Airlines"
+   },
+   {
+    "valor": "1 bilhão",
+    "rotulo": "US$ em compra de equipamentos de defesa pelo Vietnã"
+   },
+   {
+    "valor": "900 milhões",
+    "rotulo": "US$ investimento na Trump Tower em Hanói"
+   },
+   {
+    "valor": "35%",
+    "rotulo": "Tarifa que seria aplicada aos produtos vietnamitas sem acordo"
+   },
+   {
+    "valor": "20%",
+    "rotulo": "Nova tarifa americana sobre exportações vietnamitas com acordo"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "Tarifa sobre produtos vietnamitas",
+    "antes": "35%",
+    "depois": "20%"
+   }
+  ],
+  "destaque": "US$ 17 bilhões",
+  "porQueImporta": "Esse acordo é vital para investidores e traders porque altera o cenário comercial, reduzindo tarifas e impulsionando setores como aviação e defesa. Entender esses movimentos mostra o impacto das políticas globais sobre mercados de commodities, dólar e ações das empresas envolvidas.",
+  "impactoMercado": "A queda de tarifas pode beneficiar exportadores vietnamitas e pressionar setores americanos que dependem de importação. O mercado aeroespacial ganha destaque com contratos da Boeing, afetando ações do setor e influenciando dinamicamente os índices relacionados a comércio exterior.",
+  "entenda": "O acordo comercial entre países estabelece regras, tarifas e compras que regulam o comércio bilateral. Reduzir tarifas significa baratear produtos importados, estimulando negócios e influenciando as relações financeiras e econômicas entre as nações, que são monitoradas no mercado financeiro.",
+  "observar": "Fique atento à audiência pública em janeiro de 2027 que pode definir as tarifas finais e acompanhe os desdobramentos dos investimentos da marca Trump no Vietnã, que indicam alinhamento político e econômico contínuo entre os países.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Empresários",
+   "Day traders"
+  ],
+  "angulo": "Entender o acordo comercial Vietnã-EUA ajuda a decifrar negociações globais e seus efeitos no mercado financeiro, importante para quem quer aprender ou se aprofundar em investimentos internacionais.",
+  "gancho": "*acordo* comercial Vietnã-EUA",
+  "ideias": [
+   "Como o acordo Vietnã-EUA mexe com o mercado de aviação",
+   "Tarifas comerciais: o que muda com o pacto Vietnã-EUA?",
+   "Investimentos e tecnologia: nova fase nas relações Vietnã-EUA"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Global",
+  "icone": "globo",
+  "fonte": "Valor Econômico",
+  "impacto": "medio",
+  "ordem": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-15T04:06:16-03:00",
+  "url": "https://valor.globo.com/mundo/noticia/2026/12/15/vietna-fecha-acordo-com-eua-para-encomendas-a-boeing-e-reducao-de-tarifas.ghtml",
+  "publicadoEm": "2026-12-15T00:41:41-03:00",
+  "data": "2026-12-15",
+  "id": "2026-12-15-04"
+ },
+ {
+  "tipo": "sinal",
+  "slug": "bitcoin-above-on-december-16-2026",
+  "titulo": "Mercado de previsões vê 88,2% de chance de Bitcoin acima de 40.000",
+  "resumo": "Expectativa de valorização do Bitcoin na data indicada, com alta probabilidade de permanecer acima de 40.000.",
+  "probs": [
+   {
+    "opcao": "40,000",
+    "prob": 88.2
+   },
+   {
+    "opcao": "42,000",
+    "prob": 74.7
+   },
+   {
+    "opcao": "44,000",
+    "prob": 51.5
+   },
+   {
+    "opcao": "46,000",
+    "prob": 24.5
+   }
+  ],
+  "prazo": "2026-12-16",
+  "volume24h": "US$ 184 mil",
+  "fatos": [
+   "40,000: 88,2%",
+   "42,000: 74,7%",
+   "44,000: 51,5%",
+   "46,000: 24,5%"
+  ],
+  "numeros": [
+   {
+    "valor": "88,2%",
+    "rotulo": "40,000"
+   },
+   {
+    "valor": "74,7%",
+    "rotulo": "42,000"
+   },
+   {
+    "valor": "51,5%",
+    "rotulo": "44,000"
+   },
+   {
+    "valor": "24,5%",
+    "rotulo": "46,000"
+   }
+  ],
+  "destaque": "88,2%",
+  "gancho": "*Expectativa positiva* para Bitcoin",
+  "entenda": "As criptomoedas têm alta volatilidade e seu preço pode mudar rapidamente. As expectativas são formadas com base no sentimento do mercado.",
+  "categoria": "Previsões",
+  "icone": "alvo",
+  "impacto": "medio",
+  "ordem": 50,
+  "fonte": "Polymarket (mercado de previsões)",
+  "url": "https://polymarket.com/event/bitcoin-above-on-december-16-2026",
+  "publicadoEm": "2026-12-15T04:06:16-03:00",
+  "horaEstimada": true,
+  "coletadoEm": "2026-12-15T04:06:16-03:00",
+  "data": "2026-12-15",
+  "status": "nova",
+  "id": "2026-12-15-p1"
+ },
+ {
+  "tipo": "sinal",
+  "slug": "fed-rate-cut-by-629",
+  "titulo": "Mercado de previsões vê 36% de chance de corte de juros em julho de 2027",
+  "resumo": "Apostadores acreditam que o Fed pode reduzir as taxas até julho de 2027, mas a probabilidade não é majoritária.",
+  "probs": [
+   {
+    "opcao": "Reunião de julho de 2027",
+    "prob": 36.0
+   },
+   {
+    "opcao": "Reunião de junho de 2027",
+    "prob": 24.5
+   },
+   {
+    "opcao": "Reunião de abril de 2027",
+    "prob": 14.5
+   },
+   {
+    "opcao": "Reunião de março de 2027",
+    "prob": 5.5
+   }
+  ],
+  "prazo": "2028-01-29",
+  "volume24h": "US$ 37 mil",
+  "fatos": [
+   "Reunião de julho de 2027: 36,0%",
+   "Reunião de junho de 2027: 24,5%",
+   "Reunião de abril de 2027: 14,5%",
+   "Reunião de março de 2027: 5,5%"
+  ],
+  "numeros": [
+   {
+    "valor": "36,0%",
+    "rotulo": "Reunião de julho de 2027"
+   },
+   {
+    "valor": "24,5%",
+    "rotulo": "Reunião de junho de 2027"
+   },
+   {
+    "valor": "14,5%",
+    "rotulo": "Reunião de abril de 2027"
+   },
+   {
+    "valor": "5,5%",
+    "rotulo": "Reunião de março de 2027"
+   }
+  ],
+  "destaque": "36,0%",
+  "gancho": "*Possível corte* no futuro",
+  "entenda": "Um corte nas taxas de juros pelo Fed pode estimular a economia, mas sua realização dependerá da inflação e condições econômicas na época.",
+  "categoria": "Previsões",
+  "icone": "alvo",
+  "impacto": "medio",
+  "ordem": 50,
+  "fonte": "Polymarket (mercado de previsões)",
+  "url": "https://polymarket.com/event/fed-rate-cut-by-629",
+  "publicadoEm": "2026-12-15T04:06:16-03:00",
+  "horaEstimada": true,
+  "coletadoEm": "2026-12-15T04:06:16-03:00",
+  "data": "2026-12-15",
+  "status": "nova",
+  "id": "2026-12-15-p2"
+ },
+ {
   "titulo": "Ibovespa acompanha primeiro Focus após Copom manter Selic em 13,75%",
   "resumo": "Copom manteve a Selic a 13,75% ao ano e o Ibovespa acompanha o Relatório Focus. Cenário fiscal segue em destaque no radar dos investidores.",
   "fatos": [
@@ -13187,53 +13881,53 @@
  {
   "tipo": "sinal",
   "slug": "what-price-will-bitcoin-hit-in-december-2026",
-  "titulo": "Mercado de previsões vê 71,5% de chance do Bitcoin acima de 50.000 em dezembro de 2026",
-  "resumo": "Expectativas elevadas para o preço do Bitcoin no final de 2026 podem movimentar mercados de criptomoedas.",
+  "titulo": "Mercado de previsões vê 82,9% de chance de Bitcoin abaixo de 42.500",
+  "resumo": "Expectativa alta de queda do preço do Bitcoin em dezembro de 2026 por apostadores.",
   "probs": [
    {
-    "opcao": "Acima de 50.000",
-    "prob": 71.5
+    "opcao": "↓ 42,500",
+    "prob": 82.9
    },
    {
-    "opcao": "Abaixo de 45.000",
-    "prob": 69.5
+    "opcao": "↑ 47,500",
+    "prob": 60.5
    },
    {
-    "opcao": "Abaixo de 42.500",
-    "prob": 44.7
+    "opcao": "↓ 40,000",
+    "prob": 56.0
    },
    {
-    "opcao": "Acima de 52.500",
-    "prob": 44.0
+    "opcao": "↑ 50,000",
+    "prob": 38.5
    }
   ],
   "prazo": "2027-01-01",
-  "volume24h": "US$ 501 mil",
+  "volume24h": "US$ 825 mil",
   "fatos": [
-   "Acima de 50.000: 71,5%",
-   "Abaixo de 45.000: 69,5%",
-   "Abaixo de 42.500: 44,7%",
-   "Acima de 52.500: 44,0%"
+   "↓ 42,500: 82,9%",
+   "↑ 47,500: 60,5%",
+   "↓ 40,000: 56,0%",
+   "↑ 50,000: 38,5%"
   ],
   "numeros": [
    {
-    "valor": "71,5%",
-    "rotulo": "Acima de 50.000"
+    "valor": "82,9%",
+    "rotulo": "↓ 42,500"
    },
    {
-    "valor": "69,5%",
-    "rotulo": "Abaixo de 45.000"
+    "valor": "60,5%",
+    "rotulo": "↑ 47,500"
    },
    {
-    "valor": "44,7%",
-    "rotulo": "Abaixo de 42.500"
+    "valor": "56,0%",
+    "rotulo": "↓ 40,000"
    },
    {
-    "valor": "44,0%",
-    "rotulo": "Acima de 52.500"
+    "valor": "38,5%",
+    "rotulo": "↑ 50,000"
    }
   ],
-  "destaque": "71,5%",
+  "destaque": "82,9%",
   "gancho": "*Cuidado* com as criptos!",
   "entenda": "Bitcoin é uma criptomoeda altamente volátil. As expectativas de preços refletem a confiança dos investidores em relação ao mercado cripto.",
   "categoria": "Previsões",
@@ -13248,7 +13942,7 @@
   "data": "2026-12-10",
   "status": "atualizada",
   "id": "2026-12-10-p2",
-  "atualizadoEm": "2026-12-12T04:51:25-03:00"
+  "atualizadoEm": "2026-12-15T04:06:16-03:00"
  },
  {
   "titulo": "Copom mantém Selic em 13,75% e sinaliza pausa até 2027",
@@ -16527,72 +17221,6 @@
   "id": "2026-12-08-11"
  },
  {
-  "tipo": "sinal",
-  "slug": "what-price-will-ethereum-hit-december-7-13-2026",
-  "titulo": "Mercado de previsões vê 42% de chance do Ethereum atingir $1,500 em dezembro de 2026",
-  "resumo": "Expectativas sobre o preço do Ethereum variam entre apostadores.",
-  "probs": [
-   {
-    "opcao": "↑ 1,500",
-    "prob": 42.0
-   },
-   {
-    "opcao": "↓ 1,400",
-    "prob": 18.9
-   },
-   {
-    "opcao": "↓ 1,300",
-    "prob": 2.2
-   },
-   {
-    "opcao": "↑ 1,600",
-    "prob": 2.1
-   }
-  ],
-  "prazo": "2026-12-14",
-  "volume24h": "US$ 194 mil",
-  "fatos": [
-   "↑ 1,500: 42,0%",
-   "↓ 1,400: 18,9%",
-   "↓ 1,300: 2,2%",
-   "↑ 1,600: 2,1%"
-  ],
-  "numeros": [
-   {
-    "valor": "42,0%",
-    "rotulo": "↑ 1,500"
-   },
-   {
-    "valor": "18,9%",
-    "rotulo": "↓ 1,400"
-   },
-   {
-    "valor": "2,2%",
-    "rotulo": "↓ 1,300"
-   },
-   {
-    "valor": "2,1%",
-    "rotulo": "↑ 1,600"
-   }
-  ],
-  "destaque": "42,0%",
-  "gancho": "Esperada *queda acentuada do Ethereum*",
-  "entenda": "Os preços de criptomoedas como Ethereum podem ser voláteis, influenciados por especulação e eventos do setor.",
-  "categoria": "Previsões",
-  "icone": "alvo",
-  "impacto": "medio",
-  "ordem": 50,
-  "fonte": "Polymarket (mercado de previsões)",
-  "url": "https://polymarket.com/event/what-price-will-ethereum-hit-december-7-13-2026",
-  "publicadoEm": "2026-12-08T22:27:25-03:00",
-  "horaEstimada": true,
-  "coletadoEm": "2026-12-08T22:27:25-03:00",
-  "data": "2026-12-08",
-  "status": "atualizada",
-  "id": "2026-12-08-p4",
-  "atualizadoEm": "2026-12-12T08:29:50-03:00"
- },
- {
   "titulo": "Acordo para votar PEC do novo ajuste fiscal ainda nesta semana",
   "resumo": "Deputado Mauro Benevides confirma acordo para votar a PEC do ajuste fiscal no Senado e Câmara até sexta-feira (10). O pacote prevê corte de R$ 11 bilhões em emendas parlamentares e inclui ajuste para todos os Poderes.",
   "fatos": [
@@ -16865,660 +17493,18 @@
   "id": "2026-12-08-08"
  },
  {
-  "titulo": "Governo anuncia pacote de R$ 100 bilhões para ajuste fiscal em 2027",
-  "resumo": "Pacote inclui limite dos gastos a 1,8%, corte de 30% nas emendas e aumento de tributos. Impacto estimado é de R$ 100,4 bilhões para reequilibrar as contas públicas.",
-  "fatos": [
-   "O pacote impacta as contas públicas em R$ 100,4 bilhões em 2027, com R$ 78,4 bi em contenção de despesas e R$ 22 bi em aumento de tributos.",
-   "Limite de crescimento real dos gastos cairá de 2,5% para 1,8% ao ano se a dívida pública subir.",
-   "Redução de 30% nas emendas parlamentares, fundo partidário e eleitoral.",
-   "Proposta prevê aumento da CSLL para bancos de 20% para 25%.",
-   "Tributação sobre Big Techs e inclusão da renda agrícola de pessoa física no IR da alta renda.",
-   "Redução de 30% das despesas administrativas, exceto saúde e educação.",
-   "Combate a fraudes nos benefícios, com economia estimada de R$ 16 bilhões em 2027.",
-   "Mudança no uso do Fundeb para permitir até 10% das complementações para alimentação e transporte escolar.",
-   "Meta do governo é estabilizar a dívida pública até 2030 com essas medidas.",
-   "O pacote será enviado ao Congresso via PEC e projeto de lei para aprovação."
-  ],
-  "explicacao": [
-   "No dia 7 de dezembro de 2026, o governo federal apresentou um pacote de medidas para conter o crescimento dos gastos públicos e aumentar a arrecadação. O objetivo é reequilibrar as contas diante de déficits sucessivos, com impacto estimado em R$ 100,4 bilhões para 2027.",
-   "Entre as propostas, destaca-se a redução do limite de crescimento real dos gastos públicos de 2,5% para 1,8% ao ano, caso a dívida continue crescendo. Também foram anunciados cortes de 30% nas emendas parlamentares, fundo partidário e eleitoral, além da elevação de impostos, como a CSLL para bancos e tributações sobre Big Techs.",
-   "O pacote prevê ainda redução de 30% em despesas administrativas, combate a fraudes em benefícios sociais e mudanças no uso de recursos do Fundeb, liberando parte para alimentação e transporte escolar. Essas medidas têm como meta estabilizar a dívida pública até 2030.",
-   "Para viabilizar as propostas, será enviada uma PEC ao Congresso que precisa ser aprovada em dois turnos na Câmara e no Senado com voto de 60% dos parlamentares, além de projetos de lei que requerem maioria simples. O governo negocia com líderes para aprovação ainda em 2026."
-  ],
-  "detalhes": [
-   "Anúncio feito em coletiva com ministros da Fazenda, Planejamento e futuro ministro da Fazenda em janeiro.",
-   "Limite de crescimento real dos gastos previsto para afetar o orçamento de 2027, com referência na dívida de 2025.",
-   "Emendas parlamentares previstas no orçamento de 2027 somam R$ 44,8 bilhões, valor maior que anos anteriores.",
-   "Reduções incisivas nas emendas visam liberar recursos para políticas públicas essenciais.",
-   "PEC precisa do apoio de 60% dos parlamentares em duas votações na Câmara e Senado.",
-   "Projeto de lei depende de maioria simples para aprovação com quórum mínimo.",
-   "Dívida pública tem crescido de forma contínua, pressiona juros e aumenta custo do endividamento."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Dario Durigan, ministro da Fazenda",
-    "oque": "Medidas garantirão estabilização da dívida pública até 2030."
-   },
-   {
-    "quem": "Bruno Moretti, ministro do Planejamento",
-    "oque": "Pacote propõe corte de 30% nas emendas, fundo eleitoral e medidas para redução de gastos."
-   },
-   {
-    "quem": "Luiz Carlos Trabuco, futuro ministro da Fazenda",
-    "oque": "Tempos difíceis exigem medidas complexas para equilíbrio fiscal."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "07/12/2026",
-    "oque": "Governo anuncia pacote de ajuste fiscal de R$ 100 bilhões para 2027."
-   },
-   {
-    "quando": "novembro/2026",
-    "oque": "Primeiro pacote fiscal foi aprovado pelo Congresso."
-   },
-   {
-    "quando": "2023",
-    "oque": "Arcabouço fiscal atual limita crescimento dos gastos em 2,5% ao ano."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "Emendas Parlamentares",
-    "significado": "Recursos do orçamento que deputados e senadores destinam a estados e municípios."
-   },
-   {
-    "termo": "CSLL",
-    "significado": "Contribuição Social sobre o Lucro Líquido, tributo cobrado de empresas, incluindo bancos."
-   },
-   {
-    "termo": "PEC",
-    "significado": "Proposta de Emenda à Constituição, que altera regras constitucionais mediante votação."
-   }
-  ],
-  "pergunta": "Você acha que o limite menor para gastos públicos é suficiente para controlar a dívida?",
-  "tamanhoTexto": 17146,
-  "numeros": [
-   {
-    "valor": "100,4 bilhões",
-    "rotulo": "Impacto total estimado do pacote em 2027"
-   },
-   {
-    "valor": "78,4 bilhões",
-    "rotulo": "Economia estimada de contenção de despesas"
-   },
-   {
-    "valor": "22 bilhões",
-    "rotulo": "Incremento estimado na arrecadação por tributos"
-   },
-   {
-    "valor": "1,8%",
-    "rotulo": "Novo limite real anual para crescimento dos gastos"
-   },
-   {
-    "valor": "2,5%",
-    "rotulo": "Limite atual real anual para crescimento dos gastos"
-   },
-   {
-    "valor": "30%",
-    "rotulo": "Redução proposta nas emendas e fundos partidários"
-   }
-  ],
-  "comparativo": [
-   {
-    "item": "Limite do crescimento dos gastos",
-    "antes": "2,5% ao ano",
-    "depois": "1,8% ao ano se dívida subir"
-   },
-   {
-    "item": "Emendas parlamentares previstas",
-    "antes": "R$ 37,6 bilhões em 2024",
-    "depois": "R$ 44,8 bilhões em 2027"
-   },
-   {
-    "item": "Alíquota de CSLL para bancos",
-    "antes": "20%",
-    "depois": "25%"
-   }
-  ],
-  "destaque": "R$ 100,4 bilhões",
-  "porQueImporta": "Para quem investe, o controle das despesas públicas é crucial para evitar elevações excessivas da dívida e da taxa de juros, que impactam custos de financiamento e o ambiente econômico. O pacote mostra o esforço do governo para estabilizar a economia e pode influenciar o comportamento dos mercados financeiros.",
-  "impactoMercado": "A redução dos gastos limita o crescimento do endividamento e pode aliviar a pressão sobre juros futuros. A elevação de tributos específicos e o corte em emendas podem afetar setores públicos e privados, influenciando ativos ligados a bancos, infraestrutura e consumo. A estabilidade fiscal é importante para investidores em renda fixa e variável.",
-  "entenda": "O ajuste fiscal é um conjunto de medidas do governo para controlar gastos e aumentar receitas, de modo a equilibrar as contas públicas e conter o crescimento da dívida. Isso é fundamental para manter a confiança do mercado e evitar que a alta dívida pressione juros e inflação, prejudicando a economia.",
-  "observar": "Fique atento à tramitação da PEC e do projeto de lei no Congresso, especialmente nos dois turnos de votação na Câmara e no Senado, para ver se o pacote será aprovado em 2026 e como isso impactará as regras fiscais para 2027.",
-  "publico": [
-   "Iniciantes",
-   "Investidores",
-   "Empresários",
-   "CLT"
-  ],
-  "angulo": "Essa notícia explica o ajuste fiscal e seus principais pontos, ajudando seguidores a entenderem o impacto das decisões do governo nas finanças públicas e no mercado, além de mostrar o que aprender na faculdade de mercado financeiro.",
-  "gancho": "*Ajuste* fiscal e *dívida* em foco",
-  "ideias": [
-   "O que muda com o limite de gastos a 1,8%?",
-   "Como o corte nas emendas impacta o orçamento público?",
-   "Tributação em alta: bancos e Big Techs na mira do governo"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories",
-   "Reels"
-  ],
-  "categoria": "Política monetária",
-  "icone": "escudo",
-  "fonte": "G1 Economia",
-  "impacto": "alto",
-  "ordem": 1,
-  "status": "nova",
-  "coletadoEm": "2026-12-08T04:16:44-03:00",
-  "url": "https://g1.globo.com/economia/noticia/2026/12/07/governo-apresenta-propostas-para-limitar-gastos-cortar-emendas-e-aumentar-impostos-entenda.ghtml",
-  "publicadoEm": "2026-12-07T15:24:05-03:00",
-  "data": "2026-12-07",
-  "id": "2026-12-08-02"
- },
- {
-  "titulo": "Multinacionais superam bancos no financiamento da safra de soja de MT",
-  "resumo": "Multinacionais do agronegócio financiando 40,05% do custeio da safra soja 2026/27 em MT, acima dos bancos com 33,12%, aponta Imea.",
-  "fatos": [
-   "Multinacionais financiaram 40,05% da safra soja 2026/27 em Mato Grosso.",
-   "Sistema bancário financiou 33,12%, redução de 2,3 pontos percentuais.",
-   "Custeio total da safra estimado em R$ 56,43 bilhões.",
-   "Participação das multinacionais cresceu 9,31 pontos percentuais em relação a 2025/26.",
-   "Recursos próprios dos agricultores caíram para 17,26%, queda de mais de 6 pontos.",
-   "Uso de recursos de bancos federais caiu para 3,87%, queda de pouco mais de 1 ponto.",
-   "Custos de produção devem subir 3,43%, chegando a R$ 4.324,87 por hectare.",
-   "Defensivos agrícolas lideram alta de custos com aumento de 10,10%.",
-   "Multinacionais intensificaram análise de crédito e exigência de garantias no funding."
-  ],
-  "explicacao": [
-   "O Instituto Mato-grossense de Economia Agropecuária (Imea) divulgou que as multinacionais do agronegócio financiaram 40,05% do custeio da safra de soja 2026/27 em Mato Grosso. Este índice superou a participação do sistema bancário, que caiu para 33,12%.",
-   "Esse aumento no financiamento pelas multinacionais, que inclui tradings e empresas de insumos, ocorreu devido a um ambiente de crédito mais restrito pelos bancos, maior inadimplência e lucratividade apertada dos agricultores, motivando a busca por outras fontes.",
-   "Isso indica uma mudança no modelo de financiamento da soja em Mato Grosso, com maior presença de agentes privados e maior rigor nas garantias e na análise do risco, além do maior uso do sistema barter.",
-   "Para as próximas safras, espera-se que o papel das multinacionais continue importante, enquanto o sistema financeiro segue mais seletivo, e que os custos da produção variem com altas em defensivos e fertilizantes, conforme estudos do Imea."
-  ],
-  "detalhes": [
-   "Estudo feito pelo Instituto Mato-grossense de Economia Agropecuária (Imea).",
-   "Ciclo analisado é o da safra de soja 2026/27 em Mato Grosso.",
-   "Multinacionais incluem tradings de grãos, fertilizantes, pesticidas e sementes.",
-   "Sistema bancário realocou crédito para produtores com melhor perfil e garantias.",
-   "Maior uso do barter como mecanismo para estruturar financiamentos.",
-   "Queda histórica nos recursos próprios dos agricultures comparado à safra 2023/24.",
-   "Crescimento da participação das multinacionais é o maior desde 2008/09."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Imea",
-    "oque": "Ambiente de crédito restritivo permitiu multinacionais atender demanda não coberta por bancos."
-   },
-   {
-    "quem": "Imea",
-    "oque": "Multinacionais adotaram maior rigor na análise de tomadores e exigências de garantias."
-   },
-   {
-    "quem": "Imea",
-    "oque": "Realocação do crédito bancário foca em produtores de melhor perfil e maior governança."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "Safra 2025/26",
-    "oque": "Multinacionais participavam com 30% e bancos com 35,42% no custeio."
-   },
-   {
-    "quando": "Safra 2026/27",
-    "oque": "Multinacionais ampliam participação para 40,05%, bancos caem para 33,12%."
-   },
-   {
-    "quando": "2008/09",
-    "oque": "Multinacionais atingiram pico de 50% no financiamento da soja em MT."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "Barter",
-    "significado": "Negócio que troca produtos pela mercadoria futura, comum no agronegócio."
-   },
-   {
-    "termo": "Custeio da safra",
-    "significado": "Financiamento para pagar custos de produção agrícola."
-   },
-   {
-    "termo": "Alienação fiduciária",
-    "significado": "Garantia em que imóvel é dado como garantia do pagamento."
-   }
-  ],
-  "pergunta": "Você já conhecia o papel das multinacionais no financiamento da soja em MT?",
-  "tamanhoTexto": 17616,
-  "numeros": [
-   {
-    "valor": "40,05%",
-    "rotulo": "Participação das multinacionais no custeio da soja 2026/27"
-   },
-   {
-    "valor": "33,12%",
-    "rotulo": "Participação do sistema bancário no custeio da soja 2026/27"
-   },
-   {
-    "valor": "R$ 56,43 bilhões",
-    "rotulo": "Custeio total estimado da safra soja 2026/27 em MT"
-   },
-   {
-    "valor": "9,31 pontos percentuais",
-    "rotulo": "Avanço das multinacionais no financiamento em relação ao ciclo anterior"
-   },
-   {
-    "valor": "17,26%",
-    "rotulo": "Uso de recursos próprios dos agricultores na safra 2026/27"
-   },
-   {
-    "valor": "3,43%",
-    "rotulo": "Aumento previsto nos custos totais de produção por hectare"
-   }
-  ],
-  "comparativo": [
-   {
-    "item": "Participação das multinacionais",
-    "antes": "30% na safra 2025/26",
-    "depois": "40,05% na safra 2026/27"
-   },
-   {
-    "item": "Participação do sistema bancário",
-    "antes": "35,42% na safra 2025/26",
-    "depois": "33,12% na safra 2026/27"
-   },
-   {
-    "item": "Uso de recursos próprios dos agricultores",
-    "antes": "mais de 23% na safra 2025/26",
-    "depois": "17,26% na safra 2026/27"
-   }
-  ],
-  "destaque": "40,05%",
-  "porQueImporta": "A mudança na fonte de financiamento reflete o impacto das condições de crédito mais restritas e aumenta a relevância das multinacionais no agronegócio. Para quem investe, entender essa dinâmica ajuda a avaliar riscos e oportunidades no setor da soja, especialmente em Mato Grosso, maior produtor nacional.",
-  "impactoMercado": "O avanço das multinacionais pode alterar o perfil de crédito e garantias no agronegócio, impactando títulos ligados ao setor, fundos de investimento e ações de empresas ligadas à cadeia da soja. A realocação bancária para produtores com melhor governança pode reduzir riscos financeiros do setor.",
-  "entenda": "O custeio da safra é o financiamento para pagar custos da produção, como insumos e serviços. Tradings e multinacionais vêm crescendo nesse papel diante de bancos mais cautelosos, oferecendo inclusive modalidades como barter, onde o produtor troca soja por insumos com crédito.",
-  "observar": "Acompanhe dados do Imea e as próximas safras para ver se a participação das multinacionais continua crescendo e como os custos e formas de financiamento evoluem.",
-  "publico": [
-   "Iniciantes",
-   "Investidores",
-   "Empresários"
-  ],
-  "angulo": "Explicar a mudança no financiamento do agronegócio mostra o impacto das condições de crédito no mercado e ajuda a entender melhor o financiamento agrícola para operar com mais informação e segurança.",
-  "gancho": "*Multinacionais* avançam no *financiamento* da soja",
-  "ideias": [
-   "Por que multinacionais financiam mais a safra de soja em MT?",
-   "Como a escassez de crédito muda o financiamento agrícola?",
-   "O que é barter e como ele ajuda os produtores de soja?"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Empresas",
-  "icone": "moeda",
-  "fonte": "Money Times; Seu Dinheiro; Agência Brasil Economia",
-  "impacto": "medio",
-  "ordem": 3,
-  "status": "nova",
-  "coletadoEm": "2026-12-08T04:16:44-03:00",
-  "url": "https://www.moneytimes.com.br/multinacionais-superam-bancos-no-custeio-da-safra-de-soja-de-mt-aponta-imea-pads/",
-  "publicadoEm": "2026-12-07T16:10:11-03:00",
-  "data": "2026-12-07",
-  "id": "2026-12-08-03"
- },
- {
-  "titulo": "Ministro Durigan anuncia tributação de 5% em títulos isentos a partir de 2027",
-  "resumo": "Títulos financeiros hoje isentos serão taxados com 5% de IOF equivalentes a IR sobre novas aplicações a partir de 2027, informou o ministro da Fazenda, Dario Durigan.",
-  "fatos": [
-   "Data do anúncio: 7 de dezembro de 2026.",
-   "Tributação de 5% de IOF equivalente ao Imposto de Renda para novos títulos incentivados.",
-   "Títulos atingidos: LCI, LCA, CRI, CRA e outros isentos atualmente.",
-   "Medida valerá para novas aplicações a partir de 2027, não afetando o estoque existente.",
-   "Medida será implementada por decreto presidencial.",
-   "Objetivo principal: regular o mercado e melhorar gestão da dívida pública.",
-   "Estabilização da dívida prevista para 2030 pode ser antecipada com o novo pacote fiscal.",
-   "Recomendação da equipe econômica para indicações ao Banco Central ainda em 2026.",
-   "No ano anterior, aumento do IOF em diversos produtos gerou arrecadação recorde, mas enfrentou rejeição do Congresso."
-  ],
-  "explicacao": [
-   "O ministro da Fazenda, Dario Durigan, afirmou em 7 de dezembro de 2026 que os títulos financeiros atualmente isentos, como LCI, LCA, CRI e CRA, passarão a ser tributados a partir de 2027 por meio de um decreto presidencial.",
-   "A tributação consistirá em uma alíquota de IOF aplicada sobre o fluxo de novas aplicações, equivalente a uma carga de 5% de Imposto de Renda, preservando o estoque atual desses títulos, segundo Durigan e o ministro do Planejamento, Bruno Moretti.",
-   "O governo justifica a medida como uma forma de reduzir distorções regulatórias no mercado e melhorar a gestão da dívida pública, podendo antecipar a estabilização da dívida prevista para 2030.",
-   "Além disso, a equipe econômica reforçou a importância de preencher vagas no Banco Central em 2026 para reforçar a estabilidade da política econômica, no contexto do novo pacote de ajuste fiscal."
-  ],
-  "detalhes": [
-   "Quem: Ministro da Fazenda Dario Durigan, ministro do Planejamento Bruno Moretti e futuro ministro Luiz Carlos Trabuco.",
-   "Quando: Medida válida para os fluxos a partir de 2027.",
-   "Como: cobrança via IOF com decreto presidencial, alíquota equivalente a 5% de IR.",
-   "Por que: corrigir distorções regulatórias que impactam negativamente a emissão de títulos públicos do Tesouro.",
-   "Impacto: atinge investimentos em títulos incentivados que hoje são isentos.",
-   "Contexto: após rejeição do aumento do IOF pelo Congresso em 2025, o STF restabeleceu parte da tributação.",
-   "Complemento: importância de completar vagas no Banco Central para governança econômica."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Dario Durigan, ministro da Fazenda",
-    "oque": "A alíquota de IOF vai equivaler a 5% de Imposto de Renda e valerá para novos títulos a partir de 2027."
-   },
-   {
-    "quem": "Bruno Moretti, ministro do Planejamento",
-    "oque": "A medida não é arrecadatória, mas regulatória para corrigir distorções no mercado."
-   },
-   {
-    "quem": "Dario Durigan",
-    "oque": "Com essas medidas, podemos antecipar a estabilização da dívida nacional prevista para 2030."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "7 de dezembro de 2026",
-    "oque": "Ministro Durigan anuncia taxação de IOF em títulos isentos a partir de 2027."
-   },
-   {
-    "quando": "2025",
-    "oque": "Governo tentou aumentar IOF, mas Congresso derrubou o aumento."
-   },
-   {
-    "quando": "Julho de 2025",
-    "oque": "STF retomou parcialmente aumento do IOF decretado pelo presidente."
-   },
-   {
-    "quando": "Ano de 2026",
-    "oque": "Recomendações para preencher vagas abertas no Banco Central."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "IOF",
-    "significado": "Imposto sobre Operações Financeiras aplicado em certas transações."
-   },
-   {
-    "termo": "LCI",
-    "significado": "Letra de Crédito Imobiliário, investimento que apoia o setor imobiliário."
-   },
-   {
-    "termo": "LCA",
-    "significado": "Letra de Crédito do Agronegócio, investimento voltado para atividades agrícolas."
-   }
-  ],
-  "pergunta": "Como você avalia a taxação dos títulos hoje isentos a partir de 2027?",
-  "tamanhoTexto": 11842,
-  "numeros": [
-   {
-    "valor": "5%",
-    "rotulo": "Alíquota de IOF equivalente a Imposto de Renda"
-   },
-   {
-    "valor": "2027",
-    "rotulo": "Ano de início da nova tributação"
-   },
-   {
-    "valor": "2030",
-    "rotulo": "Ano previsto para estabilização da dívida que pode ser antecipado"
-   }
-  ],
-  "comparativo": [],
-  "destaque": "Tributação de 5%",
-  "porQueImporta": "A tributação de 5% sobre novos títulos financeiros hoje isentos impacta diretamente investimentos populares como LCI e LCA, fundamentais no mercado de renda fixa. Para investidores e traders, entender essa mudança é crucial para estratégias fiscais e de diversificação, pois altera a atratividade desses produtos e o ambiente regulatório do setor.",
-  "impactoMercado": "Ao incidir tributo via IOF sobre títulos isentos, o governo busca ajustar o mercado financeiro, o que pode afetar a procura por esses títulos e a emissão de dívida pública. O ajuste reforça a coordenação entre política fiscal e monetária, podendo influenciar decisões sobre renda fixa e a percepção de risco dos ativos envolvidos.",
-  "entenda": "LCI (Letra de Crédito Imobiliário) e LCA (Letra de Crédito do Agronegócio) são investimentos isentos de IR que financiam setores imobiliário e agrícola, respectivamente. O IOF é um imposto cobrado pelo governo em operações financeiras; sua aplicação sobre novos títulos antes isentos significa que investidor pagará imposto sobre o rendimento obtido nesses produtos.",
-  "observar": "Fique atento ao decreto presidencial esperado para 2027 para detalhes sobre a alíquota e regras específicas. Também acompanhe indicadores do ajuste fiscal e nomeações no Banco Central, que podem influenciar o ritmo e impacto das medidas no mercado.",
-  "publico": [
-   "Iniciantes",
-   "Investidores",
-   "Day traders"
-  ],
-  "angulo": "Esta notícia conecta a gestão da dívida pública com mudanças na tributação de investimentos populares, permitindo ao público entender como políticas fiscais influenciam decisões de investimento, algo abordado na Trader School Wendell Guimarães.",
-  "gancho": "*Taxa IOF* e *LCI*: impacto 2027",
-  "ideias": [
-   "O que muda com o IOF em LCI e LCA a partir de 2027?",
-   "Como a taxação de 5% em títulos isentos afeta seu investimento?",
-   "Pacote fiscal 2027: entenda a nova taxa sobre títulos financeiros"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Economia",
-  "icone": "seta",
-  "fonte": "Times Brasil; Estadão Economia; G1 Economia",
-  "impacto": "medio",
-  "ordem": 4,
-  "status": "nova",
-  "coletadoEm": "2026-12-08T04:16:44-03:00",
-  "url": "https://timesbrasil.com.br/brasil/titulos-isentos-terao-tributacao-de-5-sobre-novas-aplicacoes/",
-  "publicadoEm": "2026-12-07T21:53:20-03:00",
-  "data": "2026-12-07",
-  "id": "2026-12-08-04"
- },
- {
-  "titulo": "Ibovespa cai 9,5 mil pontos em cinco dias; Magalu recua 12,8%",
-  "resumo": "Ibovespa fechou a segunda com 168.862 pontos após quinta queda seguida. Magalu (MGLU3) teve queda de 12,8%, influenciada pelo cenário econômico e pacote fiscal.",
-  "fatos": [
-   "Ibovespa recuou 0,84% no dia 7 de dezembro, fechando aos 168.862 pontos.",
-   "O índice acumula cinco quedas consecutivas.",
-   "Desde o último pregão de novembro, o Ibovespa perdeu cerca de 9,5 mil pontos, ou 5,32%.",
-   "Magalu (MGLU3) teve queda de 12,8% no período.",
-   "O pacote fiscal anunciado tem impacto estimado de R$ 100 bilhões em 2027.",
-   "Dos R$ 100 bilhões, R$ 78 bilhões são cortes de despesas e R$ 22 bilhões, elevação de receitas.",
-   "Medidas incluem aumento da CSLL para bancos e cobrança de IOF em LCIs e LCAs.",
-   "O Boletim Focus prevê inflação mais alta e menor crescimento do PIB em 2027.",
-   "Investidores questionam aprovação das medidas no Congresso em meio ao recesso."
-  ],
-  "explicacao": [
-   "O Ibovespa abriu dezembro em baixa e acumulou queda de cerca de 9,5 mil pontos, perdendo 5,32% desde o último pregão de novembro, fechando em 168.862 pontos no dia 7, após recuo de 0,84%. Foi a quinta sessão consecutiva de queda do índice principal da B3.",
-   "A queda ocorre mesmo após o governo federal anunciar a segunda etapa do pacote fiscal, que prevê impacto de R$ 100 bilhões em 2027, com R$ 78 bilhões em redução de despesas e R$ 22 bilhões em aumento de receitas. Entre as medidas estão a elevação da CSLL sobre bancos e cobrança de IOF em investimentos financeiros.",
-   "Os investidores demonstram cautela diante da efetividade das medidas e das dificuldades para aprovação no Congresso antes do recesso parlamentar. O cenário econômico também piorou, com o Boletim Focus projetando inflação mais alta e crescimento menor do PIB para 2027.",
-   "Esse conjunto de fatores diminui o apetite pelo risco, refletido na queda do índice e na perda expressiva de ações como a Magalu, que despencou 12,8%. O ambiente indica expectativas difíceis para os mercados brasileiros no curto prazo."
-  ],
-  "detalhes": [
-   "O pacote fiscal divulgado é a segunda etapa do ajuste do governo federal.",
-   "O índice chegou a superar 172 mil pontos durante o pregão, mas reverteu a alta.",
-   "A CSLL é a Contribuição Social sobre o Lucro Líquido dos bancos.",
-   "O IOF é o Imposto sobre Operações Financeiras, aplicado em novos investimentos em LCIs e LCAs.",
-   "O recesso parlamentar afeta a aprovação das medidas no Congresso.",
-   "O Boletim Focus é um relatório mensal que compila expectativas econômicas oficiais.",
-   "A agência Suno oferece a campanha Eu Invisto para ajudar investidores a entender ativos recomendados."
-  ],
-  "declaracoes": [],
-  "cronologia": [
-   {
-    "quando": "7 de dezembro de 2023",
-    "oque": "Ibovespa cai 0,84% e fecha em 168.862 pontos"
-   },
-   {
-    "quando": "Último pregão de novembro de 2023",
-    "oque": "Ibovespa em alta antes da sequência de quedas"
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "Ibovespa",
-    "significado": "Índice que mede o desempenho das principais ações da Bolsa brasileira."
-   },
-   {
-    "termo": "CSLL",
-    "significado": "Contribuição Social sobre o Lucro Líquido, imposto pago por empresas."
-   },
-   {
-    "termo": "IOF",
-    "significado": "Imposto sobre Operações Financeiras, cobrado em algumas transações."
-   }
-  ],
-  "pergunta": "Você acha que o pacote fiscal vai melhorar o mercado em 2027?",
-  "tamanhoTexto": 1655,
-  "numeros": [
-   {
-    "valor": "168.862",
-    "rotulo": "fechamento do Ibovespa em 7 de dezembro"
-   },
-   {
-    "valor": "9.500",
-    "rotulo": "pontos perdidos pelo Ibovespa desde fim de novembro"
-   },
-   {
-    "valor": "5,32%",
-    "rotulo": "queda percentual do Ibovespa nesses dias"
-   },
-   {
-    "valor": "12,8%",
-    "rotulo": "queda da ação MGLU3 da Magalu no período"
-   },
-   {
-    "valor": "R$ 100 bilhões",
-    "rotulo": "impacto fiscal da segunda etapa do pacote governamental em 2027"
-   },
-   {
-    "valor": "R$ 78 bilhões",
-    "rotulo": "redução de despesas prevista no pacote"
-   }
-  ],
-  "comparativo": [],
-  "destaque": "9,5 mil pontos",
-  "porQueImporta": "Esse movimento reflete a instabilidade do mercado diante de medidas fiscais que ainda geram dúvidas e de um cenário econômico mais desafiador, influenciando a confiança dos investidores e aumentando a volatilidade dos ativos brasileiros.",
-  "impactoMercado": "A queda do Ibovespa e de ações importantes sinaliza maior aversão ao risco, afetando especialmente o setor financeiro e varejista. Cenário fiscal e projeções econômicas influem na precificação de ativos e podem impactar operações no curto prazo.",
-  "entenda": "O Ibovespa é o principal índice da Bolsa brasileira, formado por ações mais negociadas. Quedas acumuladas indicam perda de valor do mercado. O pacote fiscal tenta ajustar as contas públicas e impacta setores via impostos, enquanto o Boletim Focus revela expectativas econômicas que ajudam investidores a planejar.",
-  "observar": "É importante acompanhar o desenrolar da aprovação do pacote fiscal no Congresso e os próximos boletins econômicos, que podem influenciar a recuperação ou persistência da volatilidade no mercado.",
-  "publico": [
-   "Iniciantes",
-   "Investidores",
-   "Day traders"
-  ],
-  "angulo": "A notícia mostra como decisões fiscais e expectativas econômicas impactam o mercado financeiro brasileiro, incentivando a estudar fundamentos para operar com mais consciência e conhecer a faculdade de mercado financeiro.",
-  "gancho": "*Ibovespa* e *pacote fiscal*: queda expressiva",
-  "ideias": [
-   "Entenda por que o Ibovespa caiu 9,5 mil pontos em poucos dias",
-   "Como o pacote fiscal influencia o mercado financeiro brasileiro?",
-   "Magalu despenca: o que isso diz sobre a bolsa e os investidores?"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories",
-   "Reels"
-  ],
-  "categoria": "Bolsa",
-  "icone": "queda",
-  "fonte": "Suno Notícias",
-  "impacto": "medio",
-  "ordem": 5,
-  "status": "nova",
-  "coletadoEm": "2026-12-08T04:16:44-03:00",
-  "url": "https://www.suno.com.br/noticias/ibovespa-hoje-7-dezembro-pacote-fiscal-magalu/",
-  "publicadoEm": "2026-12-07T18:45:14-03:00",
-  "data": "2026-12-07",
-  "id": "2026-12-08-05"
- },
- {
-  "titulo": "\"The White Lotus\" prepara temporada especial reunindo personagens antigos",
-  "resumo": "HBO avalia encerrar \"The White Lotus\" com sexta temporada all-star reunindo personagens de temporadas anteriores. Quarta temporada estreia no primeiro semestre de 2027.",
-  "fatos": [
-   "Quarta temporada de \"The White Lotus\" estreia primeiro semestre de 2027 na HBO",
-   "HBO estuda encerrar a série com uma sexta temporada especial all-star",
-   "Mike White já desenvolve a quinta temporada com tema ecoturismo",
-   "Personagens prováveis no all-star: Nicole e Olivia Mossbacher, Harper Spiller, Cameron Sullivan, Victoria Ratliff, Belinda Lindsey e Greg Hunt",
-   "Anúncio citado pelo chefe da HBO, Casey Bloys, em entrevista ao The Hollywood Reporter",
-   "Ainda não há local definido para a quinta temporada",
-   "A temporada especial deve reunir personagens das diferentes fases da série"
-  ],
-  "explicacao": [
-   "A série \"The White Lotus\" deve ganhar uma temporada especial de encerramento, chamada de all-star, que reunirá personagens das temporadas anteriores. A ideia foi citada por Casey Bloys, chefe da HBO, em entrevista ao The Hollywood Reporter.",
-   "Mike White, criador da série, já desenvolve a quinta temporada, que pode explorar o tema de ecoturismo, mas ainda não definiu o local para ambientar a nova história. A quarta temporada estreia na HBO no primeiro semestre de 2027.",
-   "Entre os personagens que podem retornar na temporada final estão Nicole e Olivia Mossbacher (primeira temporada), Harper Spiller e Cameron Sullivan (segunda), Victoria Ratliff (terceira), além dos recorrentes Belinda Lindsey e Greg Hunt.",
-   "Essa reunião especial pode marcar o encerramento da série, dando um desfecho ao reunir diversas histórias e personagens em formato conhecido como all-star, parecido com realities que juntam participantes já conhecidos."
-  ],
-  "detalhes": [
-   "Mike White é o criador da série The White Lotus",
-   "Casey Bloys é chefe da HBO, fonte da informação",
-   "Personagens citados são de todas as temporadas anteriores: 1 a 3",
-   "Temporada all-star tem formato de reunir participantes antigos",
-   "Quarta temporada prevista para 2027, antes da quinta e sexta",
-   "Série é produzida e exibida pela HBO",
-   "O tema ecoturismo pode ser foco da quinta temporada"
-  ],
-  "declaracoes": [
-   {
-    "quem": "Casey Bloys, chefe da HBO",
-    "oque": "Mike White considera uma temporada all-star reunindo personagens antigos"
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "7 de dezembro de 2026",
-    "oque": "Notícia sobre a possível temporada all-star é publicada"
-   },
-   {
-    "quando": "Primeiro semestre de 2027",
-    "oque": "Estreia prevista da quarta temporada"
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "All-star",
-    "significado": "Temporada que reúne personagens ou participantes de diferentes edições anteriores"
-   },
-   {
-    "termo": "Ecoturismo",
-    "significado": "Viagem que destaca cuidados ambientais e experiências naturais"
-   }
-  ],
-  "pergunta": "Qual personagem de \"The White Lotus\" você quer ver de volta na temporada final?",
-  "tamanhoTexto": 2552,
-  "numeros": [
-   {
-    "valor": "sexta",
-    "rotulo": "provável temporada final da série"
-   },
-   {
-    "valor": "primeiro semestre de 2027",
-    "rotulo": "estreia da quarta temporada"
-   }
-  ],
-  "comparativo": [],
-  "destaque": "temporada all-star reunindo",
-  "porQueImporta": "Esse formato all-star pode atrair atenção de fãs ao reunir histórias já conhecidas e gerar expectativa sobre o encerramento da série, impactando o engajamento do público e a estratégia da HBO para reforçar a marca da produção.",
-  "impactoMercado": "Por ser um conteúdo especial, pode aumentar audiência e assinaturas da HBO, além de gerar merchandising e publicidade ligados à série, mostrando como produções finais podem influenciar negócios de streaming e investimentos em conteúdo audiovisual.",
-  "entenda": "All-star é um formato que reúne participantes ou personagens já conhecidos em temporadas anteriores para um evento especial, aumentando interesse e conexão com o público fiel da série.",
-  "observar": "Fique atento ao lançamento da quarta temporada em 2027 e a anúncios oficiais sobre a localização e o tema da quinta temporada, além da confirmação da temporada especial final.",
-  "publico": [
-   "Iniciantes",
-   "Investidores",
-   "Day traders"
-  ],
-  "angulo": "A notícia mostra como produtoras apostam em formatos especiais para manter o interesse na série, ajudando o público a entender estratégias de conteúdo que impactam indústria e mercado de streaming.",
-  "gancho": "*The White Lotus*: temporada all-star",
-  "ideias": [
-   "Conheça o formato all-star usado em 'The White Lotus'",
-   "Personagens que podem voltar na despedida da série",
-   "O que esperar da próxima temporada sobre ecoturismo"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Comportamento do investidor",
-  "icone": "globo",
-  "fonte": "Exame",
-  "impacto": "medio",
-  "ordem": 8,
-  "status": "nova",
-  "coletadoEm": "2026-12-08T04:16:44-03:00",
-  "url": "https://exame.com/pop/the-white-lotus-prepara-despedida-com-retorno-de-personagens-de-outras-temporadas/",
-  "publicadoEm": "2026-12-07T18:12:46-03:00",
-  "data": "2026-12-07",
-  "id": "2026-12-08-06"
- },
- {
   "tipo": "sinal",
   "slug": "bank-of-england-decision-in-december-2026",
-  "titulo": "Mercado vê 86% de chance de aumento de 25 bps pelo Banco da Inglaterra em dezembro!",
-  "resumo": "Os apostadores acreditam na possibilidade de aumento em 25 bps, com uma probabilidade de 86%.",
+  "titulo": "Mercado de previsões vê 80,5% de chance de aumento de 25 bps pelo Banco da Inglaterra",
+  "resumo": "Expectativa forte por um aumento da taxa de juros pelo Banco da Inglaterra em dezembro de 2026.",
   "probs": [
    {
     "opcao": "Aumento de 25 bps",
-    "prob": 86.0
+    "prob": 80.5
    },
    {
-    "opcao": "Sem alteração",
-    "prob": 13.8
+    "opcao": "Sem mudança",
+    "prob": 18.8
    },
    {
     "opcao": "Redução de 50+ bps",
@@ -17530,21 +17516,21 @@
    }
   ],
   "prazo": "2026-12-17",
-  "volume24h": "US$ 90 mil",
+  "volume24h": "US$ 82 mil",
   "fatos": [
-   "Aumento de 25 bps: 86,0%",
-   "Sem alteração: 13,8%",
+   "Aumento de 25 bps: 80,5%",
+   "Sem mudança: 18,8%",
    "Redução de 50+ bps: 0,1%",
    "Redução de 25 bps: 0,1%"
   ],
   "numeros": [
    {
-    "valor": "86,0%",
+    "valor": "80,5%",
     "rotulo": "Aumento de 25 bps"
    },
    {
-    "valor": "13,8%",
-    "rotulo": "Sem alteração"
+    "valor": "18,8%",
+    "rotulo": "Sem mudança"
    },
    {
     "valor": "0,1%",
@@ -17555,7 +17541,7 @@
     "rotulo": "Redução de 25 bps"
    }
   ],
-  "destaque": "86,0%",
+  "destaque": "80,5%",
   "gancho": "*Expectativas* globais de juros *em alta*",
   "entenda": "Decisões sobre taxas de juros afetam a política monetária e podem influenciar a economia global, especialmente em um ambiente de inflação.",
   "categoria": "Previsões",
@@ -17570,495 +17556,6 @@
   "data": "2026-12-08",
   "status": "atualizada",
   "id": "2026-12-08-p2",
-  "atualizadoEm": "2026-12-11T23:53:04-03:00"
- },
- {
-  "titulo": "Ford enfrenta processos nos EUA por recall de 800 mil SUVs Bronco e Escape",
-  "resumo": "Ford enfrenta duas ações coletivas nos EUA após recall de quase 800 mil Bronco Sport e Escape, por defeito que pode causar vazamento de monóxido de carbono, associado a duas mortes em 2026.",
-  "fatos": [
-   "Recall anunciado pela Ford em 2 de dezembro de 2026.",
-   "Praticamente 800 mil veículos Bronco Sport e Escape envolvidos.",
-   "Ações coletivas foram registradas em Nova Jersey (domingo) e Michigan (segunda, 7 de dezembro).",
-   "Veículos dos anos-modelo 2021 a 2024 (Bronco Sport) e 2020 a 2022 (Escape).",
-   "Defeito no sistema de escapamento vinculado a vazamentos de monóxido de carbono.",
-   "Duas mortes foram associadas ao problema registrado em 2026.",
-   "18% dos veículos com o defeito, segundo estimativa da Ford.",
-   "Reclamações relacionadas ao problema já ocorriam desde 2020.",
-   "Consumidores alegam ocultação consciente do defeito pela Ford."
-  ],
-  "explicacao": [
-   "A Ford anunciou um recall em 2 de dezembro de 2026 para os utilitários esportivos Bronco Sport (2021-2024) e Escape (2020-2022) devido a defeitos no sistema de escapamento, que causaram vazamentos de monóxido de carbono ligados a duas mortes este ano.",
-   "Como consequência, surgiram duas ações coletivas nos EUA: uma em Nova Jersey e outra em Michigan, ambas buscando indenização para milhares de consumidores que acusam a Ford de ocultar o problema e vender veículos com risco.",
-   "Os processos afirmam que a montadora já recebia reclamações sobre o problema desde 2020 e que cerca de 18% dos quase 800 mil veículos envolvidos apresentam o defeito, o que causa preocupação quanto à segurança dos proprietários.",
-   "Essa situação pode aumentar a pressão regulatória e impactar a imagem da Ford no mercado, com possíveis custos financeiros. O futuro do caso depende dos desdobramentos judiciais e se a montadora poderá reforçar comunicação e reparos corretivos."
-  ],
-  "detalhes": [
-   "Modelos recalled: Bronco Sport 2021-2024 e Escape 2020-2022, motor 1.5 litro.",
-   "Recalls abrangem quase 800 mil unidades nos EUA.",
-   "Ações judiciais buscam status de ação coletiva e indenizações.",
-   "Defeito no sistema de escapamento causa liberação de monóxido de carbono.",
-   "Duas mortes ocorreram em 2026 devido ao vazamento.",
-   "As ações apontam que a montadora já tinha conhecimento do problema desde 2020.",
-   "Processos protocolados em tribunais federais de Nova Jersey e Michigan."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Autores das ações coletivas",
-    "oque": "Acusam a Ford de vender veículos com defeito e ocultar riscos à segurança."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "2 de dezembro de 2026",
-    "oque": "Ford anuncia recall de quase 800 mil veículos Bronco Sport e Escape."
-   },
-   {
-    "quando": "Domingo anterior a 7 de dezembro",
-    "oque": "Primeira ação coletiva protocolada em tribunal federal de Nova Jersey."
-   },
-   {
-    "quando": "7 de dezembro de 2026",
-    "oque": "Segunda ação coletiva registrada em tribunal federal de Michigan."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "Recall",
-    "significado": "Chamado para reparo de produto com defeito que afeta segurança."
-   },
-   {
-    "termo": "Ação coletiva",
-    "significado": "Processo judicial em nome de grupo com interesse comum."
-   },
-   {
-    "termo": "Monóxido de carbono",
-    "significado": "Gás tóxico inodoro que pode causar intoxicação fatal."
-   }
-  ],
-  "pergunta": "Você já conhecia o recall e seus riscos para investidores?",
-  "tamanhoTexto": 9833,
-  "numeros": [
-   {
-    "valor": "800000",
-    "rotulo": "veículos envolvidos no recall"
-   },
-   {
-    "valor": "18%",
-    "rotulo": "carros com defeito segundo a Ford"
-   },
-   {
-    "valor": "2",
-    "rotulo": "mortos relacionados ao defeito em 2026"
-   }
-  ],
-  "comparativo": [],
-  "destaque": "800 mil veículos",
-  "porQueImporta": "Esse recall massivo e os processos mostram como problemas graves de segurança podem abalar a confiança dos consumidores e expor as montadoras a riscos legais e financeiros. Para investidores e operadores, esse tipo de crise afeta a reputação da empresa, podendo influenciar o desempenho das ações.",
-  "impactoMercado": "Os processos e recall podem pressionar a cotação das ações da Ford, elevar custos com reparos e indenizações, além de afetar fornecedores e segmentos correlatos. A atenção do mercado aumenta sobre o setor automotivo quanto às questões de segurança e governança corporativa.",
-  "entenda": "Recall é o chamado para reparo ou troca de um produto quando detectado defeito que comprometa a segurança. Nos EUA, consumidores podem entrar com ações coletivas buscando indenização por prejuízos gerados por fabricantes que ocultam problemas. Vazamento de monóxido de carbono é um defeito grave e perigoso.",
-  "observar": "Acompanhe os próximos movimentos judiciais nos EUA e comunicados da Ford sobre reparos. Possível impacto nas ações e no setor automotivo deve ser monitorado também em relatórios financeiros futuros.",
-  "publico": [
-   "Iniciantes",
-   "Investidores",
-   "Day traders",
-   "Empresários"
-  ],
-  "angulo": "Esta notícia ajuda a entender como problemas técnicos e legais impactam empresas e seus papéis, mostrando a importância de acompanhar riscos e fundamentos antes de operar no mercado financeiro.",
-  "gancho": "*Recall* Ford e *ação coletiva*",
-  "ideias": [
-   "Entenda o recall da Ford e os riscos para investidores",
-   "Como ações coletivas afetam o mercado financeiro?",
-   "Vazamento de monóxido de carbono: o que isso significa para a Ford"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Empresas",
-  "icone": "escudo",
-  "fonte": "Valor Econômico; Bom Dia Mercado; Brasil Inovador",
-  "impacto": "medio",
-  "ordem": 3,
-  "status": "nova",
-  "coletadoEm": "2026-12-08T01:38:36-03:00",
-  "url": "https://valor.globo.com/empresas/noticia/2026/12/07/ford-enfrenta-processos-nos-eua-por-recall-de-utilitarios-esportivos-bronco-e-escape.ghtml",
-  "publicadoEm": "2026-12-07T20:11:57-03:00",
-  "data": "2026-12-07",
-  "id": "2026-12-08-01"
- },
- {
-  "titulo": "Ações de bancos caem com proposta de aumento da CSLL para 25%",
-  "resumo": "Governo propõe elevar CSLL de bancos de 20% para 25%, impactando Itaú, Bradesco e BB. A medida pode reduzir lucros e dividendos, pressionando o setor financeiro e o Ibovespa.",
-  "fatos": [
-   "CSLL para bancos aumenta de 20% para 25%, elevando imposto sobre lucros.",
-   "Estimativa de arrecadação adicional de R$ 5 bilhões em 2027 e R$ 21,2 bilhões até 2030.",
-   "Ações do Itaú Unibanco caíram até 2,5% em 7 de dezembro de 2026.",
-   "Bradesco PN recuou 2,02%, Banco do Brasil 1,89% e BTG Pactual caiu 3,06%.",
-   "A tributação conjunta de IRPJ e CSLL sobe de 45% para cerca de 50%.",
-   "Simulação indica redução de 9% no lucro líquido dos bancos com nova alíquota.",
-   "Setor financeiro representa peso relevante no Ibovespa, que caiu 0,83% na sessão.",
-   "Pacote fiscal também prevê cobrança de 5% de IR sobre títulos incentivados de renda fixa.",
-   "Crédito pode ficar mais caro se bancos repassarem aumento dos impostos aos clientes.",
-   "Bancos podem reconhecer ganhos contábeis de curto prazo com reavaliação de créditos tributários."
-  ],
-  "explicacao": [
-   "O governo anunciou um pacote fiscal no dia 7 de dezembro de 2026, que inclui a proposta de aumentar a Contribuição Social sobre o Lucro Líquido (CSLL) dos bancos de 20% para 25%. A expectativa é arrecadar R$ 5 bilhões em 2027 e R$ 21,2 bilhões até 2030.",
-   "Esse aumento eleva a tributação nominal sobre os lucros bancários de aproximadamente 45% para 50%, considerando a soma com o Imposto de Renda (IRPJ). Isso pode reduzir em cerca de 9% o lucro líquido das instituições financeiras, caso outras variáveis permaneçam constantes.",
-   "A proposta gerou queda nas ações dos principais bancos brasileiros: Itaú Unibanco caiu até 2,5%, Bradesco 2%, Banco do Brasil 1,9% e BTG Pactual 3%, o que contribuiu para a perda de 0,83% do Ibovespa na sessão. A elevação da CSLL deve impactar a lucratividade e potencialmente a distribuição de dividendos do setor.",
-   "Especialistas alertam que o impacto varia conforme a rentabilidade e estrutura de cada banco. Instituições mais lucrativas, como Itaú, BTG e Nubank, podem absorver melhor a carga tributária. Também há preocupação com possível repasse do custo ao cliente via spreads de crédito, afetando o crescimento do setor."
-  ],
-  "detalhes": [
-   "O projeto foi anunciado pelo governo em 7 de dezembro de 2026.",
-   "A CSLL é um tributo cobrado sobre o lucro das empresas, aplicada aqui especificamente aos bancos.",
-   "Itaú, Bradesco, Banco do Brasil e BTG Pactual são os principais bancos impactados.",
-   "O aumento da alíquota representa uma elevação de 25% na contribuição, de 20% para 25%.",
-   "A tributação total na prática pode subir de cerca de 45% para 50%, somando IRPJ e CSLL.",
-   "Essa mudança pode reduzir o lucro líquido dos bancos em cerca de 9% conforme simulações.",
-   "Além dos bancos, a reforma também tributa investimentos isentos como LCIs, LCAs, CRIs, CRAs e debêntures incentivadas."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Olívia Flôres de Brás, CEO da Magno Investimentos",
-    "oque": "O aumento da CSLL para 25% eleva em 25% a alíquota da contribuição social dos bancos."
-   },
-   {
-    "quem": "Gustavo Assis, CEO da Asset",
-    "oque": "O aumento pode reduzir a lucratividade e os dividendos, e também impactar o Ibovespa pelo peso do setor."
-   },
-   {
-    "quem": "Pedro Gonzaga, gestor da Mantaro Capital",
-    "oque": "Se o aumento for estrutural, o governo ficará com metade do lucro dos bancos, aumentando a carga tributária."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "7 de dezembro de 2026",
-    "oque": "Governo anuncia pacote fiscal com aumento da CSLL para bancos."
-   },
-   {
-    "quando": "7 de dezembro de 2026, fechamento",
-    "oque": "Ações de Itaú, Bradesco, Banco do Brasil e BTG recuam no pregão."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "CSLL",
-    "significado": "Contribuição Social sobre o Lucro Líquido, imposto sobre o lucro das empresas."
-   },
-   {
-    "termo": "Lucro líquido",
-    "significado": "Resultado final da empresa depois de descontados impostos e despesas."
-   },
-   {
-    "termo": "Dividendos",
-    "significado": "Parte do lucro distribuída aos acionistas como remuneração."
-   }
-  ],
-  "pergunta": "Você acha que o aumento da CSLL vai refletir no preço do crédito bancário?",
-  "tamanhoTexto": 12885,
-  "numeros": [
-   {
-    "valor": "25%",
-    "rotulo": "nova alíquota da CSLL para bancos"
-   },
-   {
-    "valor": "20%",
-    "rotulo": "antiga alíquota da CSLL para bancos"
-   },
-   {
-    "valor": "R$ 5 bilhões",
-    "rotulo": "arrecadação adicional prevista para 2027"
-   },
-   {
-    "valor": "R$ 21,2 bilhões",
-    "rotulo": "arrecadação adicional entre 2027 e 2030"
-   },
-   {
-    "valor": "9%",
-    "rotulo": "redução teórica no lucro líquido dos bancos com o aumento da CSLL"
-   },
-   {
-    "valor": "0,83%",
-    "rotulo": "queda do Ibovespa no dia do anúncio"
-   }
-  ],
-  "comparativo": [
-   {
-    "item": "CSLL dos bancos",
-    "antes": "20%",
-    "depois": "25%"
-   },
-   {
-    "item": "tributação total sobre lucro (IRPJ + CSLL)",
-    "antes": "aprox. 45%",
-    "depois": "aprox. 50%"
-   },
-   {
-    "item": "lucro líquido teórico dos bancos",
-    "antes": "100%",
-    "depois": "91% (redução de cerca de 9%)"
-   }
-  ],
-  "destaque": "CSLL sobe para",
-  "porQueImporta": "O aumento da CSLL muda o cenário para bancos e investidores, pois eleva os impostos sobre os lucros, podendo reduzir os dividendos e afetar a avaliação dessas instituições no mercado. Isso é relevante para quem opera ações ou acompanha o setor financeiro, já que impacta diretamente a rentabilidade dos bancos.",
-  "impactoMercado": "A proposta pressiona as ações do setor financeiro, que tem peso significativo no Ibovespa. Os investidores devem acompanhar o risco de queda na lucratividade bancária e possível ajuste nas taxas de crédito, o que pode afetar setores ligados ao consumo e investimentos, além de influenciar o desempenho do índice acionário.",
-  "entenda": "A CSLL é um tributo cobrado sobre o lucro das empresas, especialmente bancos neste caso. O aumento de sua alíquota significa que uma fatia maior do lucro bancário será paga ao governo, diminuindo o que sobra para os acionistas e para o reinvestimento no negócio. Isso pode impactar preços das ações e dividendos distribuídos.",
-  "observar": "Acompanhe próximas etapas da tramitação do projeto de lei e divulgação de detalhes sobre compensações fiscais. Também observe o impacto sobre investimentos isentos e decisões dos bancos sobre repasse ao consumidor no próximo ano.",
-  "publico": [
-   "Iniciantes",
-   "Day traders",
-   "Investidores"
-  ],
-  "angulo": "A notícia explica como uma mudança tributária afeta os bancos, ajudando o seguidor a compreender efeitos das políticas fiscais no mercado financeiro e a importância de acompanhar propostas legais para decisões de investimento.",
-  "gancho": "*CSLL* sobe e pressiona ações bancárias",
-  "ideias": [
-   "Entenda o que é CSLL e seu impacto nos lucros dos bancos",
-   "Por que o aumento da CSLL faz as ações bancárias caírem?",
-   "Como o pacote fiscal pode afetar seus investimentos no setor financeiro"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Empresas",
-  "icone": "seta",
-  "fonte": "InfoMoney; Money Times; Seu Dinheiro",
-  "impacto": "alto",
-  "ordem": 2,
-  "status": "nova",
-  "coletadoEm": "2026-12-07T20:19:41-03:00",
-  "url": "https://www.infomoney.com.br/mercados/itau-bradesco-bb-acoes-de-bancos-caem-com-proposta-para-elevar-csll-para-25/",
-  "publicadoEm": "2026-12-07T18:37:47-03:00",
-  "data": "2026-12-07",
-  "id": "2026-12-07-01"
- },
- {
-  "titulo": "Ibovespa cai 0,83% após anúncio do pacote fiscal; dólar recua a R$ 5,69",
-  "resumo": "Ibovespa fechou a 168.866,78 pontos, recuando 0,83% na segunda (7). Dólar terminou o dia em R$ 5,69, queda de 0,30%.",
-  "fatos": [
-   "Ibovespa fechou em 168.866,78 pontos, queda de 0,83% no dia 7.",
-   "Volume negociado na B3 foi de R$ 26,3 bilhões.",
-   "Dólar comercial caiu 0,30%, para R$ 5,69.",
-   "Pacote fiscal prevê economia de R$ 78,4 bilhões em 2027 e R$ 297,8 bilhões até 2030.",
-   "Corte de 30% nas emendas parlamentares e fundos Partidário e Eleitoral está no pacote.",
-   "A CSLL sobre bancos sobe de 20% para 25%, aumentando a tributação do setor.",
-   "Opções de Copom indicam 97% de chance de manutenção da Selic na próxima reunião.",
-   "No pregão, Dow Jones caiu 0,67%, S&P 500 recuou 1,02%, Nasdaq teve queda de 1,49%.",
-   "Tesla e SpaceX encerraram negociações para fusão, pressionando bolsas nos EUA.",
-   "Pacote limita crescimento dos gastos públicos a 1,8% acima da inflação."
-  ],
-  "explicacao": [
-   "Nesta segunda-feira (7), o Ibovespa iniciou o pregão em alta, mas recuou 0,83%, fechando aos 168.866,78 pontos. O volume negociado foi de R$ 26,3 bilhões. Já o dólar comercial caiu 0,30%, fechando a R$ 5,69.",
-   "A volatilidade no mercado foi influenciada pelo anúncio da nova etapa do pacote de ajuste fiscal do governo, que prevê economias de R$ 78,4 bilhões em 2027 e R$ 297,8 bilhões até 2030. Entre as medidas estão corte de 30% nas emendas parlamentares, aumento de impostos para bancos e produtores rurais, cobrança da Cide para big techs e limite para crescimento dos gastos públicos.",
-   "Os investidores reagiram com cautela porque o pacote elevou preocupações sobre as contas públicas, especialmente pela dificuldade de aprovação no Congresso e o risco de redução das despesas discricionárias. O índice financeiro caiu 1,65%, refletindo o impacto maior nos bancos, pela alta da CSLL de 20% para 25%.",
-   "Além disso, o mercado local aguardava a Super Quarta, com decisões de juros no Brasil e nos Estados Unidos. A B3 precifica 97% de chance de manutenção da Selic, enquanto nos EUA a expectativa é de alta de 0,25 a 0,26 pontos percentuais."
-  ],
-  "detalhes": [
-   "O pacote fiscal inclui medidas de aumento da arrecadação e contenção de despesas.",
-   "Além do aumento da CSLL, haverá cobrança da Cide sobre grandes plataformas digitais.",
-   "O pacote tem impacto total estimado de R$ 17,3 bilhões em 2027 e R$ 75,5 bilhões entre 2027 e 2030, segundo outra fonte.",
-   "O índice financeiro da B3, que reúne bancos, teve o pior desempenho setorial, com queda de 1,65%.",
-   "Mercado projetava estabilidade para a Selic, mas aguardava decisão do Fed nos EUA.",
-   "O Ibovespa oscilou entre 172.277,48 pontos na máxima e 168.363,23 pontos na mínima intradiária.",
-   "O Boletim Focus indicou inflação prevista para 2026 em 5,18%, praticamente estável."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Luiz Carlos Trabuco, futuro chefe da pasta econômica",
-    "oque": "Afirma que as medidas do pacote não são uma 'bala de prata', mas um legado de ajuste planejado."
-   },
-   {
-    "quem": "Étore Sanchez, economista-chefe da Ativa Investimentos",
-    "oque": "Avalia que o pacote melhora as contas públicas em R$ 43,2 bilhões em 2027, 0,29% do PIB."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "7 de dezembro de 2023",
-    "oque": "Anúncio da segunda etapa do pacote fiscal pelo governo federal."
-   },
-   {
-    "quando": "9 de dezembro de 2023 (Super",
-    "oque": "Decisões sobre juros do Banco Central do Brasil e do Fed nos EUA."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "CSLL",
-    "significado": "Contribuição Social sobre o Lucro Líquido, tributo sobre lucro das empresas."
-   },
-   {
-    "termo": "Cide",
-    "significado": "Contribuição de Intervenção no Domínio Econômico, imposto para regular certos setores."
-   },
-   {
-    "termo": "Selic",
-    "significado": "Taxa básica de juros da economia brasileira."
-   }
-  ],
-  "pergunta": "Como você avalia o impacto do pacote fiscal para o seu investimento?",
-  "tamanhoTexto": 10988,
-  "numeros": [
-   {
-    "valor": "168866,78",
-    "rotulo": "Fechamento do Ibovespa no dia 7/12"
-   },
-   {
-    "valor": "-0,83%",
-    "rotulo": "Queda percentual do Ibovespa no dia 7/12"
-   },
-   {
-    "valor": "5,69",
-    "rotulo": "Cotação do dólar comercial em reais no fechamento"
-   },
-   {
-    "valor": "78,4 bilhões",
-    "rotulo": "Economia prevista pelo pacote fiscal para 2027 (R$)"
-   },
-   {
-    "valor": "297,8 bilhões",
-    "rotulo": "Economia prevista até 2030 pelo pacote fiscal (R$)"
-   },
-   {
-    "valor": "97%",
-    "rotulo": "Probabilidade de manutenção da Selic na próxima reunião"
-   }
-  ],
-  "comparativo": [
-   {
-    "item": "Inflação prevista para 2026",
-    "antes": "5,17%",
-    "depois": "5,18%"
-   }
-  ],
-  "destaque": "0,83% queda do",
-  "porQueImporta": "O impacto do pacote fiscal e as expectativas sobre juros influenciam os riscos e a volatilidade na Bolsa e no dólar, afetando decisões de investidores e traders sobre alocação e proteção das carteiras em um cenário de incertezas fiscais e monetárias.",
-  "impactoMercado": "Setores como bancos sofreram queda por aumento da tributação, enquanto mercados aguardam decisões do Copom e do Fed. O dólar recua no curto prazo, mas o pacote pode influenciar juros futuros, risco país e desempenho do Ibovespa.",
-  "entenda": "O Ibovespa é o principal índice da Bolsa brasileira, refletindo o desempenho das ações mais negociadas. O pacote fiscal busca controlar gastos e aumentar arrecadação para melhorar as contas públicas, o que afeta diretamente o mercado financeiro, especialmente ações e juros.",
-  "observar": "Acompanhe a decisão do Copom em 13/12 e a reunião do Fed em 9/12, além da tramitação do pacote fiscal no Congresso e os dados econômicos de inflação e PIB para 2026.",
-  "publico": [
-   "Iniciantes",
-   "Investidores",
-   "Day traders",
-   "CLT",
-   "Aposentados"
-  ],
-  "angulo": "Explicar o impacto do pacote fiscal e decisões de juros no Ibovespa e dólar ajuda a compreender riscos do mercado, mostrando a importância de acompanhar notícias econômicas para operar com mais conhecimento.",
-  "gancho": "*Ibovespa* cai após *pacote fiscal*",
-  "ideias": [
-   "Entenda o pacote fiscal que mexeu com o Ibovespa",
-   "Por que o dólar caiu apesar da crise fiscal?",
-   "Como o mercado reage à nova etapa do pacote fiscal"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Reels",
-   "Stories"
-  ],
-  "categoria": "Economia",
-  "icone": "seta",
-  "fonte": "Bora Investir (B3); Seu Dinheiro; Suno Notícias",
-  "impacto": "alto",
-  "ordem": 3,
-  "status": "nova",
-  "coletadoEm": "2026-12-07T20:19:41-03:00",
-  "url": "https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-recua-083-apos-anuncio-do-pacote-fiscal-dolar-cai-a-r-569/",
-  "publicadoEm": "2026-12-07T18:53:47-03:00",
-  "data": "2026-12-07",
-  "id": "2026-12-07-02"
- },
- {
-  "titulo": "Taxação de LCIs pode elevar custo do crédito imobiliário, alerta Abecip",
-  "resumo": "Abecip alerta que taxar LCIs pode impactar o funding bancário e elevar as taxas para compradores de imóveis. Diretor Filipe Pontual destaca riscos para uma fonte importante de financiamento.",
-  "fatos": [
-   "A eventual cobrança de imposto incidiria sobre as Letras de Crédito Imobiliário (LCIs).",
-   "LCIs são uma das principais fontes complementares de funding para bancos.",
-   "A taxação afetaria as remunerações dos papéis, elevando custos.",
-   "Filipe Pontual é diretor executivo da Abecip.",
-   "O impacto ocorre no custo do crédito imobiliário para quem compra imóvel."
-  ],
-  "explicacao": [
-   "A Associação Brasileira das Entidades de Crédito Imobiliário e Poupança (Abecip) avaliou que uma eventual cobrança de imposto sobre as Letras de Crédito Imobiliário (LCIs) pode afetar uma das principais fontes complementares de funding para os bancos.",
-   "Filipe Pontual, diretor executivo da entidade, afirmou que essa medida deve repercutir nas taxas cobradas de quem compra imóvel, tornando o crédito imobiliário mais caro no mercado.",
-   "Esse impacto ocorre porque a taxação deve elevar o custo para os investidores que aplicam em LCIs, exigindo aumento de remuneração para atrair capital, o que pode elevar o custo bancário.",
-   "Diante disso, a tendência é que os bancos repassem esse custo maior para as taxas de financiamento imobiliário, afetando potenciais compradores e o mercado habitacional como um todo."
-  ],
-  "detalhes": [
-   "A notícia foi publicada em 7 de dezembro de 2026, no Valor Econômico.",
-   "LCIs são títulos usados para financiar o crédito imobiliário via captação do investidor.",
-   "A Abecip representa entidades ligadas ao crédito imobiliário e poupança.",
-   "Taxação significa cobrança de imposto até hoje inexistente sobre LCIs.",
-   "A elevação prevista na taxa de remuneração, em outro estudo sobre CRIs, foi de 0,74 ponto percentual.",
-   "O diretor Filipe Pontual ligou a taxação à elevação das taxas para compradores.",
-   "Crédito imobiliário influencia diretamente o mercado de habitação e financiamento."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Filipe Pontual, diretor executivo da Abecip",
-    "oque": "A taxação das LCIs pode encarecer o crédito imobiliário, afetando compradores."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "07/12/2026",
-    "oque": "Abecip manifestou preocupação sobre possível taxação das LCIs."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "LCI",
-    "significado": "Letra de Crédito Imobiliário, título para financiar imóveis e isento de imposto"
-   },
-   {
-    "termo": "Funding",
-    "significado": "Captação de recursos para financiar operações, como empréstimos"
-   },
-   {
-    "termo": "Taxação",
-    "significado": "Cobrança de imposto sobre determinado ativo ou operação"
-   }
-  ],
-  "pergunta": "Você sabia que taxar LCIs pode encarecer o crédito imobiliário? O que acha disso?",
-  "tamanhoTexto": 1485,
-  "numeros": [
-   {
-    "valor": "0,74",
-    "rotulo": "ponto percentual que pode subir taxa de remuneração dos papéis (CRIs)"
-   }
-  ],
-  "comparativo": [],
-  "destaque": "Taxação pode encarecer",
-  "porQueImporta": "A possível taxação das LCIs representa um aumento do custo para bancos, que podem repassar a elevação para o crédito imobiliário. Isso significa potencial aumento nas taxas para quem financia imóveis, fator crucial para compradores e investidores do setor habitacional.",
-  "impactoMercado": "O mercado imobiliário pode enfrentar maior custo de crédito, afetando a demanda por financiamento e investimento em imóveis. Bancos podem buscar novas fontes de funding, e investidores ficarão atentos ao impacto na rentabilidade dos papéis vinculados ao setor.",
-  "entenda": "LCIs são títulos que bancos emitem para captar recursos de investidores, aplicando no crédito imobiliário. Hoje, eles são isentos de imposto, o que atrai investidores. Taxar essas letras tornaria os investimentos menos atrativos, elevando os custos para quem busca financiamento imobiliário.",
-  "observar": "Fique atento a decisões jurídicas ou legislativas sobre tributação de LCIs que podem surgir nas próximas semanas, pois terão impacto direto no mercado imobiliário e financeiro.",
-  "publico": [
-   "Iniciantes",
-   "Investidores",
-   "Empresários",
-   "CLT"
-  ],
-  "angulo": "Abordar a taxação das LCIs ajuda a entender como mudanças fiscais afetam financiamento e custos no mercado imobiliário, despertando interesse em educação financeira e mercado para proteger investimentos.",
-  "gancho": "Crédito *imobiliário* e *LCIs* sob risco",
-  "ideias": [
-   "O que são LCIs e por que são isentas de imposto?",
-   "Como a taxação das LCIs pode impactar seu financiamento imobiliário?",
-   "Entenda o papel das LCIs no mercado imobiliário e crédito"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Economia",
-  "icone": "moeda",
-  "fonte": "Valor Econômico",
-  "impacto": "medio",
-  "ordem": 5,
-  "status": "nova",
-  "coletadoEm": "2026-12-07T20:19:41-03:00",
-  "url": "https://valor.globo.com/financas/noticia/2026/12/07/taxao-de-lcis-pode-afetar-fonte-complementar-de-funding-e-encarecer-crdito-imobilirio-diz-abecip.ghtml",
-  "publicadoEm": "2026-12-07T19:41:57-03:00",
-  "data": "2026-12-07",
-  "id": "2026-12-07-03"
+  "atualizadoEm": "2026-12-15T04:06:16-03:00"
  }
 ]
