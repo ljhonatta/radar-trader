@@ -1,5 +1,506 @@
 [
  {
+  "titulo": "Senado aprova lei para regulamentar mercados de criptoativos e combate à lavagem",
+  "resumo": "Projeto de lei aprovado pelo Senado trata da regulação do mercado de cripto e combate à lavagem de dinheiro, e segue agora para sanção presidencial.",
+  "fatos": [
+   "Projeto aprovado em 15/12/2026 no plenário do Senado.",
+   "Origem do projeto na CPI das Pirâmides Financeiras realizada em 2023 pela Câmara dos Deputados.",
+   "Determina separação dos patrimônios das exchanges e seus clientes.",
+   "Exige registro de operações acima de R$ 10 mil em ativos virtuais e outros ativos.",
+   "Sujeita as exchanges a punições do Banco Central e CVM.",
+   "Proíbe derivativos sem autorização da CVM.",
+   "Obriga comunicação ao Coaf em casos suspeitos de lavagem de dinheiro.",
+   "Prestadoras devem ser constituídas no Brasil e identificar clientes.",
+   "Políticas e controles devem ser compatíveis com porte e volume de operações."
+  ],
+  "explicacao": [
+   "No dia 15 de dezembro de 2026, o Senado aprovou um projeto de lei derivado da CPI das Pirâmides Financeiras de 2023, que regula o mercado de criptoativos e combate a lavagem de dinheiro.",
+   "A lei exige que as exchanges mantenham patrimônio separado do dos clientes para evitar que prejuízos e dívidas das corretoras afetem os investidores.",
+   "Além disso, as prestadoras de serviços de ativos virtuais ficam sujeitas às punições do Banco Central e da CVM e precisam registrar operações acima de R$ 10 mil, comunicando suspeitas ao Coaf.",
+   "Agora o texto segue para sanção presidencial e representa um marco para a segurança e transparência do mercado de cripto no Brasil."
+  ],
+  "detalhes": [
+   "Aprovação ocorreu na terça-feira, 15 de dezembro de 2026.",
+   "Lei derivada de investigações da CPI das Pirâmides Financeiras de 2023.",
+   "Senador Irajá Abreu (PSD-TO) foi relator da matéria no Senado.",
+   "Separação patrimonial visa proteger investidores de perdas por dívidas das exchanges.",
+   "Cadastro atualizado e identificação de clientes são obrigatórios para exchanges brasileiras.",
+   "Operações acima de R$ 10 mil em moeda nacional ou estrangeira devem ser registradas.",
+   "Comunicação obrigatória ao Coaf visa evitar lavagem de dinheiro no setor."
+  ],
+  "declaracoes": [
+   {
+    "quem": "senador Irajá Abreu (PSD-TO)",
+    "oque": "Destacou que a separação dos patrimônios protege o investidor contra prejuízos das corretoras."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "2023",
+    "oque": "CPI das Pirâmides Financeiras é realizada na Câmara dos Deputados."
+   },
+   {
+    "quando": "15/12/2026",
+    "oque": "Projeto de lei sobre criptoativos é aprovado no Senado."
+   },
+   {
+    "quando": "Após 15/12/2026",
+    "oque": "Projeto segue para sanção presidencial."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "CPI das Pirâmides Financeiras",
+    "significado": "Investigação parlamentar sobre fraudes em esquemas de investimento fraudulentos."
+   },
+   {
+    "termo": "Exchanges",
+    "significado": "Corretoras de ativos digitais onde são realizadas operações de compra e venda."
+   },
+   {
+    "termo": "Coaf",
+    "significado": "Conselho que monitora operações financeiras suspeitas para combater lavagem de dinheiro."
+   }
+  ],
+  "pergunta": "Você entende como a separação patrimonial protege investidores em criptoativos?",
+  "tamanhoTexto": 2479,
+  "numeros": [
+   {
+    "valor": "15/12/2026",
+    "rotulo": "Data da aprovação do projeto pelo Senado"
+   },
+   {
+    "valor": "2023",
+    "rotulo": "Ano da CPI das Pirâmides Financeiras"
+   },
+   {
+    "valor": "R$ 10 mil",
+    "rotulo": "Valor mínimo para registro obrigatório de operações"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "Separação patrimonial para",
+  "porQueImporta": "Essa regulamentação aumenta a segurança para investidores de criptoativos ao exigir a separação do patrimônio das corretoras e mecanismos rigorosos contra fraudes e lavagem de dinheiro, criando um ambiente mais confiável para o mercado de ativos digitais.",
+  "impactoMercado": "A lei deve aumentar a transparência e a confiança no mercado de criptoativos, podendo influenciar positivamente o interesse dos investidores e a atuação das exchanges, além de gerar maior rigor regulatório e compliance por parte das empresas do setor.",
+  "entenda": "Criptoativos são moedas digitais como bitcoin e suas variações. Exchanges são plataformas para compra e venda desses ativos. A separação patrimonial garante que os recursos dos clientes fiquem protegidos de problemas financeiros das corretoras.",
+  "observar": "Acompanhe a sanção presidencial para saber quando a lei entra em vigor e esteja atento a futuras regulamentações específicas do Banco Central e CVM para o setor de criptoativos.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders"
+  ],
+  "angulo": "Essa notícia é perfeita para quem quer entender como o mercado cripto está se estruturando e ganhando regras claras, refletindo o amadurecimento do setor no Brasil e porque uma faculdade especializada pode ajudar a dominar esses temas.",
+  "gancho": "Regulamentação Cripto Aprovada",
+  "ideias": [
+   "O que muda com a lei para criptoativos?",
+   "Como a separação patrimonial protege seu investimento",
+   "Entenda o combate à lavagem de dinheiro nas exchanges"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Cripto",
+  "icone": "cadeado",
+  "fonte": "Valor Econômico",
+  "impacto": "medio",
+  "ordem": 2,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T01:33:18-03:00",
+  "url": "https://valor.globo.com/financas/noticia/2026/12/15/aps-cpi-senado-aprova-regulamentao-do-mercado-de-criptoativos-e-combate-lavagem.ghtml",
+  "publicadoEm": "2026-12-15T23:18:29-03:00",
+  "data": "2026-12-15",
+  "id": "2026-12-16-01"
+ },
+ {
+  "titulo": "FMI libera US$ 900 milhões para Argentina após terceira revisão",
+  "resumo": "FMI concluiu a terceira revisão do programa de US$ 20 bilhões da Argentina, liberando US$ 900 milhões. Agência destacou avanços fiscais e reformas estruturais, apesar de déficit temporário.",
+  "fatos": [
+   "FMI liberou US$ 900 milhões em 15/12/2026 na terceira revisão do programa de US$ 20 bilhões.",
+   "Programa tem duração de 48 meses, aprovado em abril de 2025.",
+   "Total de financiamento liberado pela Linha de Crédito Ampliada (EFF) chega a US$ 16,7 bilhões.",
+   "Argentina descumpriu meta de resultado fiscal primário ao fim de junho de 2026.",
+   "País superou a meta de reservas internacionais líquidas significativamente.",
+   "Reformas incluem mudanças no estatuto do Banco Central e medidas para atrair investimentos.",
+   "Secretário do Tesouro dos EUA renovou acordo de swap cambial de US$ 20 bilhões com Argentina.",
+   "Visita do secretário Scott Bessent à Argentina está prevista para 2027.",
+   "Declaração da diretora-gerente do FMI, Kristalina Georgieva, reforça importância da disciplina fiscal.",
+   "Reunião entre secretário dos EUA e ministro da Economia argentino, Luis Caputo, ocorreu recentemente."
+  ],
+  "explicacao": [
+   "O Fundo Monetário Internacional (FMI) anunciou em 15 de dezembro de 2026 a conclusão da terceira revisão do programa de empréstimo de US$ 20 bilhões para a Argentina, liberando US$ 900 milhões imediatamente para o país.",
+   "A liberação ocorreu mesmo com o descumprimento da meta de resultado fiscal primário até junho de 2026, pois o FMI reconheceu que a Argentina manteve disciplina fiscal e superou as reservas internacionais líquidas previstas.",
+   "O FMI ressaltou a importância de manter o equilíbrio fiscal e o superávit primário no próximo ano, exigindo esforço contínuo na arrecadação, controle dos gastos e proteção social, além de destacar avanços nas reformas do Banco Central e atração de investimentos.",
+   "Além do FMI, os Estados Unidos renovaram um acordo de swap cambial de US$ 20 bilhões com a Argentina, reforçando o apoio internacional, com visita do secretário do Tesouro americano prevista para 2027."
+  ],
+  "detalhes": [
+   "Programa de empréstimo da Argentina com o FMI foi aprovado em abril de 2025.",
+   "O descumprimento da meta fiscal primária foi uma exceção autorizada pelo conselho do FMI.",
+   "A disciplina fiscal se manteve apesar do déficit temporário no resultado primário.",
+   "As reformas estruturais economizam pela mudança no estatuto do Banco Central e medidas para atrair capital.",
+   "A Argentina já recebeu US$ 16,7 bilhões dos US$ 20 bilhões acordados na Linha de Crédito Ampliada.",
+   "O acordo com EUA consiste em swap cambial de US$ 20 bilhões, renovado em dezembro de 2026.",
+   "A visita do secretário Scott Bessent visa fortalecer as relações econômicas entre os países."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Kristalina Georgieva, diretora-gerente do FMI",
+    "oque": "Destacou que manter o equilíbrio fiscal exigirá esforços para ampliar arrecadação e controlar gastos."
+   },
+   {
+    "quem": "Scott Bessent, secretário do Tesouro dos EUA",
+    "oque": "Reafirmou compromisso dos EUA com estabilidade e prosperidade duradouras da Argentina."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "Abril de 2025",
+    "oque": "Aprovado o programa de empréstimo de US$ 20 bilhões para a Argentina"
+   },
+   {
+    "quando": "Junho de 2026",
+    "oque": "Argentina descumpre meta de resultado fiscal primário"
+   },
+   {
+    "quando": "15 de dezembro de 2026",
+    "oque": "FMI libera US$ 900 milhões na terceira revisão do programa"
+   },
+   {
+    "quando": "Pré-2027",
+    "oque": "Anunciada visita do secretário do Tesouro dos EUA à Argentina"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Resultado fiscal primário",
+    "significado": "Diferença entre receitas e despesas do governo, excluindo juros da dívida."
+   },
+   {
+    "termo": "Linha de Crédito Ampliada (EFF)",
+    "significado": "Programa do FMI para ajudar países com dificuldades econômicas de médio prazo."
+   },
+   {
+    "termo": "Swap cambial",
+    "significado": "Acordo para troca de moedas entre países para garantir liquidez financeira."
+   }
+  ],
+  "pergunta": "Como a liberação do FMI pode influenciar o mercado argentino e investidores?",
+  "tamanhoTexto": 2162,
+  "numeros": [
+   {
+    "valor": "900 milhões",
+    "rotulo": "US$ liberados pelo FMI nesta terceira revisão"
+   },
+   {
+    "valor": "20 bilhões",
+    "rotulo": "Valor total do programa de empréstimo para a Argentina"
+   },
+   {
+    "valor": "16,7 bilhões",
+    "rotulo": "Montante já liberado pelo FMI até agora"
+   },
+   {
+    "valor": "48 meses",
+    "rotulo": "Duração do programa de crédito ampliado do FMI"
+   },
+   {
+    "valor": "20 bilhões",
+    "rotulo": "Valor do swap cambial renovado pelos EUA"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "US$ 900 milhões",
+  "porQueImporta": "A liberação dos recursos do FMI é crucial porque indica confiança na disciplina fiscal da Argentina apesar dos desafios. Ressalta a importância de manter metas fiscais para estabilizar a economia e garantir continuidade do suporte internacional, que afeta a percepção de risco e fluxo de capital estrangeiro.",
+  "impactoMercado": "A aprovação do financiamento e apoio dos EUA reforçam a estabilidade macroeconômica da Argentina, podendo influenciar positivamente o mercado cambial e a atratividade para investimentos. No entanto, o país precisa continuar o ajuste fiscal para evitar volatilidade em ativos locais e fortalecer reservas.",
+  "entenda": "O FMI oferece programas financeiros para países em crise, vinculados a metas fiscais e reformas para promover estabilidade econômica. A revisão periódica avalia cumprimento dessas metas e libera recursos, enquanto swaps cambiais são acordos entre bancos centrais para garantir liquidez em dólares.",
+  "observar": "Acompanhe os relatórios fiscais da Argentina e as próximas revisões do FMI. Além disso, veja o impacto da visita do secretário do Tesouro dos EUA e evolução das reformas econômicas e fiscais no país em 2027.",
+  "publico": [
+   "Investidores",
+   "Empresários"
+  ],
+  "angulo": "A notícia mostra a importância da disciplina fiscal e reformas para a economia argentina, incentivando a aprender sobre suporte internacional e programas financeiros do FMI, tema central na faculdade de mercado financeiro.",
+  "gancho": "*FMI* libera financiamento argentino",
+  "ideias": [
+   "O que é a Linha de Crédito Ampliada do FMI?",
+   "Impacto do swap cambial EUA-Argentina no mercado",
+   "A importância da disciplina fiscal nas negociações internacionais"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Economia",
+  "icone": "globo",
+  "fonte": "Valor Econômico",
+  "impacto": "medio",
+  "ordem": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T01:33:18-03:00",
+  "url": "https://valor.globo.com/mundo/noticia/2026/12/15/fmi-libera-us-900-milhes-para-a-argentina.ghtml",
+  "publicadoEm": "2026-12-15T21:13:58-03:00",
+  "data": "2026-12-15",
+  "id": "2026-12-16-02"
+ },
+ {
+  "titulo": "Americanas renegocia R$ 7,5 bi em dívidas com a Receita Federal",
+  "resumo": "Americanas fechou acordo para reestruturar R$ 7,5 bilhões em dívidas. Pagará R$ 1,2 bilhão em até dez anos, conforme comunicado de 15/12/2026.",
+  "fatos": [
+   "Americanas negociou R$ 7,5 bilhões em dívidas tributárias e previdenciárias;",
+   "Pagará cerca de R$ 1,2 bilhão em dinheiro ao longo de até dez anos;",
+   "Redução de multas, juros e encargos soma aproximadamente R$ 3,5 bilhões;",
+   "Usará créditos fiscais para abater R$ 2,8 bilhões da dívida;",
+   "Saldo em dinheiro corresponde a 16% do total renegociado;",
+   "Parcelas mensais de cerca de R$ 2,6 milhões nos três primeiros anos;",
+   "Prestações corrigidas pela Selic, acrescida de 1% no mês de pagamento;",
+   "Acordo firmado em 15 de dezembro de 2026;",
+   "Encerramento da recuperação judicial foi em 19 de outubro de 2026.",
+   "Recuperação judicial iniciada em janeiro de 2023 por irregularidades contábeis."
+  ],
+  "explicacao": [
+   "A Americanas anunciou em 15 de dezembro de 2026 um acordo com a Receita Federal para reestruturar cerca de R$ 7,5 bilhões em dívidas tributárias e previdenciárias. O acordo engloba a companhia e três de suas subsidiárias.",
+   "O valor total renegociado inclui descontos significativos de multas, juros e encargos legais, que somam cerca de R$ 3,5 bilhões, além do uso de créditos fiscais para abater R$ 2,8 bilhões da dívida.",
+   "Isso significa que a empresa deverá desembolsar ao redor de R$ 1,2 bilhão em dinheiro parcelado em até 120 meses, com prestações progressivas que serão corrigidas pela taxa Selic mais 1% no mês do pagamento.",
+   "Este acordo chega após a saída da Americanas da recuperação judicial em outubro de 2026, confirmando os esforços da companhia para cumprimento de suas obrigações financeiras e reestruturação de seu passivo tributário."
+  ],
+  "detalhes": [
+   "O acordo envolve a matriz Americanas e três subsidiárias;",
+   "O valor renegociado estava atualizado até dezembro de 2026;",
+   "O plano de reestruturação financeiro foi aprovado em dezembro de 2023;",
+   "A recuperação judicial foi decretada em janeiro de 2023 e encerrada em outubro de 2026;",
+   "A maior parte da dívida será quitada com descontos e créditos fiscais;",
+   "O pagamento em dinheiro ocorrerá em até 10 anos (120 meses);",
+   "As parcelas serão progressivas e terão correção pela Selic +1%."
+  ],
+  "declaracoes": [],
+  "cronologia": [
+   {
+    "quando": "janeiro de 2023",
+    "oque": "Americanas entra em recuperação judicial"
+   },
+   {
+    "quando": "dezembro de 2023",
+    "oque": "Plano de reestruturação aprovado pelos credores"
+   },
+   {
+    "quando": "fevereiro de 2024",
+    "oque": "Plano homologado pela Justiça"
+   },
+   {
+    "quando": "19 de outubro de 2026",
+    "oque": "Recuperação judicial da Americanas é encerrada"
+   },
+   {
+    "quando": "15 de dezembro de 2026",
+    "oque": "Americanas fecha acordo de R$ 7,5 bi com Receita Federal"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Recuperação judicial",
+    "significado": "Processo para renegociar dívidas e evitar falência."
+   },
+   {
+    "termo": "Créditos fiscais",
+    "significado": "Valores que a empresa pode descontar de impostos a pagar."
+   },
+   {
+    "termo": "Selic",
+    "significado": "Taxa básica de juros da economia brasileira."
+   }
+  ],
+  "pergunta": "Como você avalia o impacto dessa renegociação para a Americanas?",
+  "tamanhoTexto": 3183,
+  "numeros": [
+   {
+    "valor": "7,5 bilhões",
+    "rotulo": "dívidas tributárias e previdenciárias renegociadas"
+   },
+   {
+    "valor": "1,2 bilhão",
+    "rotulo": "pagamento em dinheiro previsto em até dez anos"
+   },
+   {
+    "valor": "3,5 bilhões",
+    "rotulo": "redução de multas, juros e encargos legais"
+   },
+   {
+    "valor": "2,8 bilhões",
+    "rotulo": "uso de créditos fiscais para abater dívida"
+   },
+   {
+    "valor": "16%",
+    "rotulo": "percentual da dívida paga em dinheiro"
+   },
+   {
+    "valor": "120 meses",
+    "rotulo": "prazo máximo para parcelar dívida"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "R$ 7,5 bilhões",
+  "porQueImporta": "Esse acordo representa um passo importante na reorganização financeira da Americanas, reduzindo drasticamente seu passivo tributário. Isso dá mais segurança para investidores e credores, indicando maior capacidade da empresa para honrar suas dívidas no médio prazo.",
+  "impactoMercado": "A renegociação pode influenciar a percepção do mercado sobre a saúde financeira da Americanas, afetando ações e crédito. A dinâmica dos pagamentos e o uso de créditos fiscais mostram estratégias comuns para mitigar o impacto de dívidas altas no caixa das empresas.",
+  "entenda": "A recuperação judicial é um mecanismo que empresas usam para negociar dívidas e evitar falência. No caso da Americanas, esse processo permitiu reestruturar o passivo e renegociar valores com a Receita, facilitando pagamentos em prazos maiores e com descontos.",
+  "observar": "Acompanhe os pagamentos mensais da Americanas e reajustes pela Selic, além de possíveis anúncios da empresa sobre novas renegociações. Fique atento a decisões judiciais que possam impactar os planos financeiros.",
+  "publico": [
+   "Investidores",
+   "Empresários",
+   "Iniciantes"
+  ],
+  "angulo": "Explicamos como funciona a renegociação fiscal de grandes dívidas e seu impacto na saúde financeira, para ajudar quem quer entender o mercado e se preparar para as decisões da bolsa.",
+  "gancho": "*Renegociação* e *dívidas* da Americanas",
+  "ideias": [
+   "O que mudou após a renegociação de R$ 7,5 bi da Americanas?",
+   "Como a recuperação judicial afetou as dívidas da Americanas",
+   "Entenda o uso de créditos fiscais na reestruturação da Americanas"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Empresas",
+  "icone": "escudo",
+  "fonte": "Times Brasil",
+  "impacto": "medio",
+  "ordem": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T01:33:18-03:00",
+  "url": "https://timesbrasil.com.br/empresas-e-negocios/americanas-renegocia-r-75-bilhoes-com-a-receita-federal-e-pagara-r-12-bilhao-em-dinheiro/",
+  "publicadoEm": "2026-12-15T22:39:42-03:00",
+  "data": "2026-12-15",
+  "id": "2026-12-16-03"
+ },
+ {
+  "tipo": "sinal",
+  "slug": "how-many-fed-rate-cuts-in-2027",
+  "titulo": "Mercado de previsões vê 62.5% de chance de nenhuma redução de taxa do Fed em 2027",
+  "resumo": "Essa probabilidade é derivada de expectativas dos apostadores, e não uma previsão oficial.",
+  "probs": [
+   {
+    "opcao": "0 cortes",
+    "prob": 62.5
+   },
+   {
+    "opcao": "1 corte",
+    "prob": 15.5
+   },
+   {
+    "opcao": "2 cortes",
+    "prob": 12.9
+   },
+   {
+    "opcao": "3 cortes",
+    "prob": 8.0
+   }
+  ],
+  "prazo": "2028-01-01",
+  "volume24h": "US$ 66 mil",
+  "fatos": [
+   "0 cortes: 62,5%",
+   "1 corte: 15,5%",
+   "2 cortes: 12,9%",
+   "3 cortes: 8,0%"
+  ],
+  "numeros": [
+   {
+    "valor": "62,5%",
+    "rotulo": "0 cortes"
+   },
+   {
+    "valor": "15,5%",
+    "rotulo": "1 corte"
+   },
+   {
+    "valor": "12,9%",
+    "rotulo": "2 cortes"
+   },
+   {
+    "valor": "8,0%",
+    "rotulo": "3 cortes"
+   }
+  ],
+  "destaque": "62,5%",
+  "gancho": "*Expectativas sobre taxas de juros*",
+  "entenda": "As decisões de corte de taxa podem impactar o crédito e o crescimento econômico.",
+  "categoria": "Previsões",
+  "icone": "alvo",
+  "impacto": "medio",
+  "ordem": 50,
+  "fonte": "Polymarket (mercado de previsões)",
+  "url": "https://polymarket.com/event/how-many-fed-rate-cuts-in-2027",
+  "publicadoEm": "2026-12-16T01:33:18-03:00",
+  "horaEstimada": true,
+  "coletadoEm": "2026-12-16T01:33:18-03:00",
+  "data": "2026-12-16",
+  "status": "nova",
+  "id": "2026-12-16-p1"
+ },
+ {
+  "tipo": "sinal",
+  "slug": "largest-company-end-of-december-2026",
+  "titulo": "Mercado de previsões vê 98.8% de chance da Apple continuar como a maior empresa em dezembro de 2026",
+  "resumo": "Essas estimativas são baseadas em apostas do mercado, não em previsões de especialistas.",
+  "probs": [
+   {
+    "opcao": "Apple",
+    "prob": 98.8
+   },
+   {
+    "opcao": "NVIDIA",
+    "prob": 0.9
+   },
+   {
+    "opcao": "Microsoft",
+    "prob": 0.1
+   },
+   {
+    "opcao": "Alphabet",
+    "prob": 0.1
+   }
+  ],
+  "prazo": "2027-01-01",
+  "volume24h": "US$ 66 mil",
+  "fatos": [
+   "Apple: 98,8%",
+   "NVIDIA: 0,9%",
+   "Microsoft: 0,1%",
+   "Alphabet: 0,1%"
+  ],
+  "numeros": [
+   {
+    "valor": "98,8%",
+    "rotulo": "Apple"
+   },
+   {
+    "valor": "0,9%",
+    "rotulo": "NVIDIA"
+   },
+   {
+    "valor": "0,1%",
+    "rotulo": "Microsoft"
+   },
+   {
+    "valor": "0,1%",
+    "rotulo": "Alphabet"
+   }
+  ],
+  "destaque": "98,8%",
+  "gancho": "*Domínio da Apple* no mercado",
+  "entenda": "A maior empresa pode impactar o mercado acionário e a confiança dos investidores.",
+  "categoria": "Previsões",
+  "icone": "alvo",
+  "impacto": "medio",
+  "ordem": 50,
+  "fonte": "Polymarket (mercado de previsões)",
+  "url": "https://polymarket.com/event/largest-company-end-of-december-2026",
+  "publicadoEm": "2026-12-16T01:33:18-03:00",
+  "horaEstimada": true,
+  "coletadoEm": "2026-12-16T01:33:18-03:00",
+  "data": "2026-12-16",
+  "status": "nova",
+  "id": "2026-12-16-p2"
+ },
+ {
   "titulo": "Gestores elevam caixa e apetite por risco cai ao menor nível histórico",
   "resumo": "Pesquisa do Itaú BBA com 119 investidores revela recorde na alocação em caixa e apetite por risco em mínimo desde agosto de 2024.",
   "fatos": [
@@ -15411,72 +15912,6 @@
   "id": "2026-12-10-06"
  },
  {
-  "tipo": "sinal",
-  "slug": "central-bank-of-chile-decision-in-december-2026",
-  "titulo": "Mercado de previsões vê 91,0% de chance de manutenção da taxa pelo Banco Central do Chile",
-  "resumo": "Apostadores indicam alta probabilidade de que o Banco Central do Chile mantenha as taxas de juros estáveis em sua próxima reunião.",
-  "probs": [
-   {
-    "opcao": "sem alteração",
-    "prob": 91.0
-   },
-   {
-    "opcao": "aumento de 25 bps",
-    "prob": 8.5
-   },
-   {
-    "opcao": "redução de 50+ bps",
-    "prob": 0.1
-   },
-   {
-    "opcao": "redução de 25 bps",
-    "prob": 0.1
-   }
-  ],
-  "prazo": "2026-12-15",
-  "volume24h": "US$ 55 mil",
-  "fatos": [
-   "sem alteração: 91,0%",
-   "aumento de 25 bps: 8,5%",
-   "redução de 50+ bps: 0,1%",
-   "redução de 25 bps: 0,1%"
-  ],
-  "numeros": [
-   {
-    "valor": "91,0%",
-    "rotulo": "sem alteração"
-   },
-   {
-    "valor": "8,5%",
-    "rotulo": "aumento de 25 bps"
-   },
-   {
-    "valor": "0,1%",
-    "rotulo": "redução de 50+ bps"
-   },
-   {
-    "valor": "0,1%",
-    "rotulo": "redução de 25 bps"
-   }
-  ],
-  "destaque": "91,0%",
-  "gancho": "*Expectativa estável* para o Chile",
-  "entenda": "As decisões de juros no Chile são vitais para as condições de crédito e o crescimento econômico do país.",
-  "categoria": "Previsões",
-  "icone": "alvo",
-  "impacto": "medio",
-  "ordem": 50,
-  "fonte": "Polymarket (mercado de previsões)",
-  "url": "https://polymarket.com/event/central-bank-of-chile-decision-in-december-2026",
-  "publicadoEm": "2026-12-10T02:56:43-03:00",
-  "horaEstimada": true,
-  "coletadoEm": "2026-12-10T02:56:43-03:00",
-  "data": "2026-12-10",
-  "status": "atualizada",
-  "id": "2026-12-10-p1",
-  "atualizadoEm": "2026-12-10T23:54:48-03:00"
- },
- {
   "titulo": "Copom eleva projeção do IPCA para 3,6% em 2028 e mantém Selic em 13,75%",
   "resumo": "O Copom do Banco Central revisou a projeção do IPCA no horizonte relevante para 3,6% e manteve a Selic em 13,75% ao ano. A decisão reflete pressões inflacionárias e cenário externo adverso, mantendo cautela na política monetária.",
   "fatos": [
@@ -16877,1388 +17312,5 @@
   "status": "atualizada",
   "id": "2026-12-09-p3",
   "atualizadoEm": "2026-12-15T12:42:55-03:00"
- },
- {
-  "titulo": "Senado prioriza pacote de ajuste fiscal com corte em emendas parlamentares",
-  "resumo": "Senado deve votar nesta quarta o ajuste fiscal com corte previsto de R$ 10,8 bilhões em emendas para 2027. Proposta enfrenta negociações, liderada por Davi Alcolumbre e relator Camilo Santana.",
-  "fatos": [
-   "Davi Alcolumbre é presidente do Senado Federal e cargo do União-AP.",
-   "Negociações do ajuste fiscal ocorreram até as 23h do dia 8/12/2026.",
-   "A redução acordada nas emendas parlamentares é de R$ 10,8 bilhões para 2027.",
-   "O valor original previsto para corte era R$ 17,2 bilhões.",
-   "O relator da PEC é o senador Camilo Santana (PT-CE).",
-   "O PL de arrecadação tem relatoria do deputado Cláudio Cajado (PP-BA).",
-   "O pacote prevê corte de 30% nas emendas se a dívida bruta crescer em relação ao PIB.",
-   "O Senado deve iniciar a votação da PEC no dia 9/12/2026, às 16h.",
-   "Prefere-se cortar emendas de bancada em vez das individuais ou de comissão.",
-   "Ministros Dario Durigan e Bruno Moretti discutiram o ajuste com parlamentares."
-  ],
-  "explicacao": [
-   "Nesta terça-feira (8), o presidente do Senado, Davi Alcolumbre, e líderes do governo ainda discutiam ajustes no pacote de ajuste fiscal às 23h no Congresso. Alcolumbre pretende colocar a proposta como prioridade na pauta do Senado nesta quarta (9), iniciando às 16h.",
-   "O governo acordou com o Congresso reduzir em R$ 10,8 bilhões as emendas parlamentares previstas para 2027, abaixo dos R$ 17,2 bilhões inicialmente previstos. A economia será concentrada nas emendas de bancada, preservando as individuais e de comissão.",
-   "A PEC do ajuste fiscal prevê gatilhos que limitam o crescimento das despesas ao redor de 1,8% ao ano, enquanto a dívida pública cresce como proporção do PIB. A restrição abrangerá todos os Poderes e instituições, incluindo Judiciário e Ministério Público.",
-   "Além do ajuste fiscal, o pacote inclui medidas tributárias, como aumento da alíquota da CSLL dos bancos de 20% para 25%, criação de Cide sobre faturamento das big techs e tributação mínima sobre renda agrícola. A votação na Câmara e no Senado deve caminhar em paralelo."
-  ],
-  "detalhes": [
-   "As reuniões de ajuste ocorreram no plenário e na sala da Presidência do Senado.",
-   "O futuro ministro da Casa Civil, Camilo Santana, participa das negociações.",
-   "Estima-se que as emendas de bancada somam R$ 16,3 bilhões no Orçamento de 2027.",
-   "A PEC limita crescimento de gastos abaixo de 1,8% real ao ano em cenário de crescimento da dívida.",
-   "Inclui discussão sobre participação do Sistema S no esforço fiscal.",
-   "O projeto incorpora medidas de reforma tributária e prorrogações de impostos.",
-   "A Câmara também vota no dia 9 projeto sobre aumento da arrecadação com urgência aprovada."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Davi Alcolumbre, presidente do Senado Federal",
-    "oque": "Quer colocar a PEC como primeiro item da pauta do Senado e iniciar votação às 16h de quarta."
-   },
-   {
-    "quem": "Camilo Santana, relator da PEC e futuro ministro da Casa",
-    "oque": "Estamos negociando a redução e a abrangência do corte das emendas parlamentares com líderes."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "8/12/2026 às 23h",
-    "oque": "Reunião de última hora entre Senado e governo para ajustar texto do pacote fiscal."
-   },
-   {
-    "quando": "9/12/2026 às 16h",
-    "oque": "Início da votação da PEC de ajuste fiscal no Senado."
-   },
-   {
-    "quando": "9/12/2026",
-    "oque": "Votação do projeto de lei de aumento da arrecadação na Câmara."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "PEC",
-    "significado": "Proposta que altera a Constituição Federal"
-   },
-   {
-    "termo": "Emendas parlamentares",
-    "significado": "Recursos destinados por deputados e senadores a projetos regionais"
-   },
-   {
-    "termo": "CSLL",
-    "significado": "Contribuição Social sobre Lucro Líquido, tributo federal"
-   }
-  ],
-  "pergunta": "Você acompanha como o ajuste fiscal pode afetar seu investimento?",
-  "tamanhoTexto": 5498,
-  "numeros": [
-   {
-    "valor": "10,8 bilhões",
-    "rotulo": "Corte acordado em emendas parlamentares para 2027 (R$)"
-   },
-   {
-    "valor": "17,2 bilhões",
-    "rotulo": "Economia prevista originalmente pelo governo (R$)"
-   },
-   {
-    "valor": "30%",
-    "rotulo": "Corte de emendas quando dívida crescer em relação ao PIB"
-   },
-   {
-    "valor": "16,3 bilhões",
-    "rotulo": "Emendas de bancada previstas para 2027 (R$)"
-   },
-   {
-    "valor": "1,8%",
-    "rotulo": "Limite anual real para crescimento das despesas"
-   },
-   {
-    "valor": "0,6%",
-    "rotulo": "Piso para crescimento das despesas na PEC"
-   }
-  ],
-  "comparativo": [
-   {
-    "item": "Corte em emendas parlamentares",
-    "antes": "R$ 17,2 bilhões",
-    "depois": "R$ 10,8 bilhões"
-   },
-   {
-    "item": "Alíquota da CSLL dos bancos",
-    "antes": "20%",
-    "depois": "25%"
-   }
-  ],
-  "destaque": "R$ 10,8 bilhões",
-  "porQueImporta": "O ajuste fiscal com o corte nas emendas parlamentares é crucial para o controle das despesas públicas e afeta a confiança do mercado e dos investidores na política fiscal do país. A votação da PEC pode influenciar custos de financiamento e estabilidade econômica.",
-  "impactoMercado": "A implementação do pacote fiscal pode gerar impactos em juros públicos, sentimento dos investidores e setores atrelados ao crédito e consumo. O mercado acompanha a tramitação para avaliar risco fiscal e as próximas decisões do Congresso.",
-  "entenda": "O ajuste fiscal é um conjunto de medidas para controlar gastos públicos e evitar aumento da dívida. A PEC prevê regras para limitar aumento de despesas e cortar emendas parlamentares, que são recursos destinados a deputados e senadores usarem nas regiões.",
-  "observar": "Acompanhe a votação da PEC no Senado às 16h desta quarta e a votação do projeto que aumenta arrecadação na Câmara. Novos ajustes podem ocorrer conforme lideranças negociam pontos da proposta.",
-  "publico": [
-   "Iniciantes",
-   "Investidores",
-   "Empresários",
-   "CLT"
-  ],
-  "angulo": "Entenda como o ajuste fiscal impacta a economia e as decisões políticas que influenciam o mercado e aprendam com a faculdade sobre como essas mudanças afetam investimentos e estratégias no mercado financeiro.",
-  "gancho": "Ajuste fiscal e *emendas*",
-  "ideias": [
-   "O que é o ajuste fiscal e por que importa em 2027?",
-   "Como o corte nas emendas parlamentares afeta o Orçamento?",
-   "Votação do pacote fiscal: o que está em jogo no Senado?"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Política monetária",
-  "icone": "seta",
-  "fonte": "Valor Econômico",
-  "impacto": "medio",
-  "ordem": 2,
-  "status": "nova",
-  "coletadoEm": "2026-12-09T03:08:31-03:00",
-  "url": "https://valor.globo.com/politica/noticia/2026/12/08/alcolumbre-coloca-ajuste-fiscal-como-prioridade-na-pauta-do-senado-nesta-quarta-feira.ghtml",
-  "publicadoEm": "2026-12-08T23:43:30-03:00",
-  "data": "2026-12-08",
-  "id": "2026-12-09-01"
- },
- {
-  "titulo": "PEC do ajuste fiscal obriga Estado a pagar PPPs no prazo",
-  "resumo": "PEC que chega ao Senado exige que União, estados e municípios paguem contratos de concessões e PPPs pontualmente, sem contingenciamento, e inclui regra na Constituição. A medida visa maior responsabilidade fiscal e segurança para investidores.",
-  "fatos": [
-   "A PEC do ajuste fiscal inclui o artigo 175-A na Constituição.",
-   "O artigo determina que pagamentos em concessões e PPPs sejam feitos nos prazos e formas do contrato.",
-   "Pagamentos dessas dívidas não poderão ser contingenciados no orçamento.",
-   "A iniciativa é coordenada pelo Ministério da Fazenda e Programa de Parcerias de Investimentos.",
-   "Os mecanismos previstos permitem ao credor acionar a Justiça para garantir pagamentos.",
-   "Estados e municípios terão a vinculação constitucional dos fundos de participação para PPPs.",
-   "Desde que a Lei de PPP foi aprovada, a União não contratou nenhuma PPP de infraestrutura por mais de 20 anos.",
-   "Atualmente, a União tem três projetos de PPPs em andamento: transposição do rio São Francisco, fábrica da Fiocruz e novo campus do Instituto Nacional de Câncer.",
-   "Para aprovação, a PEC precisa de três quintos dos votos na Câmara e Senado, em dois turnos.",
-   "A expectativa do governo é aprovar a PEC antes do recesso parlamentar."
-  ],
-  "explicacao": [
-   "O governo federal incluiu na PEC do ajuste fiscal um artigo que obriga a União, estados e municípios a pagarem no prazo os débitos decorrentes de contratos de concessões e parcerias público-privadas (PPPs), conforme o contrato estabelecido, proibindo contingenciamento desses pagamentos.",
-   "Essa iniciativa parte das equipes do Ministério da Fazenda e do Programa de Parcerias de Investimentos (PPI), que entenderam que honrar esses contratos é parte da responsabilidade fiscal, superando receios anteriores sobre rigidez orçamentária.",
-   "A regra representa um avanço, pois eleva a qualidade do crédito de PPPs à mesma do crédito da dívida pública, obrigando o orçamento anual a prever as verbas necessárias e estabelecendo mecanismos judiciais para assegurar o pagamento em caso de atraso, inclusive com bloqueio judicial de valores.",
-   "Agora, a proposta segue para aprovação no Congresso, onde precisa de três quintos dos votos em dois turnos na Câmara e no Senado, com a intenção do governo de aprovar antes do recesso, o que traria maior segurança jurídica para investimentos em infraestrutura pública."
-  ],
-  "detalhes": [
-   "Quem: União, estados e municípios brasileiros.",
-   "Quanto: pagamentos devidos em concessões e PPPs, com previsão orçamentária anual.",
-   "Quando: PEC chega ao Senado nesta semana, espera-se aprovação ainda este ano.",
-   "Como: inserção do artigo 175-A na Constituição Federal, proibindo contingenciamento.",
-   "Comparação: regra anterior permitia contingenciamento e atrasos em pagamentos de PPPs.",
-   "Contexto: medida visa honrar contratos e melhorar avaliação de risco para investidores.",
-   "Mecanismo: possibilidade de ação judicial para assegurar pagamento em caso de atraso."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Colunista Mauricio Portugal Ribeiro, sócio do Portugal Ribeiro Advogados",
-    "oque": "Destaca que regra fortalece responsabilidade fiscal e é vitória das equipes do Ministério da Fazenda e PPI."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "2026-08-12",
-    "oque": "Matéria publicada detalhando inclusão da regra na PEC do ajuste fiscal que chega ao Senado."
-   },
-   {
-    "quando": "Antes de 2014",
-    "oque": "Mauricio Portugal Ribeiro já defendia qualidade de crédito das PPPs igual à dívida pública em artigo."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "PEC",
-    "significado": "Proposta para alterar a Constituição Federal"
-   },
-   {
-    "termo": "PPP",
-    "significado": "Parceria entre setor público e privado para projetos"
-   },
-   {
-    "termo": "Contingenciamento",
-    "significado": "Bloqueio temporário de recursos orçamentários"
-   }
-  ],
-  "pergunta": "Você sabia que a PEC vai garantir pagamento no prazo das PPPs?",
-  "tamanhoTexto": 8629,
-  "numeros": [
-   {
-    "valor": "3",
-    "rotulo": "PPP em projetos da União atuais (rio São Francisco, Fiocruz, Instituto do Câncer)"
-   },
-   {
-    "valor": "20",
-    "rotulo": "anos sem PPP de infraestrutura pela União"
-   },
-   {
-    "valor": "7",
-    "rotulo": "acessos grátis diários para não assinantes lerem conteúdo"
-   }
-  ],
-  "comparativo": [
-   {
-    "item": "Pagamento de PPPs",
-    "antes": "podiam ser contingenciados no orçamento",
-    "depois": "não poderão mais ser contingenciados, com regra constitucional"
-   }
-  ],
-  "destaque": "pagamento obrigatório e",
-  "porQueImporta": "Essa medida garante segurança jurídica e fiscal para investidores envolvidos em PPPs e concessões públicas, reduzindo o risco de atrasos nos pagamentos, o que pode diminuir custos de financiamento e incentivar novos investimentos em infraestrutura.",
-  "impactoMercado": "Maior responsabilidade fiscal na gestão dos contratos públicos tende a atrair investidores para projetos de longo prazo em infraestrutura, podendo influenciar setores como energia, transportes e saúde, além de impactar positivamente o mercado de títulos vinculados a esses contratos.",
-  "entenda": "PPP significa Parceria Público-Privada, acordo entre governo e empresas para realização de projetos de infraestrutura. Contingenciamento orçamentário é o bloqueio temporário de verbas para ajustar gastos públicos. A PEC insere uma regra na Constituição que proíbe contingenciar pagamentos dessas parcerias.",
-  "observar": "Acompanhe as votações da PEC no Senado e na Câmara, previstas antes do recesso parlamentar, pois a aprovação definirá a implementação definitiva das regras para pagamentos de PPPs.",
-  "publico": [
-   "Investidores",
-   "Empresários",
-   "CLT",
-   "Aposentados"
-  ],
-  "angulo": "Entenda como a PEC do ajuste fiscal fortalece o compromisso do Estado com contratos de longo prazo, mostrando a importância de regras claras para o mercado e para quem quer investir em infraestrutura.",
-  "gancho": "*PEC* do Ajuste Fiscal",
-  "ideias": [
-   "O que muda na PEC sobre pagamentos de PPPs",
-   "Por que honrar contratos públicos importa para investidores",
-   "PEC do ajuste fiscal detalhada: regras e impactos"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Política monetária",
-  "icone": "cadeado",
-  "fonte": "Folha Mercado",
-  "impacto": "medio",
-  "ordem": 3,
-  "status": "nova",
-  "coletadoEm": "2026-12-09T03:08:31-03:00",
-  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/mauricio-portugal-ribeiro/2026/12/a-frase-que-faltava-entrou-na-pec-do-ajuste-fiscal.shtml",
-  "publicadoEm": "2026-12-08T23:03:00-03:00",
-  "data": "2026-12-08",
-  "id": "2026-12-09-02"
- },
- {
-  "titulo": "XP recomenda cautela e indica ações defensivas para 2027",
-  "resumo": "XP projeta crescimento econômico de 0,3% em 2027 com inflação de 5,5% e Selic de 12,5%. Corretora mantém posição neutra em ações e destaca oportunidades em títulos atrelados à inflação.",
-  "fatos": [
-   "XP projeta crescimento do PIB de 0,3% em 2027",
-   "Inflação estimada em 5,5% para 2027",
-   "Selic deve encerrar 2027 em 12,5%",
-   "Lucros das empresas podem cair até 13,4%",
-   "Múltiplo P/L do Ibovespa pode subir para 9,7 vezes",
-   "XP mantém posição neutra em ações brasileiras",
-   "Ibovespa projetado em 205,5 mil pontos ao fim de 2027",
-   "Potencial de valorização do Ibovespa próximo a 20%",
-   "XP identifica títulos atrelados à inflação como oportunidade",
-   "Carteira recomendada tem perfil defensivo com foco em dividendos"
-  ],
-  "explicacao": [
-   "A XP Investimentos divulgou sua visão para 2027, prevendo crescimento econômico próximo a zero (0,3%), inflação elevada em 5,5% e taxa Selic de 12,5% ao ano. A análise define um cenário de juros altos e limitações para a bolsa brasileira.",
-   "Esses fatores contribuem para uma expectativa de revisão para baixo nos lucros das empresas brasileiras listadas, estimada em até 13,4%, o que reduziria a atratividade das ações ao elevar o múltiplo P/L do Ibovespa de 8,2 para 9,7 vezes.",
-   "Diante disso, a XP recomenda cautela, mantendo exposição neutra em ações e priorizando títulos atrelados à inflação, que apresentam melhor relação risco-retorno em um ambiente de juros altos e inflação persistente.",
-   "O otimismo fica para o segundo semestre, com possível início de cortes nos juros e acomodação inflacionária, o que pode impulsionar a bolsa, atualmente projetada pela XP a 205,5 mil pontos ao final de 2027, uma alta de cerca de 20%."
-  ],
-  "detalhes": [
-   "Previsão é para o ano de 2027, com cenário conservador da economia brasileira",
-   "Coletiva foi realizada em 8 de novembro de 2023 pela XP Investimentos",
-   "Diretor de investimentos da XP é Artur Wichmann",
-   "Estrategista-chefe da XP é Fernando Ferreira",
-   "Revisão dos lucros considera carteira teórica do Ibovespa",
-   "Cortes na Selic devem ocorrer em sua maioria no segundo semestre de 2027",
-   "Ações recomendadas pela XP priorizam empresas com qualidade, baixa alavancagem e previsibilidade"
-  ],
-  "declaracoes": [
-   {
-    "quem": "Artur Wichmann, diretor de investimentos da XP",
-    "oque": "Brasil não vai decolar, mas também não vai afundar em 2027"
-   },
-   {
-    "quem": "Fernando Ferreira, estrategista-chefe da XP",
-    "oque": "Revisão de lucros de até 13,4% aumentaria múltiplo P/L, diminuindo a atratividade da bolsa"
-   },
-   {
-    "quem": "Fernando Ferreira, estrategista-chefe da XP",
-    "oque": "Manter exposição neutra nas ações evita perder oportunidades diante da volatilidade"
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "8 de novembro de 2023",
-    "oque": "XP realiza coletiva divulgando projeções e recomendações para 2027"
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "Taxa Selic",
-    "significado": "Juros básicos definidos pelo Banco Central para controlar a inflação"
-   },
-   {
-    "termo": "P/L (Preço sobre Lucro)",
-    "significado": "Indicador que mostra o valor pago pelos lucros das empresas"
-   },
-   {
-    "termo": "Ibovespa",
-    "significado": "Índice que mede o desempenho das ações mais negociadas na B3"
-   }
-  ],
-  "pergunta": "Você prefere ações defensivas ou renda fixa num cenário de juros altos?",
-  "tamanhoTexto": 4694,
-  "numeros": [
-   {
-    "valor": "0,3%",
-    "rotulo": "Crescimento esperado do PIB em 2027"
-   },
-   {
-    "valor": "5,5%",
-    "rotulo": "Inflação projetada para 2027"
-   },
-   {
-    "valor": "12,5%",
-    "rotulo": "Taxa Selic prevista para fim de 2027"
-   },
-   {
-    "valor": "13,4%",
-    "rotulo": "Possível revisão para baixo dos lucros das empresas"
-   },
-   {
-    "valor": "9,7 vezes",
-    "rotulo": "P/L estimado do Ibovespa após revisão dos lucros"
-   },
-   {
-    "valor": "205,5 mil pontos",
-    "rotulo": "Projeção do Ibovespa para o fim de 2027"
-   }
-  ],
-  "comparativo": [],
-  "destaque": "0,3% crescimento PIB",
-  "porQueImporta": "Essa projeção da XP indica que o mercado brasileiro enfrentará desafios em 2027 com baixo crescimento e juros elevados, influenciando estratégias para quem investe em ações ou renda fixa. Entender esses números ajuda a ajustar expectativas e diversificar carteiras com segurança.",
-  "impactoMercado": "A posição neutra em ações e o destaque para títulos atrelados à inflação podem levar investidores a priorizar proteção contra inflação e buscar retorno em renda fixa, enquanto a bolsa deve apresentar volatilidade e desempenho limitado, afetando setores cíclicos e defensivos.",
-  "entenda": "O Ibovespa é o principal índice da bolsa brasileira, refletindo o desempenho médio das ações mais negociadas. O múltiplo preço/lucro (P/L) indica quanto os investidores estão dispostos a pagar pelos lucros das empresas. Juros altos e inflação influenciam diretamente o valor dos ativos no mercado.",
-  "observar": "Fique atento ao comportamento da inflação e às decisões do Banco Central sobre a Selic, principalmente no segundo semestre de 2027, para entender possíveis impactos na bolsa e na renda fixa.",
-  "publico": [
-   "Iniciantes",
-   "Investidores",
-   "Day traders"
-  ],
-  "angulo": "A notícia transforma a visão sobre 2027 em aprendizado, mostrando como analisar cenário econômico, riscos e oportunidades para montar uma estratégia informada e alinhada à realidade do mercado.",
-  "gancho": "*XP* e as apostas para 2027",
-  "ideias": [
-   "Projeções da XP para a economia e bolsa em 2027",
-   "Como juros altos influenciam seus investimentos em 2027",
-   "Ações defensivas e renda fixa: estratégia para 2027"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Bolsa",
-  "icone": "grafico",
-  "fonte": "Money Times",
-  "impacto": "medio",
-  "ordem": 5,
-  "status": "nova",
-  "coletadoEm": "2026-12-09T03:08:31-03:00",
-  "url": "https://www.moneytimes.com.br/comprar-ou-vender-bolsa-em-2027-xp-diz-o-que-fazer-e-elege-as-acoes-favoritas-de-cada-setor-mlim/",
-  "publicadoEm": "2026-12-08T18:43:27-03:00",
-  "data": "2026-12-08",
-  "id": "2026-12-09-03"
- },
- {
-  "titulo": "Petróleo fecha em alta com tensão no Oriente Médio e China reconquista demanda",
-  "resumo": "Em 8 de novembro, petróleo WTI subiu 0,86% a US$ 82,29 e Brent 0,96% a US$ 90,75. A alta reflete conflitos no Estreito de Ormuz e importações chinesas acima de 12 milhões de barris/dia.",
-  "fatos": [
-   "Petróleo WTI para janeiro subiu 0,86%, fechando a US$ 82,29 por barril em 8 de novembro.",
-   "Brent para fevereiro avançou 0,96%, chegando a US$ 90,75 o barril no mesmo dia.",
-   "China importou mais de 12 milhões de barris por dia em novembro, quase ao nível de fevereiro pré-guerra.",
-   "Ataques recentes no Estreito de Ormuz dificultam trânsito de superpetroleiros na região.",
-   "EIA reduziu projeções do preço do Brent para US$ 96 (2026) e US$ 85 (2027).",
-   "Arábia Saudita deve retomar embarques pelo porto de Sidi Kerir em 2 a 3 dias.",
-   "Secretário do Tesouro dos EUA, Scott Bessent, declarou intenção de intensificar pressão econômica contra o Irã.",
-   "O Tráfego de embarcações nas rotas de petróleo sofre impacto dos ataques no Oriente Médio.",
-   "O aumento da atividade de refino na China está estimulando a demanda por petróleo.",
-   "Investidores seguem atentos à continuidade do abastecimento global apesar dos riscos."
-  ],
-  "explicacao": [
-   "Na terça-feira, 8 de novembro, os contratos futuros de petróleo fecharam em alta, impulsionados pela tensão crescente no Oriente Médio, especialmente ataques no Estreito de Ormuz, e pela recuperação das importações chinesas que superaram 12 milhões de barris por dia em novembro, voltando quase ao nível pré-guerra.",
-   "A alta nos preços é causada por duas forças principais: os conflitos geopolíticos impactando o tráfego de superpetroleiros na estratégica rota do Estreito de Ormuz, e o crescimento econômico e atividade de refino da China aumentando sua demanda de petróleo.",
-   "Porém, apesar da alta, as perspectivas de recomposição dos estoques mundiais e a retomada da produção no Oriente Médio limitam os ganhos futuros da commodity, conforme revisão para baixo das projeções da EIA para 2026 e 2027.",
-   "Aos próximos passos, a Arábia Saudita deve retomar seus embarques pelo porto de Sidi Kerir no Egito, aumentando oferta. Além disso, acompanham-se possíveis desdobramentos da pressão dos EUA sobre o Irã e a continuidade das negociações geopolíticas que podem afetar o fluxo global de petróleo."
-  ],
-  "detalhes": [
-   "Dados sobre importação chinesa foram apresentados por Bruno Cordeiro, da StoneX.",
-   "Os ataques no Estreito de Ormuz agravam os riscos para o tráfego de superpetroleiros estratégicos.",
-   "Scott Bessent alertou sobre nova fase do conflito Irã-EUA, 'longe dos olhos do público'.",
-   "Preços futuros do petróleo sobem mesmo diante de revisões para baixo pela EIA.",
-   "A produção do Oriente Médio deve se recompor, pesando sobre preços futuros.",
-   "O porto de Sidi Kerir fica na costa do Mediterrâneo, facilitando embarques da Arábia Saudita.",
-   "Apesar dos riscos geopolíticos, mercados focam na estabilidade do abastecimento global."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Bruno Cordeiro, analista da StoneX",
-    "oque": "China deve ampliar compras de petróleo devido à recomposição de estoques e aumento do refino"
-   },
-   {
-    "quem": "Scott Bessent, secretário do Tesouro dos EUA",
-    "oque": "Potência pressão contra o Irã e afirmou que o petróleo continua fluindo sem suprimento iraniano"
-   },
-   {
-    "quem": "Especialista Soojin Kim, MUFG",
-    "oque": "Mercados dão pouca atenção aos ataques recentes, focam na continuidade do abastecimento"
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "novembro 2023",
-    "oque": "China importou mais de 12 milhões de barris diários de petróleo"
-   },
-   {
-    "quando": "8 de novembro",
-    "oque": "Contratos futuros do petróleo fecharam em alta na Nymex e ICE"
-   },
-   {
-    "quando": "próximos 2 a 3 dias",
-    "oque": "Arábia Saudita retoma embarques pelo porto de Sidi Kerir"
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "WTI",
-    "significado": "West Texas Intermediate, referência do petróleo nos EUA"
-   },
-   {
-    "termo": "Brent",
-    "significado": "Referência de petróleo usada nos mercados internacionais"
-   },
-   {
-    "termo": "Estreito de Ormuz",
-    "significado": "Passagem estratégica para transporte de petróleo no Golfo Pérsico"
-   }
-  ],
-  "pergunta": "Como a tensão geopolítica afeta a cotação do petróleo para você?",
-  "tamanhoTexto": 5096,
-  "numeros": [
-   {
-    "valor": "12 milhões",
-    "rotulo": "barris diários importados pela China em novembro"
-   },
-   {
-    "valor": "0,86%",
-    "rotulo": "alta do WTI em 8 de novembro"
-   },
-   {
-    "valor": "US$ 82,29",
-    "rotulo": "preço do barril WTI no fechamento"
-   },
-   {
-    "valor": "0,96%",
-    "rotulo": "alta do Brent em 8 de novembro"
-   },
-   {
-    "valor": "US$ 90,75",
-    "rotulo": "preço do barril Brent no fechamento"
-   },
-   {
-    "valor": "US$ 96",
-    "rotulo": "preço médio projetado Brent para 2026 (revisado)"
-   }
-  ],
-  "comparativo": [],
-  "destaque": "12 milhões barris/dia",
-  "porQueImporta": "A alta do petróleo com tensão geopolítica e demanda chinesa reforça a importância de monitorar fatores externos e geopolíticos que afetam preços, essenciais para investidores e traders acompanharem as oscilações do mercado global de energia.",
-  "impactoMercado": "Conflitos no Oriente Médio e a retomada da demanda chinesa podem influenciar oscilações nos preços do petróleo, impactando setores ligados à energia, ativos relacionados e índices globais, sobretudo diante das revisões de oferta globais e estoques.",
-  "entenda": "O petróleo é uma commodity essencial para a economia global, e seu preço reage a fatores como oferta, demanda, conflitos e decisões de produção. O WTI e Brent são referências internacionais. A recuperação da China e tensões no Estreito de Ormuz afetam diretamente esses preços.",
-  "observar": "Acompanhe volume de importação chinês, movimentações no Estreito de Ormuz e análises da EIA. Eventos geopolíticos e dados econômicos nos EUA também podem impactar preços nas próximas semanas.",
-  "publico": [
-   "Iniciantes",
-   "Day traders",
-   "Investidores"
-  ],
-  "angulo": "Entenda como a situação geopolítica no Oriente Médio e a demanda da China influenciam o mercado global de petróleo, um conteúdo essencial para quem quer operar com fundamentos reais e conhecer o funcionamento do mercado.",
-  "gancho": "*Petróleo* sobe com *tensão* e *China*",
-  "ideias": [
-   "Por que a China é protagonista no mercado de petróleo?",
-   "Como o Estreito de Ormuz impacta preços do petróleo globalmente?",
-   "Efeitos das projeções da EIA no mercado de energia"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Reels",
-   "Stories"
-  ],
-  "categoria": "Commodities",
-  "icone": "foguete",
-  "fonte": "BP Money",
-  "impacto": "medio",
-  "ordem": 6,
-  "status": "nova",
-  "coletadoEm": "2026-12-09T03:08:31-03:00",
-  "url": "https://bpmoney.com.br/mercado/commodities/petroleo-alta-oriente-medio-china-importacoes/",
-  "publicadoEm": "2026-12-08T18:40:00-03:00",
-  "data": "2026-12-08",
-  "id": "2026-12-09-04"
- },
- {
-  "titulo": "Aneel abre consulta para reduzir tarifas da Light em 3,79% a partir de 2027",
-  "resumo": "A Aneel iniciou consulta pública para revisão tarifária da Light, com possível queda média de 3,79% nas tarifas a partir de março de 2027. A Light questiona os parâmetros e defende índice diferente, que poderia elevar tarifas em 1,77%.",
-  "fatos": [
-   "A Aneel iniciou em dezembro de 2026 consulta pública sobre revisão tarifária da Light.",
-   "A Light atende cerca de 4 milhões de unidades consumidoras no Rio de Janeiro.",
-   "A proposta técnica prevê redução média de 3,79% nas tarifas a partir de março de 2027.",
-   "Os parâmetros técnicos indicam reconhecimento de perdas não técnicas de 54,72%.",
-   "A Light reivindica reconhecimento de perdas de 74,89% para 2027.",
-   "Se aceitos parâmetros da Light, tarifa subiria 1,77% em média.",
-   "CEO Alexandre Nogueira destacou necessidade de aporte de R$ 3 bilhões para equilibrar finanças.",
-   "Light passou por capitalização recente de R$ 3,7 bilhões.",
-   "Diretora Agnes da Costa indicou nova metodologia em discussão na Aneel para cálculo.",
-   "Presença de áreas com crime organizado dificulta combate a perdas e inadimplência."
-  ],
-  "explicacao": [
-   "Em dezembro de 2026, a Aneel aprovou a abertura de uma consulta pública para revisão tarifária da Light, que atende cerca de 4 milhões de unidades no Rio de Janeiro. A proposta técnica prevê redução média de 3,79% nas tarifas a partir de março de 2027.",
-   "A revisão considera parâmetros para perdas não técnicas, principalmente furtos e inadimplência, temas críticos para a Light devido à atuação em áreas dominadas pelo crime organizado. A Aneel adotou nova metodologia técnica vinculada a diretrizes do governo para concessões.",
-   "A Light discorda dos cálculos técnicos, propondo reconhecimento de perdas maior (74,89% contra 54,72%). Se aceitos os parâmetros da empresa, a tarifa subiria 1,77%. O diretor da Aneel sugeriu ponderar ambas metodologias para definir o índice final.",
-   "O CEO da Light afirmou que os cenários atuais levam a uma situação financeira insustentável, exigindo aporte de R$ 3 bilhões, após recente capitalização de R$ 3,7 bilhões. O processo regula as tarifas e a sustentabilidade da distribuidora até o próximo ciclo."
-  ],
-  "detalhes": [
-   "Data da decisão da Aneel: 8 de dezembro de 2026.",
-   "Número de consumidores atendidos pela Light: cerca de 4 milhões.",
-   "Redução tarifária proposta: 3,79% média, válida a partir de março de 2027.",
-   "Metodologia nova da Aneel em estudo busca alinhar diretrizes do governo federal.",
-   "Disputa sobre parâmetros de perdas não técnicas: 54,72% (Aneel) vs 74,89% (Light).",
-   "Possível impacto financeiro negativo para Light com métodos da Aneel, segundo CEO.",
-   "Sugestão de voto do diretor Gentil Nogueira pela média entre metodologias."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Alexandre Nogueira, CEO da Light",
-    "oque": "Metodologias atuais levam a insustentabilidade e exigirão aporte de R$ 3 bilhões."
-   },
-   {
-    "quem": "Agnes da Costa, diretora da Aneel",
-    "oque": "Defendeu uso de nova metodologia técnica para revisão tarifária da Light."
-   },
-   {
-    "quem": "Gentil Nogueira, diretor da Aneel",
-    "oque": "Propôs peso igual para parâmetros técnicos e da empresa na revisão tarifária."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "08/12/2026",
-    "oque": "Aneel aprova abertura de consulta pública para revisão das tarifas da Light."
-   },
-   {
-    "quando": "Março de 2027",
-    "oque": "Data prevista para aplicar nova tarifa com possível redução de 3,79%."
-   },
-   {
-    "quando": "Fim de novembro de 2026",
-    "oque": "Light realizou capitalização de R$ 3,7 bilhões."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "Revisão Tarifária",
-    "significado": "Avaliação periódica para ajustar preço da energia cobrados dos consumidores."
-   },
-   {
-    "termo": "Perdas Não Técnicas",
-    "significado": "Energia desviada por furtos ou erros administrativos."
-   },
-   {
-    "termo": "Consulta Pública",
-    "significado": "Processo para ouvir interessados antes de decisão regulatória."
-   }
-  ],
-  "pergunta": "Você sabia que o combate a perdas impacta o preço da energia que pagamos?",
-  "tamanhoTexto": 3404,
-  "numeros": [
-   {
-    "valor": "3,79%",
-    "rotulo": "redução média proposta nas tarifas"
-   },
-   {
-    "valor": "74,89%",
-    "rotulo": "percentual reivindicado pela Light para perdas não técnicas"
-   },
-   {
-    "valor": "54,72%",
-    "rotulo": "percentual da Aneel para perdas não técnicas em nova metodologia"
-   },
-   {
-    "valor": "4 milhões",
-    "rotulo": "unidades consumidoras atendidas pela Light"
-   },
-   {
-    "valor": "R$ 3 bilhões",
-    "rotulo": "aporte requerido pela Light para equilíbrio financeiro"
-   },
-   {
-    "valor": "R$ 3,7 bilhões",
-    "rotulo": "capitalização recente da Light"
-   }
-  ],
-  "comparativo": [
-   {
-    "item": "Perdas não técnicas reconhecidas",
-    "antes": "54,72% (Aneel)",
-    "depois": "74,89% (Light)"
-   }
-  ],
-  "destaque": "3,79%",
-  "porQueImporta": "Essas discussões tarifárias impactam diretamente o custo da energia para milhões no Rio de Janeiro. Entender os parâmetros e as disputas ajuda investidores e consumidores a preverem possíveis reajustes e riscos financeiros da distribuidora, além dos efeitos no setor elétrico.",
-  "impactoMercado": "O resultado da consulta pública pode alterar receitas da Light e influenciar ações da companhia, com repercussões para investidores e para contratos de concessão. Tarifas diferentes afetam custos operacionais, planejamento financeiro e investimentos no setor de energia.",
-  "entenda": "A revisão tarifária ajusta os preços cobrados pela distribuidora para cobrir custos, perdas e inadimplência. Perdas não técnicas são fraudes e furtos de energia. Essa revisão leva em conta parâmetros técnicos e disputas regulatórias visando equilíbrio financeiro do serviço.",
-  "observar": "Acompanhe a conclusão da consulta pública da Aneel e o próximo julgamento da nova metodologia, que podem ocorrer nas próximas semanas, definindo a tarifa final para março de 2027.",
-  "publico": [
-   "Iniciantes",
-   "Investidores",
-   "Day traders"
-  ],
-  "angulo": "Explicamos o processo regulatório que pode reduzir ou aumentar tarifas da Light, mostrando como o mercado interpreta mudanças e porque entender esse tema ajuda a acompanhar investimentos e o setor de energia.",
-  "gancho": "*Energia* e *Tarifa*: revisão Light",
-  "ideias": [
-   "Entenda a revisão tarifária da Light e seus impactos",
-   "Por que as perdas técnicas podem influenciar sua conta de luz",
-   "Consulta pública da Aneel e o futuro das tarifas no Rio de Janeiro"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Empresas",
-  "icone": "raio",
-  "fonte": "Valor Econômico",
-  "impacto": "medio",
-  "ordem": 7,
-  "status": "nova",
-  "coletadoEm": "2026-12-09T03:08:31-03:00",
-  "url": "https://valor.globo.com/empresas/noticia/2026/12/08/aneel-abre-discussao-que-pode-levar-a-reducao-media-de-379percent-nas-tarifas-de-energia-da-light.ghtml",
-  "publicadoEm": "2026-12-08T20:27:43-03:00",
-  "data": "2026-12-08",
-  "id": "2026-12-09-05"
- },
- {
-  "titulo": "Dólar sobe a R$ 5,72 e Bolsa cai com reações ao pacote fiscal",
-  "resumo": "Na terça (8), dólar fechou a R$ 5,7245, após atingir R$ 5,80. Ibovespa caiu 0,68%, aos 167,7 mil pontos, menor nível desde novembro.",
-  "fatos": [
-   "Dólar fechou em alta de 0,53% a R$ 5,7245 em 8 de dezembro de 2026.",
-   "Moeda americana atingiu máxima intradia de R$ 5,80 no mesmo dia.",
-   "Ibovespa caiu 0,68%, aos 167.726 pontos, menor patamar desde 25 de novembro.",
-   "Pacote fiscal tem impacto estimado de R$ 100 bilhões em 2027 e depende de aprovação do Congresso.",
-   "Banco Central realizou leilões de linha, ofertando US$ 2 bilhões em liquidez cambial.",
-   "Petrolíferas PRIO avançaram 3%, Banco do Brasil subiu 6,98% em bolsa.",
-   "Construtoras TEND3 e MRVE3 lideraram perdas, com quedas próximas a 6%.",
-   "Expectativa para decisões do Fed e do Copom em 9 de dezembro.",
-   "Inflação projetada para 2027 foi revisada para cima pelo mercado, em 5,32%.",
-   "PIB para 2027 previsto em queda de 0,90% para 0,71%."
-  ],
-  "explicacao": [
-   "O dólar americano encerrou a sessão a R$ 5,7245, alta de 0,53%, atingindo máxima intradia de R$ 5,80 em meio a preocupações com o pacote fiscal anunciado na segunda-feira (7) pelo governo brasileiro.",
-   "O pacote prevê R$ 100 bilhões de impacto em 2027, com medidas de contenção de gastos e aumento de tributos, incluindo limites ao crescimento das despesas e revisão da tributação de setores como bancos e agronegócio, mas depende do Congresso.",
-   "O Ibovespa recuou 0,68%, a 167.726 pontos, reflexo da incerteza sobre a aprovação das propostas e expectativas para as decisões dos bancos centrais do Brasil e dos EUA na 'Super Quarta' (9/12).",
-   "Além disso, o petróleo Brent e WTI fecharam em alta, sustentados por tensões no Oriente Médio e maior demanda chinesa, enquanto as ações do Banco do Brasil subiram quase 7%, impulsionadas por rumores de mudança na presidência da instituição."
-  ],
-  "detalhes": [
-   "Pacote fiscal limita crescimento real das despesas públicas a 1,8% com alta da dívida.",
-   "Medidas incluem mudanças tributárias para bancos, agronegócio e big techs.",
-   "Banco do Brasil pode ter novo presidente, Rossano Maranhão, segundo rumores.",
-   "Leilões de linha são vendas de dólar com recompra futura para ampliar liquidez.",
-   "Petroleiro Brent fechou a US$ 90,75, WTI a US$ 82,29 por barril.",
-   "Super Quarta refere-se a decisões simultâneas de juros do Fed e do Copom.",
-   "Mercado teme resistência no Congresso para medidas que exigem PECs."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Lucas Xavier, head da mesa de renda variável da AW",
-    "oque": "O pacote fiscal não convenceu o mercado, pela priorização de aumento da arrecadação em vez de cortes mais profundos."
-   },
-   {
-    "quem": "Rafaela Vitória, economista-chefe do Banco Inter",
-    "oque": "O pacote pode ajudar em 2027, mas dúvidas persistem sobre o crescimento dos gastos no longo prazo."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "7 de dezembro de 2026",
-    "oque": "Governo anuncia pacote fiscal com medidas para conter gastos e aumentar receitas."
-   },
-   {
-    "quando": "8 de dezembro de 2026",
-    "oque": "Dólar sobe e Ibovespa cai reagindo ao pacote fiscal e expectativas para decisões monetárias."
-   },
-   {
-    "quando": "9 de dezembro de 2026",
-    "oque": "Fed e Copom anunciam decisões sobre taxas de juros na 'Super Quarta'."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "Pacote Fiscal",
-    "significado": "Conjunto de medidas para equilibrar finanças públicas."
-   },
-   {
-    "termo": "Ibovespa",
-    "significado": "Principal índice da bolsa brasileira, mede ações mais negociadas."
-   },
-   {
-    "termo": "Leilão de linha",
-    "significado": "Venda temporária de dólares pelo Banco Central para liquidez."
-   }
-  ],
-  "pergunta": "Como você avalia o impacto do pacote fiscal no seu bolso e investimentos?",
-  "tamanhoTexto": 16710,
-  "numeros": [
-   {
-    "valor": "5,7245",
-    "rotulo": "cotação do dólar em reais no fechamento"
-   },
-   {
-    "valor": "0,53%",
-    "rotulo": "alta do dólar no dia 8/12/2026"
-   },
-   {
-    "valor": "167.726",
-    "rotulo": "pontos do Ibovespa na mínima desde 25/11"
-   },
-   {
-    "valor": "R$ 100 bilhões",
-    "rotulo": "estimativa de impacto do pacote fiscal em 2027"
-   },
-   {
-    "valor": "6,98%",
-    "rotulo": "alta das ações do Banco do Brasil (BBAS3)"
-   },
-   {
-    "valor": "0,68%",
-    "rotulo": "queda do Ibovespa no dia"
-   }
-  ],
-  "comparativo": [],
-  "destaque": "R$ 5,7245",
-  "porQueImporta": "A valorização do dólar e a queda do Ibovespa refletem a reação imediata do mercado às incertezas fiscais do Brasil. O pacote anuncia medidas contundentes, mas a dúvida sobre sua aprovação e eficácia preocupa investidores, afetando a confiança e aumentando a volatilidade no câmbio e na bolsa.",
-  "impactoMercado": "Com juros elevados e dúvidas fiscais, o mercado financeiro se mantém cauteloso. A valorização do dólar pode pressionar importações, enquanto as expectativas para a 'Super Quarta' influenciam posições em renda fixa e variável. Setores como bancos e petróleo mostram dinamismo, enquanto construtoras enfrentam dificuldades.",
-  "entenda": "O pacote fiscal é um conjunto de medidas econômicas para controlar gasto público e melhorar finanças do governo, com limites aos gastos e ajustes tributários. O Ibovespa é o principal índice da bolsa brasileira, que cai ou sobe conforme a confiança dos investidores. A 'Super Quarta' é uma data em que bancos centrais anunciam juros, influenciando mercado global.",
-  "observar": "Fique de olho nas decisões do Copom e do Fed em 9 de dezembro, que devem influenciar juros, dólar e bolsa. Também acompanhe o andamento do pacote fiscal no Congresso e seus impactos no cenário financeiro.",
-  "publico": [
-   "Iniciantes",
-   "Investidores",
-   "Day traders",
-   "CLT"
-  ],
-  "angulo": "Explicando o impacto de medidas fiscais e decisões de juros no comportamento do dólar e bolsa, aproximamos o público da análise prática do mercado, incentivando a busca por conhecimento na faculdade de mercado financeiro e day trade.",
-  "gancho": "*Dólar*, *Bolsa* e novo *Pacote Fiscal*",
-  "ideias": [
-   "Como o pacote fiscal afeta o dólar e a bolsa?",
-   "Entenda a 'Super Quarta' e suas decisões de juros",
-   "Setores que se destacaram na bolsa com o pacote fiscal"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Reels",
-   "Stories"
-  ],
-  "categoria": "Bolsa",
-  "icone": "seta",
-  "fonte": "Agência Brasil Economia; G1 Economia; BP Money",
-  "impacto": "alto",
-  "ordem": 1,
-  "status": "nova",
-  "coletadoEm": "2026-12-08T22:27:25-03:00",
-  "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-r-572-com-reacao-pacote-fiscal",
-  "publicadoEm": "2026-12-08T20:29:00-03:00",
-  "data": "2026-12-08",
-  "id": "2026-12-08-09"
- },
- {
-  "titulo": "Câmara aprova urgência para Cide de 5% sobre faturamento das big techs",
-  "resumo": "Projeto que cria Cide de 5% para big techs foi aprovado com urgência pela Câmara por 318 a 153 votos. Medidas incluem aumento da CSLL dos bancos e devem render R$ 18 bilhões em 2027.",
-  "fatos": [
-   "A urgência do projeto de lei foi aprovada por 318 votos a 153 na Câmara.",
-   "O projeto cria uma Cide de 5% sobre o faturamento das big techs.",
-   "Prevê aumento da CSLL dos bancos de 20% para 25%.",
-   "Inclui a renda agrícola da pessoa física na tributação mínima do IR.",
-   "As medidas devem render R$ 18 bilhões em 2027.",
-   "Relator é deputado Cláudio Cajado (PP-BA).",
-   "Segundo Cajado, o ajuste fiscal deve alcançar R$ 645 bilhões nos próximos quatro anos.",
-   "A proposta busca evitar cortes nos direitos da população vulnerável.",
-   "Plano de votação prevê análise do PL no plenário da Câmara em 9 de dezembro.",
-   "O governo apresentou o pacote fiscal em 7 de dezembro de 2026."
-  ],
-  "explicacao": [
-   "A Câmara dos Deputados aprovou, em 8 de dezembro de 2026, a urgência do projeto de lei que institui uma Contribuição de Intervenção no Domínio Econômico (Cide) de 5% sobre o faturamento das big techs. A votação teve 318 votos a favor e 153 contra, acelerando a análise no plenário sem passar por comissões.",
-   "Essa medida faz parte do pacote fiscal apresentado pelo governo em 7 de dezembro para ajustar as finanças públicas, incluindo também o aumento da alíquota da CSLL dos bancos de 20% para 25% e a inclusão da renda agrícola da pessoa física na tributação mínima do Imposto de Renda. O conjunto das propostas deve gerar R$ 18 bilhões em receitas para 2027.",
-   "O relator do projeto, deputado Cláudio Cajado (PP-BA), destaca que o Brasil está avançado em regulamentação das redes sociais e inteligência artificial, colocando o país em destaque para cobrar tributos das big techs. A proposta busca equilibrar as finanças públicas sem afetar direitos sociais, focando na ampliação da arrecadação em setores que contribuem pouco atualmente.",
-   "Agora, a expectativa é que o texto seja votado no plenário da Câmara no dia 9 de dezembro, enquanto o Senado votará a PEC do ajuste fiscal. A tramitação busca acelerar a aprovação diante da pressão para conter despesas públicas e preservar investimentos."
-  ],
-  "detalhes": [
-   "Quem: Governo federal e deputado Cláudio Cajado (PP-BA), relator do projeto.",
-   "Quanto: Cide de 5% sobre faturamento das big techs; aumento da CSLL para 25%.",
-   "Quando: Urgência aprovada em 8 de dezembro de 2026; votação esperada para 9 de dezembro.",
-   "Onde: Câmara dos Deputados, Brasília.",
-   "Como: Projeto integra pacote fiscal apresentado em 7 de dezembro com ajustes para dívida pública.",
-   "Comparação: CSLL dos bancos sobe de 20% para 25%.",
-   "Contexto: Movimento para ampliar arrecadação sem prejudicar direitos sociais."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Cláudio Cajado, deputado e relator do projeto",
-    "oque": "Defendeu que o Brasil está na vanguarda das discussões sobre redes sociais e IA e pode ser protagonista na cobrança das big techs."
-   },
-   {
-    "quem": "Cláudio Cajado, deputado e relator do projeto",
-    "oque": "Destacou que o ajuste fiscal não visa cortar direitos sociais, mas buscar outras formas de conter despesas e ampliar receitas."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "7 de dezembro de 2026",
-    "oque": "Governo apresentou a segunda rodada do pacote de ajuste fiscal."
-   },
-   {
-    "quando": "8 de dezembro de 2026",
-    "oque": "Câmara aprovou urgência do projeto de lei com 318 votos a 153."
-   },
-   {
-    "quando": "9 de dezembro de 2026",
-    "oque": "Expectativa de votação do projeto no plenário da Câmara."
-   },
-   {
-    "quando": "10 de dezembro de 2026",
-    "oque": "Previsão de votação da PEC no plenário da Câmara e apreciação do PL no Senado."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "Cide",
-    "significado": "Contribuição para intervir no domínio econômico sobre faturamento."
-   },
-   {
-    "termo": "CSLL",
-    "significado": "Contribuição Social sobre o Lucro Líquido das empresas."
-   },
-   {
-    "termo": "PL",
-    "significado": "Projeto de lei em tramitação no Congresso."
-   }
-  ],
-  "pergunta": "Como você vê o impacto da nova Cide sobre as big techs no mercado brasileiro?",
-  "tamanhoTexto": 13100,
-  "numeros": [
-   {
-    "valor": "5%",
-    "rotulo": "Alíquota da Cide sobre faturamento das big techs"
-   },
-   {
-    "valor": "318 a 153 votos",
-    "rotulo": "Aprovação da urgência do projeto na Câmara"
-   },
-   {
-    "valor": "20% para 25%",
-    "rotulo": "Aumento da alíquota da CSLL dos bancos"
-   },
-   {
-    "valor": "R$ 18 bilhões",
-    "rotulo": "Arrecadação prevista para 2027 pelas medidas"
-   },
-   {
-    "valor": "R$ 645 bilhões",
-    "rotulo": "Valor projetado do ajuste fiscal para os próximos quatro anos"
-   }
-  ],
-  "comparativo": [
-   {
-    "item": "CSLL dos bancos",
-    "antes": "20%",
-    "depois": "25%"
-   }
-  ],
-  "destaque": "5% Cide sobre",
-  "porQueImporta": "A aprovação da urgência representa o avanço de uma medida que impacta diretamente a cobrança tributária sobre grandes empresas de tecnologia no Brasil. Para investidores e operadores, significa potenciais mudanças na estrutura de custos dessas empresas, que podem refletir em seus negócios e na dinâmica do setor digital.",
-  "impactoMercado": "A criação da Cide sobre as big techs pode modificar a tributação do setor digital, influenciando desde ações dessas empresas até investimentos e iniciativas no mercado tecnológico. O aumento da CSLL dos bancos intensifica a arrecadação do setor financeiro, que é relevante para o mercado de crédito e investimentos em renda fixa.",
-  "entenda": "A Cide é um tributo cobrado para intervir economicamente em determinados setores, aqui aplicada sobre o faturamento das big techs. A CSLL é um imposto sobre o lucro das empresas, cuja alíquota vai subir para bancos. Projetos como este afetam a arrecadação do governo para equilibrar as contas públicas.",
-  "observar": "Fique atento à votação do projeto no plenário da Câmara prevista para 9 de dezembro e à análise da PEC no Senado prevista para o dia 10, eventos que definirão os rumos do pacote de ajuste fiscal.",
-  "publico": [
-   "Iniciantes",
-   "Day traders",
-   "Investidores",
-   "Empresários"
-  ],
-  "angulo": "A notícia mostra como o mercado financeiro reage a mudanças tributárias que afetam setores chave como as big techs e bancos, despertando interesse em entender o funcionamento de impostos e política fiscal na economia brasileira.",
-  "gancho": "*Tributação* e *Ajuste Fiscal* avançam",
-  "ideias": [
-   "O que é a Cide e por que as big techs terão que pagar?",
-   "Como o aumento da CSLL impacta os bancos e o mercado financeiro",
-   "Como o pacote fiscal de 2027 busca equilibrar as contas públicas"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Política monetária",
-  "icone": "seta",
-  "fonte": "Valor Econômico",
-  "impacto": "medio",
-  "ordem": 4,
-  "status": "nova",
-  "coletadoEm": "2026-12-08T22:27:25-03:00",
-  "url": "https://valor.globo.com/politica/noticia/2026/12/08/camara-aprova-urgencia-para-projeto-de-lei-que-cria-cide-de-5percent-sobre-faturamento-de-big-techs.ghtml",
-  "publicadoEm": "2026-12-08T20:00:19-03:00",
-  "data": "2026-12-08",
-  "id": "2026-12-08-10"
- },
- {
-  "titulo": "RBRP11 mantém dividendos em R$0,35 por cota para dezembro",
-  "resumo": "O fundo imobiliário Pátria Properties (RBRP11) anunciou pagamento de R$0,35 por cota referentes a novembro. O crédito será em 14 de dezembro para cotistas até 7 de dezembro.",
-  "fatos": [
-   "Dividendos de R$0,35 por cota mantidos em novembro/2026",
-   "Pagamento em 14 de dezembro de 2026 para cotistas em 7/12/2026",
-   "Dividend yield mensal de 0,72% com cotação de R$48,72",
-   "Yield acumulado de 9,34% em 12 meses segundo Funds Explorer",
-   "Patrimônio líquido de R$954,9 milhões e valor patrimonial de R$78,40 por cota",
-   "Cotação de mercado em R$47,77 com desconto aproximado de 39%",
-   "Liquidez média diária de R$497,1 mil",
-   "Proventos são isentos de Imposto de Renda para pessoas físicas",
-   "Desde o IPO, dividendos distribuídos somam R$42,32 por cota"
-  ],
-  "explicacao": [
-   "O fundo imobiliário RBRP11 confirmou o pagamento de dividendos mensais de R$0,35 por cota, valor que se mantém constante nos últimos cinco anúncios. Esse montante refere-se ao resultado financeiro de novembro e será pago em 14 de dezembro.",
-   "O pagamento será efetuado aos investidores que possuíam cotas até o fechamento do pregão de 7 de dezembro de 2026, mantendo o padrão dos meses anteriores. Essa distribuição está alinhada com a política contínua do fundo em gerar renda regular para seus cotistas.",
-   "O dividend yield mensal baseado na cotação de R$48,72 é de 0,72%, enquanto no acumulado dos últimos 12 meses o rendimento alcança 9,34% segundo dados do Funds Explorer. Os dividendos são isentos de Imposto de Renda para pessoas físicas que cumpram os requisitos legais.",
-   "Atualmente, o patrimônio líquido do RBRP11 é de aproximadamente R$954,9 milhões, com valor patrimonial por cota de R$78,40. A cotação em mercado está em R$47,77, o que indica um desconto de cerca de 39% em relação ao valor patrimonial. A liquidez média diária gira em torno de R$497,1 mil."
-  ],
-  "detalhes": [
-   "Fundo imobiliário: Pátria Properties (RBRP11)",
-   "Valor do dividendo: R$0,35 por cota",
-   "Data do crédito: 14 de dezembro de 2026",
-   "Data limite para receber dividendos: fechamento do pregão em 7 de dezembro de 2026",
-   "Cotação base usada para calcular yield: R$48,72",
-   "Valor patrimonial por cota: R$78,40",
-   "Desconto do preço de mercado sobre o valor patrimonial: cerca de 39%"
-  ],
-  "declaracoes": [],
-  "cronologia": [
-   {
-    "quando": "7 de dezembro de 2026",
-    "oque": "Data limite para ter direito aos proventos do RBRP11"
-   },
-   {
-    "quando": "14 de dezembro de 2026",
-    "oque": "Pagamento dos dividendos referentes a novembro do RBRP11"
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "Dividend yield",
-    "significado": "Retorno percentual do dividendo em relação ao preço da cota"
-   },
-   {
-    "termo": "Fundo Imobiliário (FII)",
-    "significado": "Investimento coletivo em imóveis ou ativos imobiliários"
-   },
-   {
-    "termo": "Proventos",
-    "significado": "Valores pagos aos investidores, como dividendos"
-   }
-  ],
-  "pergunta": "Você acompanha os dividendos dos seus fundos imobiliários regularmente?",
-  "tamanhoTexto": 6251,
-  "numeros": [
-   {
-    "valor": "0,35",
-    "rotulo": "dividendos por cota em R$"
-   },
-   {
-    "valor": "0,72%",
-    "rotulo": "dividend yield mensal com cotação base"
-   },
-   {
-    "valor": "48,72",
-    "rotulo": "cotação do RBRP11 em R$ usada para cálculo"
-   },
-   {
-    "valor": "954.900.000",
-    "rotulo": "patrimônio líquido em R$"
-   },
-   {
-    "valor": "78,40",
-    "rotulo": "valor patrimonial por cota em R$"
-   },
-   {
-    "valor": "47,77",
-    "rotulo": "cotação do RBRP11 em R$"
-   }
-  ],
-  "comparativo": [],
-  "destaque": "R$0,35 por cota",
-  "porQueImporta": "O anúncio de dividendos estável reforça a previsibilidade de renda dos fundos imobiliários para quem investe, um ponto-chave para planejamento financeiro. O desconto nas cotas também pode indicar oportunidades e riscos a serem analisados pelo investidor no contexto de mercado.",
-  "impactoMercado": "A manutenção dos proventos contribui para o interesse contínuo dos investidores em FIIs, impactando a liquidez e a demanda por cotas como as do RBRP11. Descontos patrimoniais podem atrair atenção para possíveis ajustes nos preços ou revisões de portfólio por gestores e investidores.",
-  "entenda": "Dividendos de fundos imobiliários são pagamentos periódicos do lucro distribuído aos cotistas, isentos de IR para pessoas físicas. O dividend yield é a relação entre o dividendo pago e o preço da cota, mostrando o retorno mensal sobre o investimento. Desconto patrimonial indica que a cota é negociada abaixo do valor contábil dos ativos do fundo.",
-  "observar": "Acompanhe datas limitantes e as próximas distribuições para avaliar renda futura e verificar atualizações no patrimônio e cotações, que influenciam o retorno e o valor de mercado do fundo.",
-  "publico": [
-   "Iniciantes",
-   "Investidores",
-   "Aposentados"
-  ],
-  "angulo": "Explicar os dividendos do RBRP11 ajuda a entender como fundos imobiliários geram renda constante, despertando interesse em aprender sobre investimentos e o mercado financeiro na faculdade.",
-  "gancho": "*Dividendos* constantes no RBRP11",
-  "ideias": [
-   "Como entender dividendos mensais do RBRP11",
-   "Por que o desconto patrimonial importa para investidores de FIIs?",
-   "Dividend yield e o que ele revela no RBRP11"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Dividendos",
-  "icone": "grafico",
-  "fonte": "Suno Notícias",
-  "impacto": "medio",
-  "ordem": 5,
-  "status": "nova",
-  "coletadoEm": "2026-12-08T22:27:25-03:00",
-  "url": "https://www.suno.com.br/noticias/dividendos-do-rbrp11-fundo-paga-dezembro/",
-  "publicadoEm": "2026-12-08T18:55:01-03:00",
-  "data": "2026-12-08",
-  "id": "2026-12-08-11"
- },
- {
-  "titulo": "Acordo para votar PEC do novo ajuste fiscal ainda nesta semana",
-  "resumo": "Deputado Mauro Benevides confirma acordo para votar a PEC do ajuste fiscal no Senado e Câmara até sexta-feira (10). O pacote prevê corte de R$ 11 bilhões em emendas parlamentares e inclui ajuste para todos os Poderes.",
-  "fatos": [
-   "Deputado Mauro Benevides (União-CE) é o relator da PEC do novo ajuste fiscal.",
-   "A PEC deve ser votada no Senado no dia 8 de dezembro de 2026.",
-   "O projeto de lei que integra o pacote será votado na Câmara na mesma semana.",
-   "Está previsto corte de cerca de R$ 11 bilhões nas emendas parlamentares de bancada.",
-   "O limite de despesa do governo será reduzido de inflação +2,5% para inflação +1,8%.",
-   "Todos os Poderes, incluindo Judiciário e Ministério Público, serão abrangidos pela redução.",
-   "O governo enviará um projeto de lei para disciplinar supersalários públicos em 60 dias.",
-   "O PL que integra o pacote agregará o conteúdo da Medida Provisória do Imposto Seletivo.",
-   "Presidente da Câmara, Hugo Motta, e presidente do Senado, Davi Alcolumbre, lideram o acordo.",
-   "O prazo para finalizar a votação do pacote é até sexta-feira, 10 de dezembro de 2026."
-  ],
-  "explicacao": [
-   "O deputado Mauro Benevides, relator da proposta de emenda à Constituição (PEC) que trata do novo ajuste fiscal no Brasil, afirmou que há um acordo para votar o pacote ainda nesta semana. A votação da PEC está marcada para quarta-feira (8) no Senado, e do projeto de lei (PL) que integra o pacote na Câmara, com contrapartida na quinta-feira (9).",
-   "Esse esforço concentrado para votação rápida busca acelerar o processo, com a PEC sendo apensada a outra matéria pronta para deliberação no Plenário para evitar análise nas comissões, acelerando a tramitação, conforme acordo entre os presidentes do Senado e da Câmara.",
-   "Um ponto central do ajuste é o corte nas emendas parlamentares, previsto em aproximadamente R$ 11 bilhões, focando em redução nas emendas de bancada para preservar as individuais. Além disso, o limite de despesas do governo será reduzido para 1,8%, incluindo Judiciário, Ministério Público, Executivo e Congresso.",
-   "O governo também se compromete a enviar um projeto sobre supersalários públicos em 60 dias. O pacote incorpora ainda a Medida Provisória do Imposto Seletivo num projeto de lei único para simplificar a aprovação. O objetivo é concluir o pacote até sexta-feira, promovendo um ajuste fiscal abrangente."
-  ],
-  "detalhes": [
-   "A PEC será apensada a outra matéria pronta para evitar análise da Comissão de Constituição e Justiça.",
-   "A redução nas emendas parlamentares incidirá principalmente sobre as emendas de bancada, preservando as individuais.",
-   "O esforço fiscal inclui corte de despesas em todos os poderes: Judiciário, Ministério Público, Executivo e Congresso.",
-   "Projeto sobre supersalários visa disciplinar remuneração de servidores de todos os poderes.",
-   "O PL incorporará conteúdo da Medida Provisória que trata do Imposto Seletivo, unificando a votação.",
-   "Líderes partidários, ministros da Fazenda e presidente do Senado participaram de reunião para acertar o acordo.",
-   "O corte nas despesas previsto é uma contribuição do Congresso para o esforço fiscal do governo."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Deputado Mauro Benevides (União-CE)",
-    "oque": "Há acordo para votar a PEC ainda esta semana e corte de R$ 11 bilhões em emendas será cumprido integralmente."
-   },
-   {
-    "quem": "Deputado Mauro Benevides (União-CE)",
-    "oque": "O Judiciário estará incluído no esforço fiscal com redução no limite de despesas para todos os Poderes."
-   },
-   {
-    "quem": "Deputado Mauro Benevides (União-CE)",
-    "oque": "O que importa é o valor de R$ 11 bilhões em cortes de despesas, independente da origem das emendas."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "8 de dezembro de 2026",
-    "oque": "Votação da PEC no Senado e PL na Câmara"
-   },
-   {
-    "quando": "9 de dezembro de 2026",
-    "oque": "Deputados votam a PEC e Senado vota o PL"
-   },
-   {
-    "quando": "Até 10 de dezembro de 2026",
-    "oque": "Conclusão da votação do pacote de ajuste fiscal"
-   },
-   {
-    "quando": "Em 60 dias após aprovação",
-    "oque": "Envio de projeto sobre supersalários pelo governo"
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "PEC",
-    "significado": "Proposta que altera a Constituição, precisa de votação especial"
-   },
-   {
-    "termo": "Emendas parlamentares",
-    "significado": "Verbas destinadas por deputados e senadores para investimentos"
-   },
-   {
-    "termo": "Limite de despesas",
-    "significado": "Teto para crescimento dos gastos públicos previsto pela lei"
-   }
-  ],
-  "pergunta": "Como o corte de R$ 11 bilhões em emendas pode afetar o orçamento público?",
-  "tamanhoTexto": 4703,
-  "numeros": [
-   {
-    "valor": "11 bilhões",
-    "rotulo": "corte em emendas parlamentares de bancada"
-   },
-   {
-    "valor": "14 bilhões",
-    "rotulo": "valor total previsto em emendas parlamentares antes do corte"
-   },
-   {
-    "valor": "1,8%",
-    "rotulo": "novo limite de despesa do governo ajustado pela inflação"
-   },
-   {
-    "valor": "2,5%",
-    "rotulo": "limite anterior de despesa do governo ajustado pela inflação"
-   },
-   {
-    "valor": "60 dias",
-    "rotulo": "prazo para envio do projeto sobre supersalários"
-   }
-  ],
-  "comparativo": [
-   {
-    "item": "Limite de despesa do governo",
-    "antes": "inflação + 2,5%",
-    "depois": "inflação + 1,8%"
-   }
-  ],
-  "destaque": "R$ 11 bilhões",
-  "porQueImporta": "O acordo para votar o pacote de ajuste fiscal com corte significativo nas emendas parlamentares e redução do limite de despesas afeta diretamente o ambiente fiscal do país. Para quem investe ou opera, isso significa esforços do governo e Congresso em controlar gastos públicos, reforçando a prudência das contas públicas, o que pode influenciar confiança e cenário macroeconômico.",
-  "impactoMercado": "O ajuste fiscal pode trazer maior previsibilidade e controle dos gastos públicos, impactando juros futuros e a percepção de risco no país. Setores ligados a gastos públicos e investimentos podem ser afetados e investidores ficarão atentos à tramitação final e efeitos nos indicadores econômicos e decisões do Banco Central.",
-  "entenda": "A PEC é uma proposta que muda a Constituição para permitir o ajuste fiscal, como corte de despesas. Emendas parlamentares são verbas negociadas por deputados e senadores. O limite de despesas é um conceito que restringe o crescimento dos gastos públicos, evitando desequilíbrios fiscais e manutenção da estabilidade econômica.",
-  "observar": "Fique de olho nas votações da PEC e do projeto de lei entre 8 e 10 de dezembro, além do envio do projeto sobre supersalários em 60 dias, para entender o impacto final do ajuste fiscal.",
-  "publico": [
-   "Investidores",
-   "Empresários",
-   "CLT"
-  ],
-  "angulo": "Explicamos o acordo político e técnico por trás da votação do ajuste fiscal para mostrar como decisões complexas impactam o orçamento público e o cenário econômico, ideal para quem quer entender a política fiscal antes de operar ou investir.",
-  "gancho": "*PEC* do ajuste fiscal aprovada?",
-  "ideias": [
-   "O que é PEC e por que importa para o ajuste fiscal?",
-   "Como funcionam as emendas parlamentares e seu corte no pacote fiscal",
-   "Impactos do novo limite de despesas para o governo e o mercado"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Política monetária",
-  "icone": "seta",
-  "fonte": "Valor Econômico",
-  "impacto": "medio",
-  "ordem": 3,
-  "status": "nova",
-  "coletadoEm": "2026-12-08T18:35:40-03:00",
-  "url": "https://valor.globo.com/politica/noticia/2026/12/08/relator-da-pec-do-novo-ajuste-fiscal-diz-que-ha-acordo-para-votacao-nesta-semana.ghtml",
-  "publicadoEm": "2026-12-08T18:13:28-03:00",
-  "data": "2026-12-08",
-  "id": "2026-12-08-07"
- },
- {
-  "titulo": "Soja sobe em Chicago com demanda e chuvas no Sul do Brasil",
-  "resumo": "Contratos futuros da soja nos EUA subiram após três quedas, impulsionados por boa demanda e preocupações com excesso de chuvas no Sul do Brasil.",
-  "fatos": [
-   "Soja para janeiro fechou a US$12,645 por bushel, alta de 9,75 centavos.",
-   "Milho para março caiu 4,75 centavos, a US$4,535 por bushel.",
-   "Trigo para março fechou estável a US$5,7975 por bushel, após mínima de cinco meses.",
-   "Chuvas excessivas no Sul do Brasil geram preocupações sobre perda de safra.",
-   "Importações chinesas de soja para novembro caíram ao menor nível em oito anos.",
-   "Relatório do USDA sobre oferta e demanda agrícola será divulgado na quinta-feira.",
-   "Decisão do Federal Reserve sobre taxa de juros acontece na quarta-feira.",
-   "Investidores mostram cautela nos mercados de grãos aguardando esses eventos.",
-   "Mike Zuzolo, da Global Commodity Analytics, falou sobre impacto das chuvas no Sul do Brasil."
-  ],
-  "explicacao": [
-   "Os contratos futuros da soja em Chicago cresceram nesta terça-feira após três dias de queda, chegando a US$12,645 por bushel. Esse movimento foi motivado pela forte demanda e pela preocupação crescente com chuvas excessivas nas regiões produtoras do Sul do Brasil.",
-   "A elevação dos preços se deve ao impacto potencial das chuvas excessivas, que podem causar perdas reais na safra brasileira, além da pressão limitada pelas baixas importações chinesas, no menor nível dos últimos oito anos para novembro.",
-   "Enquanto a soja subiu, os futuros do milho caíram para US$4,535 por bushel, influenciados pela valorização do dólar americano, e os preços do trigo caíram a níveis mínimos de cinco meses, sem alterações significativas no fechamento.",
-   "O mercado aguarda o relatório do USDA, previsto para quinta-feira, que deve rever ligeiramente as estimativas globais para soja, milho e trigo, com foco especial nas perspectivas de colheita da América do Sul. A cautela também vem da decisão do Federal Reserve na quarta-feira sobre juros."
-  ],
-  "detalhes": [
-   "Quem: Contratos futuros da soja, milho e trigo negociados nos EUA.",
-   "Quanto: Soja subiu 9,75 centavos por bushel, fechando a US$12,645.",
-   "Quando: Alta registrada na terça-feira, após três dias em queda.",
-   "Onde: Bolsa de Chicago, referência global para commodities agrícolas.",
-   "Como: Demanda forte e chuvas intensas no Sul do Brasil motivaram alta.",
-   "Comparação: Soja reverte quedas após três pregões consecutivos em baixa.",
-   "Contexto: Mercado aguarda relatório do USDA e decisão do Fed para definir tendências."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Mike Zuzolo, presidente da Global Commodity Analytics",
-    "oque": "Chuvas muito fortes no Sul do Brasil podem causar perdas significativas na safra."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "terça-feira",
-    "oque": "Soja sobe após três pregões em queda."
-   },
-   {
-    "quando": "quinta-feira",
-    "oque": "USDA divulgará relatório mensal de oferta e demanda agrícola."
-   },
-   {
-    "quando": "quarta-feira",
-    "oque": "Decisão do Federal Reserve sobre taxa de juros."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "contratos futuros",
-    "significado": "acordo de compra ou venda para data futura a preço estipulado"
-   },
-   {
-    "termo": "USDA",
-    "significado": "Departamento de Agricultura dos EUA, que divulga dados agrícolas"
-   },
-   {
-    "termo": "bushel",
-    "significado": "unidade de medida para produtos agrícolas como soja e milho"
-   }
-  ],
-  "pergunta": "Como você acompanha o impacto do clima nas suas operações com commodities?",
-  "tamanhoTexto": 4058,
-  "numeros": [
-   {
-    "valor": "12,645",
-    "rotulo": "preço da soja em US$ por bushel"
-   },
-   {
-    "valor": "9,75",
-    "rotulo": "alta em centavos da soja"
-   },
-   {
-    "valor": "4,535",
-    "rotulo": "preço do milho em US$ por bushel"
-   },
-   {
-    "valor": "5,7975",
-    "rotulo": "preço do trigo em US$ por bushel"
-   },
-   {
-    "valor": "5",
-    "rotulo": "meses do menor nível do trigo"
-   },
-   {
-    "valor": "8",
-    "rotulo": "anos da menor importação chinesa de soja para novembro"
-   }
-  ],
-  "comparativo": [
-   {
-    "item": "Soja em Chicago",
-    "antes": "três pregões em queda",
-    "depois": "alta de 9,75 centavos"
-   }
-  ],
-  "destaque": "soja a US$12,645",
-  "porQueImporta": "A alta da soja impacta diretamente produtores e traders, pois indica mudanças nas expectativas de oferta global, influenciadas por clima no Brasil e demanda externa. Entender esses fatores ajuda a interpretar oscilações e preparar estratégias sem prometer ganhos.",
-  "impactoMercado": "O movimento nos preços da soja pode refletir sobre setores ligados ao agronegócio e influenciar contratos futuros, commodities e câmbio. Investidores acompanham os dados do USDA para ajustar expectativas frente a possíveis alterações na oferta global.",
-  "entenda": "Soja é uma commodity agrícola negociada em bolsas como a de Chicago, cujo preço varia conforme oferta, demanda, clima e fatores globais. Contratos futuros são acordos para compra e venda em datas futuras, usados para proteger e especular sobre os preços.",
-  "observar": "Fique atento ao relatório USDA previsto para quinta-feira e à decisão do Fed na quarta-feira, que podem alterar tendências de preços e volatilidade no mercado de commodities.",
-  "publico": [
-   "Iniciantes",
-   "Day traders",
-   "Investidores",
-   "Empresários"
-  ],
-  "angulo": "A notícia conecta clima, demanda e decisões globais para explicar variações na soja, um tema chave para quem quer entender e atuar no mercado financeiro de commodities e na agricultura.",
-  "gancho": "*Soja* sobe com chuvas no Brasil",
-  "ideias": [
-   "Por que a soja sobe em Chicago? Entenda o papel do clima",
-   "Impacto das chuvas no Sul do Brasil para o mercado de soja",
-   "Como o relatório do USDA influencia o preço da soja?"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Commodities",
-  "icone": "raio",
-  "fonte": "Money Times",
-  "impacto": "medio",
-  "ordem": 4,
-  "status": "nova",
-  "coletadoEm": "2026-12-08T18:35:40-03:00",
-  "url": "https://www.moneytimes.com.br/soja-sobe-em-chicago-com-demanda-e-chuvas-excessivas-no-sul-do-brasil-pads/",
-  "publicadoEm": "2026-12-08T18:14:59-03:00",
-  "data": "2026-12-08",
-  "id": "2026-12-08-08"
- },
- {
-  "tipo": "sinal",
-  "slug": "bank-of-england-decision-in-december-2026",
-  "titulo": "Mercado de previsões vê 80,5% de chance de aumento de 25 bps pelo Banco da Inglaterra",
-  "resumo": "Expectativa forte por um aumento da taxa de juros pelo Banco da Inglaterra em dezembro de 2026.",
-  "probs": [
-   {
-    "opcao": "Aumento de 25 bps",
-    "prob": 80.5
-   },
-   {
-    "opcao": "Sem mudança",
-    "prob": 18.8
-   },
-   {
-    "opcao": "Redução de 50+ bps",
-    "prob": 0.1
-   },
-   {
-    "opcao": "Redução de 25 bps",
-    "prob": 0.1
-   }
-  ],
-  "prazo": "2026-12-17",
-  "volume24h": "US$ 82 mil",
-  "fatos": [
-   "Aumento de 25 bps: 80,5%",
-   "Sem mudança: 18,8%",
-   "Redução de 50+ bps: 0,1%",
-   "Redução de 25 bps: 0,1%"
-  ],
-  "numeros": [
-   {
-    "valor": "80,5%",
-    "rotulo": "Aumento de 25 bps"
-   },
-   {
-    "valor": "18,8%",
-    "rotulo": "Sem mudança"
-   },
-   {
-    "valor": "0,1%",
-    "rotulo": "Redução de 50+ bps"
-   },
-   {
-    "valor": "0,1%",
-    "rotulo": "Redução de 25 bps"
-   }
-  ],
-  "destaque": "80,5%",
-  "gancho": "*Expectativas* globais de juros *em alta*",
-  "entenda": "Decisões sobre taxas de juros afetam a política monetária e podem influenciar a economia global, especialmente em um ambiente de inflação.",
-  "categoria": "Previsões",
-  "icone": "alvo",
-  "impacto": "medio",
-  "ordem": 50,
-  "fonte": "Polymarket (mercado de previsões)",
-  "url": "https://polymarket.com/event/bank-of-england-decision-in-december-2026",
-  "publicadoEm": "2026-12-08T04:16:44-03:00",
-  "horaEstimada": true,
-  "coletadoEm": "2026-12-08T04:16:44-03:00",
-  "data": "2026-12-08",
-  "status": "atualizada",
-  "id": "2026-12-08-p2",
-  "atualizadoEm": "2026-12-15T04:06:16-03:00"
  }
 ]
