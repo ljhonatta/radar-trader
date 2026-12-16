@@ -1,15 +1,17 @@
 {
  "coleta": {
-  "ultimaColeta": "2026-12-16T06:37:13-03:00",
+  "ultimaColeta": "2026-12-16T16:39:47-03:00",
   "novas": 6,
   "atualizadas": 1,
   "status": "ok",
-  "mensagem": "6 nova(s) e 1 atualizada(s): Fim da escala 6×1; Jornada reduzida: fim da escala 6x1; Petróleo sobe com estoques e tensões.",
+  "mensagem": "6 nova(s) e 1 atualizada(s): Inditex supera LVMH em valor; Ouro em queda com dólar e juros; Aperto monetário e queda nas bolsas.",
   "falhas": [
-   "Sem cotação confiável: Ibovespa, Dólar comercial, Euro, S&P 500, Nasdaq 100, Petróleo Brent, Ouro"
+   "Sem cotação confiável: Ibovespa, Dólar comercial, Euro, S&P 500, Nasdaq 100, Petróleo Brent, Ouro",
+   "E-Investidor (HTTPError)"
   ],
   "manual": false,
   "historico": [
+   "2026-12-16T16:39:47-03:00",
    "2026-12-16T06:37:13-03:00",
    "2026-12-16T04:28:53-03:00",
    "2026-12-16T01:33:18-03:00",
@@ -20,20 +22,19 @@
    "2026-12-14T02:54:42-03:00",
    "2026-12-13T22:22:09-03:00",
    "2026-12-13T06:17:18-03:00",
-   "2026-12-13T03:04:50-03:00",
-   "2026-12-12T22:36:04-03:00"
+   "2026-12-13T03:04:50-03:00"
   ],
   "modelo": "gpt-4o-mini",
   "modeloEscrita": "gpt-4.1-mini",
-  "textosCompletos": 5
+  "textosCompletos": 6
  },
  "placar": {
   "itens": [
    {
     "k": "BTC",
     "nome": "Bitcoin",
-    "v": "US$ 43,8 mil",
-    "var": "-1,95%"
+    "v": "US$ 43,5 mil",
+    "var": "-4,51%"
    },
    {
     "k": "SELIC",
@@ -49,13 +50,13 @@
    }
   ],
   "obs": "Último fechamento",
-  "hora": "qua 6h",
+  "hora": "qua 16h",
   "data": "2026-12-16",
-  "atualizadoEm": "2026-12-16T06:37:13-03:00",
+  "atualizadoEm": "2026-12-16T16:39:47-03:00",
   "ibov": "",
   "ibovVar": "",
   "dolar": "",
   "dolarVar": "",
-  "btc": "US$ 43,8 mil"
+  "btc": "US$ 43,5 mil"
  }
 }
