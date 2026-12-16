@@ -1,5 +1,927 @@
 [
  {
+  "titulo": "Senado aprova novo marco legal para infraestruturas do mercado financeiro",
+  "resumo": "O Senado aprovou em 15/12/2026 um projeto que define regras para instituições que operam infraestruturas financeiras. A proposta consolida normas, fixa obrigações e regula o setor alinhado a padrões internacionais.",
+  "fatos": [
+   "Projeto aprovado em 15 de dezembro de 2026 pelo Senado.",
+   "Marco legal unifica normas e decretos sobre infraestruturas do mercado financeiro (IMF).",
+   "IMFs são sistemas que viabilizam negociações, compensações, liquidações e custódia de ativos.",
+   "Banco Central e CVM serão responsáveis pela regulação e supervisão das IMF.",
+   "IMFs deverão ser constituídas como sociedade anônima.",
+   "O projeto elimina possibilidade de cartórios registrarem garantias sem cumprir regras prudenciais.",
+   "Estabelece blindagem patrimonial para recursos das operadoras, protegendo-os de bloqueios judiciais.",
+   "Prevê planos de recuperação financeira aprovados pelo Banco Central para as IMF.",
+   "Projeto segue para sanção presidencial após aprovação no Senado.",
+   "A proposta foi parte de pacote apresentado pelo então ministro Fernando Haddad em abril de 2023."
+  ],
+  "explicacao": [
+   "Na noite de 15 de dezembro de 2026, o Senado brasileiro aprovou um projeto de lei que estabelece o novo marco legal para as instituições que operam as infraestruturas do mercado financeiro, chamadas IMF. O projeto consolida em uma só lei normas e decretos dispersos até então.",
+   "A aprovação faz parte de um pacote do governo para modernizar o mercado financeiro, apresentado em 2023, e busca alinhar as regras brasileiras com padrões internacionais, aumentando a segurança nas negociações de ativos e evitando registros duplicados de garantias.",
+   "O texto define que o Banco Central e a CVM regulamentarão e supervisionarão as IMF, que deverão ser sociedades anônimas e manter planos de recuperação financeira. Também estabelece blindagens patrimoniais para proteger recursos contra bloqueios judiciais e crises.",
+   "Com o projeto aprovado pelo Senado, a proposta seguirá para sanção presidencial. As instituições em atividade terão prazo para cumprir novas exigências, e a lei prevê estímulo à integração entre sistemas para facilitar transferências e aumentar concorrência."
+  ],
+  "detalhes": [
+   "O projeto reúne normas antes espalhadas entre atos infralegais e regula infraestrutura do Sistema de Pagamentos Brasileiro.",
+   "Define fronteiras claras entre Banco Central, CVM e CMN na fiscalização e regulação do mercado.",
+   "Prevê interconexão e interoperabilidade entre diferentes plataformas para transferência direta de ativos.",
+   "Resguarda os recursos das IMF sob patrimônio de afetação, isolando-os de processos judiciais.",
+   "Exige das IMF capital social mínimo e recursos para cobrir perdas operacionais.",
+   "O projeto ajustou o texto para excluir atuação dos cartórios na custódia de ativos financeiros.",
+   "Prevê autorização do Banco Central para grupos estrangeiros atuarem por meio de controladas locais."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Senador Rogério Carvalho, relator da matéria",
+    "oque": "Ele afirmou que a lei garante maior segurança jurídica e solidez à fiscalização das infraestruturas."
+   },
+   {
+    "quem": "Ex-presidente do Banco Central Roberto Campos Neto e Rogério Ceron,",
+    "oque": "Disseram que a digitalização crescente aumenta a demanda pelas infraestruturas do mercado financeiro."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "abril de 2023",
+    "oque": "Ministro da Fazenda Fernando Haddad apresenta pacote de crédito incluindo o marco legal."
+   },
+   {
+    "quando": "semana anterior à aprovação",
+    "oque": "Projeto aprovado na Comissão de Constituição e Justiça do Senado."
+   },
+   {
+    "quando": "15 de dezembro de 2026",
+    "oque": "Senado aprova o projeto que estabelece o novo marco legal das infraestruturas do mercado financeiro."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "IMF",
+    "significado": "Instituições que operam sistemas financeiros para negociação e custódia de ativos."
+   },
+   {
+    "termo": "Patrimônio de afetação",
+    "significado": "Recursos isolados para proteger contra bloqueios judiciais e preservar segurança financeira."
+   },
+   {
+    "termo": "Plano de recuperação",
+    "significado": "Estratégia para preservar a saúde financeira da instituição em crise."
+   }
+  ],
+  "pergunta": "Como você acha que esse marco legal vai impactar a segurança nas suas operações financeiras?",
+  "tamanhoTexto": 9852,
+  "numeros": [
+   {
+    "valor": "R$ 30 milhões",
+    "rotulo": "capital social mínimo nas regras anteriores para cartórios"
+   },
+   {
+    "valor": "15/12/2026",
+    "rotulo": "data da aprovação pelo Senado"
+   },
+   {
+    "valor": "2023",
+    "rotulo": "ano do pacote de crédito que apresentou a proposta"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "15 de dezembro",
+  "porQueImporta": "Essa aprovação cria um marco legal que traz segurança e transparência para o funcionamento das infraestruturas financeiras, essenciais para a circulação e custódia de ativos. Para investidores, essa medida pode reduzir riscos nas operações e fortalecer a estabilidade do mercado.",
+  "impactoMercado": "Com regras claras e blindagens patrimoniais, a lei pode reforçar a confiança dos agentes financeiros, fundamental para o funcionamento do mercado de capitais e dos pagamentos. A integração entre sistemas deve facilitar transações e aumentar a concorrência entre operadoras.",
+  "entenda": "Infraestruturas do mercado financeiro (IMF) são instituições e sistemas que garantem a liquidação, registro e custódia de ativos e recursos, permitindo que compras e vendas sejam concluídas com segurança e transparência. O marco legal regula essas instituições para aumentar a proteção no mercado.",
+  "observar": "Acompanhe a sanção presidencial do projeto e a regulamentação que será emitida pelo Banco Central e CVM, que indicará os prazos e detalhes para adaptação das instituições.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders"
+  ],
+  "angulo": "Esta notícia explica os fundamentos da infraestrutura que suporta o mercado financeiro, essencial para entender como as regras impactam operações e investimentos. Conhecer essa estrutura ajuda a compreender a estabilidade e riscos do mercado, tema central na faculdade de mercado",
+  "gancho": "*marco legal* das infraestruturas",
+  "ideias": [
+   "O que são infraestruturas do mercado financeiro (IMF)?",
+   "Como o novo marco legal protege seus investimentos?",
+   "Banco Central e CVM: o papel na supervisão das IMF"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Política monetária",
+  "icone": "escudo",
+  "fonte": "Folha Mercado; Valor Econômico; CNN Brasil",
+  "impacto": "alto",
+  "ordem": 2,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T04:28:53-03:00",
+  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/senado-aprova-marco-legal-das-infraestruturas-do-mercado-financeiro.shtml",
+  "publicadoEm": "2026-12-15T22:56:00-03:00",
+  "data": "2026-12-15",
+  "id": "2026-12-16-04"
+ },
+ {
+  "titulo": "Ibovespa cai a menor nível desde janeiro, pressionado por petroleiras e bancos",
+  "resumo": "Ibovespa fechou nesta terça (15) em 162.465 pontos (-0,66%), menor desde janeiro. Dólar chegou a R$ 5,81, fechando estável em R$ 5,77; petróleo recuou com perspectiva de oferta global.",
+  "fatos": [
+   "Ibovespa caiu 0,66% e fechou a 162.465,66 pontos em 15/12.",
+   "Volume financeiro na B3 foi de R$ 28,1 bilhões nesta sessão.",
+   "Dólar à vista oscilou, chegando a R$ 5,811 e caindo a R$ 5,773 no fechamento.",
+   "Petróleo Brent recuou 1,9%, fechando a US$ 83,17 o barril.",
+   "Petróleo WTI caiu 1,86%, fechado a US$ 76,08 o barril.",
+   "Selic mantida em 13,75% ao ano pelo Copom.",
+   "Dow Jones caiu 1,62%, S&P 500 recuou 1,30%, Nasdaq caiu 0,87% em Wall Street.",
+   "YDUQ3 liderou altas do Ibovespa, com +5,34%.",
+   "CSNA3 liderou as quedas, com -4,81%.",
+   "Ibovespa renovou sua menor cotação de fechamento desde janeiro."
+  ],
+  "explicacao": [
+   "O principal índice da B3, o Ibovespa, caiu 0,66% e fechou em 162.465,66 pontos nesta terça-feira (15), renovando seu menor nível de fechamento desde janeiro, com volume financeiro em torno de R$ 28,1 bilhões.",
+   "A queda foi puxada por ações de bancos e petroleiras, pressionadas pela desaceleração econômica global e preocupações domésticas, como a ata do Copom que destacou a necessidade de juros altos para controlar a inflação.",
+   "No câmbio, o dólar chegou a ultrapassar R$ 5,80, atingindo máxima intradiária de R$ 5,811, mas perdeu força e finalizou quase estável a R$ 5,773. O petróleo, tanto WTI quanto Brent, caiu em torno de 1,9%, devido à expectativa de excesso de oferta mundial em 2027.",
+   "O cenário atual sinaliza cautela no mercado, com investidores reagindo aos juros elevados no Brasil e à desaceleração na China. Analistas projetam que o Ibovespa oscilará entre 160 mil e 167 mil pontos, aguardando sinais mais claros sobre política fiscal e retorno dos investidores estrangeiros."
+  ],
+  "detalhes": [
+   "15 de dezembro de 2026 foi a data da sessão destacada.",
+   "Pressão sobre Ibovespa veio principalmente do setor financeiro e de energia.",
+   "Ata do Copom reforçou manutenção de juros altos para controlar a inflação.",
+   "Mercado externo, especialmente bolsas dos EUA, teve quedas relevantes.",
+   "Dólar oscilou, refletindo tensões internas e externas, e fechou estável.",
+   "Forte volume financeiro indica participação ativa no pregão.",
+   "Perspectiva da Agência Internacional de Energia sinaliza excesso de oferta de petróleo em 2027."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Paula Zogbi, estrategista-chefe da Nomad",
+    "oque": "Ata do Copom indica restrição monetária prolongada diante de expectativas desancoradas."
+   },
+   {
+    "quem": "Marcos Bassani, estrategista da Boa Brasil Capital",
+    "oque": "Juros altos, incertezas fiscais e desaceleração na China explicam o movimento negativo do Ibovespa."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "15 de dezembro de 2026",
+    "oque": "Ibovespa fecha em queda a 162.465 pontos, menor nível desde janeiro."
+   },
+   {
+    "quando": "Semana anterior",
+    "oque": "Copom manteve a Selic em 13,75% ao ano."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Ibovespa",
+    "significado": "Índice que mede o desempenho das ações mais negociadas na Bolsa brasileira."
+   },
+   {
+    "termo": "Selic",
+    "significado": "Taxa básica de juros da economia definida pelo Banco Central."
+   },
+   {
+    "termo": "Ata do Copom",
+    "significado": "Documento que resume a decisão e análise do Comitê de Política Monetária do BC."
+   }
+  ],
+  "pergunta": "Você acha que o Ibovespa vai se recuperar em breve ou continuará volátil?",
+  "tamanhoTexto": 12619,
+  "numeros": [
+   {
+    "valor": "162.465,66",
+    "rotulo": "Ibovespa no fechamento de 15/12"
+   },
+   {
+    "valor": "-0,66%",
+    "rotulo": "Variação percentual do Ibovespa no dia"
+   },
+   {
+    "valor": "R$ 28,1 bilhões",
+    "rotulo": "Volume financeiro na B3"
+   },
+   {
+    "valor": "R$ 5,773",
+    "rotulo": "Cotação do dólar à vista no fechamento"
+   },
+   {
+    "valor": "13,75%",
+    "rotulo": "Taxa Selic mantida pelo Copom"
+   },
+   {
+    "valor": "-1,62%",
+    "rotulo": "Queda do Dow Jones no dia"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "162.465 pontos",
+  "porQueImporta": "O fechamento do Ibovespa em seu menor nível desde janeiro reflete um momento de maior cautela diante de juros elevados, incertezas fiscais e desaceleração econômica internacional, fatores decisivos para investidores equilibrar seus riscos no ambiente atual.",
+  "impactoMercado": "A pressão do dólar e as perdas no mercado externo indicam possível volatilidade para ações de bancos e commodities. A manutenção da Selic elevada favorece a renda fixa, reduzindo o apetite pelo risco na Bolsa, com impactos diretos em fundos e ativos atrelados a juros e câmbio.",
+  "entenda": "O Ibovespa é o principal índice da Bolsa brasileira, representando a performance das ações mais negociadas. Ele oscila conforme fatores internos, como a política monetária e resultados corporativos, e externos, como dados econômicos internacionais e preços de commodities, que afetam investidores e traders.",
+  "observar": "Fique atento a próximos boletins do Copom e indicadores de inflação que podem influenciar os juros. Também acompanhe dados econômicos dos EUA e movimento dos preços do petróleo, que impactam tanto o câmbio quanto as ações ligadas a commodities.",
+  "publico": [
+   "Iniciantes",
+   "Day traders",
+   "Investidores",
+   "CLT"
+  ],
+  "angulo": "Entender a queda do Ibovespa por múltiplos fatores ajuda o investidor a manejar riscos e aproveitar oportunidades, mostrando a importância de conhecer a dinâmica da economia, mercado e política monetária, temas abordados na faculdade de mercado financeiro do Trader School",
+  "gancho": "*Ibovespa* cai a mínimo *desde janeiro*",
+  "ideias": [
+   "Por que o Ibovespa está no menor nível desde janeiro?",
+   "Como a ata do Copom influencia a Bolsa e o dólar?",
+   "O que a queda do petróleo significa para investidores?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Bolsa",
+  "icone": "queda",
+  "fonte": "Agência Brasil Economia; Bora Investir (B3); BP Money",
+  "impacto": "alto",
+  "ordem": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T04:28:53-03:00",
+  "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bolsa-volta-cair-e-fecha-no-menor-nivel-desde-janeiro",
+  "publicadoEm": "2026-12-15T19:28:00-03:00",
+  "data": "2026-12-15",
+  "id": "2026-12-16-05"
+ },
+ {
+  "titulo": "Sumitomo e fundo britânico firmam parceria para mina de cobre na Namíbia",
+  "resumo": "A trading japonesa Sumitomo e o fundo britânico Appian unirão forças para desenvolver uma mina de cobre na Namíbia, estimada em US$ 400 milhões, com início das operações previsto para 2030.",
+  "fatos": [
+   "Sumitomo fará parceria com Appian Capital Advisory, fundo britânico especializado em mineração.",
+   "Appian administra cerca de US$ 5 bilhões em ativos e controla 95% da mina na Namíbia.",
+   "Investimento aproximado no projeto é de US$ 400 milhões.",
+   "Operações devem iniciar por volta de 2030, com produção anual estimada em 30 mil toneladas de cobre.",
+   "Projeto apoiado pelo programa japonês Rise+ e pela Corporação Financeira Internacional.",
+   "Sumitomo investirá algumas centenas de milhões de ienes para participação minoritária na mina.",
+   "Primeira participação de empresa japonesa em mina africana desde 1990.",
+   "Fundos de private equity representaram 19% das fusões e aquisições em energia e materiais em 2025.",
+   "Objetivo é diversificar riscos e competir com empresas chinesas no setor de mineração africana."
+  ],
+  "explicacao": [
+   "A empresa japonesa Sumitomo anunciou uma parceria com o fundo de investimento britânico Appian Capital Advisory para desenvolver uma mina de cobre na Namíbia, no sul da África. O fundo Appian, com US$ 5 bilhões sob gestão, detém 95% do interesse na mina atualmente.",
+   "A iniciativa é motivada pela expertise em mineração e comercialização da Sumitomo combinada com o capital e experiência em private equity da Appian. O investimento total estimado para o projeto é de US$ 400 milhões, com previsão de começar a produzir cerca de 30 mil toneladas anuais por volta de 2030.",
+   "O projeto receberá suporte do programa japonês Rise+ para fortalecer cadeias de suprimentos de minerais críticos, além de apoio da Corporação Financeira Internacional para fomentar o emprego e fornecedores locais. A ação da Sumitomo é a primeira aquisição japonesa em minas africanas desde 1990.",
+   "A parceria marca o início de um relacionamento maior, segundo o CEO da Appian, que pretende priorizar a Sumitomo em futuros investimentos. Isso também reforça a estratégia de diversificação da Sumitomo e a competição contra empresas chinesas por projetos de médio porte."
+  ],
+  "detalhes": [
+   "O projeto está localizado na Namíbia, no sul da África, um país com potencial mineral estratégico.",
+   "A Appian já conduziu 12 projetos de minas desde 2016 até a fase de produção.",
+   "A produção estimada de 30 mil toneladas coloca a mina entre as de médio porte globalmente.",
+   "Sumitomo traz experiência em mineração e comercialização, inclusive em níquel na África.",
+   "O programa Rise+ fortalece cadeias de suprimentos para minerais críticos, importante para o mercado global.",
+   "O apoio da IFC visa desenvolvimento social local, emprego e fomento à indústria regional.",
+   "A parceria visa superar concorrentes chineses ativos na região, especialmente em projetos de médio porte."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Michael Scherb, fundador e CEO da Appian Capital Advisory",
+    "oque": "A parceria com a Sumitomo é um ponto de partida para construir algo maior no setor."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "2030",
+    "oque": "Previsão de início das operações da mina de cobre na Namíbia."
+   },
+   {
+    "quando": "2016",
+    "oque": "Appian iniciou projetos de desenvolvimento de minas até produção."
+   },
+   {
+    "quando": "1990",
+    "oque": "Última vez que empresa japonesa adquiriu participação em mina africana."
+   },
+   {
+    "quando": "2025",
+    "oque": "Fundos de private equity representaram 19% de fusões e aquisições em energia e materiais."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Private equity",
+    "significado": "Investimento direto em empresas ou projetos sem negociar em bolsa."
+   },
+   {
+    "termo": "Trading",
+    "significado": "Empresa que compra, vende e comercializa commodities globais."
+   },
+   {
+    "termo": "Rise+",
+    "significado": "Programa japonês para fortalecer cadeias de suprimentos de minerais estratégicos."
+   }
+  ],
+  "pergunta": "Como você vê a importância do cobre para o futuro da indústria global?",
+  "tamanhoTexto": 3981,
+  "numeros": [
+   {
+    "valor": "US$ 5 bilhões",
+    "rotulo": "Ativos sob gestão do fundo Appian"
+   },
+   {
+    "valor": "95%",
+    "rotulo": "Participação da Appian na mina"
+   },
+   {
+    "valor": "US$ 400 milhões",
+    "rotulo": "Investimento estimado no projeto"
+   },
+   {
+    "valor": "30 mil toneladas",
+    "rotulo": "Produção anual prevista de cobre"
+   },
+   {
+    "valor": "19%",
+    "rotulo": "Participação dos fundos de private equity em fusões e aquisições em 2025"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "US$ 400 milhões",
+  "porQueImporta": "Este investimento importante indica movimentação estratégica do setor de mineração, com fundos de private equity e empresas globais buscando diversificação e segurança em metais críticos como o cobre, que é essencial para desenvolvimento tecnológico e industrial.",
+  "impactoMercado": "A parceria pode ampliar a oferta global de cobre no médio prazo e impactar setores ligados a metais. A movimentação reflete a crescente competição por recursos minerais, especialmente na África, e pode influenciar negociações e investimentos em mineração e commodities.",
+  "entenda": "O cobre é um metal chave para eletrificação e infraestrutura. Empresas como Sumitomo investem em minas para garantir suprimento e participação no mercado global. Fundos de private equity são investidores que aportam capital para desenvolver projetos promissores, como minas de médio porte.",
+  "observar": "Acompanhe a evolução do projeto até 2030 e futuros anúncios da Sumitomo e Appian sobre coinvestimentos e expansão na mineração africana e global.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Empresários"
+  ],
+  "angulo": "Esta notícia ajuda a entender a dinâmica do mercado de minerais e o papel dos grandes investidores no desenvolvimento sustentável e estratégico, mostrando como parcerias ampliam o acesso a recursos valiosos.",
+  "gancho": "*Mineração* e *Investimento* em alta",
+  "ideias": [
+   "Parceria japonesa e britânica para mina de cobre na África",
+   "Como fundos de private equity estão mudando a mineração global",
+   "Impactos da nova mina de cobre da Namíbia no mercado mundial"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Empresas",
+  "icone": "foguete",
+  "fonte": "Valor Econômico",
+  "impacto": "medio",
+  "ordem": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T04:28:53-03:00",
+  "url": "https://valor.globo.com/empresas/noticia/2026/12/16/trading-sumitomo-une-se-a-fundo-britnico-em-projeto-de-mina-de-cobre-na-nambia.ghtml",
+  "publicadoEm": "2026-12-16T02:12:15-03:00",
+  "data": "2026-12-16",
+  "id": "2026-12-16-06"
+ },
+ {
+  "titulo": "Petróleo cai quase 2% e atinge menor valor em quatro meses por receio",
+  "resumo": "Brent fechou a US$ 83,17 e WTI a US$ 76,08, ambos com queda de 1,9%, devido a preocupações com economia global e oferta futura.",
+  "fatos": [
+   "Brent fechou em US$ 83,17 o barril, com queda de 1,9%, menor desde 6 de agosto.",
+   "WTI caiu 1,9%, encerrando a US$ 76,08, menor desde 5 de agosto.",
+   "Ambas as referências ficaram sobrevendidas por três pregões seguidos, primeira vez desde julho.",
+   "Analista da PVM prevê que oferta superará consumo em 2027.",
+   "Refino na China caiu em novembro enquanto importações subiram, elevando estoques.",
+   "Dólar está perto da máxima em 21 meses, pressionando commodities.",
+   "Confiança dos investidores na Alemanha caiu e atingiu menor patamar em seis meses.",
+   "Reunião entre Xi Jinping e Donald Trump ocorreu em Miami, sem avanços concretos.",
+   "Probabilidade acima de 80% de aumento de juros pelo Fed em janeiro."
+  ],
+  "explicacao": [
+   "O preço do petróleo recuou quase 2% em 28 de novembro, com o Brent fechando a US$ 83,17 e o WTI a US$ 76,08. Estes foram os menores valores de fechamento desde agosto, marcando três sessões consecutivas em que as referências ficaram tecnicamente sobrevendidas.",
+   "Essa queda ocorreu porque investidores estão preocupados com o crescimento econômico global e com uma possível sobreoferta, que deve superar o consumo já em 2027, segundo analista Tamas Varga da PVM Oil Associates. Além disso, o crescimento econômico desacelerado na China e tensões comerciais agravam essas expectativas.",
+   "Outro fator que pressionou os preços foi a valorização do dólar, que está perto da máxima em 21 meses. Essa alta do dólar torna as commodities cotadas na moeda americana, como o petróleo, mais caras para compradores em outras moedas, reduzindo a demanda.",
+   "Agora, o mercado ficará atento à evolução dos dados econômicos globais, negociações comerciais entre China e EUA, e ações que o Federal Reserve tomará sobre os juros, já que aumentos podem desacelerar mais a economia e a demanda por energia."
+  ],
+  "detalhes": [
+   "Preços de petróleo caíram em 28 de novembro, considerando referências Brent e WTI.",
+   "Queda ocorre apesar de tensões geopolíticas no Oriente Médio, que geralmente sustentam preços.",
+   "PVM Oil Associates é a consultoria que projeta superávit de oferta para 2027.",
+   "China apresenta queda no refino em novembro, mas aumento das importações.",
+   "Dólar forte é consequência de expectativas por aumento da taxa de juros nos EUA.",
+   "Confiança alemã medida pelo instituto ZEW apontou baixa maior que o esperado em dezembro.",
+   "Reunião de líderes China e EUA não resultou em acordo para trégua comercial que vence em 10 de janeiro."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Tamas Varga, analista da PVM Oil Associates",
+    "oque": "Oferta global de petróleo deve superar consumo em 2027, causando aumento nos estoques."
+   },
+   {
+    "quem": "Tamas Varga, analista da PVM Oil Associates",
+    "oque": "Pressão inflacionária persiste e afeta negativamente a demanda por petróleo."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "6 de agosto",
+    "oque": "Último valor baixo de fechamento do Brent antes do atual."
+   },
+   {
+    "quando": "5 de agosto",
+    "oque": "Último valor baixo de fechamento do WTI antes do atual."
+   },
+   {
+    "quando": "Novembro de 2023",
+    "oque": "Refino na China caiu enquanto importações de petróleo aumentaram."
+   },
+   {
+    "quando": "Dezembro de 2023",
+    "oque": "Confiança dos investidores alemães caiu ao menor nível em seis meses."
+   },
+   {
+    "quando": "28 de novembro de 2023",
+    "oque": "Preço do petróleo recua e dólar se aproxima da máxima em 21 meses."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Brent",
+    "significado": "Referência internacional do preço do petróleo bruto"
+   },
+   {
+    "termo": "WTI",
+    "significado": "Petróleo leve do Texas, referência americana de preços"
+   },
+   {
+    "termo": "Sobresvendido",
+    "significado": "Condição técnica indicando que ativo caiu demais e pode subir"
+   }
+  ],
+  "pergunta": "Como o dólar forte impacta o preço do petróleo para investidores?",
+  "tamanhoTexto": 5730,
+  "numeros": [
+   {
+    "valor": "83,17",
+    "rotulo": "Preço do barril de Brent em US$"
+   },
+   {
+    "valor": "76,08",
+    "rotulo": "Preço do barril WTI em US$"
+   },
+   {
+    "valor": "1,9%",
+    "rotulo": "Queda no preço do Brent e WTI"
+   },
+   {
+    "valor": "3",
+    "rotulo": "Sessões consecutivas com petróleo sobrevendido"
+   },
+   {
+    "valor": "21",
+    "rotulo": "Meses do dólar perto da máxima histórica"
+   },
+   {
+    "valor": "80%",
+    "rotulo": "Chance de aumento de juros pelo Fed em janeiro"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "Brent",
+    "antes": "acima de US$ 83,17 antes",
+    "depois": "US$ 83,17 (menor desde 6 de agosto)"
+   },
+   {
+    "item": "WTI",
+    "antes": "acima de US$ 76,08 antes",
+    "depois": "US$ 76,08 (menor desde 5 de agosto)"
+   }
+  ],
+  "destaque": "US$ 83,17 barril",
+  "porQueImporta": "Essa queda do petróleo sinaliza mudanças no equilíbrio global de oferta e demanda, o que pode afetar preços futuros. Entender esses movimentos ajuda investidores a acompanhar riscos de setores ligados à energia e avaliações econômicas globais.",
+  "impactoMercado": "Preços mais baixos do petróleo podem afetar ações de energia e commodities, enquanto alta do dólar pode impactar moedas emergentes. Investidores monitoram dados econômicos e juros para ajustar posições em commodities e ativos ligados ao câmbio.",
+  "entenda": "O petróleo é um insumo essencial para a economia global. Seu preço reflete equilíbrio entre oferta, demanda e fatores externos, como política e câmbio. Quando preços caem por esperada oferta alta e demanda baixa, isso afeta investidores e setores industriais.",
+  "observar": "Fique atento a dados econômicos dos EUA e China, reuniões entre líderes globais e decisões do Federal Reserve sobre juros nos próximos meses para entender o impacto no petróleo.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders"
+  ],
+  "angulo": "Explica dinâmica do petróleo diante da economia mundial, câmbio e oferta, mostrando como o mercado financeiro reage e a importância de analisar notícias econômicas para operações.",
+  "gancho": "*Petróleo* em queda, dólar e oferta",
+  "ideias": [
+   "Entenda por que o petróleo caiu quase 2% hoje",
+   "Como o dólar forte pressiona os preços do petróleo",
+   "O que significa o petróleo sobrevendido para investidores"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Commodities",
+  "icone": "seta",
+  "fonte": "BP Money",
+  "impacto": "medio",
+  "ordem": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T04:28:53-03:00",
+  "url": "https://bpmoney.com.br/mercado/commodities/petroleo-cai-menor-nivel-quatro-meses-temor-demanda/",
+  "publicadoEm": "2026-12-15T19:00:00-03:00",
+  "data": "2026-12-15",
+  "id": "2026-12-16-07"
+ },
+ {
+  "titulo": "Dólar recua e fecha a R$ 5,77 após ata do Copom e inflação nos EUA",
+  "resumo": "Dólar fechou a R$ 5,7724 com leve queda após máxima de R$ 5,8087. Ata do Copom indica juros altos por mais tempo, enquanto inflação nos EUA reforça temor de alta dos juros americanos.",
+  "fatos": [
+   "Dólar fechou a R$ 5,7724 em 15 de dezembro, queda de 0,03%.",
+   "Máxima intradia foi R$ 5,8087, alta de 0,60%.",
+   "Índice DXY caiu 0,18%, aos 105,738 pontos às 17h.",
+   "PPI dos EUA caiu 0,1% em novembro, abaixo da expectativa de 0,2%.",
+   "Copom manteve Selic em 13,75% ao ano pelo segundo encontro.",
+   "Ata do Copom indica política monetária restritiva por mais tempo.",
+   "Mercado projeta duas altas consecutivas nos juros do Fed em 2027.",
+   "Ferramenta FedWatch indica 82,7% de chance de alta em jan e 96,2% em mar/2027.",
+   "Fluxo cambial do Brasil negativo em US$ 3,698 bilhões em novembro."
+  ],
+  "explicacao": [
+   "Na terça-feira (15), o dólar comercial encerrou o dia a R$ 5,7724, caindo 0,03%. Durante o pregão, a moeda alcançou máxima intradia de R$ 5,8087, valorização de 0,60%, mas perdeu parte dos ganhos no fim do dia.",
+   "A principal causa desse movimento foi a publicação da ata do Copom, que ressaltou a necessidade de manter a taxa Selic em patamar elevado por mais tempo, diante da piora das expectativas de inflação e choques de oferta.",
+   "Além disso, indicadores econômicos dos EUA, como a desaceleração do índice de preços ao produtor (PPI), ficaram abaixo do esperado, reforçando preocupações sobre a persistência da inflação e possíveis novas altas nas taxas de juros americanas em 2027.",
+   "Para os próximos meses, o mercado projeta duas elevações consecutivas das taxas de juros do Fed no início de 2027, enquanto o brasileiro deve se manter com juros elevados, sem espaço para cortes no começo do próximo ano."
+  ],
+  "detalhes": [
+   "Data considerada é 15 de dezembro de 2023.",
+   "Copom destacou deterioração nas projeções de inflação e choques de oferta.",
+   "Mercado interpreta que não há espaço para cortes na Selic no início de 2027.",
+   "Estratégia do Fed segue focada em manter juros elevados para conter inflação.",
+   "Dólar americano forte e juros elevados pressionam moedas emergentes como o real.",
+   "Sem melhorias fiscais internas, pressão cambial sobre o real tende a persistir.",
+   "A taxa Selic está mantida em nível histórico de 13,75% ao ano."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Rebecca Nossig, estrategista da Nomad",
+    "oque": "Dado reforça receio de inflação persistente e manutenção dos juros altos pelo Fed."
+   },
+   {
+    "quem": "James Knightley, economista-chefe do ING",
+    "oque": "Resultado do PPI indica aumento de taxas de juros em janeiro."
+   },
+   {
+    "quem": "Emerson Junior, responsável de câmbio na Convexa Investimentos",
+    "oque": "Mercado não vê espaço para cortes na Selic em início de 2027."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "15 de dezembro de 2023",
+    "oque": "Dólar fecha a R$ 5,7724 após máximas e queda no mercado."
+   },
+   {
+    "quando": "15 de dezembro de 2023",
+    "oque": "Ata do Copom divulgada reforça juros altos."
+   },
+   {
+    "quando": "Novembro de 2023",
+    "oque": "PPI dos EUA recua 0,1%, abaixo da expectativa."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Selic",
+    "significado": "Taxa básica de juros do Brasil, usada para controlar a inflação."
+   },
+   {
+    "termo": "Copom",
+    "significado": "Comitê do Banco Central que define a taxa Selic."
+   },
+   {
+    "termo": "PPI",
+    "significado": "Índice de preços ao produtor, mede inflação na produção."
+   }
+  ],
+  "pergunta": "Como você acha que a manutenção dos juros nos EUA e Brasil vai afetar o dólar em 2027?",
+  "tamanhoTexto": 5618,
+  "numeros": [
+   {
+    "valor": "5,7724",
+    "rotulo": "fechamento do dólar em 15/12"
+   },
+   {
+    "valor": "5,8087",
+    "rotulo": "máxima intradia do dólar em 15/12"
+   },
+   {
+    "valor": "13,75%",
+    "rotulo": "Selic mantida pelo Copom"
+   },
+   {
+    "valor": "-0,1%",
+    "rotulo": "queda do PPI dos EUA em novembro"
+   },
+   {
+    "valor": "82,7%",
+    "rotulo": "chance de alta de juros do Fed em janeiro de 2027"
+   },
+   {
+    "valor": "96,2%",
+    "rotulo": "chance de alta de juros do Fed em março de 2027"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "R$ 5,7724",
+  "porQueImporta": "Essa notícia importa porque a oscilação do dólar influencia custos e rendimentos no mercado financeiro, especialmente para investidores em renda variável, renda fixa e exportadores. Entender o impacto das decisões do Copom e da inflação americana ajuda a antecipar movimentos cambiais e ajusta estratégias de proteção e diversificação.",
+  "impactoMercado": "A manutenção dos juros altos no Brasil e nos EUA tende a manter o dólar pressionado e o real desvalorizado, afetando setores ligados a commodities e investimentos estrangeiros. A expectativa de altas do Fed pode favorecer o dólar e influenciar operações de câmbio e renda fixa no Brasil.",
+  "entenda": "O Copom é o comitê que decide a taxa básica de juros no Brasil, a Selic, usada para controlar a inflação. O PPI representa a inflação ao produtor nos EUA. A taxa de juros do Fed refere-se ao custo do dinheiro nos EUA. Essas decisões afetam o valor do dólar em relação ao real e outras moedas.",
+  "observar": "Fique de olho nas próximas reuniões do Fed em janeiro e março de 2027, além de futuros dados de inflação no Brasil e EUA, para entender o caminho das taxas de juros e possíveis impactos no dólar.",
+  "publico": [
+   "Iniciantes",
+   "Day traders",
+   "Investidores",
+   "Empresários",
+   "CLT",
+   "Aposentados"
+  ],
+  "angulo": "Explicamos como decisões do Copom e dados de inflação dos EUA influenciam o dólar e afetam quem opera no mercado financeiro, mostrando a importância de entender política monetária e câmbio para traders e investidores.",
+  "gancho": "*Dólar* em movimento",
+  "ideias": [
+   "Como a ata do Copom afeta o dólar",
+   "Entenda a alta dos juros nos EUA e impacto no câmbio",
+   "Dólar flutua com decisões de juros e inflação global"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Câmbio",
+  "icone": "moeda",
+  "fonte": "BP Money",
+  "impacto": "medio",
+  "ordem": 6,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T04:28:53-03:00",
+  "url": "https://bpmoney.com.br/mercado/cambio/dolar-fecha-577-ata-copom-inflacao-eua-15-12/",
+  "publicadoEm": "2026-12-15T17:42:52-03:00",
+  "data": "2026-12-15",
+  "id": "2026-12-16-08"
+ },
+ {
+  "titulo": "CNI projeta PIB do Brasil crescendo 0,5% em 2027 com indústria estagnada",
+  "resumo": "A Confederação Nacional da Indústria (CNI) estima crescimento do PIB brasileiro em 0,5% para 2027, com queda na agropecuária e estagnação da indústria. Juros altos e safra fraca são os principais fatores de pressão.",
+  "fatos": [
+   "PIB brasileiro previsto em crescimento de 0,5% para 2027.",
+   "Indústria de transformação deve cair 1,7% em 2027, terceira queda consecutiva.",
+   "Agropecuária em retração causada pelo El Niño e inadimplência.",
+   "Inflação (IPCA) prevista em 4,7% para 2027, contra 5,1% em 2026.",
+   "Taxa Selic deve cair de 13,75% para 12,25% ao ano em 2027.",
+   "Taxa de desemprego deve subir para 5,4% em 2027, ante 5,1% em 2026.",
+   "Superávit primário estimado em R$ 12,2 bilhões para 2027.",
+   "Dívida pública prevista em 87,5% do PIB em 2027, contra 84,4% em 2026.",
+   "Balança comercial prevê superávit próximo a US$ 100 bilhões em 2027."
+  ],
+  "explicacao": [
+   "A CNI divulgou em 15 de junho a projeção de crescimento do PIB brasileiro para 2027 em 0,5%, o menor desempenho em sete anos. A indústria deve ficar estagnada, enquanto a agropecuária enfrenta retração devido ao El Niño e dificuldades financeiras dos produtores.",
+   "Os desafios mencionados incluem juros elevados, alto endividamento das empresas, concorrência com importados e mudanças na jornada de trabalho. A queda na safra deve impactar especialmente o setor agropecuário e os serviços ligados ao transporte.",
+   "Esse cenário indica um modelo de crescimento econômico em desgaste e limita o consumo e investimentos em 2027, apesar da previsão de redução da Selic para 12,25% e inflação mais baixa, de 4,7%. A taxa de desemprego deve subir para 5,4%.",
+   "A CNI recomenda alinhamento das políticas fiscal e monetária e ajuste estrutural para reduzir juros e buscar crescimento sustentável. Também projeta superávit primário, aumento da dívida pública e superávit comercial estimado em cerca de US$ 100 bilhões, puxado pelas exportações de petróleo."
+  ],
+  "detalhes": [
+   "Publicada pela Confederação Nacional da Indústria (CNI) em 15 de junho de 2024.",
+   "Retração da agropecuária ligada ao fenômeno climático El Niño e alto endividamento rural.",
+   "Indústria da construção civil cresce 0,8%, puxada por programas habitacionais e infraestrutura.",
+   "Indústria extrativa cresce 2,9% com aumento na produção de petróleo.",
+   "Eletricidade, gás, água e saneamento com crescimento previsto em 3%.",
+   "Consumo das famílias deve crescer 0,5% em 2027, metade do previsto para 2026.",
+   "Investimentos projetados para cair 1,3% em 2027, após crescimento de 0,6% em 2026."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Ricardo Alban, presidente da CNI",
+    "oque": "O PIB previsto para 2027 mostra esgotamento do modelo atual, com indústria estagnada."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "2024",
+    "oque": "CNI revisa crescimento do PIB para 2024 de 1,6% para 1,5%."
+   },
+   {
+    "quando": "15/06/2024",
+    "oque": "Divulgação da projeção de crescimento do PIB para 2027 pela CNI."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "PIB",
+    "significado": "Produto Interno Bruto, soma de bens e serviços produzidos no país."
+   },
+   {
+    "termo": "Selic",
+    "significado": "Taxa básica de juros usada para controlar inflação e economia."
+   },
+   {
+    "termo": "Superávit primário",
+    "significado": "Excesso de receita sobre despesas sem contar juros da dívida."
+   }
+  ],
+  "pergunta": "Como você acha que os juros altos vão impactar seus investimentos em 2027?",
+  "tamanhoTexto": 3973,
+  "numeros": [
+   {
+    "valor": "0,5%",
+    "rotulo": "Crescimento projetado do PIB para 2027"
+   },
+   {
+    "valor": "-1,7%",
+    "rotulo": "Queda estimada da indústria de transformação em 2027"
+   },
+   {
+    "valor": "5,4%",
+    "rotulo": "Taxa de desemprego estimada para 2027"
+   },
+   {
+    "valor": "12,25%",
+    "rotulo": "Taxa Selic projetada para o final de 2027"
+   },
+   {
+    "valor": "4,7%",
+    "rotulo": "Inflação IPCA estimada para 2027"
+   },
+   {
+    "valor": "87,5%",
+    "rotulo": "Dívida pública como % do PIB em 2027"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "Crescimento PIB",
+    "antes": "1,5% (2024 revisado)",
+    "depois": "0,5% (2027 projetado)"
+   },
+   {
+    "item": "Taxa Selic",
+    "antes": "13,75% (2024-2026)",
+    "depois": "12,25% (2027 projetada)"
+   },
+   {
+    "item": "Dívida pública (% PIB)",
+    "antes": "84,4% (2026)",
+    "depois": "87,5% (2027)"
+   }
+  ],
+  "destaque": "PIB +0,5% em",
+  "porQueImporta": "Essa projeção alerta operadores e investidores para um cenário de crescimento baixo e desafios macroeconômicos, como juros altos e indústria sem avanço, que podem impactar decisões sobre ativos e estratégias financeiras em 2027.",
+  "impactoMercado": "A estagnação da indústria e juros elevados tendem a limitar investimentos e consumo, afetando setores industriais e varejistas. A alta dívida pública e inflação controlada indicam ambiente restritivo para crédito e investimentos em renda fixa e variável.",
+  "entenda": "O PIB representa o total da riqueza produzida no país. Juros altos tornam empréstimos mais caros, limitando investimentos e consumo. A Selic é a taxa básica de juros que influencia toda economia. Retração na agropecuária e indústria indica desafios produtivos.",
+  "observar": "Acompanhe as previsões trimestrais da CNI e dados oficiais do PIB, inflação e desemprego especialmente durante 2026 e 2027 para ajustar estratégias conforme cenário econômico.",
+  "publico": [
+   "Investidores",
+   "Day traders",
+   "Iniciantes"
+  ],
+  "angulo": "Essa notícia mostra a importância de entender projeções econômicas reais para planejar investimentos seguros e destaca temas chave da faculdade de mercado financeiro, sem prometer retornos.",
+  "gancho": "*PIB*, juros e indústria em 2027",
+  "ideias": [
+   "Entenda por que o PIB vai crescer só 0,5% em 2027",
+   "Como juros altos afetam a indústria e o mercado financeiro",
+   "Projeções da CNI para 2027: o que muda para investidores"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "categoria": "Economia",
+  "icone": "grafico",
+  "fonte": "Agência Brasil Economia",
+  "impacto": "medio",
+  "ordem": 7,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T04:28:53-03:00",
+  "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pib-do-brasil-deve-crescer-05-em-2027-projeta-cni",
+  "publicadoEm": "2026-12-15T11:53:00-03:00",
+  "data": "2026-12-15",
+  "id": "2026-12-16-09"
+ },
+ {
+  "tipo": "sinal",
+  "slug": "bank-of-england-decision-in-december-2026",
+  "titulo": "Mercado projeta 84.0% de chance de aumento de 25 bps pelo Banco da Inglaterra em dezembro",
+  "resumo": "A maioria dos apostadores acredita em um aumento de juros em breve, indicando preocupações com a inflação.",
+  "probs": [
+   {
+    "opcao": "aumento de 25 bps",
+    "prob": 84.0
+   },
+   {
+    "opcao": "sem alteração",
+    "prob": 16.1
+   },
+   {
+    "opcao": "redução de 50+ bps",
+    "prob": 0.1
+   },
+   {
+    "opcao": "redução de 25 bps",
+    "prob": 0.1
+   }
+  ],
+  "prazo": "2026-12-17",
+  "volume24h": "US$ 81 mil",
+  "fatos": [
+   "aumento de 25 bps: 84,0%",
+   "sem alteração: 16,1%",
+   "redução de 50+ bps: 0,1%",
+   "redução de 25 bps: 0,1%"
+  ],
+  "numeros": [
+   {
+    "valor": "84,0%",
+    "rotulo": "aumento de 25 bps"
+   },
+   {
+    "valor": "16,1%",
+    "rotulo": "sem alteração"
+   },
+   {
+    "valor": "0,1%",
+    "rotulo": "redução de 50+ bps"
+   },
+   {
+    "valor": "0,1%",
+    "rotulo": "redução de 25 bps"
+   }
+  ],
+  "destaque": "84,0%",
+  "gancho": "*Banco da Inglaterra* em foco",
+  "entenda": "Decisões de juros pelo Banco da Inglaterra influenciam a economia britânica e o comportamento do mercado financeiro.",
+  "categoria": "Previsões",
+  "icone": "alvo",
+  "impacto": "medio",
+  "ordem": 50,
+  "fonte": "Polymarket (mercado de previsões)",
+  "url": "https://polymarket.com/event/bank-of-england-decision-in-december-2026",
+  "publicadoEm": "2026-12-16T04:28:53-03:00",
+  "horaEstimada": true,
+  "coletadoEm": "2026-12-16T04:28:53-03:00",
+  "data": "2026-12-16",
+  "status": "nova",
+  "id": "2026-12-16-p3"
+ },
+ {
+  "tipo": "sinal",
+  "slug": "largest-company-end-of-january-2027",
+  "titulo": "Mercado indica 94.5% de chance de Apple continuar a maior empresa em janeiro de 2027",
+  "resumo": "Uma alta confiança dos apostadores na permanência da Apple como líder do setor tecnológico.",
+  "probs": [
+   {
+    "opcao": "Apple",
+    "prob": 94.5
+   },
+   {
+    "opcao": "Outras",
+    "prob": 50.0
+   },
+   {
+    "opcao": "NVIDIA",
+    "prob": 3.4
+   },
+   {
+    "opcao": "Alphabet",
+    "prob": 2.1
+   }
+  ],
+  "prazo": "2027-02-01",
+  "volume24h": "US$ 27 mil",
+  "fatos": [
+   "Apple: 94,5%",
+   "Outras: 50,0%",
+   "NVIDIA: 3,4%",
+   "Alphabet: 2,1%"
+  ],
+  "numeros": [
+   {
+    "valor": "94,5%",
+    "rotulo": "Apple"
+   },
+   {
+    "valor": "50,0%",
+    "rotulo": "Outras"
+   },
+   {
+    "valor": "3,4%",
+    "rotulo": "NVIDIA"
+   },
+   {
+    "valor": "2,1%",
+    "rotulo": "Alphabet"
+   }
+  ],
+  "destaque": "94,5%",
+  "gancho": "*Futuro da Apple* em destaque",
+  "entenda": "A dominância da Apple no mercado é frequentemente observada por analistas e investidores que avaliam seu potencial de crescimento.",
+  "categoria": "Previsões",
+  "icone": "alvo",
+  "impacto": "medio",
+  "ordem": 50,
+  "fonte": "Polymarket (mercado de previsões)",
+  "url": "https://polymarket.com/event/largest-company-end-of-january-2027",
+  "publicadoEm": "2026-12-16T04:28:53-03:00",
+  "horaEstimada": true,
+  "coletadoEm": "2026-12-16T04:28:53-03:00",
+  "data": "2026-12-16",
+  "status": "nova",
+  "id": "2026-12-16-p4"
+ },
+ {
   "titulo": "Senado aprova lei para regulamentar mercados de criptoativos e combate à lavagem",
   "resumo": "Projeto de lei aprovado pelo Senado trata da regulação do mercado de cripto e combate à lavagem de dinheiro, e segue agora para sanção presidencial.",
   "fatos": [
