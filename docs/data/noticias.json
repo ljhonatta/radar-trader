@@ -1,5 +1,516 @@
 [
  {
+  "titulo": "Bradesco aprova R$ 3,9 bilhões em juros sobre capital próprio",
+  "resumo": "Bradesco anunciou pagamento de R$ 3,9 bilhões em JCP aos acionistas com data-base em 28/12/2026. O valor bruto corresponde a cerca de R$ 0,33 por ação ordinária e R$ 0,37 por ação preferencial.",
+  "fatos": [
+   "Conselho do Bradesco aprovou R$ 3,9 bilhões em JCP complementares em 16/12/2026.",
+   "Valor bruto por ação: R$ 0,33 ordinária e R$ 0,37 preferencial.",
+   "Imposto de Renda retido na fonte: 17,5%, gerando R$ 0,27 líquido ordinária e R$ 0,30 líquido preferencial.",
+   "Data base para receber os JCPs: 28 de dezembro de 2026.",
+   "Ações passam a ser negociadas ex-JCP a partir de 29 de dezembro de 2026.",
+   "Pagamento será realizado até 30 de julho de 2027.",
+   "Montante total de JCP no exercício 2026 do Bradesco é de R$ 16,5 bilhões.",
+   "Dos R$ 16,5 bilhões, R$ 8,6 bilhões já pagos, R$ 7,9 bilhões ainda a pagar em 2027.",
+   "O valor anunciado equivale a 19,3 vezes o JCP mensal habitual do banco."
+  ],
+  "explicacao": [
+   "No dia 16 de dezembro de 2026, o Conselho de Administração do Bradesco aprovou o pagamento de R$ 3,9 bilhões em juros sobre capital próprio (JCP) complementares aos acionistas. Este valor será distribuído entre os detentores de ações ordinárias e preferenciais do banco.",
+   "A decisão foi motivada pela política do banco de remunerar seus acionistas via JCP, que neste caso correspondem a aproximadamente R$ 0,33 por ação ordinária e R$ 0,37 por ação preferencial, com retenção de 17,5% de Imposto de Renda na fonte, reduzindo o valor líquido recebido.",
+   "Esse pagamento representa cerca de 19,3 vezes o valor mensal usual de JCP pagos pelo banco, e compõe o montante total de R$ 16,5 bilhões em JCP referentes ao exercício de 2026, dos quais R$ 8,6 bilhões já foram pagos e R$ 7,9 bilhões ainda serão pagos em 2027.",
+   "Para garantir o direito ao pagamento complementar, o investidor deve possuir ações do Bradesco até o fechamento do pregão em 28 de dezembro de 2026, já que as ações negociadas a partir de 29 de dezembro estarão ex-direito a esses JCPs. O pagamento ocorrerá até 30 de julho de 2027."
+  ],
+  "detalhes": [
+   "Pagamento anunciado em fato relevante pelo Bradesco em 16/12/2026.",
+   "JCPs adicionais são complementares aos pagamentos já realizados no ano.",
+   "Investidores precisam estar acionistas até 28/12/2026 para ter direito.",
+   "Após 29/12/2026, ações serão negociadas sem direito a esses JCPs.",
+   "Valor bruto e líquido por ação após imposto são diferentes por retenção.",
+   "Pagamento dos JCPs ocorrerá até 30/07/2027, prazo máximo definido.",
+   "Montante total de JCPs em 2026 inclui pagamentos já feitos e futuros."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Bradesco - Conselho de Administração",
+    "oque": "Aprovou o pagamento de R$ 3,9 bilhões em juros sobre capital próprio complementares."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "16 de dezembro de 2026",
+    "oque": "Bradesco anuncia pagamento de R$ 3,9 bilhões em JCP complementares."
+   },
+   {
+    "quando": "28 de dezembro de 2026",
+    "oque": "Data base para ter direito aos juros sobre capital próprio."
+   },
+   {
+    "quando": "29 de dezembro de 2026",
+    "oque": "Ações passam a ser negociadas ex-direito aos JCP complementares."
+   },
+   {
+    "quando": "Até 30 de julho de 2027",
+    "oque": "Pagamento dos JCP complementares será realizado."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Juros sobre capital próprio (JCP)",
+    "significado": "Forma de remunerar acionistas, com IR retido na fonte."
+   },
+   {
+    "termo": "Data base",
+    "significado": "Data em que o investidor deve possuir ações para receber proventos."
+   },
+   {
+    "termo": "Ex-direito",
+    "significado": "Quando ação é negociada sem direito ao provento anunciado."
+   }
+  ],
+  "pergunta": "Você já sabia como funcionam os juros sobre capital próprio?",
+  "tamanhoTexto": 9586,
+  "numeros": [
+   {
+    "valor": "3,9 bilhões",
+    "rotulo": "Valor aprovado em JCP complementares (R$)"
+   },
+   {
+    "valor": "0,33",
+    "rotulo": "Valor bruto por ação ordinária (R$)"
+   },
+   {
+    "valor": "0,37",
+    "rotulo": "Valor bruto por ação preferencial (R$)"
+   },
+   {
+    "valor": "17,5%",
+    "rotulo": "Alíquota de IR retido na fonte"
+   },
+   {
+    "valor": "16,5 bilhões",
+    "rotulo": "Total de JCP no exercício de 2026 (R$)"
+   },
+   {
+    "valor": "8,6 bilhões",
+    "rotulo": "JCPs já pagos em 2026 (R$)"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "R$ 3,9 bilhões",
+  "porQueImporta": "Os juros sobre capital próprio representam uma forma importante de distribuição de renda para acionistas, impactando sua renda financeira. Conhecer o calendário e os valores estimados ajuda investidores a planejar a carteira e avaliar os retornos potenciais sem especular sobre preços.",
+  "impactoMercado": "O anúncio reforça o fluxo de proventos do Bradesco e pode influenciar a demanda por ações antes da data-ex, especialmente acionário pessoas físicas. Setores bancários acompanham eventos desse tipo, que afetam a remuneração do capital e a liquidez das ações.",
+  "entenda": "Juros sobre capital próprio (JCP) são uma forma de remuneração dos acionistas, deduzidos como despesa para a empresa, com pagamento sujeito à retenção de IR. Diferente dos dividendos, impactam o lucro tributável do banco e têm calendário próprio para crédito.",
+  "observar": "Fique atento à data base, 28 de dezembro de 2026, para garantir os JCP e acompanhe o pagamento até 30 de julho de 2027. Também é importante observar novos anúncios do banco que podem alterar o montante de 2026.",
+  "publico": [
+   "Investidores",
+   "Iniciantes",
+   "Day traders"
+  ],
+  "angulo": "Explicamos o recente anúncio de JCP do Bradesco, essencial para que investidores entendam o funcionamento das remunerações no mercado financeiro e planejem suas operações com conhecimento.",
+  "gancho": "*Bradesco* paga *R$3,9 bi* em *JCP*",
+  "ideias": [
+   "Como funcionam os juros sobre capital próprio?",
+   "Calendário para receber JCP do Bradesco em 2026",
+   "JCP x Dividendos: qual a diferença para o investidor?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Dividendos",
+  "icone": "moeda",
+  "fonte": "Times Brasil; InfoMoney; Seu Dinheiro",
+  "impacto": "alto",
+  "ordem": 1,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T19:46:39-03:00",
+  "url": "https://timesbrasil.com.br/investimentos/bradesco-aprova-pagamento-de-r-39-bilhoes-em-juros-sobre-capital-proprio/",
+  "publicadoEm": "2026-12-16T19:25:34-03:00",
+  "data": "2026-12-16",
+  "id": "2026-12-16-21"
+ },
+ {
+  "titulo": "Ibovespa fecha em alta, dólar estável e juros futuros recuam",
+  "resumo": "Ibovespa subiu 0,70%, aos 163.610 pontos, interrompendo queda de 4 dias; dólar fechou quase estável a R$ 5,776.",
+  "fatos": [
+   "Ibovespa subiu 0,70% e fechou aos 163.610 pontos em 16/12/2026.",
+   "O dólar à vista fechou com leve alta de 0,08%, a R$ 5,776.",
+   "Índice DXY subiu 0,74%, alcançando 106,59 pontos, maior nível desde março de 2025.",
+   "Banco do Brasil (BBAS3) valorizou 2,55% e Bradesco (BBDC3) avançou 2,37%.",
+   "Vale (VALE3) recuou 1,11% mesmo com alta do minério de ferro na China.",
+   "Ações da Tenda (TEND3) subiram 11,93%, a maior alta do Ibovespa no dia.",
+   "Volume financeiro negociado na B3 foi de R$ 24,9 bilhões no pregão.",
+   "Estoque de petróleo dos EUA caiu 2,074 milhões de barris, contrariando expectativas.",
+   "Ataques no Estreito de Ormuz elevaram tensões geopolíticas e preço do petróleo.",
+   "PMI composto dos EUA caiu de 53,7 para 51,3 pontos em dezembro, sinalizando desaceleração econômica."
+  ],
+  "explicacao": [
+   "Nesta quarta-feira (16/12/2026), o Ibovespa fechou em alta de 0,70%, aos 163.610 pontos, depois de quatro sessões consecutivas de queda. O índice oscilou entre 162.382 e 164.439 pontos durante o pregão.",
+   "O avanço foi impulsionado pelo aumento dos preços internacionais do petróleo, melhoria no setor tecnológico nos EUA e alta das ações financeiras no Brasil, como Banco do Brasil e Bradesco. A recuperação refletiu também a melhora do humor em Wall Street.",
+   "Apesar da alta do dólar no exterior, refletida pelo índice DXY em 106,59 pontos (máximo desde março de 2025), a moeda americana terminou praticamente estável no Brasil, cotada a R$ 5,776. Isso ocorreu devido a forças opostas, incluindo o aumento dos rendimentos dos títulos americanos e maior apetite ao risco local.",
+   "Para os próximos dias, a expectativa é de menor liquidez no mercado por conta das festas de fim de ano, o que pode causar maior volatilidade. O mercado aguarda sinais das perspectivas políticas e econômicas para 2027, sem previsão de grandes mudanças imediatas."
+  ],
+  "detalhes": [
+   "O pregão ocorreu em 16 de dezembro de 2026.",
+   "O Ibovespa interrompeu quatro dias seguidos de queda, marcando recuperação.",
+   "O dólar ficou quase estável frente ao real, mas valorizado globalmente.",
+   "Alta de ações financeiras contribuiu para sustentar o índice.",
+   "A escalada das tensões no Oriente Médio impulsionou os preços do petróleo.",
+   "A queda dos estoques de petróleo nos EUA foi inesperada pelos analistas.",
+   "O dólar subiu nos EUA devido à expectativa de aperto monetário do Fed em 2027."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Bruno Perri, economista-chefe da Forum Investimentos",
+    "oque": "Valorização do dólar no Brasil reflete forças opostas de mercado local e externo."
+   },
+   {
+    "quem": "Felipe Miranda, cofundador da Dylan Wealth",
+    "oque": "Mudanças na jornada de trabalho não influenciaram a alta do Ibovespa."
+   },
+   {
+    "quem": "Lucas Xavier, sócio da AW Capital",
+    "oque": "Alta do Ibovespa representa trégua em período de saída de investidores estrangeiros."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "16 de dezembro de 2026",
+    "oque": "Ibovespa fecha em alta e dólar permanece estável."
+   },
+   {
+    "quando": "Semana precedendo 16/12/2026",
+    "oque": "Estoque de petróleo nos EUA caiu 2,074 milhões de barris."
+   },
+   {
+    "quando": "Dezembro de 2026",
+    "oque": "PMI composto dos EUA caiu para 51,3 pontos."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Ibovespa",
+    "significado": "Índice que reúne as ações mais negociadas da bolsa brasileira"
+   },
+   {
+    "termo": "DXY",
+    "significado": "Índice que mede a força do dólar contra moedas estrangeiras"
+   },
+   {
+    "termo": "PMI Composto",
+    "significado": "Indicador que mede a atividade econômica do setor industrial e serviços"
+   }
+  ],
+  "pergunta": "Você acha que a alta do Ibovespa vai se manter nos próximos dias?",
+  "tamanhoTexto": 11948,
+  "numeros": [
+   {
+    "valor": "0,70%",
+    "rotulo": "alta do Ibovespa em 16/12/2026"
+   },
+   {
+    "valor": "163.610",
+    "rotulo": "pontos em que Ibovespa fechou"
+   },
+   {
+    "valor": "0,08%",
+    "rotulo": "variação do dólar frente ao real"
+   },
+   {
+    "valor": "R$ 5,776",
+    "rotulo": "cotação do dólar à vista no fechamento"
+   },
+   {
+    "valor": "106,59",
+    "rotulo": "índice DXY do dólar no exterior"
+   },
+   {
+    "valor": "2,074 milhões",
+    "rotulo": "barris de petróleo retirados dos estoques dos EUA"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "Ibovespa +0,70% a",
+  "porQueImporta": "A alta do Ibovespa e a estabilidade do dólar indicam que o mercado acionário brasileiro tenta se recuperar após quedas consecutivas, influenciado por fatores externos como petróleo e tecnologia. Isso mostra como o ambiente internacional e decisões econômicas globais impactam investimentos locais.",
+  "impactoMercado": "A combinação de alta no mercado acionário, dólar estável e queda nos juros futuros pode influenciar investidores a reavaliar riscos, principalmente em setores financeiros e de commodities, antecipando possíveis movimentos relacionados ao Orçamento brasileiro e decisões do Federal Reserve.",
+  "entenda": "O Ibovespa é o principal índice da bolsa brasileira e reflete o desempenho das ações mais negociadas. Quando o índice sobe, indica que essas ações tiveram valorização. O dólar à vista mostra o preço do dólar em reais para compradores no mercado local. O índice DXY indica a força do dólar nos mercados globais.",
+  "observar": "Acompanhe a votação do Orçamento 2027 no Congresso, decisões de juros do BCE e BoE em 17/12 e os dados de vendas no varejo dos EUA para sinais de impacto no mercado.",
+  "publico": [
+   "Iniciantes",
+   "Day traders",
+   "Investidores"
+  ],
+  "angulo": "A notícia mostra dinâmica dos mercados brasileiros e internacionais, ajudando a entender como petróleo, dólar e juros influenciam ações e investimentos, convidando a conhecer a faculdade para dominar esses temas.",
+  "gancho": "*Ibovespa* em alta e dólar estável",
+  "ideias": [
+   "O que impulsionou a alta do Ibovespa em dezembro?",
+   "Por que o dólar está forte nos EUA e estável no Brasil?",
+   "Como o petróleo afeta a bolsa e o dólar brasileiro?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Bolsa",
+  "icone": "grafico",
+  "fonte": "Valor Econômico; Exame Invest; CNN Brasil",
+  "impacto": "medio",
+  "ordem": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T19:46:39-03:00",
+  "url": "https://valor.globo.com/financas/ao-vivo/2023/06/16/dolar-avanca-e-ibovespa-recua-em-dia-de-correcao-siga-os-mercados.ghtml",
+  "publicadoEm": "2026-12-16T18:46:52-03:00",
+  "data": "2026-12-16",
+  "id": "2026-12-16-22"
+ },
+ {
+  "titulo": "Petróleo sobe mais de 3% com tensão no Oriente Médio e queda de estoques nos EUA",
+  "resumo": "WTI subiu 2,97% a US$ 78,34 e Brent avançou 3,62% a US$ 86,18. Irã e Houthis elevam risco geopolítico no mercado.",
+  "fatos": [
+   "WTI para janeiro valorizou 2,97% e fechou a US$ 78,34 o barril.",
+   "Brent para fevereiro subiu 3,62% e encerrou a US$ 86,18 por barril.",
+   "Irã afirma que medidas para romper bloqueio naval dos EUA já estão em andamento.",
+   "Houthis do Iêmen dispararam mísseis contra a Arábia Saudita, interceptados.",
+   "Estoques de petróleo nos EUA caíram 2,1 milhões de barris na semana até 11 de dezembro.",
+   "Analistas da ANZ avaliam que conflito no Oriente Médio está em equilíbrio instável mas com risco crescente de escalada.",
+   "Opep reduziu projeção de crescimento da demanda global para 2026.",
+   "Compras chinesas de petróleo superaram 12 milhões de barris diários em novembro, próximo do nível pré-guerra.",
+   "Departamento de Energia dos EUA divulgou o dado de estoques nesta quarta-feira."
+  ],
+  "explicacao": [
+   "Nesta quarta-feira (16), o preço do petróleo fechou em alta na Nymex e na ICE, com o WTI para janeiro subindo 2,97% a US$ 78,34 e o Brent para fevereiro avançando 3,62% a US$ 86,18 por barril.",
+   "Esse movimento foi impulsionado pela tensão crescente no Oriente Médio: o Irã declarou que já iniciou medidas para romper o bloqueio naval dos EUA, e os Houthis do Iêmen atacaram com mísseis a Arábia Saudita, que foram interceptados.",
+   "Paralelamente, os estoques de petróleo dos EUA tiveram queda inesperada de 2,1 milhões de barris na semana encerrada em 11 de dezembro, contrariando a previsão que indicava aumento.",
+   "Esses fatores juntos reforçam a pressão de alta sobre o petróleo apesar das previsões de aumento da oferta para 2027, deixando o mercado atento a novos desdobramentos geopolíticos e dados econômicos."
+  ],
+  "detalhes": [
+   "Preço do petróleo subiu durante a sessão desta quarta-feira, com alta maior no Brent em Londres.",
+   "A tensão geopolítica inclui medidas iranianas contra bloqueio naval imposto pelos EUA e ataques dos Houthis apoiados por Teerã.",
+   "A queda inesperada nos estoques americanos surpreendeu analistas que previam alta de 1,2 milhão de barris.",
+   "A região do Estreito de Ormuz apresenta aumento nas ações hostis contra petroleiros, conforme UKMTO.",
+   "O desdobramento desses fatores impacta a percepção de risco regional e pode afetar o fluxo de oferta.",
+   "O mercado também acompanha a recuperação das importações chinesas após queda causada pela guerra.",
+   "O conflito no Oriente Médio influencia significativamente o preço do petróleo, apesar de dados econômicos desafiadores."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Mohsen Rezaei, secretário do Conselho Supremo de Segurança Nacional iraniano",
+    "oque": "Medidas para romper o bloqueio naval dos EUA 'já estão em andamento'."
+   },
+   {
+    "quem": "Analistas da ANZ Research",
+    "oque": "Conflito no Oriente Médio está em equilíbrio instável, mas risco de escalada cresce."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "16 de dezembro",
+    "oque": "Preço do petróleo fecha em alta com tensão no Oriente Médio e dados de estoques."
+   },
+   {
+    "quando": "Semana encerrada em 11 de dezembro",
+    "oque": "Estoques de petróleo nos EUA caem 2,1 milhões de barris."
+   },
+   {
+    "quando": "Final de semana anterior",
+    "oque": "Houthis reivindicam cinco ataques contra a Arábia Saudita."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "WTI",
+    "significado": "West Texas Intermediate, tipo de petróleo negociado nos EUA."
+   },
+   {
+    "termo": "Brent",
+    "significado": "Petróleo de referência extraído no Mar do Norte, negociado em Londres."
+   },
+   {
+    "termo": "Estreito de Ormuz",
+    "significado": "Passagem estratégica para o transporte de petróleo no Oriente Médio."
+   }
+  ],
+  "pergunta": "Como você acha que a tensão no Oriente Médio vai impactar o preço do petróleo?",
+  "tamanhoTexto": 4520,
+  "numeros": [
+   {
+    "valor": "2,97%",
+    "rotulo": "alta do WTI em 16 de dezembro"
+   },
+   {
+    "valor": "78,34",
+    "rotulo": "preço do barril de WTI em US$"
+   },
+   {
+    "valor": "3,62%",
+    "rotulo": "alta do Brent em 16 de dezembro"
+   },
+   {
+    "valor": "86,18",
+    "rotulo": "preço do barril de Brent em US$"
+   },
+   {
+    "valor": "2,1 milhões",
+    "rotulo": "queda nos estoques dos EUA em barris"
+   },
+   {
+    "valor": "12 milhões",
+    "rotulo": "compras diárias de petróleo da China em barris"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "3,62% alta do",
+  "porQueImporta": "Essa elevação do petróleo reflete riscos geopolíticos que afetam a oferta global e podem influenciar a volatilidade dos preços. Para investidores, entender esses fatores é chave para avaliar impactos em setores como energia e economia mundial.",
+  "impactoMercado": "A pressão sobre o petróleo pode influenciar ações de empresas do setor, contratos futuros e indicadores ligados à energia. O nível dos estoques e a instabilidade no Oriente Médio também podem alterar o apetite por risco e a dinâmica do dólar.",
+  "entenda": "O preço do petróleo é sensível a tensões internacionais e dados de estoques, pois refletem oferta e demanda. Bloqueios navais podem restringir exportações, enquanto ataques na região aumentam o risco geopolítico, elevando preços no mercado futuro.",
+  "observar": "Fique atento às próximas atualizações sobre negociações no Oriente Médio, dados do Departamento de Energia dos EUA e decisões da Opep que podem alterar a oferta e demanda em curto prazo.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders"
+  ],
+  "angulo": "Esta notícia ajuda a entender como eventos internacionais e dados econômicos influenciam os preços do petróleo, fundamental para quem quer aprender a interpretar o mercado e suas variáveis.",
+  "gancho": "*Petróleo* dispara com *tensão* no Oriente Médio",
+  "ideias": [
+   "Como a tensão no Oriente Médio influencia o preço do petróleo?",
+   "Por que a queda dos estoques nos EUA faz o petróleo subir?",
+   "Entenda o impacto dos ataques dos Houthis no mercado global de petróleo"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "categoria": "Commodities",
+  "icone": "foguete",
+  "fonte": "BP Money",
+  "impacto": "medio",
+  "ordem": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T19:46:39-03:00",
+  "url": "https://bpmoney.com.br/mercado/commodities/petroleo-fecha-em-alta-tensoes-oriente-medio/",
+  "publicadoEm": "2026-12-16T18:30:00-03:00",
+  "data": "2026-12-16",
+  "id": "2026-12-16-23"
+ },
+ {
+  "titulo": "Petróleo sobe 3% após queda de estoques e ataques no Golfo Pérsico",
+  "resumo": "Os futuros do petróleo Brent e WTI subiram cerca de 3% com redução de estoques dos EUA e ataques a quatro petroleiros no Estreito de Ormuz.",
+  "fatos": [
+   "Contratos do Brent fecharam a US$86,18, alta de US$3,01 (3,62%)",
+   "WTI fechou a US$78,34, alta de US$2,26 (2,97%)",
+   "Quatro petroleiros pegaram fogo no Estreito de Ormuz após explosões",
+   "Dois petroleiros atingidos por drones perto do porto de Basra, Iraque",
+   "Estoque de petróleo dos EUA caiu 2,1 milhões de barris na semana até 11/12",
+   "Estoque esperado pelos analistas era aumento de 860 mil barris",
+   "Estoque de gasolina nos EUA subiu acima do esperado",
+   "Estoque de refinados ficou abaixo das previsões",
+   "Líder da maioria no Senado dos EUA disse não haver caminho para acordo contra Irã"
+  ],
+  "explicacao": [
+   "Nesta quarta-feira (16/12), os contratos futuros de petróleo Brent fecharam em US$86,18 o barril, alta de 3,62%, e o WTI a US$78,34, aumento de 2,97%. Foi o maior ganho diário desde novembro e dezembro, respectivamente.",
+   "O movimento de alta foi impulsionado por uma queda inesperada de 2,1 milhões de barris nos estoques de petróleo dos EUA, divulgada pela Administração de Informações sobre Energia (AIE), e por ataques recentes a petroleiros no Golfo Pérsico.",
+   "Quatro petroleiros pegaram fogo no Estreito de Ormuz após explosões, e outras embarcações foram atingidas por projéteis e drones, gerando preocupações sobre a segurança na principal rota de transporte de petróleo mundial.",
+   "Apesar dos fatores de oferta limitando a alta, os eventos indicam riscos geopolíticos relevantes, que podem manter o mercado atento à volatilidade nos preços e à dinâmica da oferta e demanda nos próximos dias."
+  ],
+  "detalhes": [
+   "Data da alta do petróleo: 16 de dezembro de 2026",
+   "Local dos ataques: Estreito de Ormuz e porto de Basra (Iraque)",
+   "Petroleiros sofreram explosões e incêndios, afetando operações",
+   "Comunicação oficial dos ataques foi da Guarda Revolucionária do Irã",
+   "Dados de estoques divulgados pela Administração de Informações sobre Energia dos EUA",
+   "Reuters não confirmou imediatamente as informações sobre os ataques",
+   "Previsão dos analistas divergiu do resultado real dos estoques dos EUA"
+  ],
+  "declaracoes": [
+   {
+    "quem": "Guarda Revolucionária do Irã",
+    "oque": "Informou sobre explosões em quatro petroleiros no Estreito de Ormuz"
+   },
+   {
+    "quem": "John Thune, líder da maioria no Senado dos EUA",
+    "oque": "Disse que não há caminho para acordo bipartidário contra Irã na política de defesa"
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "16 de dezembro de 2026",
+    "oque": "Alta de 3% no petróleo após ataques e queda nos estoques dos EUA"
+   },
+   {
+    "quando": "Semana encerrada em 11 de dezembro",
+    "oque": "Queda de 2,1 milhões de barris nos estoques americanos de petróleo"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Contratos Futuros",
+    "significado": "Acordos para comprar ou vender ativos em data futura a preço definido"
+   },
+   {
+    "termo": "Estoque de Petróleo",
+    "significado": "Quantidade de petróleo armazenada para uso ou venda futura"
+   },
+   {
+    "termo": "WTI",
+    "significado": "West Texas Intermediate, referência de preço do petróleo dos EUA"
+   }
+  ],
+  "pergunta": "Como você acha que os ataques no Golfo Pérsico influenciam o preço do petróleo?",
+  "tamanhoTexto": 3096,
+  "numeros": [
+   {
+    "valor": "3%",
+    "rotulo": "alta dos contratos futuros do petróleo"
+   },
+   {
+    "valor": "2,1 milhões de barris",
+    "rotulo": "queda nos estoques de petróleo dos EUA"
+   },
+   {
+    "valor": "US$86,18",
+    "rotulo": "preço do barril Brent ao fechamento"
+   },
+   {
+    "valor": "US$78,34",
+    "rotulo": "preço do barril WTI ao fechamento"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "3% de alta",
+  "porQueImporta": "A alta no petróleo impacta diversos setores da economia global e influencia custos e preços em vários mercados. Para quem investe, a reação dos preços às notícias de estoques e tensões geopolíticas sinaliza potenciais movimentos de volatilidade no mercado de commodities.",
+  "impactoMercado": "Setores ligados à energia podem registrar maior volatilidade, assim como as ações de empresas petrolíferas e os contratos futuros de petróleo. O cenário de risco no Golfo Pérsico pode alterar custos de transporte e afetar preços internacionais do petróleo.",
+  "entenda": "O preço do petróleo é influenciado por oferta, demanda e fatos geopolíticos. Estoques nos EUA indicam reservas disponíveis, e ataques a navios em rotas estratégicas elevam o risco na distribuição, afetando os contratos futuros que investidores acompanham para decidir negociações.",
+  "observar": "Fique de olho nos próximos relatórios de estoques divulgados pela AIE e nas declarações oficiais sobre a situação no Golfo Pérsico para avaliar eventuais impactos no mercado.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders"
+  ],
+  "angulo": "A notícia mostra como eventos geopolíticos e dados de estoque afetam diretamente os preços do petróleo, tornando essencial entender o mercado para quem quer operar e se aprofundar na faculdade de mercado financeiro.",
+  "gancho": "*Petróleo* em alta após *ataques*",
+  "ideias": [
+   "Como ataques no Golfo Pérsico mexem com o preço do petróleo",
+   "Entenda por que os estoques dos EUA influenciam o mercado de petróleo",
+   "Alta de 3% no petróleo: o que isso significa para investidores"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "categoria": "Commodities",
+  "icone": "foguete",
+  "fonte": "InfoMoney",
+  "impacto": "medio",
+  "ordem": 7,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T19:46:39-03:00",
+  "url": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-16122026/",
+  "publicadoEm": "2026-12-16T18:37:23-03:00",
+  "data": "2026-12-16",
+  "id": "2026-12-16-24"
+ },
+ {
   "titulo": "Inditex supera LVMH e vira maior empresa de moda da Europa",
   "resumo": "A Inditex, dona da Zara, alcançou 180,1 bilhões de euros, ultrapassando a LVMH avaliada em 178,8 bilhões de euros, tornando-se a empresa de moda mais valiosa da Europa em 2026.",
   "fatos": [
@@ -3491,53 +4002,53 @@
  {
   "tipo": "sinal",
   "slug": "what-price-will-ethereum-hit-in-december-2026",
-  "titulo": "Mercado vê 67,5% de chance de Ethereum abaixo de 1,300 em dezembro",
-  "resumo": "A probabilidade é precificada por apostadores, não uma previsão oficial.",
+  "titulo": "Mercado de previsões vê 83.5% de chance de Ethereum acima de $1,400",
+  "resumo": "Essa estimativa é baseada em apostas e não deve ser considerada uma previsão oficial.",
   "probs": [
    {
-    "opcao": "Abaixo de 1,300",
-    "prob": 67.5
+    "opcao": "↑ 1,400",
+    "prob": 83.5
    },
    {
-    "opcao": "Acima de 1,500",
-    "prob": 58.6
+    "opcao": "↓ 1,300",
+    "prob": 78.9
    },
    {
-    "opcao": "Abaixo de 1,200",
-    "prob": 36.0
+    "opcao": "↑ 1,500",
+    "prob": 46.4
    },
    {
-    "opcao": "Acima de 1,600",
-    "prob": 28.0
+    "opcao": "↓ 1,200",
+    "prob": 44.5
    }
   ],
   "prazo": "2027-01-01",
-  "volume24h": "US$ 194 mil",
+  "volume24h": "US$ 104 mil",
   "fatos": [
-   "Abaixo de 1,300: 67,5%",
-   "Acima de 1,500: 58,6%",
-   "Abaixo de 1,200: 36,0%",
-   "Acima de 1,600: 28,0%"
+   "↑ 1,400: 83,5%",
+   "↓ 1,300: 78,9%",
+   "↑ 1,500: 46,4%",
+   "↓ 1,200: 44,5%"
   ],
   "numeros": [
    {
-    "valor": "67,5%",
-    "rotulo": "Abaixo de 1,300"
+    "valor": "83,5%",
+    "rotulo": "↑ 1,400"
    },
    {
-    "valor": "58,6%",
-    "rotulo": "Acima de 1,500"
+    "valor": "78,9%",
+    "rotulo": "↓ 1,300"
    },
    {
-    "valor": "36,0%",
-    "rotulo": "Abaixo de 1,200"
+    "valor": "46,4%",
+    "rotulo": "↑ 1,500"
    },
    {
-    "valor": "28,0%",
-    "rotulo": "Acima de 1,600"
+    "valor": "44,5%",
+    "rotulo": "↓ 1,200"
    }
   ],
-  "destaque": "67,5%",
+  "destaque": "83,5%",
   "gancho": "*Expectativa de valor* do Ethereum",
   "entenda": "As flutuações de Ethereum estão ligadas a tendências de mercado e a adoção da criptomoeda pelas empresas.",
   "categoria": "Previsões",
@@ -3550,8 +4061,9 @@
   "horaEstimada": true,
   "coletadoEm": "2026-12-15T09:12:51-03:00",
   "data": "2026-12-15",
-  "status": "nova",
-  "id": "2026-12-15-p3"
+  "status": "atualizada",
+  "id": "2026-12-15-p3",
+  "atualizadoEm": "2026-12-16T19:46:39-03:00"
  },
  {
   "titulo": "Santander prevê recessão técnica e prioriza renda fixa para 2027",
