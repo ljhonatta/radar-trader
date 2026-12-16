@@ -1,16 +1,16 @@
 {
  "coleta": {
-  "ultimaColeta": "2026-12-16T04:28:53-03:00",
-  "novas": 8,
-  "atualizadas": 0,
+  "ultimaColeta": "2026-12-16T06:37:13-03:00",
+  "novas": 6,
+  "atualizadas": 1,
   "status": "ok",
-  "mensagem": "8 nova(s): marco legal das infraestruturas; Ibovespa cai a mínimo desde janeiro; Mineração e Investimento em alta.",
+  "mensagem": "6 nova(s) e 1 atualizada(s): Fim da escala 6×1; Jornada reduzida: fim da escala 6x1; Petróleo sobe com estoques e tensões.",
   "falhas": [
-   "Sem cotação confiável: Dólar comercial, Euro, S&P 500, Nasdaq 100, Petróleo Brent, Ouro",
-   "Google Notícias 'dólar hoje real' (HTTPError)"
+   "Sem cotação confiável: Ibovespa, Dólar comercial, Euro, S&P 500, Nasdaq 100, Petróleo Brent, Ouro"
   ],
   "manual": false,
   "historico": [
+   "2026-12-16T06:37:13-03:00",
    "2026-12-16T04:28:53-03:00",
    "2026-12-16T01:33:18-03:00",
    "2026-12-15T12:42:55-03:00",
@@ -21,26 +21,19 @@
    "2026-12-13T22:22:09-03:00",
    "2026-12-13T06:17:18-03:00",
    "2026-12-13T03:04:50-03:00",
-   "2026-12-12T22:36:04-03:00",
-   "2026-12-12T08:29:50-03:00"
+   "2026-12-12T22:36:04-03:00"
   ],
   "modelo": "gpt-4o-mini",
   "modeloEscrita": "gpt-4.1-mini",
-  "textosCompletos": 7
+  "textosCompletos": 5
  },
  "placar": {
   "itens": [
    {
-    "k": "IBOV",
-    "nome": "Ibovespa",
-    "v": "162.466",
-    "var": "-0,66%"
-   },
-   {
     "k": "BTC",
     "nome": "Bitcoin",
-    "v": "US$ 44,2 mil",
-    "var": "+0,25%"
+    "v": "US$ 43,8 mil",
+    "var": "-1,95%"
    },
    {
     "k": "SELIC",
@@ -56,13 +49,13 @@
    }
   ],
   "obs": "Último fechamento",
-  "hora": "qua 4h",
+  "hora": "qua 6h",
   "data": "2026-12-16",
-  "atualizadoEm": "2026-12-16T04:28:53-03:00",
-  "ibov": "162.466",
-  "ibovVar": "-0,66%",
+  "atualizadoEm": "2026-12-16T06:37:13-03:00",
+  "ibov": "",
+  "ibovVar": "",
   "dolar": "",
   "dolarVar": "",
-  "btc": "US$ 44,2 mil"
+  "btc": "US$ 43,8 mil"
  }
 }

@@ -1,5 +1,703 @@
 [
  {
+  "titulo": "Fim da escala 6x1 começa dia 16 e impacta ações de varejo e saúde",
+  "resumo": "STF confirma início da escala 5x2 em 16/12, reduzindo jornada de 44 para 42 horas. Setores como varejo, saúde, educação e construção enfrentam aumento de custos e mudanças operacionais.",
+  "fatos": [
+   "STF formou maioria para início da escala 5x2 em 16/12/2026.",
+   "Jornada semanal reduzida de 44 para 42 horas a partir de 16/12/2026.",
+   "Nova redução para 40 horas semanais prevista para 16/12/2027.",
+   "Varejo pode ter redução de até 1 ponto percentual na margem e até 10% no EBITDA.",
+   "XP estima queda de 18% no lucro líquido médio das varejistas sem repasse de custos.",
+   "BTG projeta impacto alto em Magazine Luiza (MGLU3) e Lojas Renner (LREN3).",
+   "Saúde terá impacto no EBITDA entre 0,5% e 4,6%; Rede D’Or com mais flexibilidade, Hapvida mais exposta.",
+   "Construção pode demandar até 288 mil trabalhadores adicionais a partir de 2027, diz CBIC.",
+   "Indústria pode ter aumento de 5% nos custos de mão de obra, WEG entre as menos expostas.",
+   "Redução da jornada não pode cortar salários, mas aumenta custo da hora extra."
+  ],
+  "explicacao": [
+   "A partir de 16 de dezembro de 2026, o modelo de trabalho 6x1 será substituído pelo 5x2, com jornada máxima semanal passando de 44 para 42 horas, conforme decisão do STF em 15 de dezembro. A mudança integra uma transição gradual até 2027, quando a jornada final será de 40 horas semanais.",
+   "Essa reforma visa garantir dois dias de descanso remunerados para os trabalhadores, sem reduzir seus salários. Contudo, aumenta o custo por hora trabalhada, tornando horas extras mais caras e pressionando margens empresariais, especialmente em segmentos com alto uso de mão de obra e funcionamento aos finais de semana.",
+   "O mercado financeiro acompanha os impactos principalmente no varejo, saúde, educação, construção e indústria. Empresas como Magazine Luiza e Lojas Renner no varejo, e Hapvida e Rede D’Or na saúde, estão entre as mais afetadas devido às necessidades de contratações e reorganização de escalas.",
+   "Os próximos passos envolvem adaptação das companhias, que podem buscar ganho de eficiência, reajustes nos preços ou negociações contratuais para mitigar os impactos no lucro e EBITDA. Seguimentos específicos, como educação, enfrentam incertezas legais sobre remuneração de professores horistas."
+  ],
+  "detalhes": [
+   "Mudança atinge quase 15 milhões de trabalhadores que passavam do modelo 6×1 para 5×2.",
+   "A carga diária passará a ser 8h24min até dezembro de 2027, depois 8 horas diárias.",
+   "Dois dias de descanso remunerados por semana não precisam ser consecutivos nem aos fins de semana.",
+   "Redução da jornada aumenta custo da hora extra, pois divide o salário pelas horas trabalhadas reduzidas.",
+   "Mudança legislativa foi aprovada via emenda constitucional e confirmada pelo STF.",
+   "Segmentos com funcionamento 6 ou 7 dias por semana têm maior sensibilidade ao aumento dos custos.",
+   "Empresas buscam alternativas para mitigar custos, como cortar horário de lojas e otimizar escalas."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Fábio Murad, consultor da Wiser Asset",
+    "oque": "Estima que entre 35% e 45% do custo adicional será repassado aos preços em 2027, pressionando inflação em 0,12 ponto percentual."
+   },
+   {
+    "quem": "Advogada Silvia Rebello Monteiro",
+    "oque": "Destaca que empresas terão o desafio de reorganizar escalas e absorver aumento do custo das horas extras."
+   },
+   {
+    "quem": "Analistas do Bradesco BBI",
+    "oque": "Consideram mais administráveis os impactos para empresas como RD Saúde, sem pressão relevante nas margens em 2027."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "15/12/2026",
+    "oque": "STF forma maioria para iniciar escala 5x2 em 16/12."
+   },
+   {
+    "quando": "16/12/2026",
+    "oque": "Início da transição para jornada semanal de 42 horas e modelo 5x2."
+   },
+   {
+    "quando": "16/12/2027",
+    "oque": "Nova redução da jornada máxima para 40 horas semanais prevista."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Escala 6x1",
+    "significado": "Modelo em que se trabalha seis dias e descansa um dia por semana"
+   },
+   {
+    "termo": "Escala 5x2",
+    "significado": "Modelo que prevê cinco dias de trabalho e dois dias de descanso por semana"
+   },
+   {
+    "termo": "EBITDA",
+    "significado": "Lucro antes de juros, impostos, depreciação e amortização"
+   }
+  ],
+  "pergunta": "Como você acha que o fim da escala 6x1 vai impactar setores diversos da economia?",
+  "tamanhoTexto": 20026,
+  "numeros": [
+   {
+    "valor": "42",
+    "rotulo": "nova jornada semanal de horas a partir de 16/12/2026"
+   },
+   {
+    "valor": "40",
+    "rotulo": "jornada final semanal prevista para dezembro de 2027"
+   },
+   {
+    "valor": "1",
+    "rotulo": "ponto percentual estimado de redução na margem do varejo"
+   },
+   {
+    "valor": "10%",
+    "rotulo": "queda estimada no EBITDA do varejo sem repasse de custos"
+   },
+   {
+    "valor": "288 mil",
+    "rotulo": "trabalhadores adicionais demandados na construção a partir de 2027"
+   },
+   {
+    "valor": "0,12",
+    "rotulo": "ponto percentual de pressão na inflação em 2027 devido ao repasse de custos"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "redução para 42",
+  "porQueImporta": "A redução da jornada altera diretamente os custos operacionais das empresas, impactando seus lucros e estratégias. Para investidores e operadores, compreender os setores mais afetados e como as companhias vão reagir é crucial para avaliar riscos e oportunidades na Bolsa, especialmente no varejo, saúde e serviços.",
+  "impactoMercado": "A mudança deve pressionar margens especialmente de varejistas que operam aos sábados e domingos, além de aumentar custos no setor de saúde e construção. Isso pode influenciar as avaliações das empresas (EBITDA, lucro líquido) e a percepção do mercado sobre sua capacidade de repassar aumentos para preços ou melhorar produtividade.",
+  "entenda": "A escala 6x1 é um modelo onde o trabalhador exerce seis dias de trabalho seguidos por um de descanso. A mudança para 5x2 implica cinco dias trabalhados e dois dias consecutivos ou alternados de descanso semanal, resultando em redução da carga horária semanal e aumento do valor das horas extras, pois o salário permanece o mesmo dividido por menos horas.",
+  "observar": "Acompanhe novos estudos e comunicados dos bancos e corretoras até dezembro de 2027, avaliações trimestrais de empresas para que adaptem seus custos, e possíveis ações sindicais que impactem a remuneração de professores horistas.",
+  "publico": [
+   "Iniciantes",
+   "Day traders",
+   "Investidores",
+   "Empresários",
+   "CLT",
+   "Aposentados"
+  ],
+  "angulo": "Essa notícia permite entender como alterações trabalhistas afetam custos, margens e decisões estratégicas das empresas, um aprendizado essencial para quem quer operar com fundamentos e entender o comportamento do mercado de ações.",
+  "gancho": "*Fim* da escala 6×1",
+  "ideias": [
+   "Qual o impacto do fim da escala 6x1 no varejo?",
+   "Como a redução de jornada influencia o custo da hora extra",
+   "Setores que mais sofrem com a transição para escala 5x2"
+  ],
+  "formatos": [
+   "Carrossel"
+  ],
+  "categoria": "Empresas",
+  "icone": "seta",
+  "fonte": "InfoMoney; G1 Economia; G1 Economia",
+  "impacto": "alto",
+  "ordem": 1,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T06:37:13-03:00",
+  "url": "https://www.infomoney.com.br/mercados/fim-da-6x1-quais-acoes-da-bolsa-sao-mais-afetadas-por-inicio-do-modelo-5x2/",
+  "publicadoEm": "2026-12-16T05:00:00-03:00",
+  "data": "2026-12-16",
+  "id": "2026-12-16-10"
+ },
+ {
+  "titulo": "Fim da escala 6x1 começa com jornada de 42 horas e impacto econômico",
+  "resumo": "Nova jornada reduz carga de 44 para 42 horas semanais sem cortar salários, começa em 16/12. Empresas preveem custos maiores, preço mais alto e ajustes nos horários.",
+  "fatos": [
+   "Escala 5x2 começa em 16 de dezembro de 2026.",
+   "Jornada semanal cai de 44 para 42 horas inicialmente.",
+   "Dois dias de descanso remunerados garantidos, não necessariamente consecutivos.",
+   "Redução salarial é proibida segundo a Emenda Constitucional 141.",
+   "STF manteve data prevista, rejeitando pedido de adiamento.",
+   "Cerca de 80% das empresas esperam aumento de custos com a folha.",
+   "62,2% das empresas pretendem repassar custos aumentando preços.",
+   "Havan contratou entre 2 a 3 mil funcionários para adaptação.",
+   "C&A e Marisa anteciparam a adoção da jornada 5x2 antes do prazo.",
+   "A segunda etapa, com jornada de 40 horas semanais, começa em dezembro de 2027."
+  ],
+  "explicacao": [
+   "A transição da escala 6x1 para a 5x2 inicia em dezembro de 2026, reduzindo a jornada semanal máxima de 44 para 42 horas. A Emenda Constitucional 141 prevê a etapa inicial em 16 de dezembro e a final, com 40 horas, para dezembro de 2027.",
+   "A mudança estipula dois dias de descanso remunerado por semana, que não precisam ser necessariamente consecutivos ou aos finais de semana. O salário permanece o mesmo, o que eleva o custo da hora trabalhada e impacta a folha salarial das empresas.",
+   "Empresas e entidades do setor produtivo reclamaram da pouca antecedência para adaptação, especialmente no comércio em alta demanda. O STF negou pedidos para adiamento. Pesquisa do Banco Central mostra que 80% das empresas já esperam aumento nos custos e 62,2% planejam repasse de preços.",
+   "Para se adequar, empresas como a Havan já contrataram milhares de funcionários, enquanto outras anteciparam a escala 5x2. A implantação trará mudanças em horários, folgas, operação e custos para o mercado e trabalhadores até a conclusão da fase final em 2027."
+  ],
+  "detalhes": [
+   "A mudança afeta contratos sob a CLT nos setores urbano e rural, incluindo empregados domésticos.",
+   "Servidor público estatutário não está sujeito à nova jornada, mantendo regimens próprios.",
+   "Distribuição das 42 horas pode ser cinco dias de até 8 horas e 24 minutos sem horas extras no período de transição.",
+   "O divisor para cálculo de horas extras muda de 220 para 210 na primeira etapa.",
+   "Empresas tinham 60 dias entre promulgação e início da transição, prazo considerado curto por entidades.",
+   "Empresas como Bistek estudam reduzir horários de atendimento para conter custos.",
+   "Folgas podem ser distribuídas em dias alternados desde que respeitados os dois dias remunerados."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Ministro Flávio Dino, relator no STF",
+    "oque": "Votou contra adiamento da implementação da nova jornada, destacando cumprimento do prazo."
+   },
+   {
+    "quem": "Walter Ghislandi, diretor comercial do Bistek",
+    "oque": "Considera redução do horário de atendimento e fechamento parcial de lojas nas tardes de domingo."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "16 de dezembro de 2026",
+    "oque": "Início da redução da jornada para 42 horas semanais e implantação da escala 5x2."
+   },
+   {
+    "quando": "Dezembro de 2027",
+    "oque": "Jornada máxima será reduzida para 40 horas semanais."
+   },
+   {
+    "quando": "9 a 27 de novembro de",
+    "oque": "Pesquisa do Banco Central coleta dados sobre impacto previsto da nova jornada."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Escala 6x1",
+    "significado": "Sistema de trabalho com seis dias seguidos e um de descanso."
+   },
+   {
+    "termo": "Escala 5x2",
+    "significado": "Jornada de cinco dias de trabalho e dois dias de descanso remunerado."
+   },
+   {
+    "termo": "Emenda Constitucional 141",
+    "significado": "Norma que altera a jornada de trabalho, reduzindo horas semanais."
+   }
+  ],
+  "pergunta": "Como você acha que a redução da jornada vai impactar seu dia a dia de trabalho?",
+  "tamanhoTexto": 21093,
+  "numeros": [
+   {
+    "valor": "44",
+    "rotulo": "Jornada semanal máxima antiga em horas"
+   },
+   {
+    "valor": "42",
+    "rotulo": "Nova jornada semanal em horas a partir de 16/12/2026"
+   },
+   {
+    "valor": "40",
+    "rotulo": "Jornada semanal prevista para dezembro de 2027"
+   },
+   {
+    "valor": "2",
+    "rotulo": "Dias de descanso remunerado por semana garantidos"
+   },
+   {
+    "valor": "80%",
+    "rotulo": "Percentual de empresas que esperam aumento de custos com folha"
+   },
+   {
+    "valor": "62,2%",
+    "rotulo": "Empresas que planejam aumentar preços de produtos e serviços"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "Divisor para cálculo da hora extra",
+    "antes": "220 horas",
+    "depois": "210 horas"
+   }
+  ],
+  "destaque": "42 horas semanais",
+  "porQueImporta": "A mudança na jornada impacta diretamente os custos com mão de obra das empresas e o dia a dia dos milhões de trabalhadores no Brasil, influenciando salários, organização do trabalho e preços ao consumidor.",
+  "impactoMercado": "Setores como comércio e serviços correm para reorganizar escalas e possam repassar custos ao preço final. Empresas vão ajustar contratações, horários de funcionamento e folgas, gerando efeitos em vendas, produção e despesas operacionais.",
+  "entenda": "A escala 6x1 significa trabalhar seis dias e descansar um; a escala 5x2 é cinco dias trabalhados e dois de folga. A redução da jornada semanal de 44 para 42 horas e depois para 40 traz mais descanso remunerado ao trabalhador, mas pode elevar o custo da hora trabalhada para as empresas.",
+  "observar": "Acompanhe negociações coletivas, prazos para adaptação das empresas e possíveis alterações no funcionamento do comércio e setores produtivos durante a transição até dezembro de 2027.",
+  "publico": [
+   "Iniciantes",
+   "Day traders",
+   "Investidores",
+   "Empresários",
+   "CLT",
+   "Aposentados"
+  ],
+  "angulo": "A notícia mostra a importância de entender mudanças trabalhistas e seus impactos econômicos para quem opera no mercado financeiro, esclarecendo fundamentos para avaliar riscos e oportunidades.",
+  "gancho": "*Jornada* reduzida: fim da escala 6x1",
+  "ideias": [
+   "O que muda com a escala 5x2: direitos e deveres",
+   "Como a redução da jornada impacta custos e preços no comércio",
+   "Entenda as etapas da transição da jornada para 40 horas semanais"
+  ],
+  "formatos": [
+   "Carrossel"
+  ],
+  "categoria": "Comportamento do investidor",
+  "icone": "relogio",
+  "fonte": "Exame; InvestNews; G1 Economia",
+  "impacto": "alto",
+  "ordem": 2,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T06:37:13-03:00",
+  "url": "https://exame.com/brasil/fim-da-escala-6x1-comeca-nesta-quarta-feira-veja-o-que-muda-e-os-impactos-na-economia/",
+  "publicadoEm": "2026-12-16T02:00:21-03:00",
+  "data": "2026-12-16",
+  "id": "2026-12-16-11"
+ },
+ {
+  "titulo": "Petróleo sobe com queda de estoques nos EUA e tensão no Oriente Médio",
+  "resumo": "Na quarta (16), o petróleo Brent avançou 0,64%, a US$83,70/barrel, impulsionado por redução inesperada nos estoques americanos e ataques no Oriente Médio. Apesar dos riscos, preocupações com demanda fraca limitaram os ganhos.",
+  "fatos": [
+   "16 de dezembro: Petróleo Brent subiu 0,64% para US$ 83,70 por barril.",
+   "WTI avançou 0,50%, cotado a US$ 76,46 por barril no mesmo dia.",
+   "Estoque de petróleo bruto nos EUA caiu 1,43 milhão de barris na semana até 11 de dezembro.",
+   "Ataque com drone atingiu petroleiro no porto de Basra, Iraque.",
+   "Estoques de gasolina nos EUA aumentaram 495 mil barris na semana.",
+   "Estoques de destilados nos EUA subiram 255 mil barris.",
+   "Brent caiu cerca de 2% na terça-feira, atingindo mínimas em quatro meses.",
+   "China teve queda no processamento de petróleo nas refinarias em novembro.",
+   "Ataques na Ucrânia continuam afetando infraestrutura energética russa."
+  ],
+  "explicacao": [
+   "Os preços do petróleo recuperaram nesta quarta-feira, 16 de dezembro, após caírem a níveis mínimos em quatro meses. O Brent subiu 0,64% e o WTI 0,50%, ambos pressionados na véspera por fortalecimento do dólar e expectativas de oferta em excesso.",
+   "A alta foi influenciada por um recuo inesperado nos estoques de petróleo bruto nos EUA, reduzidos em 1,43 milhão de barris na semana até 11 de dezembro, segundo o Instituto Americano do Petróleo. Além disso, houve um ataque com drone a um petroleiro no porto de Basra, Iraque, impactando o fornecimento regional.",
+   "Entretanto, as preocupações com um enfraquecimento da demanda global e o aumento dos estoques de gasolina e destilados limitaram a força da recuperação. Dados da China indicam queda no processamento em refinarias, reforçando a perspectiva de baixa demanda da segunda maior economia.",
+   "Os analistas destacam que, apesar dos riscos geopolíticos na região do Oriente Médio e Ucrânia, o potencial de recuperação dos preços é restringido pela oferta abundante. O mercado deverá acompanhar a evolução desses fatores nas próximas semanas."
+  ],
+  "detalhes": [
+   "Os dados dos estoques vêm do Instituto Americano do Petróleo (API).",
+   "Ataque no petroleiro ocorreu enquanto na região de Basra, importante porto petrolífero do Iraque.",
+   "Analistas do ANZ comentam que ataques recentes podem comprometer recuperação da oferta.",
+   "O fortalecimento do dólar pressionou as cotações na sessão anterior.",
+   "China aumentou importações de petróleo, mas diminuiu processamento interno em refinarias.",
+   "ANZ e ING alertam que oferta disponível limita potencial de alta sustentável no preço.",
+   "A Ucrânia intensificou ataques na infraestrutura russa, elevando o risco para oferta."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Analistas do ANZ",
+    "oque": "Ataques na região reduzem fluxos de exportação e ameaçam recuperação do fornecimento."
+   },
+   {
+    "quem": "Analistas do ING",
+    "oque": "Oferta ampla limita potencial para recuperação sustentada dos preços."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "11 de dezembro",
+    "oque": "Queda de 1,43 milhão de barris nos estoques de petróleo nos EUA."
+   },
+   {
+    "quando": "15 de dezembro",
+    "oque": "Petroleiro foi atacado por drone perto do porto de Basra, Iraque."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Brent",
+    "significado": "Tipo de petróleo referência no mercado internacional."
+   },
+   {
+    "termo": "WTI",
+    "significado": "West Texas Intermediate, referência do petróleo dos EUA."
+   },
+   {
+    "termo": "Estoques de petróleo",
+    "significado": "Volume de petróleo armazenado disponível para venda."
+   }
+  ],
+  "pergunta": "Como você acha que eventos geopolíticos impactam seus investimentos em energia?",
+  "tamanhoTexto": 12253,
+  "numeros": [
+   {
+    "valor": "83,70",
+    "rotulo": "Preço do petróleo Brent em US$ por barril em 16/12"
+   },
+   {
+    "valor": "76,46",
+    "rotulo": "Preço do petróleo WTI em US$ por barril em 16/12"
+   },
+   {
+    "valor": "-1,43 milhão",
+    "rotulo": "Redução dos estoques de petróleo bruto nos EUA (barris)"
+   },
+   {
+    "valor": "0,64%",
+    "rotulo": "Alta percentual do Brent em 16/12"
+   },
+   {
+    "valor": "0,50%",
+    "rotulo": "Alta percentual do WTI em 16/12"
+   },
+   {
+    "valor": "495 mil",
+    "rotulo": "Aumento nos estoques de gasolina nos EUA (barris)"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "US$ 83,70 por",
+  "porQueImporta": "Essa notícia é relevante para quem opera ou investe no mercado de petróleo pois mostra como dados de estoques e eventos geopolíticos podem afetar preços. A volatilidade reflete riscos de oferta e demanda, impactando contratos futuros e decisões estratégicas dos investidores.",
+  "impactoMercado": "Com a recuperação dos preços do petróleo, setores ligados à energia podem sentir maior movimento. No entanto, o mercado permanece sensível às oscilações da oferta global e expectativas de demanda, evidenciando a importância do monitoramento constante para gestão de riscos.",
+  "entenda": "O preço do petróleo é influenciado pelo equilíbrio entre oferta e demanda. Estoques menores indicam menor oferta imediata, tendendo a pressionar preços para cima. Ataques em regiões produtoras geram incertezas de fornecimento. Já a alta do dólar pode desvalorizar commodities em moeda local, freando ganhos.",
+  "observar": "Acompanhe os próximos dados oficiais de estoques nos EUA, evolução dos ataques no Oriente Médio e relatórios de demanda da China para entender o futuro do petróleo.",
+  "publico": [
+   "Iniciantes",
+   "Day traders",
+   "Investidores",
+   "Empresários"
+  ],
+  "angulo": "A notícia mostra o impacto real de fatores geopolíticos e estoques nos preços do petróleo, tornando o aprendizado do mercado financeiro essencial para entender e reagir a essas variações.",
+  "gancho": "*Petróleo* sobe com estoques e *tensões*",
+  "ideias": [
+   "Entenda por que os estoques dos EUA afetam o preço do petróleo",
+   "Como ataques no Oriente Médio mexem com a cotação do petróleo",
+   "Por que a demanda chinesa limita alta do petróleo em 2026"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "categoria": "Commodities",
+  "icone": "foguete",
+  "fonte": "Money Times; CNN Brasil; CNN Brasil",
+  "impacto": "alto",
+  "ordem": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T06:37:13-03:00",
+  "url": "https://www.moneytimes.com.br/petroleo-sobe-com-queda-dos-estoques-nos-eua-e-tensoes-no-transporte-maritimo-fets/",
+  "publicadoEm": "2026-12-16T04:46:08-03:00",
+  "data": "2026-12-16",
+  "id": "2026-12-16-12"
+ },
+ {
+  "titulo": "PMI da zona do euro desacelera em dezembro, mas segue em expansão",
+  "resumo": "O PMI Composto da zona do euro caiu de 51,9 para 51,3 em dezembro, indicando crescimento mais fraco, porém ainda positivo.",
+  "fatos": [
+   "PMI Composto caiu de 51,9 em novembro para 51,3 em dezembro de 2026.",
+   "PMI de Serviços recuou de 51,4 para 50,9, mínima de seis meses.",
+   "PMI Industrial caiu de 53,0 para 52,1, mínima de cinco meses.",
+   "Subíndice de produção industrial caiu de 53,5 para 52,4.",
+   "Desaceleração marcada pela Alemanha e França; restante da zona do euro acelerou.",
+   "Novos pedidos cresceram no ritmo mais forte em três meses.",
+   "Emprego cresceu marginalmente após dois meses de queda.",
+   "Expectativas empresariais para 2027 na máxima desde início do conflito no Oriente Médio.",
+   "Alta dos custos de insumos desacelerou para mínima em quatro meses.",
+   "Preços cobrados subiram no ritmo mais fraco desde março, com terceiro mês seguido de alívio."
+  ],
+  "explicacao": [
+   "A atividade do setor privado na zona do euro desacelerou em dezembro de 2026, segundo a prévia do Índice de Gerentes de Compras (PMI) da S&P Global. O PMI Composto caiu de 51,9 em novembro para 51,3, menor alta em seis meses.",
+   "Essa desaceleração ocorreu pela perda de fôlego na Alemanha e maior queda na França, enquanto outros países da região aceleraram suas expansões. Setores-industrial e de serviços recuaram, com o industrial caindo de 53,0 para 52,1.",
+   "Apesar disso, novos pedidos avançaram no ritmo mais forte em três meses, impulsionados pela recuperação nos serviços, enquanto o emprego voltou a crescer após dois meses de queda. As expectativas empresariais para 2027 também melhoraram, chegando ao maior nível desde o início do conflito no Oriente Médio.",
+   "No aspecto dos custos, a alta dos insumos diminuiu à mínima em quatro meses, e os preços cobrados cresceram no menor ritmo desde março, refletindo um terceiro mês consecutivo de alívio inflacionário na produção."
+  ],
+  "detalhes": [
+   "A pesquisa foi divulgada em 16 de dezembro de 2026.",
+   "PMI é calculado pela S&P Global.",
+   "Os índices acima de 50 indicam expansão do setor privado.",
+   "Alemanha e França mostraram desaceleração, impactando o resultado geral.",
+   "Setores analisados: indústria e serviços, ambos apresentaram queda.",
+   "Novos pedidos cresceram apesar da desaceleração do PMI geral.",
+   "Melhora nas expectativas empresariais relaciona-se a menor tensão no Oriente Médio."
+  ],
+  "declaracoes": [],
+  "cronologia": [
+   {
+    "quando": "dezembro de 2026",
+    "oque": "PMI Composto da zona do euro caiu para 51,3"
+   },
+   {
+    "quando": "novembro de 2026",
+    "oque": "PMI Composto estava em 51,9"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "PMI (Índice de Gerentes de",
+    "significado": "Indicador que mede a atividade econômica empresarial, acima de 50 indica expansão."
+   },
+   {
+    "termo": "Setor privado",
+    "significado": "Atividades econômicas não governamentais, como empresas industriais e de serviços."
+   },
+   {
+    "termo": "Subíndice",
+    "significado": "Parte específica que compõe um índice maior, como produção industrial dentro do PMI."
+   }
+  ],
+  "pergunta": "Você acha que a desaceleração do PMI da zona do euro impacta os investimentos globalmente?",
+  "tamanhoTexto": 2990,
+  "numeros": [
+   {
+    "valor": "51,3",
+    "rotulo": "PMI Composto em dezembro de 2026"
+   },
+   {
+    "valor": "51,9",
+    "rotulo": "PMI Composto em novembro de 2026"
+   },
+   {
+    "valor": "50,9",
+    "rotulo": "PMI de Serviços em dezembro"
+   },
+   {
+    "valor": "51,4",
+    "rotulo": "PMI de Serviços em novembro"
+   },
+   {
+    "valor": "52,1",
+    "rotulo": "PMI Industrial em dezembro"
+   },
+   {
+    "valor": "53,0",
+    "rotulo": "PMI Industrial em novembro"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "PMI Composto",
+    "antes": "51,9 em novembro",
+    "depois": "51,3 em dezembro"
+   },
+   {
+    "item": "PMI de Serviços",
+    "antes": "51,4 em novembro",
+    "depois": "50,9 em dezembro"
+   },
+   {
+    "item": "PMI Industrial",
+    "antes": "53,0 em novembro",
+    "depois": "52,1 em dezembro"
+   }
+  ],
+  "destaque": "51,3 PMI Composto",
+  "porQueImporta": "A desaceleração do PMI indica menor ritmo de crescimento na zona do euro, impactando a confiança dos investidores e a atividade econômica, fatores que influenciam o cenário global e os mercados financeiros, incluindo futuros de juros e câmbio.",
+  "impactoMercado": "A desaceleração pode afetar setores como indústria e serviços, influenciar decisões de política monetária europeia e gerar volatilidade nos mercados de ações e câmbio, especialmente envolvendo o euro e ativos relacionados à economia europeia.",
+  "entenda": "O PMI é um indicador que mede a atividade econômica baseada em pesquisas com gerentes de compras. Valores acima de 50 indicam expansão, abaixo indicam contração. É útil para antecipar tendências de crescimento e ajudar investidores e traders a entender o momento da economia.",
+  "observar": "Fique atento às próximas divulgações do PMI para janeiro de 2027 e relatórios do Banco Central europeu, fundamentais para medir a continuidade ou reversão da tendência de desaceleração.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders"
+  ],
+  "angulo": "Usar a notícia para explicar como indicadores econômicos como o PMI ajudam a entender o desempenho econômico real, ajudando seguidores a desenvolver análise crítica dos mercados.",
+  "gancho": "*PMI* zona do euro desacelera",
+  "ideias": [
+   "O que é o PMI e por que importa para o mercado?",
+   "Como a desaceleração na zona do euro afeta investimentos globais?",
+   "Análise do PMI de dezembro: sinais para o setor privado europeu"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Global",
+  "icone": "grafico",
+  "fonte": "Valor Econômico",
+  "impacto": "medio",
+  "ordem": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T06:37:13-03:00",
+  "url": "https://valor.globo.com/financas/noticia/2026/12/16/pmi-da-zona-do-euro-desacelera-em-dezembro-mas-segue-em-expanso.ghtml",
+  "publicadoEm": "2026-12-16T06:24:25-03:00",
+  "data": "2026-12-16",
+  "id": "2026-12-16-13"
+ },
+ {
+  "titulo": "Banco Central da Suécia mantém juro em 2% e sinaliza alta em 2027",
+  "resumo": "O Riksbank decidiu manter a taxa básica em 2% ao ano, destacando crescimento econômico sólido. A instituição indicou possível aumento dos juros durante 2027.",
+  "fatos": [
+   "Data da decisão: 16/12/2026",
+   "Taxa básica mantida em 2% ao ano",
+   "Economia sueca segue com crescimento acima do esperado",
+   "Pressões inflacionárias tendem a aumentar nos próximos meses",
+   "Inflação subjacente recente ficou abaixo do esperado",
+   "Risco de inflação superar a meta diminuiu em relação a antes",
+   "Possível alta dos juros ao longo de 2027",
+   "Probabilidade de alta de juros no início de 2027 é menor que antes"
+  ],
+  "explicacao": [
+   "Na quarta-feira, 16 de dezembro de 2026, o Banco Central da Suécia (Riksbank) resolveu deixar a taxa básica de juros estável em 2% ao ano, conforme as expectativas do mercado financeiro.",
+   "O motivo para manter o juro está na avaliação de que a economia sueca ainda apresenta crescimento forte, acima do previsto, e condições próximas da normalidade, sem necessidade de mudar a política monetária agora.",
+   "Apesar do cenário favorável, o Riksbank alertou para pressões inflacionárias futuras, vindas da economia aquecida, custos empresariais maiores e a desvalorização da coroa sueca, embora o risco de inflação mais alta diminuiu recentemente.",
+   "A instituição sinalizou que pode elevar os juros em 2027 se a inflação e a atividade econômica continuarem conforme esperado, mas a chance de alta nos juros já no começo do próximo ano caiu em relação a avaliações anteriores."
+  ],
+  "detalhes": [
+   "Banco Central da Suécia é chamado Riksbank",
+   "A decisão foi divulgada em comunicado oficial na quarta-feira",
+   "Atividade econômica considerada próxima da normalidade",
+   "Combinação de economia aquecida, custos maiores e coroa fraca pressiona inflação",
+   "Recentes indicadores da inflação subjacente ficaram abaixo do esperado",
+   "Riksbank adota postura cautelosa diante de incertezas globais",
+   "Potenciais aumentos de juros dependem da evolução da inflação e da economia"
+  ],
+  "declaracoes": [
+   {
+    "quem": "Riksbank (Banco Central da Suécia)",
+    "oque": "Atividade econômica segue forte, acima do esperado, com condições próximas da normalidade"
+   },
+   {
+    "quem": "Riksbank",
+    "oque": "Probabilidade de alta nos juros no início de 2027 é menor do que antes"
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "16/12/2026",
+    "oque": "Manutenção da taxa básica em 2% ao ano decidida pelo Riksbank"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Riksbank",
+    "significado": "Banco Central da Suécia, que define os juros no país"
+   },
+   {
+    "termo": "Taxa básica de juros",
+    "significado": "Juro principal que influencia empréstimos e investimentos"
+   },
+   {
+    "termo": "Inflação subjacente",
+    "significado": "Inflação que exclui preços voláteis para mostrar tendência real"
+   }
+  ],
+  "pergunta": "Como você acha que a decisão de juros na Suécia pode afetar os mercados globais?",
+  "tamanhoTexto": 3124,
+  "numeros": [
+   {
+    "valor": "2%",
+    "rotulo": "taxa básica de juros anual mantida pelo Riksbank"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "2%",
+  "porQueImporta": "A decisão do Riksbank sobre os juros impacta o custo do dinheiro na Suécia e sinaliza como a autoridade monetária pretende lidar com a inflação e o crescimento, influenciando investidores e a percepção sobre o cenário econômico sueco.",
+  "impactoMercado": "Manter os juros estáveis mantém o custo do crédito e o apetite por investimentos no país, enquanto a possibilidade de alta em 2027 exige atenção para ativos sensíveis a juros e inflação, como renda fixa e moedas, tanto na Suécia quanto globalmente.",
+  "entenda": "A taxa básica de juros é o custo para tomar dinheiro emprestado no país, usada para controlar a inflação e estimular ou frear a economia. Quando o Banco Central muda essa taxa, isso afeta preços, salários e investimentos.",
+  "observar": "Fique de olho nos próximos relatórios de inflação sueca e comunicados do Riksbank, especialmente no início de 2027, para sinais de alteração na política de juros.",
+  "publico": [
+   "Investidores",
+   "Empresários",
+   "Iniciantes"
+  ],
+  "angulo": "Entender as decisões de juros do Banco Central da Suécia ajuda a compreender como economias maduras lidam com inflação e crescimento, fundamental para quem quer operar e investir com visão global.",
+  "gancho": "*juros* na Suécia: decisão e futuro",
+  "ideias": [
+   "Como o juro da Suécia pode influenciar o mercado global?",
+   "Entenda o papel do Riksbank na economia sueca",
+   "Pressões inflacionárias e a política monetária em 2027"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Política monetária",
+  "icone": "seta",
+  "fonte": "Valor Econômico",
+  "impacto": "medio",
+  "ordem": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-16T06:37:13-03:00",
+  "url": "https://valor.globo.com/financas/noticia/2026/12/16/banco-central-da-sucia-mantm-juro-em-2-pontos-percentuais-ao-ano-e-sinaliza-alta-em-2027.ghtml",
+  "publicadoEm": "2026-12-16T06:25:22-03:00",
+  "data": "2026-12-16",
+  "id": "2026-12-16-14"
+ },
+ {
+  "tipo": "sinal",
+  "slug": "what-price-will-ethereum-hit-before-2027",
+  "titulo": "Mercado de previsões vê 53,5% de chance da Ethereum cair abaixo de 1.250",
+  "resumo": "Apostas sugerem tendência de baixa para o preço da Ethereum até 2026.",
+  "probs": [
+   {
+    "opcao": "↓ 1,250",
+    "prob": 53.5
+   },
+   {
+    "opcao": "↓ 1,000",
+    "prob": 13.9
+   },
+   {
+    "opcao": "↑ 1,750",
+    "prob": 8.0
+   },
+   {
+    "opcao": "↓ 800",
+    "prob": 2.9
+   }
+  ],
+  "prazo": "2027-01-01",
+  "volume24h": "US$ 107 mil",
+  "fatos": [
+   "↓ 1,250: 53,5%",
+   "↓ 1,000: 13,9%",
+   "↑ 1,750: 8,0%",
+   "↓ 800: 2,9%"
+  ],
+  "numeros": [
+   {
+    "valor": "53,5%",
+    "rotulo": "↓ 1,250"
+   },
+   {
+    "valor": "13,9%",
+    "rotulo": "↓ 1,000"
+   },
+   {
+    "valor": "8,0%",
+    "rotulo": "↑ 1,750"
+   },
+   {
+    "valor": "2,9%",
+    "rotulo": "↓ 800"
+   }
+  ],
+  "destaque": "53,5%",
+  "gancho": "Expectativas *desfavoráveis* para Ethereum",
+  "entenda": "A cotação da Ethereum, como outras criptomoedas, é afetada por volatilidade de mercado e regulamentações.",
+  "categoria": "Previsões",
+  "icone": "alvo",
+  "impacto": "medio",
+  "ordem": 50,
+  "fonte": "Polymarket (mercado de previsões)",
+  "url": "https://polymarket.com/event/what-price-will-ethereum-hit-before-2027",
+  "publicadoEm": "2026-12-16T06:37:13-03:00",
+  "horaEstimada": true,
+  "coletadoEm": "2026-12-16T06:37:13-03:00",
+  "data": "2026-12-16",
+  "status": "nova",
+  "id": "2026-12-16-p5"
+ },
+ {
   "titulo": "Senado aprova novo marco legal para infraestruturas do mercado financeiro",
   "resumo": "O Senado aprovou em 15/12/2026 um projeto que define regras para instituições que operam infraestruturas financeiras. A proposta consolida normas, fixa obrigações e regula o setor alinhado a padrões internacionais.",
   "fatos": [
@@ -794,53 +1492,53 @@
  {
   "tipo": "sinal",
   "slug": "bank-of-england-decision-in-december-2026",
-  "titulo": "Mercado projeta 84.0% de chance de aumento de 25 bps pelo Banco da Inglaterra em dezembro",
-  "resumo": "A maioria dos apostadores acredita em um aumento de juros em breve, indicando preocupações com a inflação.",
+  "titulo": "Mercado de previsões vê 78,5% de chance de aumento de 25 bps pelo BoE",
+  "resumo": "Expectativa alta para decisão do Banco da Inglaterra em dezembro, com apostas em aumento de juros.",
   "probs": [
    {
-    "opcao": "aumento de 25 bps",
-    "prob": 84.0
+    "opcao": "Aumento de 25 bps",
+    "prob": 78.5
    },
    {
-    "opcao": "sem alteração",
-    "prob": 16.1
+    "opcao": "Sem alteração",
+    "prob": 21.2
    },
    {
-    "opcao": "redução de 50+ bps",
+    "opcao": "Redução de 50+ bps",
     "prob": 0.1
    },
    {
-    "opcao": "redução de 25 bps",
+    "opcao": "Redução de 25 bps",
     "prob": 0.1
    }
   ],
   "prazo": "2026-12-17",
-  "volume24h": "US$ 81 mil",
+  "volume24h": "US$ 124 mil",
   "fatos": [
-   "aumento de 25 bps: 84,0%",
-   "sem alteração: 16,1%",
-   "redução de 50+ bps: 0,1%",
-   "redução de 25 bps: 0,1%"
+   "Aumento de 25 bps: 78,5%",
+   "Sem alteração: 21,2%",
+   "Redução de 50+ bps: 0,1%",
+   "Redução de 25 bps: 0,1%"
   ],
   "numeros": [
    {
-    "valor": "84,0%",
-    "rotulo": "aumento de 25 bps"
+    "valor": "78,5%",
+    "rotulo": "Aumento de 25 bps"
    },
    {
-    "valor": "16,1%",
-    "rotulo": "sem alteração"
-   },
-   {
-    "valor": "0,1%",
-    "rotulo": "redução de 50+ bps"
+    "valor": "21,2%",
+    "rotulo": "Sem alteração"
    },
    {
     "valor": "0,1%",
-    "rotulo": "redução de 25 bps"
+    "rotulo": "Redução de 50+ bps"
+   },
+   {
+    "valor": "0,1%",
+    "rotulo": "Redução de 25 bps"
    }
   ],
-  "destaque": "84,0%",
+  "destaque": "78,5%",
   "gancho": "*Banco da Inglaterra* em foco",
   "entenda": "Decisões de juros pelo Banco da Inglaterra influenciam a economia britânica e o comportamento do mercado financeiro.",
   "categoria": "Previsões",
@@ -853,8 +1551,9 @@
   "horaEstimada": true,
   "coletadoEm": "2026-12-16T04:28:53-03:00",
   "data": "2026-12-16",
-  "status": "nova",
-  "id": "2026-12-16-p3"
+  "status": "atualizada",
+  "id": "2026-12-16-p3",
+  "atualizadoEm": "2026-12-16T06:37:13-03:00"
  },
  {
   "tipo": "sinal",
