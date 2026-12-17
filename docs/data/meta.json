@@ -1,16 +1,16 @@
 {
  "coleta": {
-  "ultimaColeta": "2026-12-16T19:46:39-03:00",
-  "novas": 4,
-  "atualizadas": 1,
+  "ultimaColeta": "2026-12-16T22:55:10-03:00",
+  "novas": 3,
+  "atualizadas": 2,
   "status": "ok",
-  "mensagem": "4 nova(s) e 1 atualizada(s): Bradesco paga R$3,9 bi em JCP; Ibovespa em alta e dólar estável; Petróleo dispara com tensão no Oriente Médio.",
+  "mensagem": "3 nova(s) e 2 atualizada(s): IPOs e Juros em alta; Acordo bilionário da Americanas; L’Oréal na Armani.",
   "falhas": [
-   "Sem cotação confiável: Ibovespa, Dólar comercial, Euro, S&P 500, Nasdaq 100, Petróleo Brent, Ouro",
-   "E-Investidor (HTTPError)"
+   "Sem cotação confiável: Ibovespa, Dólar comercial, Euro, Nasdaq 100, Petróleo Brent, Ouro"
   ],
   "manual": false,
   "historico": [
+   "2026-12-16T22:55:10-03:00",
    "2026-12-16T19:46:39-03:00",
    "2026-12-16T16:39:47-03:00",
    "2026-12-16T06:37:13-03:00",
@@ -21,20 +21,25 @@
    "2026-12-15T04:06:16-03:00",
    "2026-12-14T06:41:18-03:00",
    "2026-12-14T02:54:42-03:00",
-   "2026-12-13T22:22:09-03:00",
-   "2026-12-13T06:17:18-03:00"
+   "2026-12-13T22:22:09-03:00"
   ],
   "modelo": "gpt-4o-mini",
   "modeloEscrita": "gpt-4.1-mini",
-  "textosCompletos": 6
+  "textosCompletos": 5
  },
  "placar": {
   "itens": [
    {
     "k": "BTC",
     "nome": "Bitcoin",
-    "v": "US$ 44,0 mil",
-    "var": "-1,90%"
+    "v": "US$ 44,9 mil",
+    "var": "+0,86%"
+   },
+   {
+    "k": "SPX",
+    "nome": "S&P 500",
+    "v": "6.974",
+    "var": "-3,91%"
    },
    {
     "k": "SELIC",
@@ -50,13 +55,13 @@
    }
   ],
   "obs": "Último fechamento",
-  "hora": "qua 19h",
+  "hora": "qua 22h",
   "data": "2026-12-16",
-  "atualizadoEm": "2026-12-16T19:46:39-03:00",
+  "atualizadoEm": "2026-12-16T22:55:10-03:00",
   "ibov": "",
   "ibovVar": "",
   "dolar": "",
   "dolarVar": "",
-  "btc": "US$ 44,0 mil"
+  "btc": "US$ 44,9 mil"
  }
 }
