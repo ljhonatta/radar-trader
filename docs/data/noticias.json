@@ -1,5 +1,733 @@
 [
  {
+  "titulo": "Petrobras projeta investimentos robustos, dividendos dependem do Brent em 2027",
+  "resumo": "Petrobras planeja investir US$ 122 bilhões de 2027 a 2031, alta de 12%. Dividendos para 2027 dependerão do preço do petróleo Brent e da política de preços de combustíveis.",
+  "fatos": [
+   "Plano de negócios 2027-2031 prevê US$ 122 bilhões em investimentos, 12% acima do plano anterior.",
+   "Produção estimada de 3,1 milhões de barris de óleo equivalente por dia em 2027.",
+   "Dividendo extraordinário aprovado em 2026 foi de R$ 15,6 bilhões, pago em dezembro.",
+   "Dividend yield projetado pelo BofA para 2027 é de 14,2% com Brent a US$ 80.",
+   "BTG Pactual projeta dividend yield de 10,5% com Brent a US$ 70.",
+   "Política vigente prevê distribuir 45% do fluxo de caixa livre, condicionada à dívida e resultados.",
+   "Em 2026, subvenção extra ao diesel importado de R$ 1,40 por litro não foi renovada.",
+   "O preço do petróleo Brent previsto para 2027 varia entre US$ 70 e US$ 85 conforme diferentes analistas.",
+   "Em 2021, dividendos por ação foram US$ 1,42; em 2025, caíram para US$ 0,58 segundo D’orsay Investimentos.",
+   "Petrobras liderou o volume financeiro das ações mais negociadas da B3 em novembro de 2026."
+  ],
+  "explicacao": [
+   "A Petrobras inicia 2027 com um plano de negócios ampliado que prevê investimentos de US$ 122 bilhões até 2031, crescimento de quase 12% comparado ao período anterior. O foco continua na expansão da produção, especialmente no pré-sal.",
+   "Analistas apontam que o desempenho das ações e os dividendos de 2027 vão depender essencialmente da cotação do petróleo Brent e das decisões sobre preços dos combustíveis no Brasil, que sofreram intervenção governamental em 2026.",
+   "Embora a companhia projete dividendos com yield de dois dígitos, há divergência entre estimativas, pois o aumento dos investimentos eleva o custo de operação, elevando o breakeven para aproximadamente US$ 80 por barril.",
+   "Para o investidor, acompanhar o Brent e a política fiscal do governo será crucial, pois qualquer queda no preço do petróleo ou aumento da subvenção pode afetar o fluxo de caixa e, consequentemente, os pagamentos de dividendos."
+  ],
+  "detalhes": [
+   "Quem: Petrobras (PETR3 e PETR4), planejando investimentos e dividendos.",
+   "Quanto: US$ 122 bilhões para investimentos de 2027 a 2031, quase 12% acima do anterior.",
+   "Quando: Plano aprovado em 18/12/2026, relaciona-se ao período 2027-2031.",
+   "Onde: Desembarques focados no pré-sal brasileiro, produção estimada em 3,1 milhões de barris/dia.",
+   "Como: Aumento do capex e da receita com Brent mais alto são reinvestidos, não para dividendos.",
+   "Comparação: Dividendos anuais caíram de US$ 3,31 por ação em 2022 para US$ 0,58 em 2025.",
+   "Contexto: Pressão política para manter preços internos subsidiados afeta possível aumento nos dividendos."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Caio Borges, analista da Eleven Financial",
+    "oque": "Crescimento da receita com Brent elevado será destinado a investimentos, não a mais dividendos."
+   },
+   {
+    "quem": "Gabriel Uarian, analista-chefe da Cultura Capital",
+    "oque": "Plano foca na expansão do pré-sal com disciplina na geração de caixa."
+   },
+   {
+    "quem": "Phillipe Marques, fundador da D’orsay Investimentos",
+    "oque": "Há dúvidas sobre quanto crescimento da Petrobras em 2027 chegará ao bolso do acionista."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "2026",
+    "oque": "Petrobras aprovou R$ 15,6 bilhões em dividendos extraordinários."
+   },
+   {
+    "quando": "18/12/2026",
+    "oque": "Divulgado plano de negócios com US$ 122 bilhões para 2027-2031."
+   },
+   {
+    "quando": "Novembro 2026",
+    "oque": "Subvenção adicional sobre diesel importado de R$ 1,40 por litro não foi renovada."
+   },
+   {
+    "quando": "Dezembro 2026",
+    "oque": "Desoneração da gasolina e do etanol prorrogada apenas até fim do exercício fiscal."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Brent",
+    "significado": "Referência internacional para o preço do petróleo"
+   },
+   {
+    "termo": "Dividend yield",
+    "significado": "Rendimento percentual pago em dividendos sobre preço da ação"
+   },
+   {
+    "termo": "Capex",
+    "significado": "Despesas de capital para investimentos em operação e expansão"
+   }
+  ],
+  "pergunta": "Como você avalia o impacto do Brent nos dividendos da Petrobras em 2027?",
+  "tamanhoTexto": 10269,
+  "numeros": [
+   {
+    "valor": "122 bilhões",
+    "rotulo": "US$ em investimentos 2027-2031"
+   },
+   {
+    "valor": "12%",
+    "rotulo": "Alta dos investimentos em relação ao plano anterior"
+   },
+   {
+    "valor": "3,1 milhões",
+    "rotulo": "Barris de óleo equivalente por dia produzidos em 2027"
+   },
+   {
+    "valor": "14,2%",
+    "rotulo": "Dividend yield projetado pelo BofA para 2027 com Brent a US$ 80"
+   },
+   {
+    "valor": "10,5%",
+    "rotulo": "Dividend yield projetado pelo BTG Pactual com Brent a US$ 70"
+   },
+   {
+    "valor": "45%",
+    "rotulo": "Percentual do fluxo de caixa livre destinado a dividendos conforme política vigente"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "Investimentos US$",
+    "antes": "109 bilhões (2026-2030)",
+    "depois": "122 bilhões (2027-2031)"
+   },
+   {
+    "item": "Dividendos por ação (US$)",
+    "antes": "3,31 em 2022",
+    "depois": "0,58 em 2025"
+   }
+  ],
+  "destaque": "US$ 122 bilhões",
+  "porQueImporta": "Entender o investimento e os riscos associados ao preço do Brent e políticas de preços móveis é crucial para quem quer acompanhar a Petrobras em 2027. Isso impacta diretamente a expectativa de dividendos e rendimento das ações.",
+  "impactoMercado": "A oscilação no preço do petróleo e a política interna de preços influenciam o fluxo de caixa da Petrobras, afetando suas ações e atraindo ou afastando investidores, especialmente em setores de energia e commodities na Bolsa brasileira.",
+  "entenda": "O Brent é um tipo de petróleo referência global que determina preços e receitas das produtoras. Dividend yield indica quanto um investidor recebe em dividendos na relação com o preço da ação. O capex é o investimento para manter e expandir a produção.",
+  "observar": "Acompanhe a evolução do preço do Brent em 2027, decisões sobre preços domésticos e políticas governamentais que impactem subsídios e dividendos da Petrobras.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders"
+  ],
+  "angulo": "Essa notícia ajuda quem quer entender como os preços do petróleo e a política de preços dos combustíveis influenciam a Petrobras e os dividendos, mostrando por que estudar o mercado financeiro é importante para avaliar riscos e oportunidades sem promessas.",
+  "gancho": "*Petrobras* investimentos e dividendos 2027",
+  "ideias": [
+   "Plano Petrobras 2027-2031: o que mudou e por quê?",
+   "Como o preço do Brent afeta os dividendos da Petrobras?",
+   "Investimentos vs dividendos: equilíbrio da Petrobras em 2027"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "categoria": "Empresas",
+  "icone": "foguete",
+  "fonte": "InfoMoney; Suno Notícias; Times Brasil",
+  "impacto": "alto",
+  "ordem": 1,
+  "status": "nova",
+  "coletadoEm": "2026-12-18T17:04:28-03:00",
+  "url": "https://www.infomoney.com.br/mercados/o-que-esperar-da-petrobras-petr3-petr4-em-2027/",
+  "publicadoEm": "2026-12-18T15:56:00-03:00",
+  "data": "2026-12-18",
+  "id": "2026-12-18-05"
+ },
+ {
+  "titulo": "Tesouro Nacional projeta financiamento líquido de R$ 2,171 tri em 2027",
+  "resumo": "O governo federal terá necessidade líquida de financiamento de R$ 2,171 trilhões em 2027, segundo o Plano Anual de Financiamento. A Dívida Pública Federal deverá atingir até R$ 11,5 trilhões ao fim do próximo ano.",
+  "fatos": [
+   "Necessidade líquida de financiamento estimada em R$ 2,171 trilhões para 2027.",
+   "Vencimento da Dívida Pública Federal estimado em R$ 2,206 trilhões.",
+   "Dívida Interna de Mercado representa quase 93% dos vencimentos, com R$ 2,047 trilhões.",
+   "Despesas orçamentárias excluindo dívida chegam a R$ 415,6 bilhões.",
+   "Recursos orçamentários previstos em R$ 452,3 bilhões.",
+   "Dívida Pública Federal projetada entre R$ 10,9 trilhões e R$ 11,5 trilhões no final de 2027.",
+   "Títulos atrelados à Selic previstos entre 47% e 51% da dívida.",
+   "Títulos prefixados e corrigidos pela inflação previstos entre 22% e 26% cada.",
+   "Prazo médio da dívida estimado entre 3,7 e 4,1 anos.",
+   "Reserva de liquidez de R$ 1,216 trilhão cobre 6,6 meses da dívida interna."
+  ],
+  "explicacao": [
+   "O Tesouro Nacional divulgou em 18 de dezembro de 2026 que o governo terá uma necessidade líquida de financiamento de R$ 2,171 trilhões em 2027. Esse valor é resultante dos vencimentos da Dívida Pública Federal, despesas orçamentárias e recursos orçamentários previstos.",
+   "A maior parte dessa necessidade vem dos vencimentos da Dívida Pública Federal, estimados em R$ 2,206 trilhões, sendo quase 93% destes relacionados à Dívida Interna de Mercado, que soma R$ 2,047 trilhões. As despesas orçamentárias, excluindo dívida, somam R$ 415,6 bilhões, enquanto os recursos orçamentários previstos atingem R$ 452,3 bilhões.",
+   "O Plano Anual de Financiamento prevê manutenção da composição da dívida em 2027, com leve redução dos títulos atrelados à taxa Selic e aumento dos títulos prefixados e corrigidos pela inflação. A dívida poderá atingir entre R$ 10,9 trilhões e R$ 11,5 trilhões no fim de 2027, com prazo médio variando entre 3,7 e 4,1 anos.",
+   "Para garantir a capacidade de pagamento, o Tesouro conta com uma reserva de liquidez de cerca de R$ 1,216 trilhão, suficiente para cobrir cerca de 6,6 meses dos vencimentos da dívida interna. A divulgação antecipada do PAF busca dar maior previsibilidade ao mercado no planejamento da dívida."
+  ],
+  "detalhes": [
+   "Dados divulgados em 18 de dezembro de 2026 pelo Tesouro Nacional.",
+   "Necessidade líquida considera vencimentos da dívida, honra de garantias e despesas orçamentárias, menos recursos previstos.",
+   "Composição da dívida deve manter estabilidade com ajustes sutis na participação dos títulos.",
+   "Plano Anual de Financiamento (PAF) passou a ser divulgado em dezembro, antecipando o calendário anterior de janeiro.",
+   "Parte da dívida com vencimento em até 12 meses deve ficar entre 15% e 19% ao final de 2027.",
+   "Reservas internacionais cobrem vencimentos da dívida externa, que totalizam R$ 27,6 bilhões em 2027.",
+   "O Tesouro utiliza reserva de liquidez para reduzir necessidade de emissão de títulos durante o ano."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Daniel Cardoso Leal, secretário do Tesouro Nacional",
+    "oque": "A antecipação da divulgação do PAF é estrutural e visa maior previsibilidade ao mercado."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "18/12/2026",
+    "oque": "Divulgação do Plano Anual de Financiamento da Dívida para 2027."
+   },
+   {
+    "quando": "Fim de 2027",
+    "oque": "Previsão do estoque da Dívida Pública Federal entre R$ 10,9 tri e R$ 11,5 tri."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Dívida Pública Federal (DPF)",
+    "significado": "Conjunto de títulos emitidos pelo governo para financiar despesas."
+   },
+   {
+    "termo": "Plano Anual de Financiamento (PAF)",
+    "significado": "Documento que define estratégias para administração da dívida."
+   },
+   {
+    "termo": "Títulos prefixados",
+    "significado": "Papéis com taxa de juros fixa definida no momento da emissão."
+   }
+  ],
+  "pergunta": "Você sabia quanto o governo precisa financiar para cobrir a dívida em 2027?",
+  "tamanhoTexto": 9521,
+  "numeros": [
+   {
+    "valor": "R$ 2,171 trilhões",
+    "rotulo": "Necessidade líquida de financiamento em 2027"
+   },
+   {
+    "valor": "R$ 2,206 trilhões",
+    "rotulo": "Vencimentos da Dívida Pública Federal em 2027"
+   },
+   {
+    "valor": "R$ 2,047 trilhões",
+    "rotulo": "Vencimentos da Dívida Interna de Mercado em 2027"
+   },
+   {
+    "valor": "R$ 415,6 bilhões",
+    "rotulo": "Despesas orçamentárias excluindo dívida em 2027"
+   },
+   {
+    "valor": "R$ 452,3 bilhões",
+    "rotulo": "Recursos orçamentários previstos em 2027"
+   },
+   {
+    "valor": "47% a 51%",
+    "rotulo": "Participação dos títulos vinculados à Selic em 2027"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "Estoque da Dívida Pública Federal",
+    "antes": "R$ 9,895 trilhões em 2026",
+    "depois": "até R$ 11,5 trilhões em 2027"
+   },
+   {
+    "item": "Percentual de títulos corrigidos pela Selic",
+    "antes": "51,3% em 2026",
+    "depois": "47% a 51% em 2027"
+   },
+   {
+    "item": "Prazo médio da dívida",
+    "antes": "3,9 anos em 2026",
+    "depois": "3,7 a 4,1 anos em 2027"
+   },
+   {
+    "item": "Vencimento da dívida em 12 meses",
+    "antes": "20,1% em 2026",
+    "depois": "15% a 19% em 2027"
+   }
+  ],
+  "destaque": "R$ 2,171 trilhões",
+  "porQueImporta": "Essa projeção mostra a dimensão do endividamento do governo federal e a necessidade de recursos para cobrir seus compromissos em 2027. Para quem investe, entender o volume e a composição da dívida é chave para avaliar riscos fiscais e as estratégias do Tesouro, que impactam juros e confiança do mercado.",
+  "impactoMercado": "O ajuste na composição da dívida, como a redução da participação dos títulos atrelados à Selic, pode influenciar os juros futuros e o custo do financiamento público. A antecipação do PAF traz mais previsibilidade para investidores de renda fixa e pode afetar setores sensíveis à política fiscal e monetária.",
+  "entenda": "A Dívida Pública Federal é o conjunto de títulos emitidos pelo governo para financiar suas despesas. O Plano Anual de Financiamento define estratégias para administrar esse estoque, incluindo prazo, tipos de títulos e volume, buscando equilíbrio entre custo e risco da dívida pública.",
+  "observar": "Acompanhar a divulgação final do resultado da dívida em janeiro de 2027. Observar também o comportamento da Selic e possíveis mudanças econômicas que podem afetar o custo da dívida e o volume de emissão de títulos públicos no ano.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders",
+   "Aposentados"
+  ],
+  "angulo": "Explique o funcionamento da dívida pública e como o governo planeja seu financiamento com dados reais, mostrando a importância da estratégia fiscal para investidores e operadores interessados em entender riscos e oportunidades do mercado.",
+  "gancho": "*Dívida Pública* em alta",
+  "ideias": [
+   "Como o Tesouro Nacional financia a dívida pública?",
+   "Entenda o Plano Anual de Financiamento da dívida em 2027",
+   "Composição da Dívida Pública e seu impacto para investidores"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Renda fixa",
+  "icone": "cadeado",
+  "fonte": "Valor Econômico; Agência Brasil Economia; G1 Economia",
+  "impacto": "alto",
+  "ordem": 2,
+  "status": "nova",
+  "coletadoEm": "2026-12-18T17:04:28-03:00",
+  "url": "https://valor.globo.com/financas/noticia/2026/12/18/tesouro-nacional-projeta-necessidade-lquida-de-financiamento-de-cerca-de-r-2171-trilhes-em-2027.ghtml",
+  "publicadoEm": "2026-12-18T16:54:11-03:00",
+  "data": "2026-12-18",
+  "id": "2026-12-18-06"
+ },
+ {
+  "titulo": "STF homologa empréstimo de R$ 3 bilhões da Caixa para o BRB",
+  "resumo": "O STF aprovou empréstimo de R$ 3 bilhões da Caixa ao BRB com prazo de 10 anos e juros de até 100% do CDI. O acordo visa sanar a crise de liquidez do banco do Distrito Federal.",
+  "fatos": [
+   "STF homologou acordo em 18/12/2026 para empréstimo da Caixa ao BRB.",
+   "Valor da linha de liquidez: R$ 3 bilhões.",
+   "Taxa de remuneração máxima: 100% do CDI.",
+   "Prazo para reembolso: dez anos.",
+   "Governo do Distrito Federal assumirá dívidas do BRB, incluindo R$ 24 bilhões em depósitos judiciais.",
+   "Depósitos judiciais são valores vinculados a processos que o BRB administra.",
+   "O acordo contempla tribunais de Alagoas, Bahia, Distrito Federal, Maranhão e Paraíba.",
+   "A Caixa será agente pagadora dos depósitos judiciais conforme o acordo.",
+   "Contrato com tribunais terá vigência mínima de 15 anos e remuneração limitada a 75% da Selic.",
+   "Crise do BRB foi causada pela compra de carteiras fraudulentas do Banco Master."
+  ],
+  "explicacao": [
+   "O Supremo Tribunal Federal (STF) mediou um acordo para liberar uma linha de crédito de R$ 3 bilhões da Caixa Econômica Federal para o Banco de Brasília (BRB). Essa operação visa solucionar o problema de liquidez do BRB e foi homologada em 18/12/2026.",
+   "O empréstimo terá remuneração máxima de 100% do CDI e prazo de reembolso de dez anos, sendo pago mediante cessão de direitos creditórios ou outros ativos financeiros do Distrito Federal e seus órgãos. A operação é parte de um acordo entre a União e o governo distrital.",
+   "Esse acordo prevê que o Governo do Distrito Federal assumirá as dívidas do BRB, incluindo cerca de R$ 24 bilhões em depósitos judiciais, que são valores vinculados a processos judiciais e administrados atualmente pelo banco. Além disso, contratos serão feitos com tribunais para administrar novos depósitos judiciais pela Caixa.",
+   "O objetivo é restaurar a saúde financeira do BRB após seu envolvimento em um escândalo relacionado à compra de carteiras fraudulentas do Banco Master. A linha de crédito da Caixa é um passo para assegurar liquidez e estabilidade, com acompanhamento da efetiva adesão dos tribunais envolvidos."
+  ],
+  "detalhes": [
+   "O empréstimo deve ser disponibilizado na data da homologação pelo STF, liderada pelo ministro Luiz Fux.",
+   "O pagamento do empréstimo será realizado por meio de cessão de direitos creditórios e outros ativos do Distrito Federal ou seus órgãos.",
+   "Tribunais de Justiça têm prazo até 13h do dia 18/12/2026 para se posicionar sobre a proposta no STF.",
+   "A Caixa também pode conceder uma segunda operação de crédito para o governo distrital caso seja necessário.",
+   "O governo do Distrito Federal usará fundos constitucionais, como FPE e FPM, para garantir pagamentos das dívidas do BRB.",
+   "A linha de crédito é parte da solução após a crise causada pela compra de R$ 12,2 bilhões em créditos fraudulentos em 2026.",
+   "Uma empresa pública não financeira será criada pelo Distrito Federal para administrar o estoque de depósitos judiciais atuais do BRB."
+  ],
+  "declaracoes": [
+   {
+    "quem": "ministro Luiz Fux, STF",
+    "oque": "Determina que tribunais se manifestem sobre o acordo até 13h de 18/12/2026."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "maio de 2026",
+    "oque": "STF validou acordo anterior com empréstimo de até R$ 6,5 bilhões que não avançou."
+   },
+   {
+    "quando": "18/12/2026",
+    "oque": "STF homologou novo acordo para empréstimo de R$ 3 bilhões da Caixa ao BRB."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "CDI",
+    "significado": "Taxa média dos Certificados de Depósito Interbancário, referência para rendimentos."
+   },
+   {
+    "termo": "Depósitos judiciais",
+    "significado": "Valores retidos em contas vinculadas a processos judiciais."
+   },
+   {
+    "termo": "Liquidez",
+    "significado": "Capacidade de um banco ou empresa de pagar suas obrigações financeiras no curto prazo."
+   }
+  ],
+  "pergunta": "Você entende como essa linha de liquidez pode impactar o BRB e o mercado financeiro local?",
+  "tamanhoTexto": 8024,
+  "numeros": [
+   {
+    "valor": "3 bilhões",
+    "rotulo": "Valor da linha de crédito da Caixa para o BRB"
+   },
+   {
+    "valor": "100%",
+    "rotulo": "Remuneração máxima do empréstimo referente ao CDI"
+   },
+   {
+    "valor": "10 anos",
+    "rotulo": "Prazo para reembolso do empréstimo"
+   },
+   {
+    "valor": "24 bilhões",
+    "rotulo": "Dívidas do BRB relativas a depósitos judiciais assumidas pelo GDF"
+   },
+   {
+    "valor": "12,2 bilhões",
+    "rotulo": "Carteiras fraudulentas do Banco Master que causaram a crise do BRB"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "R$ 3 bilhões",
+  "porQueImporta": "Esse acordo impacta a estabilidade do sistema financeiro regional, trazendo recursos para sanar a crise do BRB, o que afeta a confiança dos investidores e operadores no banco e no mercado local. Além disso, define como serão geridos os depósitos judiciais importantes para liquidez do banco.",
+  "impactoMercado": "O empréstimo poderá melhorar a percepção de risco do BRB, influenciando no crédito e liquidez do banco. Articulações entre Caixa, STF e GDF mostram política de intervenção, com possíveis efeitos para setores ligados a crédito público e instituições financeiras regionais.",
+  "entenda": "Depósitos judiciais são recursos vinculados a processos judiciais que bancos como o BRB administram mas não possuem como receita própria. Uma linha de liquidez é um dinheiro emprestado para garantir que o banco tenha caixa para cumprir suas obrigações, evitando a falta de recursos imediatos.",
+  "observar": "Acompanhe decisões dos tribunais de Justiça sobre a adesão ao acordo e a execução das medidas previstas, além de monitorar a gestão da nova linha de liquidez e das dívidas pelo Governo do Distrito Federal.",
+  "publico": [
+   "Investidores",
+   "Iniciantes",
+   "Day traders"
+  ],
+  "angulo": "Essa notícia ajuda a entender como decisões do STF e acordos financeiros conseguem salvar bancos regionais, mostrando o papel da política e saúde financeira no mercado e incentivando o conhecimento aprofundado sobre operações bancárias complexas.",
+  "gancho": "*BRB* recebe R$3 bi da Caixa",
+  "ideias": [
+   "O que é linha de liquidez e para que serve no mercado?",
+   "Como o empréstimo da Caixa pode mudar a situação do BRB?",
+   "Entenda o papel do STF na solução da crise do Banco de Brasília"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "categoria": "Economia",
+  "icone": "seta",
+  "fonte": "Valor Econômico; Folha Mercado; CNN Brasil",
+  "impacto": "alto",
+  "ordem": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-18T17:04:28-03:00",
+  "url": "https://valor.globo.com/financas/noticia/2026/12/18/acordo-no-stf-prev-linha-de-liquidez-de-r-3-bilhes-da-caixa-para-o-brb.ghtml",
+  "publicadoEm": "2026-12-18T16:38:01-03:00",
+  "data": "2026-12-18",
+  "id": "2026-12-18-07"
+ },
+ {
+  "titulo": "Bloqueio judicial suspende dividendos do fundo imobiliário SEQR11",
+  "resumo": "Ativos do fundo SEQR11 foram bloqueados judicialmente, suspendo dividendos, segundo a gestora Sequóia. A medida pode ter sido um erro durante cumprimento de ordem contra investidor específico.",
+  "fatos": [
+   "Fundo SEQR11 teve todos os ativos bloqueados judicialmente nesta semana.",
+   "Medida suspendeu pagamento de dividendos aos cotistas.",
+   "Gestora Sequóia divulgou comunicado oficial em 18 de dezembro.",
+   "Bloqueio ocorreu após ofício da CVM à administradora Vórtx, recebido em 15 de dezembro.",
+   "Ordem judicial suspendeu aplicações, resgates, amortizações e movimentações financeiras do fundo.",
+   "Gestora acredita que o bloqueio deve a erro de interpretação de ordem contra investidor específico.",
+   "Não há conhecimento de processos judiciais contra fundo, gestores ou diretores.",
+   "Não foi divulgado prazo para liberação dos ativos ou retomada dos dividendos.",
+   "Sequóia trabalha para reverter a decisão judicial o quanto antes."
+  ],
+  "explicacao": [
+   "O fundo imobiliário SEQR11, chamado Sequóia III Renda Imobiliária, teve todos os seus ativos bloqueados em decisão judicial nesta semana, o que também suspendeu o pagamento de dividendos aos cotistas, conforme comunicado da gestora Sequóia divulgado em 18 de dezembro.",
+   "O bloqueio foi resultado de uma ordem judicial comunicada à administradora Vórtx pela CVM, que suspendeu operações como aplicações, resgates, amortizações e movimentações financeiras do fundo. A gestora acredita que o bloqueio ocorreu por erro de interpretação durante cumprimento de uma ordem contra as cotas de um investidor específico.",
+   "Isso significa que o fundo não poderá fazer pagamentos ou movimentações financeiras até que a decisão seja revista, afetando temporariamente os cotistas que esperam seus rendimentos. A gestora enfatiza que não há processos judiciais contra o fundo, seus sócios ou diretores que justifiquem a medida.",
+   "A gestora está trabalhando para reverter o bloqueio o mais rápido possível, mas até o momento não foi divulgado prazo para liberação dos ativos ou retomada dos pagamentos. Acompanhar os próximos passos judiciais será importante para entender o impacto sobre os cotistas."
+  ],
+  "detalhes": [
+   "Fundo: SEQR11 (Sequóia III Renda Imobiliária).",
+   "Gestora: Sequóia Fundos de Investimento.",
+   "Administradora: Vórtx.",
+   "Data do ofício da CVM para administradora: 15 de dezembro de 2020.",
+   "Data do comunicado oficial da gestora: sexta-feira, 18 de dezembro de 2020.",
+   "Bloqueio inclui cotas, bens e suspende todas as operações financeiras do fundo.",
+   "Hipótese de erro de interpretação impede que o pagamento seja retomado."
+  ],
+  "declaracoes": [
+   {
+    "quem": "gestora Sequóia Fundos de Investimento",
+    "oque": "bloqueio pode ser erro de interpretação de ordem contra investidor específico"
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "15 de dezembro de 2020",
+    "oque": "ofício da CVM enviado à administradora Vórtx informando ordem judicial"
+   },
+   {
+    "quando": "semana de 14 a 18 de",
+    "oque": "bloqueio total dos ativos do fundo SEQR11 judicialmente determinado"
+   },
+   {
+    "quando": "18 de dezembro de 2020",
+    "oque": "comunicado oficial da gestora divulgado explicando possível erro"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Fundo Imobiliário",
+    "significado": "Investimento coletivo em imóveis para geração de renda mensal."
+   },
+   {
+    "termo": "Bloqueio Judicial",
+    "significado": "Decisão da Justiça que impede movimentação de bens ou ativos."
+   },
+   {
+    "termo": "Dividendos",
+    "significado": "Parte dos lucros distribuída aos cotistas de fundos."
+   }
+  ],
+  "pergunta": "Você já acompanhou algum caso de bloqueio judicial em fundos imobiliários?",
+  "tamanhoTexto": 2320,
+  "numeros": [
+   {
+    "valor": "15 de dezembro de 2020",
+    "rotulo": "data do ofício da CVM para administradora"
+   },
+   {
+    "valor": "18 de dezembro de 2020",
+    "rotulo": "data do comunicado da gestora"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "bloqueio total dos",
+  "porQueImporta": "Esse bloqueio impacta diretamente os cotistas do SEQR11, ao suspender pagamentos de dividendos e impedir movimentações financeiras. Entender essa situação ajuda investidores a tomarem decisões conscientes diante de medidas judiciais que podem afetar seus rendimentos em fundos imobiliários.",
+  "impactoMercado": "O bloqueio judicial do SEQR11 pode gerar desconfiança em fundos imobiliários e afetar a liquidez e operações dos investidores. Administradoras precisaram ficar atentas a ordens judiciais, podendo influenciar o risco percebido para fundos parecidos no mercado.",
+  "entenda": "O bloqueio judicial impede o fundo de fazer operações financeiras e pagar dividendos para seus cotistas até que a justiça decida pela liberação dos ativos. Ordens assim podem ser direcionadas a investidores ou fundos, mas erros de interpretação podem causar bloqueios incorretos, afetando todos envolvidos.",
+  "observar": "Acompanhe as atualizações judiciais e comunicados oficiais da gestora para saber quando o bloqueio poderá ser revertido e os dividendos retomados. Mudanças podem ocorrer conforme decisões nos próximos dias.",
+  "publico": [
+   "Investidores",
+   "Iniciantes"
+  ],
+  "angulo": "Entender como decisões judiciais impactam fundos imobiliários ajuda o investidor a lidar com imprevistos financeiros, mostrando a importância de acompanhar comunicados oficiais e o funcionamento legal dos investimentos.",
+  "gancho": "*Fundo Imobiliário* bloqueado na Justiça",
+  "ideias": [
+   "O que acontece quando um fundo imobiliário é bloqueado judicialmente",
+   "Por que o SEQR11 teve seus ativos bloqueados e o impacto para cotistas",
+   "Como investidores devem reagir a bloqueios judiciais em fundos imobiliários"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "FIIs",
+  "icone": "cadeado",
+  "fonte": "Suno Notícias",
+  "impacto": "medio",
+  "ordem": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-18T17:04:28-03:00",
+  "url": "https://www.suno.com.br/noticias/fundo-imobiliario-seqr11-bloqueio-judicial-erro/",
+  "publicadoEm": "2026-12-18T15:34:34-03:00",
+  "data": "2026-12-18",
+  "id": "2026-12-18-08"
+ },
+ {
+  "titulo": "STF mantém início da reforma tributária para janeiro de 2027",
+  "resumo": "O STF decidiu manter o cronograma da reforma tributária, com a CBS substituindo PIS/Cofins a partir de 1º de janeiro de 2027. A decisão foi por 6 votos a 1 contra adiamento solicitado por entidades empresariais.",
+  "fatos": [
+   "STF finalizou julgamento em 18 de dezembro de 2026, com placar de 6 a 1.",
+   "A alíquota de referência da CBS foi fixada em 10,5% para 2027 pelo Senado em resolução de 11 de dezembro.",
+   "Entidades que pediram adiamento foram CNA, CNC, CNT e CNS.",
+   "Receita Federal estimou perda de R$ 65,5 bilhões para o governo se adiamento fosse concedido por um ano.",
+   "Ministros que votaram contra o adiamento: Dias Toffoli, Alexandre de Moraes, Cristiano Zanin, Edson Fachin, Flávio Dino e Cármen Lúcia.",
+   "Ministro que votou a favor do adiamento foi Luiz Fux.",
+   "Ministros André Mendonça, Gilmar Mendes e Nunes Marques não votaram.",
+   "Transição para o novo sistema tributário será concluída em 2033.",
+   "CBS substituirá PIS e Cofins a partir de 1º de janeiro de 2027.",
+   "Implementação gradual do Imposto Seletivo e substituição de ICMS e ISS pelo IBS ocorrerão entre 2027 e 2033."
+  ],
+  "explicacao": [
+   "Nesta sexta-feira (18), o Supremo Tribunal Federal manteve o calendário da reforma tributária do consumo, que prevê o início da cobrança da Contribuição sobre Bens e Serviços (CBS) em 1º de janeiro de 2027, substituindo o PIS e a Cofins.",
+   "A decisão ocorreu apesar dos pedidos de adiamento feitos por grandes entidades empresariais, que alegavam que a definição da alíquota pela resolução do Senado em dezembro violava o princípio da noventena e que faltavam resolver questões regulatórias.",
+   "O relator Dias Toffoli e outros ministros entenderam que a emenda constitucional dispensou o cumprimento da noventena para alíquotas de referência e que os argumentos não justificavam o atraso. Apenas Luiz Fux votou pelo adiamento.",
+   "Assim, a reforma manterá seu cronograma para 2027, com a extinção do PIS e Cofins, o início da cobrança da CBS e do Imposto Seletivo, com a gradual substituição do ICMS e ISS pelo IBS prevista entre 2029 e 2032, encerrando a transição em 2033."
+  ],
+  "detalhes": [
+   "A alíquota de referência da CBS definida pelo Senado é de 10,5% para o ano de 2027.",
+   "A noventena é o intervalo de 90 dias entre a definição ou aumento do tributo e sua cobrança, princípio questionado pelas entidades.",
+   "As 13 questões regulatórias pendentes incluem regras para produtores rurais e o mecanismo de split payment.",
+   "A Receita Federal alertou para uma perda potencial de R$ 65,5 bilhões em arrecadação com o adiamento do início.",
+   "O julgamento ocorreu em sessão virtual extraordinária na sexta-feira 18 de dezembro de 2026.",
+   "O relator, Dias Toffoli, afirmou que a emenda constitucional da reforma isenta a noventena neste caso.",
+   "Luiz Fux discordou, apontando a necessidade do prazo mínimo para previsibilidade tributária."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Dias Toffoli, relator do STF",
+    "oque": "Disse que a reforma tributária isenta a necessidade da noventena na fixação das alíquotas de referência."
+   },
+   {
+    "quem": "Luiz Fux, ministro do STF",
+    "oque": "Defendeu o adiamento da cobrança da CBS até completar o prazo de 90 dias para previsibilidade tributária."
+   },
+   {
+    "quem": "Receita Federal",
+    "oque": "Estimou que um ano de prorrogação do período de transição causaria perda de R$ 65,5 bilhões na arrecadação federal."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "11 de dezembro de 2026",
+    "oque": "Senado publica resolução fixando alíquota de referência da CBS em 10,5%."
+   },
+   {
+    "quando": "18 de dezembro de 2026",
+    "oque": "STF mantém início da cobrança da CBS para 1º de janeiro de 2027."
+   },
+   {
+    "quando": "2027",
+    "oque": "Início da cobrança da CBS e extinção do PIS e da Cofins."
+   },
+   {
+    "quando": "2029 a 2032",
+    "oque": "Substituição gradual do ICMS e ISS pelo IBS."
+   },
+   {
+    "quando": "2033",
+    "oque": "Conclusão da transição para o novo sistema tributário do consumo."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Contribuição sobre Bens e Serviços",
+    "significado": "Tributo que substituirá PIS e Cofins a partir de 2027."
+   },
+   {
+    "termo": "Noventena",
+    "significado": "Intervalo mínimo de 90 dias entre criação/aumento de tributo e sua cobrança."
+   },
+   {
+    "termo": "Imposto Seletivo",
+    "significado": "Tributo sobre produtos específicos, previsto na reforma para 2027."
+   }
+  ],
+  "pergunta": "Você sabia que a CBS vai substituir o PIS e Cofins em 2027? Como acha que isso impacta empresas?",
+  "tamanhoTexto": 14796,
+  "numeros": [
+   {
+    "valor": "6 a 1",
+    "rotulo": "placar da decisão do STF"
+   },
+   {
+    "valor": "10,5%",
+    "rotulo": "alíquota de referência da CBS para 2027"
+   },
+   {
+    "valor": "13",
+    "rotulo": "questões regulatórias pendentes"
+   },
+   {
+    "valor": "90 dias",
+    "rotulo": "prazo da noventena contestada pelas entidades"
+   },
+   {
+    "valor": "R$ 65,5 bilhões",
+    "rotulo": "perda estimada de arrecadação com adiamento"
+   },
+   {
+    "valor": "1º de janeiro de 2027",
+    "rotulo": "data do início da cobrança da CBS"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "1º de janeiro",
+  "porQueImporta": "Essa decisão confirma o avanço da reforma tributária, impactando a forma como tributos sobre consumo são pagos no Brasil. Para quem opera no mercado, entender as mudanças e os prazos é fundamental, pois afeta setores que dependem do PIS/Cofins e a carga tributária das empresas.",
+  "impactoMercado": "A manutenção do cronograma ajusta as expectativas para setores de bens e serviços que terão nova tributação a partir de 2027. Investidores e traders devem acompanhar as evoluções regulatórias, pois alterações tributárias influenciam custos empresariais e, consequentemente, cenários de lucro e valuation de empresas.",
+  "entenda": "A reforma tributária do consumo unifica tributos como PIS e Cofins em uma única contribuição chamada CBS, simplificando a cobrança. A 'noventena' é um princípio que exige aviso prévio de 90 dias para mudança nos tributos. O STF decidiu que, por determinação constitucional, essa regra não se aplica neste caso específico.",
+  "observar": "Fique atento à implementação da CBS a partir de janeiro de 2027 e à gradual substituição do ICMS e ISS pelo IBS entre 2029 e 2032. Acompanhe eventuais resoluções e regulamentações que definam as regras para produtores rurais e mecanismos como split payment.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Empresários",
+   "Day traders"
+  ],
+  "angulo": "Explicamos a decisão do STF que mantém a reforma tributária no calendário previsto, detalhando o impacto para quem atua ou quer entender o mercado financeiro e fiscal brasileiro, com foco na preparação para as mudanças de 2027.",
+  "gancho": "*Reforma* tributária começa 2027",
+  "ideias": [
+   "O que muda com a CBS em 2027?",
+   "Entenda o fim do PIS e Cofins na reforma tributária",
+   "Por que o STF manteve o início da CBS no ano que vem?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories",
+   "Reels"
+  ],
+  "categoria": "Política monetária",
+  "icone": "seta",
+  "fonte": "Times Brasil; BP Money",
+  "impacto": "medio",
+  "ordem": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-18T17:04:28-03:00",
+  "url": "https://timesbrasil.com.br/brasil/stf-rejeita-pedido-de-entidades-e-mantem-reforma-tributaria-para-janeiro/",
+  "publicadoEm": "2026-12-18T16:03:58-03:00",
+  "data": "2026-12-18",
+  "id": "2026-12-18-09"
+ },
+ {
+  "tipo": "sinal",
+  "slug": "what-price-will-bitcoin-hit-in-december-2026",
+  "titulo": "Mercado de previsões vê 89.5% de chance de Bitcoin a menos de 45.000 em dezembro",
+  "resumo": "Apostadores acreditam que o valor do Bitcoin estará abaixo de 45.000 até dezembro de 2026.",
+  "probs": [
+   {
+    "opcao": "Menos de 45.000",
+    "prob": 89.5
+   },
+   {
+    "opcao": "Acima de 47.500",
+    "prob": 72.5
+   },
+   {
+    "opcao": "Menos de 42.500",
+    "prob": 55.5
+   },
+   {
+    "opcao": "Acima de 50.000",
+    "prob": 40.5
+   }
+  ],
+  "prazo": "2027-01-01",
+  "volume24h": "US$ 610 mil",
+  "fatos": [
+   "Menos de 45.000: 89,5%",
+   "Acima de 47.500: 72,5%",
+   "Menos de 42.500: 55,5%",
+   "Acima de 50.000: 40,5%"
+  ],
+  "numeros": [
+   {
+    "valor": "89,5%",
+    "rotulo": "Menos de 45.000"
+   },
+   {
+    "valor": "72,5%",
+    "rotulo": "Acima de 47.500"
+   },
+   {
+    "valor": "55,5%",
+    "rotulo": "Menos de 42.500"
+   },
+   {
+    "valor": "40,5%",
+    "rotulo": "Acima de 50.000"
+   }
+  ],
+  "destaque": "89,5%",
+  "gancho": "*Expectativa para Bitcoin* em *dezembro*",
+  "entenda": "A avaliação de preços de criptomoedas reflete a percepção de investidores sobre a volatilidade e o futuro do mercado cripto.",
+  "categoria": "Previsões",
+  "icone": "alvo",
+  "impacto": "medio",
+  "ordem": 50,
+  "fonte": "Polymarket (mercado de previsões)",
+  "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-in-december-2026",
+  "publicadoEm": "2026-12-18T17:04:28-03:00",
+  "horaEstimada": true,
+  "coletadoEm": "2026-12-18T17:04:28-03:00",
+  "data": "2026-12-18",
+  "status": "nova",
+  "id": "2026-12-18-p2"
+ },
+ {
   "titulo": "FII RECR11 cancela emissão após queda de 25% e alerta por crédito estressado",
   "resumo": "RECR11 desistiu de captar R$ 280 milhões após cotas caírem 25% em dois dias. Fundo tem exposição a CRIs problemáticos ligados ao Grupo Cortel.",
   "fatos": [
