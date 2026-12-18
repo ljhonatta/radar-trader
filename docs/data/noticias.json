@@ -1,5 +1,586 @@
 [
  {
+  "titulo": "FII RECR11 cancela emissão após queda de 25% e alerta por crédito estressado",
+  "resumo": "RECR11 desistiu de captar R$ 280 milhões após cotas caírem 25% em dois dias. Fundo tem exposição a CRIs problemáticos ligados ao Grupo Cortel.",
+  "fatos": [
+   "RECR11 tem patrimônio superior a R$ 2,3 bilhões e liquidez média de quase R$ 5 milhões.",
+   "A 14ª emissão previa levantar R$ 280 milhões com a oferta de 3.139.366 cotas a R$ 89,19 cada.",
+   "As cotas despencaram 25% entre 15 e 16 de dezembro, negociadas a R$ 45,05.",
+   "A cotação ficou 49,49% abaixo do preço da emissão proposta.",
+   "A 13ª emissão ampliou a posição em CRIs do Grupo Cortel, com crédito considerado estressado.",
+   "Cortel investiu cerca de R$ 50 milhões em concessões de cemitérios na cidade de São Paulo.",
+   "Dificuldades temporárias de caixa decorrem de investimentos antes de início das receitas.",
+   "O recuo da 14ª emissão foi anunciado oficialmente por 'mudanças substanciais e imprevisíveis no mercado'.",
+   "A estratégia da emissão era captar recursos para futuras oportunidades, sem destino definido."
+  ],
+  "explicacao": [
+   "O Fundo Imobiliário REC Recebíveis (RECR11), com patrimônio de R$ 2,3 bilhões, anunciou sua 14ª emissão para captar R$ 280 milhões, mas cancelou a operação depois que suas cotas caíram cerca de 25% na bolsa em dois dias, chegando a R$ 45,05, o que tornou a oferta menos atrativa.",
+   "A gestão justificou o cancelamento devido a mudanças imprevisíveis no mercado e ouviu os investidores, que desconfiaram do destino dos recursos, já que não havia aquisição definida para o dinheiro captado.",
+   "Parte da pressão no mercado veio da 13ª emissão do fundo, que aumentou a exposição do RECR11 a CRIs ligados ao Grupo Cortel, empresas com dificuldades financeiras e alta inadimplência, classificadas como 'crédito estressado'.",
+   "A gestão acredita na viabilidade econômica da Cortel e pretende renegociar dívidas para recuperar o investimento. O cancelamento suspende a captação imediata dos R$ 280 milhões, mas as preocupações sobre a qualidade da carteira do fundo permanecem."
+  ],
+  "detalhes": [
+   "O fundo pretendia captar recursos no final de 2026, mas cancelou o plano em meio à pressão dos investidores.",
+   "A avaliação negativa do mercado refletiu receios sobre a diluição da qualidade da carteira de crédito do RECR11.",
+   "O Grupo Cortel atua no setor de concessões de cemitérios, com dívidas recentemente adquiridas pelo fundo.",
+   "A gestão realizou transmissão ao vivo para explicar o cancelamento e responder dúvidas sobre a emissão.",
+   "A inadimplência em parte dos CRIs aumenta o risco para os investidores do fundo imobiliário de papel.",
+   "A taxa Selic em potencial queda a partir de 2027 estava na estratégia de captar recursos antes.",
+   "Especialistas consideram que o portfólio do RECR11 é mais arriscado que o de outros FIIs."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Gestão do RECR11",
+    "oque": "Nossa estratégia fazia sentido, mas ouvimos os investidores e cancelamos a emissão."
+   },
+   {
+    "quem": "João Gambier, analista da Empiricus Research",
+    "oque": "O fundo ampliou exposição em CRIs estressados do Grupo Cortel, causando desconfiança."
+   },
+   {
+    "quem": "Gestores do RECR11",
+    "oque": "Consideramos a Cortel economicamente viável e apostamos na renegociação da dívida."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "Início de dezembro de 2026",
+    "oque": "Anúncio da 14ª emissão de cotas do RECR11 para captar R$ 280 milhões."
+   },
+   {
+    "quando": "15 e 16 de dezembro de",
+    "oque": "Queda de cerca de 25% nas cotas do RECR11 em dois pregões."
+   },
+   {
+    "quando": "Após 16 de dezembro de 2026",
+    "oque": "Cancelamento da emissão pelo fundo imobiliário."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "FII",
+    "significado": "Fundo de Investimento Imobiliário que compra imóveis ou títulos imobiliários."
+   },
+   {
+    "termo": "CRIs",
+    "significado": "Certificados de Recebíveis Imobiliários, títulos de dívida lastreados em créditos imobiliários."
+   },
+   {
+    "termo": "Crédito estressado",
+    "significado": "Dívidas com dificuldade de pagamento ou risco elevado de inadimplência."
+   }
+  ],
+  "pergunta": "Você já considerou o impacto do crédito estressado em seus investimentos em FIIs?",
+  "tamanhoTexto": 13832,
+  "numeros": [
+   {
+    "valor": "R$ 2,3 bilhões",
+    "rotulo": "Patrimônio do RECR11"
+   },
+   {
+    "valor": "R$ 280 milhões",
+    "rotulo": "Valor pretendido na 14ª emissão de cotas"
+   },
+   {
+    "valor": "3.139.366",
+    "rotulo": "Número de cotas previstas na oferta"
+   },
+   {
+    "valor": "R$ 89,19",
+    "rotulo": "Preço unitário proposto na emissão"
+   },
+   {
+    "valor": "25%",
+    "rotulo": "Queda acumulada nas cotas em dois dias"
+   },
+   {
+    "valor": "R$ 45,05",
+    "rotulo": "Preço mínimo alcançado das cotas na bolsa"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "Cotação do RECR11",
+    "antes": "R$ 89,19 (preço da emissão)",
+    "depois": "R$ 45,05 (preço mínimo na bolsa)"
+   }
+  ],
+  "destaque": "25% queda nas",
+  "porQueImporta": "Investidores em FIIs de papel devem acompanhar a qualidade do crédito da carteira, pois aumenta o risco e afeta a liquidez e os dividendos do fundo. O caso do RECR11 mostra como a exposição a créditos problemáticos pode gerar desconfiança e impacto nas cotações.",
+  "impactoMercado": "O cancelamento da emissão suspende a entrada de capital para o RECR11, impactando oportunidades de investimento do fundo. Setores ligados a CRIs e fundos imobiliários de papéis, especialmente com crédito estressado, podem sofrer maior volatilidade e monitoramento intenso.",
+  "entenda": "FIIs de papel investem em títulos de dívida imobiliária, como CRIs. Esses papéis geram renda pelo pagamento desses títulos, mas há risco se o devedor atrasar ou não pagar, chamado crédito estressado, que afeta a confiança dos investidores e o valor das cotas na bolsa.",
+  "observar": "Acompanhe as próximas decisões da gestão do RECR11 sobre renegociação da dívida e possíveis mudanças no portfólio. Fique atento à retomada de emissões e aos relatórios financeiros do fundo para entender os riscos e oportunidades.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders"
+  ],
+  "angulo": "A notícia ajuda a entender riscos específicos de FIIs de papel e a importância da análise da carteira de crédito, incentivando o interesse por conteúdo especializado e aprendizado no mercado financeiro.",
+  "gancho": "RECR11: *queda*, *cancelamento* e *riscos*",
+  "ideias": [
+   "Por que RECR11 cancelou captação de R$ 280 milhões?",
+   "Entenda o impacto do crédito estressado no RECR11",
+   "O que significa queda de 25% nas cotas de um FII"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "FIIs",
+  "icone": "queda",
+  "fonte": "Seu Dinheiro; InfoMoney",
+  "impacto": "alto",
+  "ordem": 1,
+  "status": "nova",
+  "coletadoEm": "2026-12-18T12:57:21-03:00",
+  "url": "https://www.seudinheiro.com/2026/bolsa-dolar/tombo-de-25-na-bolsa-emissao-cancelada-e-credito-problematico-o-que-esta-acontecendo-este-fundo-imobiliario-igdl/",
+  "publicadoEm": "2026-12-18T12:51:51-03:00",
+  "data": "2026-12-18",
+  "id": "2026-12-18-01"
+ },
+ {
+  "titulo": "Saldo estrangeiro na B3 cai quase 74% desde eleição em outubro",
+  "resumo": "Saldo positivo de estrangeiros na bolsa caiu de R$ 35,5 bi para R$ 9,3 bi após eleições. Em dezembro, retiradas líquidas chegam a R$ 17,2 bi, segundo B3.",
+  "fatos": [
+   "Saldo positivo estrangeiro caiu de R$ 35,5 bilhões para R$ 9,3 bilhões desde outubro.",
+   "Queda equivalente a quase 74% em pouco mais de um mês.",
+   "Retiradas líquidas só em dezembro atingem R$ 17,2 bilhões.",
+   "Dados oficiais fornecidos pela B3.",
+   "Resultado das eleições é a principal causa da redução do saldo.",
+   "Informação divulgada pelo Valor Econômico em 18/12/2026.",
+   "Saldo positivo refere-se ao acumulado no ano até o momento."
+  ],
+  "explicacao": [
+   "O saldo positivo dos investidores estrangeiros na bolsa brasileira caiu quase 74% desde o fim de outubro, passando de R$ 35,5 bilhões para R$ 9,3 bilhões. Essa mudança acompanha os desdobramentos das eleições recentes no Brasil.",
+   "A queda ocorreu por causa do resultado eleitoral, que provocou incertezas e retiradas de capital estrangeiro. Só no mês de dezembro, as retiradas líquidas somaram R$ 17,2 bilhões, conforme dados da B3.",
+   "Esse movimento indica maior cautela por parte dos investidores internacionais em relação ao mercado brasileiro, o que pode impactar a liquidez e a valorização dos ativos na bolsa.",
+   "Nos próximos meses, será importante acompanhar novas decisões políticas e econômicas que possam influenciar a confiança dos estrangeiros para investimentos no Brasil."
+  ],
+  "detalhes": [
+   "Quem: investidores estrangeiros na B3.",
+   "Quanto: saldo caiu de R$ 35,5 bi para R$ 9,3 bi.",
+   "Quando: entre fim de outubro e metade de dezembro de 2026.",
+   "Onde: mercado acionário brasileiro (B3).",
+   "Como: maior retirada de recursos após eleições presidenciais.",
+   "Contexto: cenário político pós-eleição impacta decisão de investimento.",
+   "Comparação: queda significativa comparada ao começo do 4º trimestre."
+  ],
+  "declaracoes": [],
+  "cronologia": [
+   {
+    "quando": "fim de outubro de 2026",
+    "oque": "Saldo estrangeiro na B3 era R$ 35,5 bilhões."
+   },
+   {
+    "quando": "18 de dezembro de 2026",
+    "oque": "Saldo caiu para R$ 9,3 bilhões; retiradas líquidas de R$ 17,2 bilhões em dezembro."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "saldo positivo estrangeiro",
+    "significado": "valor líquido investido por estrangeiros na bolsa brasileira"
+   },
+   {
+    "termo": "retiradas líquidas",
+    "significado": "valor total que saiu do mercado, descontando entradas"
+   },
+   {
+    "termo": "B3",
+    "significado": "Bolsa de Valores oficial do Brasil"
+   }
+  ],
+  "pergunta": "Você acha que a saída de investidores estrangeiros vai continuar no próximo trimestre?",
+  "tamanhoTexto": 1624,
+  "numeros": [
+   {
+    "valor": "35,5 bilhões",
+    "rotulo": "saldo positivo estrangeiro em outubro"
+   },
+   {
+    "valor": "9,3 bilhões",
+    "rotulo": "saldo positivo estrangeiro em dezembro"
+   },
+   {
+    "valor": "17,2 bilhões",
+    "rotulo": "retiradas líquidas em dezembro"
+   },
+   {
+    "valor": "74%",
+    "rotulo": "redução percentual do saldo desde outubro"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "saldo estrangeiro na B3",
+    "antes": "R$ 35,5 bilhões",
+    "depois": "R$ 9,3 bilhões"
+   }
+  ],
+  "destaque": "queda de 74%",
+  "porQueImporta": "A redução do capital estrangeiro na bolsa indica menos liquidez e maior volatilidade, afetando diretamente quem opera no mercado. Entender essa movimentação ajuda investidores a se prepararem para períodos de menor entrada de recursos e possíveis oscilações.",
+  "impactoMercado": "Com a saída de recursos estrangeiros, setores mais dependentes do capital externo, como ações de grandes empresas e fundos, podem sentir queda na demanda e valorização. Isso também pode influenciar os preços e a percepção de risco na bolsa brasileira.",
+  "entenda": "O saldo estrangeiro representa o valor líquido investido por estrangeiros na bolsa. Uma queda nesse saldo mostra que esses investidores estão retirando dinheiro, o que pode ocorrer por inseguranças políticas ou econômicas. Isso afeta a liquidez e o comportamento dos preços no mercado financeiro.",
+  "observar": "Acompanhe próximos dados da B3 e resultados econômicos para ver se o saldo estrangeiro volta a crescer ou segue em queda, principalmente após desdobramentos políticos vinculados às eleições.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders"
+  ],
+  "angulo": "Mostre como a política impacta o mercado financeiro e explique o efeito da saída de estrangeiros, ajudando a entender o funcionamento da bolsa e a importância da análise de fluxo de capitais.",
+  "gancho": "*B3* e *investidores* estrangeiros em queda",
+  "ideias": [
+   "Entenda a queda do saldo estrangeiro na B3",
+   "Como eleições influenciam o investimento estrangeiro no Brasil",
+   "O que significa a saída de estrangeiros da bolsa brasileira"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Bolsa",
+  "icone": "seta",
+  "fonte": "Valor Econômico",
+  "impacto": "medio",
+  "ordem": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-18T12:57:21-03:00",
+  "url": "https://valor.globo.com/financas/noticia/2026/12/18/saldo-estrangeiro-na-b3-encolhe-quase-74-pontos-percentuais-desde-o-fim-de-outubro.ghtml",
+  "publicadoEm": "2026-12-18T12:46:46-03:00",
+  "data": "2026-12-18",
+  "id": "2026-12-18-02"
+ },
+ {
+  "titulo": "Ibovespa cai com Orçamento de 2027 e vencimento de opções nesta sexta",
+  "resumo": "Ibovespa abriu em queda de 0,24% aos 164.633 pontos em 18/11, com foco no Orçamento 2027 aprovado. Dólar recua a R$ 5,68 e BC do Japão eleva juros após 31 anos.",
+  "fatos": [
+   "Ibovespa começou 18/11 em queda de 0,24%, aos 164.632,89 pontos.",
+   "Orçamento de 2027 aprovado pelo Congresso com despesas previstas de R$ 7,5 trilhões.",
+   "Salário mínimo de 2027 fixado em R$ 1.743.",
+   "Emendas parlamentares no Orçamento somam R$ 57,4 bilhões.",
+   "Meta fiscal de 2027 é de R$ 73,2 bilhões, 0,5% do PIB.",
+   "Déficit em transações correntes em novembro foi de US$ 4,375 bilhões.",
+   "Investimento direto no Brasil em novembro foi US$ 11,27 bilhões, acima do esperado.",
+   "Banco Central do Japão elevou juros para 1,5%, maior nível desde 1995.",
+   "Contrato Brent do petróleo para fevereiro caiu 0,52%, a US$ 89,19 por barril.",
+   "Dólar à vista operava em R$ 5,6797, recuo de 0,02%."
+  ],
+  "explicacao": [
+   "Nesta sexta-feira, 18 de novembro, o Ibovespa iniciou o pregão com queda de 0,24%, aos 164.632,89 pontos, após dois dias consecutivos de alta. O movimento ocorreu em meio ao vencimento de opções e à cautela do mercado diante da aprovação do Orçamento de 2027 pelo Congresso.",
+   "O Orçamento de 2027 prevê despesas totais de R$ 7,5 trilhões, com o salário mínimo fixado em R$ 1.743, e destina R$ 57,4 bilhões para emendas parlamentares. Também considera medidas de ajuste fiscal já aprovadas, com meta fiscal de R$ 73,2 bilhões, equivalente a 0,5% do PIB.",
+   "Essas definições impactam o mercado financeiro porque mostram a direção fiscal do governo para o próximo ano e a possibilidade de equilíbrio das contas públicas, influenciando o apetite por risco e avaliação de ativos na bolsa e no câmbio.",
+   "Além disso, no cenário internacional, o Banco Central do Japão elevou a taxa de juros em 25 pontos-base para 1,5%, nível mais alto desde 1995, sinalizando aperto monetário crescente, e os contratos futuros de petróleo recuaram por ataques a petroleiros no Oriente Médio, trazendo volatilidade global."
+  ],
+  "detalhes": [
+   "Orçamento aprovado será enviado para sanção presidencial.",
+   "Orçamento já inclui medidas recentes de ajuste fiscal do Parlamento.",
+   "Metas fiscais têm margem de tolerância de R$ 36,61 bilhões.",
+   "Déficit em transações correntes acumula 2,37% do PIB em 12 meses.",
+   "Vencimento de opções nos EUA hoje movimenta US$ 7,6 trilhões em ativos.",
+   "Ataques a petroleiros no Oriente Médio ocorreram em 24 horas e são recorde desde início do conflito.",
+   "Taxa básica de juros do Japão subiu 25 pontos-base por decisão de 7 votos a 2."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Banco Central do Japão (BoJ)",
+    "oque": "Manterá aumento gradual dos juros devido a condições financeiras ainda flexíveis."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "17 de novembro",
+    "oque": "Congresso aprovou Orçamento de 2027 em sessão conjunta."
+   },
+   {
+    "quando": "18 de novembro, 10h10",
+    "oque": "Ibovespa em queda de 0,24% e dólar a R$ 5,6797."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Orçamento Anual",
+    "significado": "Plano de gastos e receitas do governo para o ano seguinte."
+   },
+   {
+    "termo": "Ibovespa",
+    "significado": "Índice que mede a performance das ações mais negociadas na B3."
+   },
+   {
+    "termo": "Vencimento de opções",
+    "significado": "Data em que contratos financeiros de opções expiram e são liquidados."
+   }
+  ],
+  "pergunta": "Você acompanha como o Orçamento pode influenciar seu investimento na bolsa?",
+  "tamanhoTexto": 6279,
+  "numeros": [
+   {
+    "valor": "164632,89",
+    "rotulo": "pontos do Ibovespa em 18/11"
+   },
+   {
+    "valor": "7,5 trilhões",
+    "rotulo": "despesas previstas no Orçamento 2027"
+   },
+   {
+    "valor": "1743",
+    "rotulo": "salário mínimo fixado para 2027 em reais"
+   },
+   {
+    "valor": "0,24%",
+    "rotulo": "queda do Ibovespa nesta manhã"
+   },
+   {
+    "valor": "106,143",
+    "rotulo": "índice DXY das moedas fortes"
+   },
+   {
+    "valor": "1,5%",
+    "rotulo": "taxa básica de juros no Japão após decisão"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "Investimento direto no Brasil em novembro",
+    "antes": "US$ 8,3 bilhões esperados",
+    "depois": "US$ 11,27 bilhões realizados"
+   },
+   {
+    "item": "Déficit em transações correntes em novembro",
+    "antes": "US$ 3,429 bilhões em 2025",
+    "depois": "US$ 4,375 bilhões em 2026"
+   }
+  ],
+  "destaque": "R$ 7,5 trilhões",
+  "porQueImporta": "A aprovação do Orçamento 2027 define a base fiscal para o próximo ano, incluindo gastos públicos e metas que afetam diretamente o ambiente econômico e financeiro. Para investidores, isso significa entender os limites de gastos e ajustes que podem influenciar os riscos e oportunidades na bolsa e no câmbio.",
+  "impactoMercado": "O foco no Orçamento e o vencimento expressivo de opções podem aumentar a volatilidade do Ibovespa. Além disso, a alta dos juros no Japão e os ataques no Oriente Médio impactam preços globais do petróleo e moedas, afetando setores exportadores, importadores e commodities no Brasil.",
+  "entenda": "O Ibovespa é o principal índice da bolsa brasileira e reflete o desempenho das ações mais negociadas. O vencimento de opções é um momento de ajuste nos contratos financeiros, podendo gerar oscilações. O Orçamento anual oficializa quanto o governo planeja gastar e arrecadar, importante para a economia.",
+  "observar": "Fique atento à sanção presidencial do Orçamento, divulgação dos próximos dados econômicos e ao desenrolar do vencimento de opções nos mercados internacionais, que podem impactar a volatilidade nos próximos dias.",
+  "publico": [
+   "Iniciantes",
+   "Day traders",
+   "Investidores"
+  ],
+  "angulo": "Explicar como decisões fiscais e eventos globais influenciam o Ibovespa ajuda operadores e investidores a entender o contexto do mercado e a importância de estudar os fundamentos econômicos.",
+  "gancho": "*Orçamento* e *Ibovespa* em foco",
+  "ideias": [
+   "Como o Orçamento 2027 impacta o Ibovespa?",
+   "O que é vencimento de opções? Entenda o impacto nas ações",
+   "Juros no Japão sobem após 31 anos: efeitos para o mercado global"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Bolsa",
+  "icone": "seta",
+  "fonte": "Money Times",
+  "impacto": "medio",
+  "ordem": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-18T12:57:21-03:00",
+  "url": "https://www.moneytimes.com.br/ibovespa-5-coisas-18-12-26-lils/",
+  "publicadoEm": "2026-12-18T10:15:20-03:00",
+  "data": "2026-12-18",
+  "id": "2026-12-18-03"
+ },
+ {
+  "titulo": "Brasil registra déficit de US$ 4,4 bilhões na conta corrente em novembro",
+  "resumo": "Banco Central informa déficit de US$ 4,375 bilhões em novembro na conta corrente, maior para o mês desde 2021. Déficit anual acumulado chega a US$ 58,5 bilhões, com impacto de 2,37% no PIB.",
+  "fatos": [
+   "Déficit na conta corrente em novembro: US$ 4,375 bilhões.",
+   "Déficit em outubro de 2026: US$ 3,966 bilhões.",
+   "Superávit comercial em novembro: US$ 6,878 bilhões.",
+   "Déficit em serviços em novembro: US$ 4,609 bilhões.",
+   "Déficit em renda primária em novembro: US$ 7,202 bilhões.",
+   "Dívida externa brasileira em novembro: US$ 416,276 bilhões.",
+   "Entrada líquida de Investimentos Diretos no País em novembro: US$ 11,270 bilhões.",
+   "Déficit de lucros e dividendos em novembro: US$ 5,501 bilhões.",
+   "Investimento estrangeiro em ações brasileiras negativo em novembro: US$ 2,714 bilhões.",
+   "Déficit acumulado em transações correntes em 2026: US$ 58,508 bilhões."
+  ],
+  "explicacao": [
+   "O Brasil saiu de um déficit de US$ 3,966 bilhões em outubro para um saldo negativo de US$ 4,375 bilhões na conta corrente em novembro, segundo dados do Banco Central. Esse foi o maior déficit para novembro desde 2021, quando o rombo foi de US$ 7,841 bilhões.",
+   "O déficit ocorreu apesar do superávit comercial de US$ 6,878 bilhões, pois as contas de serviços, renda primária e financeira ficaram negativas, com destaque para os déficits em serviços (US$ 4,609 bilhões) e renda primária (US$ 7,202 bilhões).",
+   "Esse resultado indica que o Brasil ainda enfrenta pressão nas transações correntes e aumento da dívida externa, que atingiu US$ 416,276 bilhões em novembro. O déficit em 12 meses corresponde a 2,37% do PIB, o maior patamar desde agosto.",
+   "Para o ano, o Banco Central projeta déficit de US$ 65 bilhões na conta corrente, com um superávit comercial previsto de US$ 75 bilhões, mas déficits maiores nas contas de serviços e renda primária. Os investimentos diretos no país mantêm-se positivos, com US$ 11,270 bilhões em novembro."
+  ],
+  "detalhes": [
+   "O Banco Central informou os dados em relatório divulgado no final de 2026.",
+   "O déficit de US$ 4,375 bilhões em novembro é o maior para esse mês desde 2021.",
+   "A estimativa da mediana das projeções dos analistas indicava déficit de US$ 4,40 bilhões.",
+   "A dívida externa total do Brasil diminuiu ligeiramente em novembro comparado a outubro.",
+   "A entrada líquida de investimentos diretos ultrapassou as expectativas do mercado.",
+   "O déficit em lucros e dividendos apresenta crescimento comparado ao mesmo mês do ano anterior.",
+   "Os investimentos estrangeiros em ações brasileiras sofreram queda em novembro de 2026."
+  ],
+  "declaracoes": [],
+  "cronologia": [
+   {
+    "quando": "novembro de 2026",
+    "oque": "Déficit de US$ 4,375 bilhões na conta corrente"
+   },
+   {
+    "quando": "outubro de 2026",
+    "oque": "Déficit de US$ 3,966 bilhões na conta corrente"
+   },
+   {
+    "quando": "2021",
+    "oque": "Maior déficit para novembro: US$ 7,841 bilhões"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Conta corrente",
+    "significado": "Registro das transações de bens, serviços e renda com o exterior."
+   },
+   {
+    "termo": "Superávit comercial",
+    "significado": "Quando as exportações são maiores que as importações de bens."
+   },
+   {
+    "termo": "Investimentos Diretos no País (IDP)",
+    "significado": "Recursos investidos por estrangeiros em empresas locais."
+   }
+  ],
+  "pergunta": "Como você acha que o déficit na conta corrente afeta o preço do dólar?",
+  "tamanhoTexto": 4649,
+  "numeros": [
+   {
+    "valor": "4,375 bilhões",
+    "rotulo": "Déficit da conta corrente em novembro"
+   },
+   {
+    "valor": "6,878 bilhões",
+    "rotulo": "Superávit comercial em novembro"
+   },
+   {
+    "valor": "58,508 bilhões",
+    "rotulo": "Déficit acumulado da conta corrente em 2026"
+   },
+   {
+    "valor": "416,276 bilhões",
+    "rotulo": "Dívida externa total brasileira em novembro"
+   },
+   {
+    "valor": "11,270 bilhões",
+    "rotulo": "Entrada líquida de Investimentos Diretos no País em novembro"
+   },
+   {
+    "valor": "2,37%",
+    "rotulo": "Déficit da conta corrente em % do PIB em 12 meses até novembro"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "Déficit da conta corrente em novembro",
+    "antes": "US$ 3,966 bilhões em outubro",
+    "depois": "US$ 4,375 bilhões em novembro"
+   },
+   {
+    "item": "Dívida externa total",
+    "antes": "US$ 417,532 bilhões em outubro",
+    "depois": "US$ 416,276 bilhões em novembro"
+   }
+  ],
+  "destaque": "US$ 4,375 bi",
+  "porQueImporta": "O déficit na conta corrente mostra o quanto o país gasta em relação ao que recebe do exterior em bens, serviços e renda. Esse equilíbrio impacta a economia, especialmente o câmbio e a dívida externa, fundamentais para quem investe em ativos brasileiros.",
+  "impactoMercado": "O aumento do déficit corrente e o elevado endividamento externo podem afetar o câmbio e o custo de financiamento do Brasil no exterior. Setores como commodities podem ser influenciados pela balança comercial, enquanto investimentos e juros refletem as entradas líquidas e déficits observados.",
+  "entenda": "A conta corrente é a soma do comércio de bens, serviços, renda e transferências correntes entre um país e o resto do mundo. Déficit nessa conta indica que o país importa mais recursos financeiros do que exporta, o que pode influenciar o valor do dólar e decisões de investidores estrangeiros.",
+  "observar": "Fique atento aos próximos relatórios do Banco Central sobre a balança de pagamentos e dados do PIB, pois influenciam o comportamento do déficit e da dívida externa ao longo de 2026.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders"
+  ],
+  "angulo": "Entenda como a balança de pagamentos impacta a economia e os investimentos, detalhado para quem quer dominar o mercado financeiro.",
+  "gancho": "*Déficit* conta corrente Brasil",
+  "ideias": [
+   "O que é conta corrente e por que importa?",
+   "Como o déficit na conta corrente afeta o Brasil?",
+   "Entenda a dívida externa e seu impacto no mercado"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Economia",
+  "icone": "seta",
+  "fonte": "Estadão Economia",
+  "impacto": "medio",
+  "ordem": 8,
+  "status": "nova",
+  "coletadoEm": "2026-12-18T12:57:21-03:00",
+  "url": "https://www.estadao.com.br/economia/bc-brasil-deficit-conta-corrente-novembro-2026/",
+  "publicadoEm": "2026-12-18T11:06:21-03:00",
+  "data": "2026-12-18",
+  "id": "2026-12-18-04"
+ },
+ {
+  "tipo": "sinal",
+  "slug": "bank-of-russia-decision-in-february-2027",
+  "titulo": "Mercado de previsões vê 67.5% de chance de nenhuma mudança na taxa do Banco da Rússia.",
+  "resumo": "Expectativa de estabilidade nas taxas de juros da Rússia em fevereiro de 2027, segundo apostas do mercado.",
+  "probs": [
+   {
+    "opcao": "sem alteração",
+    "prob": 67.5
+   },
+   {
+    "opcao": "aumento de 25 bps",
+    "prob": 13.2
+   },
+   {
+    "opcao": "redução de 25 bps",
+    "prob": 7.0
+   },
+   {
+    "opcao": "redução de 50+ bps",
+    "prob": 6.1
+   }
+  ],
+  "prazo": "2027-02-12",
+  "volume24h": "US$ 26 mil",
+  "fatos": [
+   "sem alteração: 67,5%",
+   "aumento de 25 bps: 13,2%",
+   "redução de 25 bps: 7,0%",
+   "redução de 50+ bps: 6,1%"
+  ],
+  "numeros": [
+   {
+    "valor": "67,5%",
+    "rotulo": "sem alteração"
+   },
+   {
+    "valor": "13,2%",
+    "rotulo": "aumento de 25 bps"
+   },
+   {
+    "valor": "7,0%",
+    "rotulo": "redução de 25 bps"
+   },
+   {
+    "valor": "6,1%",
+    "rotulo": "redução de 50+ bps"
+   }
+  ],
+  "destaque": "67,5%",
+  "gancho": "Expectativa de *estabilidade* na Rússia",
+  "entenda": "As decisões sobre juros do Banco da Rússia influenciam a economia local e global, afetando mercados financeiros.",
+  "categoria": "Previsões",
+  "icone": "alvo",
+  "impacto": "medio",
+  "ordem": 50,
+  "fonte": "Polymarket (mercado de previsões)",
+  "url": "https://polymarket.com/event/bank-of-russia-decision-in-february-2027",
+  "publicadoEm": "2026-12-18T12:57:21-03:00",
+  "horaEstimada": true,
+  "coletadoEm": "2026-12-18T12:57:21-03:00",
+  "data": "2026-12-18",
+  "status": "nova",
+  "id": "2026-12-18-p1"
+ },
+ {
   "titulo": "Congresso derruba vetos e reajustes valem para servidores até 2029",
   "resumo": "Congresso Nacional derrubou vetos de Lula e restabeleceu reajustes para servidores do Judiciário, Senado, MPU e TCU. Reajustes previstos para 2027 a 2029 foram mantidos, impactando despesas públicas futuras.",
   "fatos": [
@@ -8090,72 +8671,6 @@
  },
  {
   "tipo": "sinal",
-  "slug": "bank-of-england-decision-in-december-2026",
-  "titulo": "Mercado de previsões vê 78,5% de chance de aumento de 25 bps pelo BoE",
-  "resumo": "Expectativa alta para decisão do Banco da Inglaterra em dezembro, com apostas em aumento de juros.",
-  "probs": [
-   {
-    "opcao": "Aumento de 25 bps",
-    "prob": 78.5
-   },
-   {
-    "opcao": "Sem alteração",
-    "prob": 21.2
-   },
-   {
-    "opcao": "Redução de 50+ bps",
-    "prob": 0.1
-   },
-   {
-    "opcao": "Redução de 25 bps",
-    "prob": 0.1
-   }
-  ],
-  "prazo": "2026-12-17",
-  "volume24h": "US$ 124 mil",
-  "fatos": [
-   "Aumento de 25 bps: 78,5%",
-   "Sem alteração: 21,2%",
-   "Redução de 50+ bps: 0,1%",
-   "Redução de 25 bps: 0,1%"
-  ],
-  "numeros": [
-   {
-    "valor": "78,5%",
-    "rotulo": "Aumento de 25 bps"
-   },
-   {
-    "valor": "21,2%",
-    "rotulo": "Sem alteração"
-   },
-   {
-    "valor": "0,1%",
-    "rotulo": "Redução de 50+ bps"
-   },
-   {
-    "valor": "0,1%",
-    "rotulo": "Redução de 25 bps"
-   }
-  ],
-  "destaque": "78,5%",
-  "gancho": "*Banco da Inglaterra* em foco",
-  "entenda": "Decisões de juros pelo Banco da Inglaterra influenciam a economia britânica e o comportamento do mercado financeiro.",
-  "categoria": "Previsões",
-  "icone": "alvo",
-  "impacto": "medio",
-  "ordem": 50,
-  "fonte": "Polymarket (mercado de previsões)",
-  "url": "https://polymarket.com/event/bank-of-england-decision-in-december-2026",
-  "publicadoEm": "2026-12-16T04:28:53-03:00",
-  "horaEstimada": true,
-  "coletadoEm": "2026-12-16T04:28:53-03:00",
-  "data": "2026-12-16",
-  "status": "atualizada",
-  "id": "2026-12-16-p3",
-  "atualizadoEm": "2026-12-16T06:37:13-03:00"
- },
- {
-  "tipo": "sinal",
   "slug": "largest-company-end-of-january-2027",
   "titulo": "Mercado indica 94.5% de chance de Apple continuar a maior empresa em janeiro de 2027",
   "resumo": "Uma alta confiança dos apostadores na permanência da Apple como líder do setor tecnológico.",
@@ -9359,53 +9874,53 @@
  {
   "tipo": "sinal",
   "slug": "what-price-will-ethereum-hit-in-december-2026",
-  "titulo": "Mercado de previsões vê 79,5% de chance de Ethereum abaixo de 1,400 em dezembro.",
-  "resumo": "Apostadores esperam que o preço do Ethereum permaneça abaixo de um determinado patamar. Não é uma previsão oficial.",
+  "titulo": "Mercado de previsões vê 60.0% de chance do Ethereum abaixo de 1,400 em dezembro.",
+  "resumo": "Expectativas indicam que o Ethereum pode ficar abaixo de 1,400, conforme o mercado especula.",
   "probs": [
    {
     "opcao": "↓ 1,400",
-    "prob": 79.5
-   },
-   {
-    "opcao": "↓ 1,300",
-    "prob": 44.2
+    "prob": 60.0
    },
    {
     "opcao": "↑ 1,600",
-    "prob": 41.5
+    "prob": 57.0
    },
    {
-    "opcao": "↓ 1,200",
-    "prob": 22.5
+    "opcao": "↓ 1,300",
+    "prob": 32.1
+   },
+   {
+    "opcao": "↑ 1,700",
+    "prob": 27.5
    }
   ],
   "prazo": "2027-01-01",
-  "volume24h": "US$ 212 mil",
+  "volume24h": "US$ 130 mil",
   "fatos": [
-   "↓ 1,400: 79,5%",
-   "↓ 1,300: 44,2%",
-   "↑ 1,600: 41,5%",
-   "↓ 1,200: 22,5%"
+   "↓ 1,400: 60,0%",
+   "↑ 1,600: 57,0%",
+   "↓ 1,300: 32,1%",
+   "↑ 1,700: 27,5%"
   ],
   "numeros": [
    {
-    "valor": "79,5%",
+    "valor": "60,0%",
     "rotulo": "↓ 1,400"
    },
    {
-    "valor": "44,2%",
-    "rotulo": "↓ 1,300"
-   },
-   {
-    "valor": "41,5%",
+    "valor": "57,0%",
     "rotulo": "↑ 1,600"
    },
    {
-    "valor": "22,5%",
-    "rotulo": "↓ 1,200"
+    "valor": "32,1%",
+    "rotulo": "↓ 1,300"
+   },
+   {
+    "valor": "27,5%",
+    "rotulo": "↑ 1,700"
    }
   ],
-  "destaque": "79,5%",
+  "destaque": "60,0%",
   "gancho": "*Expectativa de valor* do Ethereum",
   "entenda": "As flutuações de Ethereum estão ligadas a tendências de mercado e a adoção da criptomoeda pelas empresas.",
   "categoria": "Previsões",
@@ -9420,7 +9935,7 @@
   "data": "2026-12-15",
   "status": "atualizada",
   "id": "2026-12-15-p3",
-  "atualizadoEm": "2026-12-17T21:59:27-03:00"
+  "atualizadoEm": "2026-12-18T12:57:21-03:00"
  },
  {
   "titulo": "Santander prevê recessão técnica e prioriza renda fixa para 2027",
@@ -18963,53 +19478,53 @@
  {
   "tipo": "sinal",
   "slug": "fed-decision-in-april-2027",
-  "titulo": "Mercado de previsões vê 70,5% de chance de não mudança nas taxas pelo Fed em abril",
-  "resumo": "Expectativa de estabilidade pode impactar decisões de investimentos e o mercado financeiro como um todo.",
+  "titulo": "Mercado de previsões vê 64.5% de chance de nenhuma mudança em abril.",
+  "resumo": "Expectativas apontam estabilidade nas taxas de juros do Fed em abril de 2027.",
   "probs": [
    {
-    "opcao": "Sem mudança",
-    "prob": 70.5
+    "opcao": "sem alteração",
+    "prob": 64.5
    },
    {
-    "opcao": "Aumento de 25 bps",
-    "prob": 19.5
+    "opcao": "aumento de 25 bps",
+    "prob": 23.5
    },
    {
-    "opcao": "Redução de 25 bps",
-    "prob": 7.0
+    "opcao": "redução de 25 bps",
+    "prob": 8.5
    },
    {
-    "opcao": "Redução de 50+ bps",
-    "prob": 2.1
+    "opcao": "redução de 50+ bps",
+    "prob": 1.8
    }
   ],
   "prazo": "2027-04-28",
-  "volume24h": "US$ 37 mil",
+  "volume24h": "US$ 36 mil",
   "fatos": [
-   "Sem mudança: 70,5%",
-   "Aumento de 25 bps: 19,5%",
-   "Redução de 25 bps: 7,0%",
-   "Redução de 50+ bps: 2,1%"
+   "sem alteração: 64,5%",
+   "aumento de 25 bps: 23,5%",
+   "redução de 25 bps: 8,5%",
+   "redução de 50+ bps: 1,8%"
   ],
   "numeros": [
    {
-    "valor": "70,5%",
-    "rotulo": "Sem mudança"
+    "valor": "64,5%",
+    "rotulo": "sem alteração"
    },
    {
-    "valor": "19,5%",
-    "rotulo": "Aumento de 25 bps"
+    "valor": "23,5%",
+    "rotulo": "aumento de 25 bps"
    },
    {
-    "valor": "7,0%",
-    "rotulo": "Redução de 25 bps"
+    "valor": "8,5%",
+    "rotulo": "redução de 25 bps"
    },
    {
-    "valor": "2,1%",
-    "rotulo": "Redução de 50+ bps"
+    "valor": "1,8%",
+    "rotulo": "redução de 50+ bps"
    }
   ],
-  "destaque": "70,5%",
+  "destaque": "64,5%",
   "gancho": "*Estabilidade* é a prioridade",
   "entenda": "Manter as taxas estáveis pode favorecer empréstimos e investimentos, influenciando a atividade econômica e os mercados.",
   "categoria": "Previsões",
@@ -19022,8 +19537,9 @@
   "horaEstimada": true,
   "coletadoEm": "2026-12-12T04:51:25-03:00",
   "data": "2026-12-12",
-  "status": "nova",
-  "id": "2026-12-12-p1"
+  "status": "atualizada",
+  "id": "2026-12-12-p1",
+  "atualizadoEm": "2026-12-18T12:57:21-03:00"
  },
  {
   "titulo": "Dólar cai para R$ 5,75, mas fecha semana com alta de 0,74%",
@@ -22289,117 +22805,6 @@
   "id": "2026-12-11-10"
  },
  {
-  "titulo": "Itaú avança para operar como banco próprio nos EUA com aval da FDIC",
-  "resumo": "O Itaú Unibanco recebeu aprovação da FDIC para o Itaú Bank, aproximando-se das licenças para atuação completa nos Estados Unidos.",
-  "fatos": [
-   "Itaú recebeu aprovação da FDIC para o Itaú Bank em 10/04/2024.",
-   "O Itaú Bank já tem aval condicional do OCC e do Banco Central do Brasil.",
-   "A aprovação do Federal Reserve ainda está pendente.",
-   "Itaú busca ser banco próprio nos EUA desde 2009, via operação orgânica.",
-   "Nubank tem aprovação condicional do OCC desde janeiro de 2024, com prazo de 18 meses.",
-   "BTG Pactual comprou o banco M.Y. Safra para atuar nos EUA, aprovado em junho de 2024.",
-   "BTG começou migração de clientes para o BTG Pactual Bank em outubro de 2024."
-  ],
-  "explicacao": [
-   "O Itaú Unibanco recebeu, em 10 de abril de 2024, a aprovação da Federal Deposit Insurance Corporation (FDIC), agência americana que garante os depósitos bancários, para seu banco nos EUA, denominado Itaú Bank.",
-   "Essa aprovação faz parte do processo regulatório que inclui também o aval condicional do Office of the Comptroller of the Currency (OCC) e do Banco Central do Brasil. Ainda falta o aval do Federal Reserve para o funcionamento pleno.",
-   "A liberação da FDIC representa para o Itaú não apenas um passo regulatório, mas a concretização de uma estratégia de longo prazo para ampliar sua atuação no mercado americano, tornando-se um dos poucos bancos estrangeiros a conseguir isso de forma orgânica desde 2009.",
-   "Com essa conquista, o Itaú se une a outros bancos brasileiros que buscam presença local nos EUA, como o Nubank, que ainda depende de aprovação definitiva, e o BTG Pactual, que adquiriu um banco no país para operar localmente."
-  ],
-  "detalhes": [
-   "Itaú escolheu 'Itaú Bank' como nome para sua operação americana.",
-   "A FDIC é responsável pela garantia dos depósitos nos EUA.",
-   "O OCC e o Banco Central do Brasil já deram aval condicional ao Itaú Bank.",
-   "Sem a aprovação do Federal Reserve, o banco não pode operar plenamente.",
-   "Itaú visa atuar organicamente, diferente do caminho do BTG, que comprou banco local.",
-   "Nubank utiliza parceria com Lead Bank para ofertar produtos antes da licença definitiva.",
-   "A aprovação da FDIC foi anunciada por comunicado na quinta-feira, 10 de abril de 2024."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Itaú Unibanco, comunicado oficial",
-    "oque": "A aprovação da FDIC é a concretização de uma visão estratégica de longo prazo no mercado americano."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "janeiro de 2024",
-    "oque": "Nubank recebe aprovação condicional do OCC para licença bancária nos EUA."
-   },
-   {
-    "quando": "junho de 2024",
-    "oque": "BTG Pactual compra o banco M.Y. Safra, aprovado pelo Federal Reserve."
-   },
-   {
-    "quando": "outubro de 2024",
-    "oque": "BTG inicia migração de clientes para BTG Pactual Bank nos EUA."
-   },
-   {
-    "quando": "10 de abril de 2024",
-    "oque": "Itaú recebe aprovação da FDIC para o Itaú Bank nos EUA."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "FDIC",
-    "significado": "Agência que garante depósitos bancários nos EUA"
-   },
-   {
-    "termo": "OCC",
-    "significado": "Órgão americano que regula bancos nacionais"
-   },
-   {
-    "termo": "Federal Reserve",
-    "significado": "Banco central dos Estados Unidos"
-   }
-  ],
-  "pergunta": "Como você vê a entrada do Itaú no mercado bancário dos EUA?",
-  "tamanhoTexto": 2203,
-  "numeros": [
-   {
-    "valor": "18 meses",
-    "rotulo": "prazo dado ao Nubank para abertura do banco nos EUA após aprovação do OCC"
-   },
-   {
-    "valor": "2009",
-    "rotulo": "último ano em que um banco estrangeiro criou operação bancária nos EUA organicamente"
-   }
-  ],
-  "comparativo": [],
-  "destaque": "Aprovação da FDIC",
-  "porQueImporta": "A aprovação da FDIC é fundamental pois solidifica a entrada do Itaú no mercado bancário dos EUA, abrindo oportunidades de expansão e oferecendo produtos diretamente localizados, o que pode fortalecer a atuação global do banco e aumentar competitividade frente a outros bancos brasileiros.",
-  "impactoMercado": "Com a licença própria, o Itaú poderá operar nos EUA sem intermediários, impactando setores financeiros, comércio exterior e clientes internacionais. Isso sinaliza maior integração dos bancos brasileiros no exterior e pode influenciar pesquisas e investimentos nos mercados americano e brasileiro.",
-  "entenda": "A FDIC é o órgão que garante depósitos bancários nos EUA, assegurando clientes contra perdas. Conseguir sua aprovação significa que o banco pode oferecer contas com proteção federal, requisito essencial para operar e ganhar confiança no mercado americano.",
-  "observar": "Fique atento aos próximos passos regulatórios, especialmente a aprovação do Federal Reserve, que autorizaria o Itaú Bank a operar plenamente nos EUA, e acompanhe movimentos de concorrentes como Nubank e BTG Pactual.",
-  "publico": [
-   "Investidores",
-   "Iniciantes",
-   "Day traders"
-  ],
-  "angulo": "Mostre como bancos brasileiros buscam se consolidar globalmente, explicando as etapas regulatórias e o impacto de uma operação própria nos EUA, conectando ao interesse do público em entender estratégias financeiras internacionais.",
-  "gancho": "Itaú no *mercado* *EUA*",
-  "ideias": [
-   "Passos para o Itaú operar como banco nos EUA",
-   "O que significa aprovação da FDIC para o Itaú",
-   "Comparação: Itaú, Nubank e BTG no mercado americano"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Empresas",
-  "icone": "globo",
-  "fonte": "Bloomberg Línea",
-  "impacto": "medio",
-  "ordem": 10,
-  "status": "nova",
-  "coletadoEm": "2026-12-11T08:09:07-03:00",
-  "url": "https://www.bloomberglinea.com.br/2026/12/10/itau-recebe-aval-de-agencia-dos-eua-e-avanca-para-obter-licencas-bancarias-no-pais/",
-  "publicadoEm": "2026-12-10T20:20:37-03:00",
-  "data": "2026-12-10",
-  "id": "2026-12-11-11"
- },
- {
   "titulo": "BTG Pactual e Vale promovem Brasil em casa no Fórum Econômico Mundial",
   "resumo": "BTG Pactual, Vale e outras empresas terão a Brazil House em Davos para divulgar o Brasil no Fórum Econômico Mundial em janeiro.",
   "fatos": [
@@ -22502,142 +22907,6 @@
   "publicadoEm": "2026-12-11T06:00:00-03:00",
   "data": "2026-12-11",
   "id": "2026-12-11-12"
- },
- {
-  "titulo": "Dólar sobe 1,71% perto de R$ 5,80 com incertezas fiscais e juros EUA",
-  "resumo": "O dólar fechou a R$ 5,782, com alta de 1,71%, enquanto o Ibovespa caiu 1,51%. A alta reflete a aversão ao risco frente ao pacote fiscal brasileiro e expectativa de juros mais altos nos EUA.",
-  "fatos": [
-   "Dólar comercial fechou em R$ 5,782, alta de 1,71% em 10 de novembro de 2022.",
-   "Ibovespa caiu 1,51%, fechando em 165.566,43 pontos no mesmo dia.",
-   "Fed elevou taxa de juros em 0,25 ponto percentual para 4,00%–4,25%.",
-   "Fed sinalizou possibilidade de novas elevações nos juros em 2027.",
-   "Senado aprovou PEC fiscal com cortes de emendas reduzidos de 30% para 10%.",
-   "Projeto de lei para ampliar arrecadação inclui tributação sobre grandes empresas de tecnologia e bancos.",
-   "Bolsas de Nova York caíram: Dow Jones -3,13%, S&P 500 -2,91%, Nasdaq -3,03%.",
-   "Petróleo Brent avançou 0,54% a US$ 90,18; WTI caiu 0,12% a US$ 81,91.",
-   "Volume negociado no Ibovespa foi de R$ 26,3 bilhões."
-  ],
-  "explicacao": [
-   "Nesta quinta-feira, 10 de novembro de 2022, o dólar comercial valorizou 1,71%, fechando a R$ 5,782, quase R$ 5,80, acompanhando o fortalecimento da moeda no mercado internacional após o Fed elevar os juros americanos para 4,00%–4,25%. O Ibovespa recuou 1,51%, fechando em 165.566 pontos.",
-   "A alta do dólar e a queda do Ibovespa foram impulsionadas pelas dúvidas sobre o pacote fiscal brasileiro, que passou por mudanças no Senado, reduzindo cortes em emendas parlamentares; e também pela perspectiva de juros americanos mais altos, com o Fed sinalizando novas elevações até 2027.",
-   "Esses fatores indicam menor atratividade dos investimentos brasileiros ante os dos EUA, trazendo incertezas para o mercado local e repercutindo em maior volatilidade na bolsa e na cotação do câmbio. Internacionais, as bolsas de Nova York recuaram mais de 2%, pressionadas por dados de inflação.",
-   "O pacote fiscal brasileiro segue para a Câmara dos Deputados, enquanto o BC mantém a Selic em 13,75% sem sinalizar passos futuros. O monitoramento do cenário global e doméstico continua fundamental para avaliar os efeitos no mercado financeiro."
-  ],
-  "detalhes": [
-   "Dia da alta do dólar e queda da bolsa: 10 de novembro de 2022.",
-   "Fed elevou juros pela última decisão em 0,25 ponto percentual, intervalo atual entre 4,00% e 4,25% ao ano.",
-   "PEC fiscal aprovada pelo Senado manteve gatilho fiscal e limite de despesas, mas com alterações que reduziram cortes.",
-   "Dólar chegou a R$ 5,783 durante o pregão, próximo da marca de R$ 5,80.",
-   "Dados de inflação dos EUA indicam pressão para política monetária restritiva.",
-   "Expectativa de Corte de despesas no Brasil reduzida em R$ 19 bilhões após alterações no Senado.",
-   "Os dados reforçam incertezas fiscais locais e elevam o custo dos investimentos brasileiros."
-  ],
-  "declaracoes": [
-   {
-    "quem": "James Knightley, economista-chefe do ING",
-    "oque": "Os mercados esperam aumentos de juros dos EUA em 2027, mas discordamos da intensidade."
-   },
-   {
-    "quem": "Rebecca Nossig, estrategista da Nomad",
-    "oque": "Juros mais altos nos EUA e incertezas fiscais locais aumentam saída de fluxo estrangeiro e impulsionam o dólar."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "10 de novembro de 2022",
-    "oque": "Fed eleva juros em 0,25 ponto percentual."
-   },
-   {
-    "quando": "10 de novembro de 2022",
-    "oque": "Senado aprova PEC fiscal com alterações."
-   },
-   {
-    "quando": "10 de novembro de 2022",
-    "oque": "Dólar sobe 1,71%, Ibovespa cai 1,51%."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "PEC",
-    "significado": "Proposta de Emenda à Constituição, altera regras fiscais e orçamento."
-   },
-   {
-    "termo": "Fed",
-    "significado": "Federal Reserve, banco central dos Estados Unidos."
-   },
-   {
-    "termo": "Selic",
-    "significado": "Taxa básica de juros do Brasil, fixa o custo do dinheiro."
-   }
-  ],
-  "pergunta": "Como você vê o impacto das incertezas fiscais no mercado financeiro?",
-  "tamanhoTexto": 11312,
-  "numeros": [
-   {
-    "valor": "1,71%",
-    "rotulo": "alta do dólar comercial no dia"
-   },
-   {
-    "valor": "R$ 5,782",
-    "rotulo": "cotação final do dólar comercial"
-   },
-   {
-    "valor": "13,75%",
-    "rotulo": "taxa Selic mantida pelo BC do Brasil"
-   },
-   {
-    "valor": "4,00% a 4,25%",
-    "rotulo": "nova taxa de juros do Fed após aumento"
-   },
-   {
-    "valor": "1,51%",
-    "rotulo": "queda do Ibovespa"
-   },
-   {
-    "valor": "30% para 10%",
-    "rotulo": "redução do corte em emendas parlamentares no pacote fiscal"
-   }
-  ],
-  "comparativo": [
-   {
-    "item": "corte em emendas parlamentares",
-    "antes": "30%",
-    "depois": "10%"
-   }
-  ],
-  "destaque": "1,71%",
-  "porQueImporta": "Essa alta do dólar e as dúvidas fiscais apontam para mais volatilidade e riscos nos investimentos brasileiros, com maior atenção exigida para decisões no mercado, especialmente quem opera com câmbio e ações do Brasil.",
-  "impactoMercado": "Setores como tecnologia e bancos podem ser afetados pelas medidas fiscais e pela alta dos juros, enquanto o dólar mais forte influencia exportações e importações, refletindo em maior custo para ativos e operações em moeda estrangeira.",
-  "entenda": "O dólar comercial reflete o valor da moeda americana no Brasil, influenciado por juros e riscos políticos. A Selic é a taxa básica de juros local, e o Fed representa o Banco Central dos EUA, que influencia o dólar globalmente.",
-  "observar": "Acompanhe a análise da PEC fiscal na Câmara dos Deputados e as próximas decisões do Fed sobre juros, já que podem influenciar o câmbio e a bolsa no curto prazo.",
-  "publico": [
-   "Iniciantes",
-   "Day traders",
-   "Investidores"
-  ],
-  "angulo": "Explique os efeitos práticos das decisões de juros e política fiscal no câmbio e bolsa, para aproximar o público das dinâmicas reais do mercado financeiro e incentivar formação profissional.",
-  "gancho": "*Dólar* e *Juros* em alta",
-  "ideias": [
-   "Entenda por que o dólar subiu perto de R$ 5,80",
-   "O que o aumento dos juros nos EUA significa para o Brasil?",
-   "Pacote fiscal: como afeta a bolsa e o dólar?"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Reels",
-   "Stories"
-  ],
-  "categoria": "Câmbio",
-  "icone": "moeda",
-  "fonte": "Agência Brasil Economia; Tribuna do Paraná; Money Times",
-  "impacto": "alto",
-  "ordem": 1,
-  "status": "nova",
-  "coletadoEm": "2026-12-11T04:48:16-03:00",
-  "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-171-e-fecha-proximo-de-r-580-em-dia-de-aversao-ao-risco",
-  "publicadoEm": "2026-12-10T20:15:00-03:00",
-  "data": "2026-12-10",
-  "id": "2026-12-11-01"
  },
  {
   "titulo": "Câmara aprova texto-base da PEC de ajuste fiscal com 356 votos favoráveis",
@@ -23044,403 +23313,5 @@
   "publicadoEm": "2026-12-11T02:15:09-03:00",
   "data": "2026-12-11",
   "id": "2026-12-11-04"
- },
- {
-  "tipo": "sinal",
-  "slug": "ecb-interest-rates-december-2026",
-  "titulo": "Mercado vê 99.2% de chance de aumento de 25 bps do BCE em dezembro",
-  "resumo": "Alta expectativa de que o BCE ajuste suas taxas de juros para combater a inflação.",
-  "probs": [
-   {
-    "opcao": "Aumento de 25 bps",
-    "prob": 99.2
-   },
-   {
-    "opcao": "Sem alteração",
-    "prob": 0.6
-   },
-   {
-    "opcao": "Redução de 50+ bps",
-    "prob": 0.1
-   },
-   {
-    "opcao": "Redução de 25 bps",
-    "prob": 0.1
-   }
-  ],
-  "prazo": "2026-12-17",
-  "volume24h": "US$ 41 mil",
-  "fatos": [
-   "Aumento de 25 bps: 99,2%",
-   "Sem alteração: 0,6%",
-   "Redução de 50+ bps: 0,1%",
-   "Redução de 25 bps: 0,1%"
-  ],
-  "numeros": [
-   {
-    "valor": "99,2%",
-    "rotulo": "Aumento de 25 bps"
-   },
-   {
-    "valor": "0,6%",
-    "rotulo": "Sem alteração"
-   },
-   {
-    "valor": "0,1%",
-    "rotulo": "Redução de 50+ bps"
-   },
-   {
-    "valor": "0,1%",
-    "rotulo": "Redução de 25 bps"
-   }
-  ],
-  "destaque": "99,2%",
-  "gancho": "*Decisão* do BCE em foco",
-  "entenda": "Alterações nas taxas de juros do BCE podem influenciar a economia da zona do euro e os mercados financeiros globais.",
-  "categoria": "Previsões",
-  "icone": "alvo",
-  "impacto": "medio",
-  "ordem": 50,
-  "fonte": "Polymarket (mercado de previsões)",
-  "url": "https://polymarket.com/event/ecb-interest-rates-december-2026",
-  "publicadoEm": "2026-12-11T04:48:16-03:00",
-  "horaEstimada": true,
-  "coletadoEm": "2026-12-11T04:48:16-03:00",
-  "data": "2026-12-11",
-  "status": "nova",
-  "id": "2026-12-11-p1"
- },
- {
-  "titulo": "Bolsas da Ásia sobem; futuros dos EUA recuam após alta do Fed",
-  "resumo": "Na quinta (10/12/2026), o Fed elevou a taxa básica de juros, causando alta nas bolsas asiáticas e queda nos índices futuros dos EUA.",
-  "fatos": [
-   "Fed elevou a taxa básica de juros em 25 pontos-base em 10/12/2026.",
-   "Núcleo da inflação dos EUA subiu de 2,1% para 2,2%.",
-   "Nikkei 225 avançou 0,77% para 59.814,04 pontos.",
-   "Kospi subiu 1,71% para 5.351,09 pontos.",
-   "Taiex fechou em alta de 0,64% para 38.880,12 pontos.",
-   "SoftBank Group valoriza 4,8%, ligado à OpenAI.",
-   "Fabricante SK Hynix subiu 3,2%.",
-   "Presidente do Fed, Kevin Warsh, disse que inflação não piorou.",
-   "Banco Nacional Suíço sinalizou possível alta futura dos juros.",
-   "Novos dados de CPI dos EUA previstos para o mesmo dia."
-  ],
-  "explicacao": [
-   "O Federal Reserve aumentou a taxa básica de juros em 25 pontos-base, conforme esperado, apesar dos apelos do presidente Donald Trump por taxas menores. Essa alta impactou os mercados globais nesta quinta-feira, 10 de dezembro de 2026.",
-   "As bolsas asiáticas reagiram positivamente, com destaque para os índices Nikkei, Kospi e Taiex, que subiram entre 0,64% a 1,71%, impulsionadas por ações ligadas à inteligência artificial e fabricantes de chips. Já os futuros das bolsas norte-americanas recuaram.",
-   "O aumento reflete a persistência das pressões inflacionárias, evidenciada pela alta do núcleo da inflação dos EUA de 2,1% para 2,2%, e a sinalização do Banco Nacional Suíço sobre possíveis elevações futuras nas taxas.",
-   "Analistas indicam que os juros devem subir pelo menos mais duas vezes em 2027. O presidente do Fed, Kevin Warsh, afirmou que não vê piora na inflação, amenizando o tom para o mercado. Novos dados do índice de preços ao consumidor serão divulgados em breve."
-  ],
-  "detalhes": [
-   "O aumento de juros pelo Fed foi em 10 de dezembro de 2026.",
-   "A alta foi de 25 pontos-base, considerada moderada.",
-   "As bolsas asiáticas se destacaram pela valorização de ações ligadas à inteligência artificial.",
-   "O presidente Donald Trump pressionava por juros menores no momento da decisão.",
-   "O núcleo da inflação dos EUA, indicador que exclui energia e alimentos não processados, subiu para 2,2%.",
-   "O Banco Nacional Suíço avisou que pode elevar juros se a inflação aumentar.",
-   "Futuros dos EUA recuaram apesar das bolsas asiáticas subirem."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Kevin Warsh, presidente do Fed",
-    "oque": "Disseste que não acredita que a inflação esteja piorando."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "10/12/2026",
-    "oque": "Fed elevou a taxa básica de juros em 25 pontos-base."
-   },
-   {
-    "quando": "10/12/2026",
-    "oque": "Bolsas asiáticas fecharam majoritariamente em alta."
-   },
-   {
-    "quando": "10/12/2026",
-    "oque": "Novos dados do CPI dos EUA serão divulgados."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "Núcleo da inflação",
-    "significado": "Inflação que exclui preços voláteis de energia e alimentos."
-   },
-   {
-    "termo": "Taxa básica de juros",
-    "significado": "Juro definido pelo banco central para empréstimos e financiamentos."
-   },
-   {
-    "termo": "Futuros",
-    "significado": "Contratos que refletem expectativa de preço futuro de ativos."
-   }
-  ],
-  "pergunta": "Como você avalia o impacto da alta do Fed nas bolsas globais?",
-  "tamanhoTexto": 5140,
-  "numeros": [
-   {
-    "valor": "0,77%",
-    "rotulo": "alta do Nikkei 225"
-   },
-   {
-    "valor": "1,71%",
-    "rotulo": "alta do Kospi"
-   },
-   {
-    "valor": "0,64%",
-    "rotulo": "alta do Taiex"
-   },
-   {
-    "valor": "25 pontos-base",
-    "rotulo": "elevação da taxa básica pelo Fed"
-   },
-   {
-    "valor": "2,2%",
-    "rotulo": "núcleo da inflação dos EUA"
-   },
-   {
-    "valor": "4,8%",
-    "rotulo": "alta das ações do SoftBank Group"
-   }
-  ],
-  "comparativo": [],
-  "destaque": "25 pontos-base",
-  "porQueImporta": "A decisão do Fed de aumentar os juros afeta investimentos globalmente, influenciando o custo do crédito e a rentabilidade das ações. Entender essa dinâmica ajuda investidores e traders a avaliar riscos, volatilidade e possíveis impactos em seus ativos.",
-  "impactoMercado": "Os juros mais altos podem encarecer financiamentos e pressionar ações dos EUA, especialmente setores sensíveis a crédito. Contudo, bolsas asiáticas reagiram positivamente, impulsionadas por setores de tecnologia e inteligência artificial, mostrando segmentos com resiliência.",
-  "entenda": "O Fed é o banco central dos EUA que define a taxa básica de juros para controlar inflação e estimular ou frear a economia. Alta nos juros encarece empréstimos e pode desacelerar a economia, impactando bolsas globalmente.",
-  "observar": "Observe os próximos dados do índice de preços ao consumidor (CPI) dos EUA e possíveis novas reuniões do Fed para acompanhar a trajetória dos juros e seus efeitos no mercado.",
-  "publico": [
-   "Iniciantes",
-   "Day traders",
-   "Investidores"
-  ],
-  "angulo": "Explicamos o efeito da decisão do Fed nas bolsas globais, destacando como juros influenciam mercados e ajudam quem quer entender ou operar no mercado financeiro.",
-  "gancho": "Alta do *Fed* e suas consequências",
-  "ideias": [
-   "Como a alta do Fed influencia o mercado global?",
-   "Entenda a reação das bolsas asiáticas e dos EUA à alta de juros",
-   "O que investidores devem saber sobre a nova taxa do Fed"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Reels",
-   "Stories"
-  ],
-  "categoria": "Juros",
-  "icone": "seta",
-  "fonte": "Valor Econômico; Money Times",
-  "impacto": "medio",
-  "ordem": 4,
-  "status": "nova",
-  "coletadoEm": "2026-12-10T06:57:24-03:00",
-  "url": "https://valor.globo.com/financas/noticia/2026/12/10/bolsas-da-asia-sobem-e-futuros-dos-eua-caem-apos-alta-de-juros-do-fed.ghtml",
-  "publicadoEm": "2026-12-10T06:04:13-03:00",
-  "data": "2026-12-10",
-  "id": "2026-12-10-07"
- },
- {
-  "tipo": "sinal",
-  "slug": "what-price-will-bitcoin-hit-in-december-2026",
-  "titulo": "Mercado de previsões vê 67,5% de chance de Bitcoin superar 47,500 em dezembro.",
-  "resumo": "Os apostadores consideram provável uma alta do Bitcoin, mas não é uma previsão oficial.",
-  "probs": [
-   {
-    "opcao": "↑ 47,500",
-    "prob": 67.5
-   },
-   {
-    "opcao": "↓ 42,500",
-    "prob": 63.4
-   },
-   {
-    "opcao": "↑ 50,000",
-    "prob": 38.5
-   },
-   {
-    "opcao": "↓ 40,000",
-    "prob": 37.5
-   }
-  ],
-  "prazo": "2027-01-01",
-  "volume24h": "US$ 866 mil",
-  "fatos": [
-   "↑ 47,500: 67,5%",
-   "↓ 42,500: 63,4%",
-   "↑ 50,000: 38,5%",
-   "↓ 40,000: 37,5%"
-  ],
-  "numeros": [
-   {
-    "valor": "67,5%",
-    "rotulo": "↑ 47,500"
-   },
-   {
-    "valor": "63,4%",
-    "rotulo": "↓ 42,500"
-   },
-   {
-    "valor": "38,5%",
-    "rotulo": "↑ 50,000"
-   },
-   {
-    "valor": "37,5%",
-    "rotulo": "↓ 40,000"
-   }
-  ],
-  "destaque": "67,5%",
-  "gancho": "*Cuidado* com as criptos!",
-  "entenda": "Bitcoin é uma criptomoeda altamente volátil. As expectativas de preços refletem a confiança dos investidores em relação ao mercado cripto.",
-  "categoria": "Previsões",
-  "icone": "alvo",
-  "impacto": "medio",
-  "ordem": 50,
-  "fonte": "Polymarket (mercado de previsões)",
-  "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-in-december-2026",
-  "publicadoEm": "2026-12-10T06:57:24-03:00",
-  "horaEstimada": true,
-  "coletadoEm": "2026-12-10T06:57:24-03:00",
-  "data": "2026-12-10",
-  "status": "atualizada",
-  "id": "2026-12-10-p2",
-  "atualizadoEm": "2026-12-17T21:59:27-03:00"
- },
- {
-  "titulo": "Senado adia votação da PEC que prevê corte em emendas parlamentares",
-  "resumo": "Senado adiou para 10 de agosto a votação da PEC do ajuste fiscal, que prevê corte de emendas parlamentares. A proposta estima reduzir despesas em R$ 78,4 bilhões em 2027 para conter a dívida pública.",
-  "fatos": [
-   "A PEC faz parte do pacote de ajuste fiscal do governo Lula.",
-   "A votação foi adiada para quinta-feira, 10 de agosto.",
-   "Impacto previsto nas despesas é de R$ 78,4 bilhões em 2027.",
-   "No total, o impacto esperado até 2030 é de R$ 297,8 bilhões.",
-   "O relator Camilo Santana propôs reduzir o corte em emendas de 30% para 10%.",
-   "Emendas parlamentares podem ser cortadas se a dívida pública subir em relação ao PIB.",
-   "A proposta inclui gatilhos automáticos para controle de gastos.",
-   "Alcolumbre encerrou discussão em primeiro turno e suspendeu sessão.",
-   "Relatório permite financiamento eleitoral por doações de pessoas jurídicas.",
-   "Calendário especial de votação foi aprovado no Senado."
-  ],
-  "explicacao": [
-   "O Senado discutiu em 9 de agosto a Proposta de Emenda à Constituição (PEC) que integra o pacote de ajuste fiscal do governo. A PEC estabelece mecanismos, chamados gatilhos, que reduzem gastos públicos caso a dívida cresça em relação ao PIB. A votação foi adiada para 10 de agosto pelo presidente do Senado, Davi Alcolumbre.",
-   "O principal ponto da PEC é o corte nas emendas parlamentares, que são recursos direcionados por deputados e senadores para obras e serviços públicos. Inicialmente, a redução prevista era de 30%, mas o relator, senador Camilo Santana (PT-CE), propôs reduzir esse corte para 10%, buscando flexibilizar o texto conforme negociações no Congresso.",
-   "O impacto estimado dessa medida e de outras na PEC é de R$ 78,4 bilhões nas despesas em 2027 e R$ 297,8 bilhões até 2030. Essa contenção de gastos tem o objetivo de controlar o avanço da dívida pública, evitando descontrole fiscal e preservando o equilíbrio das contas públicas brasileiras.",
-   "Após a aprovação no Senado, a PEC seguirá para análise na Câmara dos Deputados. O governo e o Congresso continuam negociando o texto, principalmente sobre o percentual do corte das emendas parlamentares e outras medidas de ajuste, além da permissão para financiamento eleitoral por pessoas jurídicas incluída pelo relator."
-  ],
-  "detalhes": [
-   "Quem: Senado brasileiro e relator senador Camilo Santana (PT-CE).",
-   "Quanto: R$ 78,4 bilhões de impacto nas despesas em 2027.",
-   "Quando: discussão em 9 de agosto, votação adiada para 10 de agosto.",
-   "Como: corte de até 10% nas emendas parlamentares emitido por gatilhos que monitorem a dívida pública.",
-   "Onde: Senado Federal do Brasil.",
-   "Contexto: pacote fiscal do governo Lula para conter avanço da dívida pública e reequilibrar orçamento.",
-   "Comparação: corte de emendas reduzido de 30% para 10% pelo relator."
-  ],
-  "declaracoes": [
-   {
-    "quem": "senador Camilo Santana (PT-CE)",
-    "oque": "Propôs reduzir corte de 30% para 10% nas emendas em caso de alta da dívida."
-   },
-   {
-    "quem": "Camilo Santana (PT-CE)",
-    "oque": "Autorizou financiamento eleitoral por doações de pessoas jurídicas para ampliar fontes."
-   },
-   {
-    "quem": "Davi Alcolumbre (União-AP)",
-    "oque": "Anunciou adiamento da votação da PEC para quinta-feira."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "8 de agosto",
-    "oque": "Líder do governo Paulo Pimenta sinaliza negociação sobre redução de emendas."
-   },
-   {
-    "quando": "9 de agosto",
-    "oque": "Senado inicia discussão da PEC de ajuste fiscal."
-   },
-   {
-    "quando": "9 de agosto",
-    "oque": "Sessão é suspensa e votação adiada para 10 de agosto."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "Emendas parlamentares",
-    "significado": "Recursos destinados por parlamentares para obras e serviços locais."
-   },
-   {
-    "termo": "PEC (Proposta de Emenda à",
-    "significado": "Alteração formal na Constituição Federal, que precisa ser aprovada pelo Congresso."
-   },
-   {
-    "termo": "Dívida pública",
-    "significado": "Total que o governo deve a credores internos e externos."
-   }
-  ],
-  "pergunta": "O que você acha do corte nas emendas para controlar gastos públicos?",
-  "tamanhoTexto": 4311,
-  "numeros": [
-   {
-    "valor": "78,4 bilhões",
-    "rotulo": "Impacto estimado nas despesas em 2027"
-   },
-   {
-    "valor": "297,8 bilhões",
-    "rotulo": "Impacto estimado nas despesas até 2030"
-   },
-   {
-    "valor": "30%",
-    "rotulo": "Corte inicial previsto para emendas parlamentares"
-   },
-   {
-    "valor": "10%",
-    "rotulo": "Corte proposto pelo relator para emendas parlamentares"
-   },
-   {
-    "valor": "52x23",
-    "rotulo": "Aprovação simbólica do calendário especial no Senado"
-   },
-   {
-    "valor": "10h do dia 10 de agosto",
-    "rotulo": "Horário da retomada da votação da PEC no Senado"
-   }
-  ],
-  "comparativo": [
-   {
-    "item": "Corte nas emendas parlamentares",
-    "antes": "30%",
-    "depois": "10%"
-   }
-  ],
-  "destaque": "R$ 78,4 bilhões",
-  "porQueImporta": "A PEC busca conter o crescimento da dívida pública brasileira, assegurando maior controle fiscal. Para quem investe, isso significa um ambiente macroeconômico mais estável e previsível, essencial para decisões financeiras e valores dos ativos no mercado.",
-  "impactoMercado": "A redução de gastos públicos e cortes nas emendas podem afetar especialmente setores ligados a obras e serviços públicos. O ajuste também influencia expectativas de juros e crédito ao reforçar a tentativa do governo em equilibrar as contas públicas.",
-  "entenda": "Emendas parlamentares são recursos que deputados e senadores destinam para ações em suas regiões, como saúde e infraestrutura. A PEC cria gatilhos, que, ao perceberem aumento da dívida, reduzem automaticamente esses recursos para garantir o controle dos gastos públicos.",
-  "observar": "Fique atento à retomada da votação no Senado no dia 10 de agosto. Após aprovação, a PEC irá para a Câmara. O andamento e o desfecho das negociações podem influenciar o impacto final nas emendas e nos gastos públicos.",
-  "publico": [
-   "Investidores",
-   "Iniciantes",
-   "Empresários"
-  ],
-  "angulo": "Entenda como decisões no Congresso sobre gastos públicos impactam a economia e o mercado financeiro. Conheça os mecanismos de ajuste fiscal para estar melhor preparado ao operar ou investir.",
-  "gancho": "*PEC* e *corte* nas emendas",
-  "ideias": [
-   "O que são emendas parlamentares e por que impactam o mercado?",
-   "Como a PEC do ajuste fiscal pode afetar os gastos públicos?",
-   "Por que o Senado adiou a votação da PEC e o que muda para você?"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Política monetária",
-  "icone": "escudo",
-  "fonte": "G1 Economia",
-  "impacto": "medio",
-  "ordem": 6,
-  "status": "nova",
-  "coletadoEm": "2026-12-10T02:56:43-03:00",
-  "url": "https://g1.globo.com/politica/ao-vivo/senado-pec-ajuste-fical.ghtml",
-  "publicadoEm": "2026-12-10T01:11:44-03:00",
-  "data": "2026-12-10",
-  "id": "2026-12-10-03"
  }
 ]
