@@ -1,5 +1,2035 @@
 [
  {
+  "titulo": "Congresso derruba vetos e reajustes valem para servidores até 2029",
+  "resumo": "Congresso Nacional derrubou vetos de Lula e restabeleceu reajustes para servidores do Judiciário, Senado, MPU e TCU. Reajustes previstos para 2027 a 2029 foram mantidos, impactando despesas públicas futuras.",
+  "fatos": [
+   "Congresso derrubou 21 dispositivos de vetos presidenciais em 17/12/2026.",
+   "Vetos derrubados beneficiam servidores do Judiciário, Senado, MPU e TCU.",
+   "Reajuste previsto para Judiciário: 8% em 2026, mais parcelas em 2027 e 2028.",
+   "Impacto estimado: R$ 2,25 bilhões para Judiciário e MPU em 2027.",
+   "Reajustes para Senado e TCU foram impedidos para parcelas pós-2026 inicialmente.",
+   "Senado terá aumentos escalonados até 2029, com impacto de até R$ 396,4 milhões em 2028.",
+   "TCU reajustes escalonados vão até 2029, pagos a partir de janeiro de 2027.",
+   "Vetos presidenciais mantiveram restrições a pagamentos retroativos e licenças compensatórias.",
+   "Rejeição dos vetos ocorreu por maioria dos deputados e senadores, após acordo com governo.",
+   "Pacote fiscal recente previa superávit primário de R$ 50 bilhões em 2027, mas pode ser reduzido com esses reajustes."
+  ],
+  "explicacao": [
+   "No dia 17 de dezembro de 2026, o Congresso Nacional rejeitou vetos presidenciais que barravam reajustes salariais para servidores do Poder Judiciário da União, Senado Federal, Ministério Público da União (MPU) e Tribunal de Contas da União (TCU). Esse movimento ocorreu após acordo com o governo, que orientou favoravelmente à derrubada dos vetos.",
+   "Os vetos originais de Lula tinham a justificativa de que conceder aumentos após o término do seu mandato violava a Lei de Responsabilidade Fiscal (LRF). Ele sancionou apenas reajustes para 2026, barrando parcelas previstas para 2027, 2028 e 2029, que agora foram restauradas pelo Congresso para Judiciário e outras categorias.",
+   "A retomada dos reajustes implica aumentos escalonados de até 8% ao ano para servidores, podendo elevar salários em até 16% nos próximos dois anos. Para o Senado e o TCU, reajustes seguirão para 2027 e anos seguintes, ainda que com dispositivos como pagamentos retroativos e licenças compensatórias mantidos vetados.",
+   "A medida eleva as despesas públicas, com impacto estimado de R$ 2,25 bilhões só em 2027 para Judiciário e MPU, além de R$ 200 milhões para Senado e TCU. Esse cenário contrasta com recentes esforços do governo para controlar gastos e ampliar superávit primário, abrindo espaço para debate sobre o equilíbrio fiscal futuro."
+  ],
+  "detalhes": [
+   "Data da derrubada dos vetos: 17 de dezembro de 2026.",
+   "Reajustes escalonados foram previstos para os anos de 2027, 2028 e 2029.",
+   "Lula argumentou que reajustes após seu mandato violam a Lei de Responsabilidade Fiscal.",
+   "Primeira parcela do reajuste para o Judiciário sancionada em 2026 foi mantida.",
+   "Para o Senado, vetos foram derrubados apenas parcialmente, mantendo restrições a pagamentos retroativos.",
+   "Impactos nos orçamentos públicos são milhões a bilhões, com foco em despesas correntes.",
+   "Medida aprovada em sessão conjunta do Senado e Câmara, convocada pelo presidente do Congresso."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Deputado Pedro Uczai, líder do PT na Câmara",
+    "oque": "Confirmou que o governo concordava com a derrubada dos vetos aos reajustes salariais."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "17/12/2026",
+    "oque": "Derrubada dos vetos presidenciais a reajustes salariais pelos parlamentares."
+   },
+   {
+    "quando": "Primeiro semestre de 2026",
+    "oque": "Lula sancionou reajuste apenas para 2026 e vetou parcelas seguintes."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Lei de Responsabilidade Fiscal (LRF)",
+    "significado": "Norma que limita gastos públicos para manter equilíbrio fiscal."
+   },
+   {
+    "termo": "Veto presidencial",
+    "significado": "Recusa do presidente em sancionar parte ou toda lei aprovada pelo Congresso."
+   },
+   {
+    "termo": "Reajuste salarial escalonado",
+    "significado": "Aumento progressivo de salários em parcelas distribuídas ao longo de anos."
+   }
+  ],
+  "pergunta": "Como você avalia o impacto desses reajustes salariais nas contas públicas?",
+  "tamanhoTexto": 12158,
+  "numeros": [
+   {
+    "valor": "8%",
+    "rotulo": "Reajuste anual previsto para servidores do Judiciário e MPU em 2027 e 2028."
+   },
+   {
+    "valor": "R$ 2,25 bilhões",
+    "rotulo": "Impacto financeiro estimado para Judiciário e MPU em 2027."
+   },
+   {
+    "valor": "R$ 396,4 milhões",
+    "rotulo": "Impacto estimado para os reajustes do Senado em 2028."
+   },
+   {
+    "valor": "R$ 200 milhões",
+    "rotulo": "Estimativa de aumento para Senado e TCU até 2029."
+   },
+   {
+    "valor": "R$ 46.366,19",
+    "rotulo": "Teto salarial do funcionalismo público brasileiro."
+   },
+   {
+    "valor": "257 deputados e 41 senadores",
+    "rotulo": "Mínimo de votos necessários para derrubar vetos presidenciais."
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "Reajustes para Judiciário",
+    "antes": "Somente 8% em 2026",
+    "depois": "8% em 2026, mais parcelas de 8% em 2027 e 2028"
+   }
+  ],
+  "destaque": "Derrubada dos vetos",
+  "porQueImporta": "Essa decisão altera o cenário fiscal ao aumentar as despesas públicas com pessoal, impactando o planejamento orçamentário. Investidores e operadores devem acompanhar como essas medidas influenciam o equilíbrio das contas públicas e políticas de controle de gastos no futuro.",
+  "impactoMercado": "O aumento nas despesas pode pressionar as contas públicas e influenciar a percepção de risco fiscal, afetando setores sensíveis a mudanças no orçamento. Ativos atrelados a dívida pública, juros e câmbio podem reagir a esses desdobramentos fiscais.",
+  "entenda": "Vetos presidenciais são instrumentos do Executivo para rejeitar parte ou totalidade de projetos aprovados pelo Legislativo. O Congresso, por sua vez, pode derrubar esses vetos e validar os projetos. A Lei de Responsabilidade Fiscal regula os limites de gastos públicos, incluindo reajustes salariais previstos para além de mandatos presidenciais.",
+  "observar": "Fique atento às próximas decisões do governo e do Congresso sobre o Orçamento de 2027 e demais medidas fiscais, que podem ser afetadas por esses reajustes e outras propostas em análise.",
+  "publico": [
+   "Investidores",
+   "Iniciantes",
+   "Day traders",
+   "CLT",
+   "Aposentados"
+  ],
+  "angulo": "Explicar detalhadamente os vetos e reajustes demonstra o funcionamento da política fiscal e seu impacto nas finanças públicas, elemento essencial para quem quer entender e operar no mercado financeiro.",
+  "gancho": "*Reajustes* salariais no *Público* até 2029",
+  "ideias": [
+   "Como o Congresso derruba vetos e influenciam gastos públicos",
+   "Entenda os reajustes para servidores do Judiciário, Senado, MPU e TCU",
+   "O que a Lei de Responsabilidade Fiscal diz sobre aumentos salariais"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "categoria": "Política monetária",
+  "icone": "escudo",
+  "fonte": "Valor Econômico; InfoMoney; Folha Mercado",
+  "impacto": "alto",
+  "ordem": 1,
+  "status": "nova",
+  "coletadoEm": "2026-12-17T21:59:27-03:00",
+  "url": "https://valor.globo.com/politica/noticia/2026/12/17/congresso-derruba-vetos-de-lula-e-mantem-aumento-a-servidores-do-senado-judiciario-mp-e-tcu.ghtml",
+  "publicadoEm": "2026-12-17T20:39:37-03:00",
+  "data": "2026-12-17",
+  "id": "2026-12-17-24"
+ },
+ {
+  "titulo": "Conselho do FGTS amplia limites e reduz juros do Minha Casa, Minha Vida",
+  "resumo": "O FGTS elevou em média 7% o teto para imóveis nas Faixas 1 e 2 do programa e reduziu juros para Faixa 3 e Classe Média, anunciou o Ministério do Trabalho em 17/08/2026.",
+  "fatos": [
+   "Data da decisão: 17 de agosto de 2026",
+   "Reajuste médio dos limites das Faixas 1 e 2: 7%",
+   "Teto máximo para imóveis nas Faixas 1 e 2: R$ 290 mil",
+   "Juros na Faixa 3 reduzidos de 8,16% para 7,5% ao ano",
+   "Juros na modalidade Classe Média reduzidos de 10% para 9% ao ano",
+   "Faixa 3 atende famílias com renda entre R$ 5 mil e R$ 7,6 mil",
+   "Classe Média inclui famílias com renda até R$ 11,6 mil",
+   "FGTS destinou R$ 140,5 bilhões para financiamento imobiliário em 2026",
+   "Programa responde por 58% dos lançamentos imobiliários no Brasil",
+   "Entre 2023 e 2026, foram financiadas aprox. 2,2 milhões de moradias"
+  ],
+  "explicacao": [
+   "O Conselho Curador do FGTS aprovou, em reunião extraordinária no dia 17, o aumento dos valores máximos de financiamento para os imóveis das Faixas 1 e 2 do programa Minha Casa, Minha Vida, calculados conforme o porte e a classificação dos municípios. O reajuste médio foi de 7%, com teto máximo de R$ 290 mil.",
+   "Também houve redução das taxas de juros para as famílias da Faixa 3, que possuem renda mensal entre R$ 5 mil e R$ 7,6 mil, com juros caindo de 8,16% para 7,5% ao ano, e para a modalidade Classe Média, onde a renda vai até R$ 11,6 mil, reduzindo de 10% para 9% ao ano.",
+   "Essas mudanças acompanham o aumento dos custos na produção dos imóveis e visam ampliar o acesso ao financiamento habitacional para as famílias atendidas, além de incentivar o mercado imobiliário, que depende significativamente do programa, que respondeu por 58% dos lançamentos recentes.",
+   "Agora, as novas condições precisarão ser regulamentadas pelo Ministério das Cidades antes de serem oferecidas ao público. O ajuste busca preservar o poder de compra dos mutuários e estimular a contratacão de novas moradias pelo programa."
+  ],
+  "detalhes": [
+   "O Conselho Curador do FGTS é composto por representantes dos trabalhadores, empregadores e governo, presidido pelo ministro Luiz Marinho",
+   "Limite de financiamento varia conforme a população e a classificação urbana do município",
+   "Cidades acima de 750 mil habitantes receberam aumentos que variam de R$ 10 mil a R$ 15 mil nos tetos",
+   "As taxas reduzidas ainda dependem de regulamentação para vigorar",
+   "O orçamento para a modalidade Classe Média foi remanejado de R$ 15 bilhões para R$ 10 bilhões",
+   "Crédito imobiliário fora do programa possui juros em torno de 13% ao ano, maior que os juros do Minha Casa, Minha Vida",
+   "Redução de juros amplia capacidade de financiamento, segundo secretário nacional de Habitação, Augusto Rabelo"
+  ],
+  "declaracoes": [
+   {
+    "quem": "Augusto Rabelo, secretário nacional de Habitação",
+    "oque": "A redução dos juros amplia o acesso das famílias ao programa e fortalece o mercado imobiliário."
+   },
+   {
+    "quem": "Luiz França, presidente da Abrainc",
+    "oque": "A atualização dos tetos ajuda a preservar o poder de compra dos mutuários devido ao aumento dos custos dos imóveis."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "17 de agosto de 2026",
+    "oque": "Conselho Curador do FGTS aprova aumento de limites e redução de juros"
+   },
+   {
+    "quando": "Entre 2023 e 2026",
+    "oque": "Minha Casa, Minha Vida financiou cerca de 2,2 milhões de moradias"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "FGTS",
+    "significado": "Fundo de Garantia por Tempo de Serviço, usado para financiar habitação."
+   },
+   {
+    "termo": "Faixa 1, 2, 3",
+    "significado": "Categorias do programa por faixas de renda familiar."
+   },
+   {
+    "termo": "Juros",
+    "significado": "Percentual cobrado sobre o valor financiado no empréstimo."
+   }
+  ],
+  "pergunta": "Você acha que a redução dos juros facilitará o acesso à casa própria?",
+  "tamanhoTexto": 10962,
+  "numeros": [
+   {
+    "valor": "7%",
+    "rotulo": "Reajuste médio dos limites das Faixas 1 e 2"
+   },
+   {
+    "valor": "R$ 290 mil",
+    "rotulo": "Teto máximo de financiamento para imóveis nas Faixas 1 e 2"
+   },
+   {
+    "valor": "7,5%",
+    "rotulo": "Juros anuais na Faixa 3 após redução"
+   },
+   {
+    "valor": "9%",
+    "rotulo": "Juros anuais na modalidade Classe Média após redução"
+   },
+   {
+    "valor": "R$ 140,5 bilhões",
+    "rotulo": "Recursos do FGTS destinados ao programa em 2026"
+   },
+   {
+    "valor": "2,2 milhões",
+    "rotulo": "Número aproximado de moradias financiadas entre 2023 e 2026"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "Juros Faixa 3",
+    "antes": "8,16%",
+    "depois": "7,5%"
+   },
+   {
+    "item": "Juros Classe Média",
+    "antes": "10%",
+    "depois": "9%"
+   },
+   {
+    "item": "Limite teto grandes metrópoles >750 mil habitantes",
+    "antes": "R$ 275 mil",
+    "depois": "R$ 290 mil"
+   }
+  ],
+  "destaque": "R$ 290 milhões",
+  "porQueImporta": "A ampliação dos limites e a redução das taxas de juros no Minha Casa, Minha Vida facilitam o acesso à casa própria para famílias de baixa e média renda, impactando positivamente quem financia imóvel e o setor imobiliário brasileiro.",
+  "impactoMercado": "Com juros menores e maiores tetos, o programa pode estimular a demanda por imóveis e as vendas do setor de construção civil, além de influenciar as taxas de crédito imobiliário no país, beneficiando investidores e operadores que acompanham o mercado habitacional.",
+  "entenda": "O Minha Casa, Minha Vida é programa federal que oferece financiamento facilitado para famílias adquirirem imóveis. O FGTS financia essas operações, cobrando juros e limitando valores conforme a renda e municípios, para equilibrar suporte social e sustentabilidade financeira.",
+  "observar": "Fique atento à regulamentação do Ministério das Cidades para as condições reajustadas, que indicará quando os novos limites e taxas estarão disponíveis para o público.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "CLT",
+   "Empresários"
+  ],
+  "angulo": "Explique como mudanças no Minha Casa, Minha Vida impactam financiamento imobiliário e ensine sobre crédito habitacional, atraindo interessados a entender o mercado e conhecer a faculdade.",
+  "gancho": "*Minha Casa* limites e juros",
+  "ideias": [
+   "Limites do Minha Casa, Minha Vida são reajustados: veja o que mudou",
+   "Taxas de juros caem para financiamento habitacional: entenda a importância",
+   "Como o FGTS ajuda a facilitar a compra da casa própria em 2026"
+  ],
+  "formatos": [
+   "Carrossel"
+  ],
+  "categoria": "Economia",
+  "icone": "cadeado",
+  "fonte": "Agência Brasil Economia; G1 Economia; Folha Mercado",
+  "impacto": "medio",
+  "ordem": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-17T21:59:27-03:00",
+  "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/conselho-do-fgts-eleva-limite-e-reduz-juros-do-minha-casa-minha-vida",
+  "publicadoEm": "2026-12-17T18:11:00-03:00",
+  "data": "2026-12-17",
+  "id": "2026-12-17-25"
+ },
+ {
+  "titulo": "CSN negocia empréstimo de até R$ 6 bilhões para aliviar caixa",
+  "resumo": "CSN busca empréstimo entre R$ 5 e 6 bilhões com bancos para aliviar caixa enquanto aguarda venda de unidade por R$ 9 bilhões à Huaxin.",
+  "fatos": [
+   "CSN negocia empréstimo de R$ 5 a R$ 6 bilhões com bancos brasileiros.",
+   "Venda da unidade de cimento à Huaxin está avaliada em R$ 9 bilhões.",
+   "Instituições como Itaú, XP e Santander já concordaram em emprestar cerca de R$ 4 bilhões.",
+   "Bradesco e Banco do Brasil estudam participar do financiamento.",
+   "Venda depende de aprovação da Aneel e reguladores chineses.",
+   "Ações da unidade de cimento serão garantias do empréstimo via fundo de investimento.",
+   "Empréstimo anterior de US$ 1,2 bilhão com Morgan Stanley e Citi será pago com recursos do novo crédito.",
+   "CSN usa assessorias jurídicas como E. Munhoz Advogados e Cleary Gottlieb na operação.",
+   "Novo CEO Fabio Schvartsman assumiu em setembro e promete reequilibrar finanças da companhia.",
+   "CSN adota medidas para otimizar capital e reduzir endividamento através da venda de ativos."
+  ],
+  "explicacao": [
+   "A CSN, controlada por Benjamin Steinbruch, negocia um empréstimo entre R$ 5 bilhões e R$ 6 bilhões com bancos, como Itaú, XP e Santander, para melhorar sua situação financeira até o recebimento da venda da unidade de cimento à Huaxin por R$ 9 bilhões.",
+   "A venda da unidade de cimento depende da aprovação de órgãos reguladores na China e no Brasil, incluindo a Aneel, e as ações da unidade seriam usadas como garantia para o empréstimo, por meio de um fundo que permitirá a fácil posse destas ações pelos bancos.",
+   "Este novo financiamento também ajudaria a CSN a quitar uma dívida anterior de US$ 1,2 bilhão contraída em março, que também usa ações da unidade de cimento como garantia, refletindo seus esforços para reduzir o endividamento e os custos financeiros pressionados por juros elevados.",
+   "Após a conclusão das vendas de ativos, o CEO Fabio Schvartsman pretende negociar melhores condições para as dívidas da companhia, incluindo a redução de taxas de juros e o alongamento dos prazos com os bancos parceiros."
+  ],
+  "detalhes": [
+   "O empréstimo negociado visa aliviar restrições financeiras temporárias enquanto a venda da unidade de cimento é finalizada.",
+   "Os bancos podem ficar com as ações da unidade de cimento se a venda não se concretizar, por meio da estrutura do FIP.",
+   "A dívida antiga relacionada ao empréstimo de US$ 1,2 bilhão também usa ações da unidade de cimento como garantia.",
+   "A venda da unidade de cimento à empresa chinesa Huaxin foi anunciada no começo de novembro.",
+   "O CEO Fabio Schvartsman iniciou sua gestão recentemente e foca na redução do custo da dívida.",
+   "Pressões externas incluem taxas de juros altas e dificuldades no mercado de crédito para empresas brasileiras.",
+   "A CSN busca o fortalecimento do balanço com venda de ativos e renegociação de dívidas."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Fabio Schvartsman, CEO da CSN",
+    "oque": "Após as operações pendentes, vou negociar taxas de juros menores e alongar dívidas."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "início de novembro de 2026",
+    "oque": "Anúncio da venda da unidade de cimento da CSN para Huaxin por R$ 9 bilhões."
+   },
+   {
+    "quando": "março de 2026",
+    "oque": "CSN contrai empréstimo de US$ 1,2 bilhão com bancos internacionais."
+   },
+   {
+    "quando": "setembro de 2026",
+    "oque": "Fabio Schvartsman assume como CEO da CSN."
+   },
+   {
+    "quando": "dezembro de 2026",
+    "oque": "CSN negocia novo empréstimo entre R$ 5-6 bilhões com bancos brasileiros."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "FIP",
+    "significado": "Fundo de Investimento em Participações que detém ações para garantia de empréstimo."
+   },
+   {
+    "termo": "Aneel",
+    "significado": "Agência Nacional de Energia Elétrica, órgão regulador brasileiro."
+   },
+   {
+    "termo": "Endividamento",
+    "significado": "Total de dívidas que uma empresa possui."
+   }
+  ],
+  "pergunta": "Como você avalia o impacto da venda de ativos para ajustar dívidas na saúde financeira das empresas?",
+  "tamanhoTexto": 13307,
+  "numeros": [
+   {
+    "valor": "5 a 6 bilhões",
+    "rotulo": "Valor do empréstimo negociado pela CSN em reais"
+   },
+   {
+    "valor": "9 bilhões",
+    "rotulo": "Valor da venda da unidade de cimento à Huaxin em reais"
+   },
+   {
+    "valor": "1,2 bilhão",
+    "rotulo": "Valor em dólares do empréstimo anterior contraído pela CSN"
+   },
+   {
+    "valor": "4 bilhões",
+    "rotulo": "Montante já acordado entre alguns bancos para o novo empréstimo"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "R$ 6 bilhões",
+  "porQueImporta": "Essa operação é crucial para a CSN manter sua liquidez e pagar dívidas, principalmente enquanto espera a concretização da venda da unidade de cimento. Para investidores, entender como uma empresa maneja sua dívida ajuda a avaliar riscos associados a ativos e perspectivas financeiras.",
+  "impactoMercado": "O avanço na renegociação de dívidas e venda de ativos pode melhorar a saúde financeira da CSN, impactando positivamente setores ligados à siderurgia e ao mercado de crédito. Bancos envolvidos podem reforçar exposição ao setor e investidores devem acompanhar efeitos na confiança e custo do capital.",
+  "entenda": "Empréstimos garantidos por ações permitem que bancos usem essas ações como pagamento caso o mutuário não honre a dívida. A venda da unidade de cimento é uma forma de a CSN captar recursos para reduzir dívidas. A Aneel e autoridades chinesas precisam aprovar transações internacionais para que sejam concluídas.",
+  "observar": "Acompanhe aprovações regulatórias da Aneel e chinesas sobre a venda da unidade de cimento, além dos próximos passos na negociação do empréstimo e possíveis impactos nas dívidas da CSN nos próximos meses.",
+  "publico": [
+   "Investidores",
+   "Empresários",
+   "Day traders",
+   "Iniciantes"
+  ],
+  "angulo": "Explicamos como a CSN busca equilibrar seu caixa e renegociar dívidas, mostrando os mecanismos financeiros por trás da venda de ativos e empréstimos para fortalecer o balanço corporativo.",
+  "gancho": "*CSN* busca *empréstimo* de R$ 6 bi",
+  "ideias": [
+   "Entenda como a CSN usa seus ativos para negociar dívidas",
+   "Venda da unidade de cimento e o impacto no caixa da CSN",
+   "O que significa um empréstimo garantido por ações?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Empresas",
+  "icone": "cadeado",
+  "fonte": "InvestNews; Valor Econômico; BP Money",
+  "impacto": "medio",
+  "ordem": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-17T21:59:27-03:00",
+  "url": "https://investnews.com.br/negocios/csn-negocia-emprestimo-para-aliviar-caixa/",
+  "publicadoEm": "2026-12-17T17:14:42-03:00",
+  "data": "2026-12-17",
+  "id": "2026-12-17-26"
+ },
+ {
+  "titulo": "Gol garante financiamento de R$ 2,66 bi com BNDES para estratégia futura",
+  "resumo": "Gol fechou contrato para garantia bancária de R$ 2,66 bilhões junto ao BNDES, permitindo financiamento. O recurso faz parte do Fundo Nacional de Aviação Civil e visa fortalecer a companhia no longo prazo.",
+  "fatos": [
+   "Gol firmou contrato para garantia bancária para financiamento junto ao BNDES em 17/12/2026.",
+   "O valor máximo do financiamento é de R$ 2,66 bilhões pelo Fundo Nacional de Aviação Civil.",
+   "A Latam já sacou R$ 2,6 bilhões dessa linha, e a Azul, metade do montante.",
+   "Gol ainda não definiu valor nem data para utilizar a linha de crédito.",
+   "O financiamento visa ajudar a companhia no controle dos custos de combustível e sustentação financeira.",
+   "Gol é parte da holding Abra, que adiou o IPO previsto para 2026.",
+   "Os bônus da Gol e Abra negociam com desconto acima de 40% no exterior.",
+   "Ibovespa fechou em alta de 0,87% no dia do anúncio, aos 165.026 pontos.",
+   "O dólar comercial caiu 1,72%, fechando a R$ 5,67 no mesmo pregão."
+  ],
+  "explicacao": [
+   "A Gol anunciou em 17 de dezembro de 2026 a celebração de contrato para obtenção da garantia bancária necessária para um financiamento de até R$ 2,66 bilhões com o BNDES. O recurso integra uma linha assegurada pelo Fundo Nacional de Aviação Civil (FNAC), destinado a apoiar o setor aéreo.",
+   "A razão do financiamento está ligada à estratégia da empresa e do Grupo Abra para enfrentar custos elevados, principalmente de combustível, além de ampliar a flexibilidade financeira e a sustentabilidade operacional da companhia no longo prazo.",
+   "Essa operação é um passo importante para a Gol, que é a última das três maiores aéreas brasileiras a assegurar essa garantia, após Latam e Azul. A data e valor efetivo do saque dos recursos ainda não foram definidos pelo grupo, podendo ocorrer nos próximos meses.",
+   "O anúncio ocorre em um momento de pressão sobre a liquidez da Gol e da Abra, que adiou o IPO esperado para 2026 devido à crise do petróleo, aumentando as preocupações do mercado sobre sua saúde financeira."
+  ],
+  "detalhes": [
+   "Data da notícia: 17 de dezembro de 2026, no período da noite.",
+   "Empresa: Gol, pertencente ao Grupo Abra.",
+   "Instituição financeira para garantia não teve o nome divulgado.",
+   "Financiamento faz parte do FNAC, programa governamental para aviação.",
+   "Valor: até R$ 2,66 bilhões, sem data definida para saque.",
+   "Latam e Azul também têm linhas semelhantes aprovadas no FNAC.",
+   "Contexto: atraso do IPO da holding Abra devido a crise do petróleo e preocupação do mercado com liquidez."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Julien Imbert, CFO da Gol",
+    "oque": "Financiamento ajuda a lidar com custos de combustível, oferece flexibilidade financeira e sustenta operações no longo prazo."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "17/12/2026",
+    "oque": "Gol anuncia contrato para garantia bancária junto ao BNDES para financiamento."
+   },
+   {
+    "quando": "até 2026 (previsto)",
+    "oque": "IPO da holding Abra, controladora da Gol, foi adiado para horizonte mais longo."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Garantia bancária",
+    "significado": "Compromisso que assegura a quitação do financiamento ao banco."
+   },
+   {
+    "termo": "Fundo Nacional de Aviação Civil",
+    "significado": "Fundo público para apoiar desenvolvimento do setor aéreo."
+   },
+   {
+    "termo": "IPO",
+    "significado": "Oferta pública inicial de ações para captar recursos no mercado."
+   }
+  ],
+  "pergunta": "Você acha que esse financiamento melhora a saúde financeira da Gol para investidores?",
+  "tamanhoTexto": 9873,
+  "numeros": [
+   {
+    "valor": "R$ 2,66 bilhões",
+    "rotulo": "Valor do financiamento garantido com o BNDES"
+   },
+   {
+    "valor": "R$ 2,6 bilhões",
+    "rotulo": "Montante sacado pela Latam do FNAC"
+   },
+   {
+    "valor": "50%",
+    "rotulo": "Porcentagem do limite sacada pela Azul na mesma linha"
+   },
+   {
+    "valor": "0,87%",
+    "rotulo": "Alta do Ibovespa em 17/12/2026"
+   },
+   {
+    "valor": "1,72%",
+    "rotulo": "Queda do dólar comercial no dia do anúncio"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "R$ 2,66 bilhões",
+  "porQueImporta": "Esse financiamento é crucial para a Gol, pois fortalece sua liquidez num cenário de custos altos e adiamento do IPO. Para quem investe ou opera, a medida influencia a percepção do mercado sobre a saúde financeira da empresa aérea, refletindo na cotação de seus títulos e ações.",
+  "impactoMercado": "A liberação da linha de crédito pode melhorar a flexibilidade financeira da Gol, reduzindo riscos associados à volatilidade do combustível e difíceis condições do setor. Isso pode afetar a confiança dos investidores em ações e dívidas da companhia e influenciar o segmento de transporte aéreo na bolsa.",
+  "entenda": "A garantia bancária é uma segurança para o banco que empresta o dinheiro; sem ela, o financiamento não é liberado. O Fundo Nacional de Aviação Civil (FNAC) é um fundo público que apoia investimentos no setor aéreo, especialmente para dar fôlego financeiro às companhias.",
+  "observar": "Acompanhe os próximos meses, pois a Gol ainda precisa decidir quando e quanto vai sacar do financiamento. Fique atento às movimentações da holding Abra e ao andamento do IPO, que pode interferir na liquidez da companhia.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders",
+   "Empresários"
+  ],
+  "angulo": "Explique como essa operação financeira ajuda a empresa a administrar os custos e manter o negócio saudável, despertando interesse sobre crédito corporativo e o papel das garantias no mercado.",
+  "gancho": "Gol, *financiamento* e *liquidez*",
+  "ideias": [
+   "Como funciona a garantia bancária para empréstimos corporativos?",
+   "O que é o Fundo Nacional de Aviação Civil e sua importância para a Gol?",
+   "Impactos do adiamento do IPO da Abra para o mercado aéreo"
+  ],
+  "formatos": [
+   "Carrossel"
+  ],
+  "categoria": "Empresas",
+  "icone": "escudo",
+  "fonte": "Valor Econômico; Bora Investir (B3); Suno Notícias",
+  "impacto": "medio",
+  "ordem": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-17T21:59:27-03:00",
+  "url": "https://valor.globo.com/empresas/noticia/2026/12/17/gol-assegura-garantia-bancria-para-financiamento-de-r-266-bilhes-junto-ao-bndes.ghtml",
+  "publicadoEm": "2026-12-17T20:30:16-03:00",
+  "data": "2026-12-17",
+  "id": "2026-12-17-27"
+ },
+ {
+  "titulo": "CXCO11 pode reter R$ 5,95 milhões em lucros de venda imobiliária",
+  "resumo": "O fundo imobiliário CXCO11 convocou cotistas para decidir sobre reter R$ 5,95 milhões em ganhos da venda de imóvel em Cascavel (PR). Esse valor equivale a 24,7% do lucro do segundo semestre de 2026.",
+  "fatos": [
+   "CXCO11 apurou ganho líquido de R$ 5,95 milhões com venda de imóvel em Cascavel (PR).",
+   "O valor representa 24,7% do lucro do segundo semestre de 2026.",
+   "Distribuição mensal do fundo é de R$ 0,75 por cota.",
+   "Estimativa de 73,2% dos rendimentos distribuídos aos cotistas.",
+   "Retenção proposta inclui ainda 2,1% além do valor da venda.",
+   "Consulta formal aos cotistas foi convocada em 16 de novembro de 2026.",
+   "Decisão será por maioria de votos, sem assembleia presencial.",
+   "Administradora Vórtx será responsável por executar retenção aprovada.",
+   "Patagônia Capital é gestora dos ativos imobiliários do fundo.",
+   "Balanço semestral com resultados finais será em 31 de dezembro de 2026."
+  ],
+  "explicacao": [
+   "O fundo imobiliário Caixa Imóveis Corporativos (CXCO11) informou que houve um ganho de capital líquido de R$ 5,95 milhões com a venda de um imóvel localizado em Cascavel, Paraná. Essa informação foi divulgada em edital no dia 16, com consulta formal agendada para os cotistas.",
+   "A proposta da administração do fundo é reter esse valor, que é considerado extraordinário, para reforçar a liquidez do fundo ou para reinvestimento em novos ativos. A decisão será tomada por meio de votação dos cotistas, sem assembleia presencial ou eletrônica.",
+   "Esse montante representa cerca de 24,7% do lucro apurado pelo regime de caixa no segundo semestre de 2026 do fundo. A distribuição mensal paga é de R$ 0,75 por cota, com expectativa de que 73,2% dos rendimentos sejam distribuídos aos cotistas, e 2,1% retidos além do ganho da venda.",
+   "A administradora responsável pela execução da retenção, se aprovada, será a Vórtx, enquanto a gestão dos ativos imobiliários fica a cargo da Patagônia Capital. Os resultados finais serão confirmados no balanço semestral com data-base em 31 de dezembro de 2026."
+  ],
+  "detalhes": [
+   "Quem: Fundo imobiliário Caixa Imóveis Corporativos (CXCO11).",
+   "Quanto: R$ 5,95 milhões em lucros a serem retidos.",
+   "Quando: consulta convocada em 16 de novembro de 2026, decisão ainda pendente.",
+   "Onde: imóvel vendido localizado em Cascavel, Paraná.",
+   "Como: por meio de consulta formal, sem assembleia presencial ou eletrônica.",
+   "Comparação: R$ 5,95 milhões equivale a quase um quarto do lucro do segundo semestre de 2026.",
+   "Contexto: proposta visa aumentar liquidez ou reinvestir em ativos futuros."
+  ],
+  "declaracoes": [],
+  "cronologia": [
+   {
+    "quando": "16 de novembro de 2026",
+    "oque": "Divulgação do edital para consulta formal aos cotistas do CXCO11"
+   },
+   {
+    "quando": "Segundo semestre de 2026",
+    "oque": "Lucro obtido e ganho de capital proveniente da venda do imóvel"
+   },
+   {
+    "quando": "31 de dezembro de 2026",
+    "oque": "Data-base do balanço semestral para confirmação dos números"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Ganho de capital",
+    "significado": "Lucro obtido na venda de um ativo por preço acima do custo."
+   },
+   {
+    "termo": "Lucro retido",
+    "significado": "Valor do lucro não distribuído aos cotistas, usado para reinvestimento."
+   },
+   {
+    "termo": "Consulta formal",
+    "significado": "Votação entre cotistas sem assembleia presencial ou eletrônica."
+   }
+  ],
+  "pergunta": "Você acha vantajoso o fundo reter parte dos lucros ou distribuir tudo aos cotistas?",
+  "tamanhoTexto": 4569,
+  "numeros": [
+   {
+    "valor": "R$ 5,95 milhões",
+    "rotulo": "ganho líquido com venda de imóvel pelo CXCO11"
+   },
+   {
+    "valor": "24,7%",
+    "rotulo": "percentual do lucro total do segundo semestre de 2026"
+   },
+   {
+    "valor": "R$ 0,75",
+    "rotulo": "distribuição mensal por cota estimada"
+   },
+   {
+    "valor": "73,2%",
+    "rotulo": "estimativa da distribuição total aos cotistas"
+   },
+   {
+    "valor": "2,1%",
+    "rotulo": "percentual retido além do valor da venda do imóvel"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "R$ 5,95 milhões",
+  "porQueImporta": "Para investidores e cotistas de fundos imobiliários, entender a retenção de lucros extraordinários como neste caso do CXCO11 é essencial para avaliar a previsão de distribuição mensal de rendimentos e o potencial de reinvestimento ou melhoria da liquidez do fundo.",
+  "impactoMercado": "A retenção de R$ 5,95 milhões pode influenciar os próximos rendimentos pagos pelo CXCO11, afetando a receita dos cotistas e a estratégia de alocação em novos ativos. Isso é relevante para o mercado de fundos imobiliários, principalmente para quem acompanha distribuições regulares.",
+  "entenda": "Fundo imobiliário é um investimento coletivo que reúne recursos para comprar e administrar imóveis. Ganho de capital ocorre quando o fundo vende um imóvel por valor maior que o custo. A retenção de parte do lucro é uma prática para reforçar a caixa ou investir, impactando o rendimento mensal dos cotistas.",
+  "observar": "Acompanhe as próximas datas para votação dos cotistas, resultado da consulta e o balanço semestral em 31/12/2026 para confirmar os valores e definir percentuais de distribuição.",
+  "publico": [
+   "Investidores",
+   "Iniciantes",
+   "Day traders"
+  ],
+  "angulo": "Esta notícia ajuda a entender como fundos imobiliários gerenciam ganhos extraordinários e suas decisões de retenção, fundamental para quem quer aprender a analisar fundos e tomar decisões informadas antes de investir.",
+  "gancho": "*CXCO11* retém R$ 5,95 milhões",
+  "ideias": [
+   "O que significa retenção de lucros em fundos imobiliários?",
+   "CXCO11: Por que o fundo pode segurar R$ 5,95 milhões?",
+   "Como a venda de imóveis impacta o rendimento dos fundos imobiliários?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "FIIs",
+  "icone": "alvo",
+  "fonte": "Suno Notícias; Money Times",
+  "impacto": "medio",
+  "ordem": 6,
+  "status": "nova",
+  "coletadoEm": "2026-12-17T21:59:27-03:00",
+  "url": "https://www.suno.com.br/noticias/fundo-imobiliario-cxco11-retencao-lucros-consulta/",
+  "publicadoEm": "2026-12-17T18:02:45-03:00",
+  "data": "2026-12-17",
+  "id": "2026-12-17-28"
+ },
+ {
+  "titulo": "HGCR11 mantém R$ 1 de dividendo e amplia investimentos em CRIs",
+  "resumo": "Fundo HGCR11 acumulou alta de 4,4% em 2026 e pagará R$ 1 por cota. Gestora ampliou carteira de CRIs em novembro, reforçando operações com taxa IPCA+9,50% e 10,51% ao ano.",
+  "fatos": [
+   "HGCR11 teve rentabilidade de 4,4% em 2026 até novembro.",
+   "IFIX caiu 2,2% no mesmo período de 2026.",
+   "HGCR11 distribuiu R$ 1 por cota pela quinta vez seguida.",
+   "Dividend yield anualizado do fundo chegou a 13,1%.",
+   "Investimentos em CRIs foram ampliados em R$ 4,9 milhões em novembro.",
+   "Carteira final de novembro inclui 42 CRIs e quatro operações estruturadas.",
+   "Rentabilidade nominal média ponderada da carteira é 14,8% ao ano.",
+   "Fundo tem 103.842 cotistas e volume médio diário de R$ 3,1 milhões.",
+   "Carteira para 2027 prevista para fechamento ainda em novembro."
+  ],
+  "explicacao": [
+   "O fundo imobiliário HGCR11, gerido pela Pátria Recebíveis Imobiliários, manteve a distribuição mensal de R$ 1 por cota em novembro, consolidando a quinta parcela consecutiva com esse valor. Esse dividendo representa um dividend yield anualizado de 13,1%, o maior dos últimos 12 meses.",
+   "A rentabilidade acumulada do HGCR11 em 2026 até novembro foi de 4,4%, superando o IFIX que recuou 2,2% no mesmo período. Em novembro isoladamente, apesar do fundo registrar -0,2%, o IFIX teve alta de 1,2%, revertendo a vantagem anual observada até então.",
+   "A gestora ampliou em R$ 4,9 milhões o investimento em certificados de recebíveis imobiliários (CRIs), focando nas operações Atacadão Carrefour e JFL Lorena II, com remuneração atrelada ao IPCA mais 9,50% e 10,51% ao ano, respectivamente. Ao final do mês, a carteira possuía 42 CRIs e quatro operações estruturadas, com rentabilidade média ponderada de 14,8% ao ano.",
+   "O fundo encerrou novembro com mais de 103 mil cotistas e volume médio diário de negociação de R$ 3,1 milhões na B3. A gestão projeta manter os dividendos em R$ 1 por cota até o fim de 2026. A carteira de 2027 estava prevista para ser concluída ainda em novembro."
+  ],
+  "detalhes": [
+   "Gestora: Pátria Recebíveis Imobiliários.",
+   "Dividendo mensal mantido em R$ 1, valor usado para cálculo do dividend yield.",
+   "Operações reforçadas: Atacadão Carrefour (IPCA + 9,50%) e JFL Lorena II (IPCA + 10,51%).",
+   "O volume médio diário de negociações reflete liquidez relevante na bolsa B3.",
+   "Reservas para complementar dividendos caíram de R$ 0,67 para R$ 0,63 por cota.",
+   "Fundo não possui operações compromissadas nem ativos em monitoramento especial de crédito.",
+   "O IFIX serve como referência, mostrando desempenho inferior ao HGCR11 em 2026."
+  ],
+  "declaracoes": [
+   {
+    "quem": "gestora do HGCR11",
+    "oque": "projeta manter distribuição de R$ 1 por cota até fim do quarto trimestre de 2026"
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "novembro de 2026",
+    "oque": "HGCR11 paga quinto dividendo mensal de R$ 1 e amplia carteira de CRIs"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "CRIs",
+    "significado": "Certificados de recebíveis imobiliários lastreados em créditos de imóveis"
+   },
+   {
+    "termo": "Dividend yield",
+    "significado": "Retorno anual dos dividendos em relação ao preço da cota"
+   },
+   {
+    "termo": "IFIX",
+    "significado": "Índice que mede o desempenho dos fundos imobiliários na B3"
+   }
+  ],
+  "pergunta": "Você já investe em fundos de CRIs como o HGCR11?",
+  "tamanhoTexto": 14640,
+  "numeros": [
+   {
+    "valor": "4,4%",
+    "rotulo": "rentabilidade acumulada do HGCR11 em 2026 até novembro"
+   },
+   {
+    "valor": "-2,2%",
+    "rotulo": "variação do IFIX no mesmo período em 2026"
+   },
+   {
+    "valor": "R$ 1",
+    "rotulo": "dividendo mensal por cota mantido em novembro"
+   },
+   {
+    "valor": "13,1%",
+    "rotulo": "dividend yield anualizado do HGCR11 no último ano"
+   },
+   {
+    "valor": "R$ 4,9 milhões",
+    "rotulo": "valor ampliado em investimentos em CRIs em novembro"
+   },
+   {
+    "valor": "42",
+    "rotulo": "quantidade de CRIs na carteira do fundo em novembro"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "4,4% rentabilidade 2026",
+  "porQueImporta": "O bom desempenho do HGCR11 frente ao IFIX em 2026 destaca a força dos fundos de CRIs para gerar retorno consistente e dividendos atrativos. Para investidores, entender as características desses ativos é fundamental para diversificar e proteger a carteira contra volatilidade da bolsa.",
+  "impactoMercado": "A manutenção do dividendo e a ampliação das posições em CRIs reforçam a atratividade dos fundos imobiliários de recebíveis, impactando a demanda por cotas. Com rentabilidade superior ao IFIX, o HGCR11 sinaliza setores e estratégias com potencial maior, influenciando escolhas de investidores e alocação de recursos.",
+  "entenda": "Os CRIs são títulos lastreados em créditos imobiliários, como financiamentos e aluguéis, que pagam juros aos fundos. O HGCR11 investe nesses papéis para obter receita e distribuir dividendos mensais aos cotistas. O IFIX é o índice que mede o desempenho médio dos fundos imobiliários na bolsa, usado para comparar resultados.",
+  "observar": "Fique atento à conclusão da carteira de investimentos para 2027, prevista para final de novembro, e às próximas distribuições mensais de rendimento para avaliar a continuidade da estratégia de dividendos do fundo.",
+  "publico": [
+   "Investidores",
+   "Iniciantes",
+   "Day traders"
+  ],
+  "angulo": "Notícia detalha resultados e estratégias do fundo HGCR11, mostrando oportunidades em fundos imobiliários que valorizam CRIs, tema central das aulas na faculdade de mercado financeiro.",
+  "gancho": "*HGCR11* cresce com *dividendos* e *CRIs*",
+  "ideias": [
+   "Como o HGCR11 superou o IFIX em 2026",
+   "O que são CRIs e por que atraem fundos como HGCR11",
+   "Entenda o impacto do dividend yield em fundos imobiliários"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "FIIs",
+  "icone": "grafico",
+  "fonte": "Suno Notícias; Seu Dinheiro; Seu Dinheiro",
+  "impacto": "medio",
+  "ordem": 7,
+  "status": "nova",
+  "coletadoEm": "2026-12-17T21:59:27-03:00",
+  "url": "https://www.suno.com.br/noticias/hgcr11-dividendo-cris-novembro-2026/",
+  "publicadoEm": "2026-12-17T17:35:51-03:00",
+  "data": "2026-12-17",
+  "id": "2026-12-17-29"
+ },
+ {
+  "titulo": "Trump e setor de tecnologia impulsionam Wall Street com altas marcantes",
+  "resumo": "Em 17 de dezembro, Dow Jones subiu 2,21%, Nasdaq 4,14%, impulsionados por falas de Trump e ações de tecnologia nos EUA.",
+  "fatos": [
+   "Dow Jones fechou em 48.973,79 pontos, alta de 2,21%",
+   "S&P 500 avançou 3,19%, encerrando em 7.196,60 pontos",
+   "Nasdaq subiu 4,14%, chegando a 24.420,18 pontos",
+   "Ações da Nvidia valorizaram 11,90% no dia",
+   "Anthropic subiu 4,64% com anúncio de investimento US$ 17 bilhões",
+   "Micron Technology teve alta de 7,24% após resultados trimestrais",
+   "Beth Hammack, do Fed de Cleveland, sinalizou novos aumentos de juros",
+   "Chance de 83% para aumento das taxas nos EUA em janeiro, segundo FedWatch"
+  ],
+  "explicacao": [
+   "As bolsas de Nova York fecharam em forte alta em 17 de dezembro, com o Dow Jones subindo 2,21% e o Nasdaq registrando ganhos de 4,14%. O setor de tecnologia liderou o movimento positivo, estimulando o apetite por risco dos investidores.",
+   "Donald Trump afirmou que pretende prorrogar o acordo comercial com a China após o prazo de 10 de janeiro, além de defender leis mais rígidas sobre o envio de equipamentos. Suas declarações favoreceram a retomada da confiança em empresas ligadas a semicondutores.",
+   "O avanço expressivo das ações da Nvidia (11,9%), Anthropic (4,64%) e outras no S&P 500 demonstrou o foco do mercado em semicondutores e inteligência artificial. No cenário global, persistem preocupações com altas dos juros e nova pressão do Federal Reserve para aperto monetário.",
+   "O mercado aguarda os próximos passos do Fed, com 83% de chance de aumento da taxa nos EUA em janeiro, e acompanha indicadores econômicos como pedidos de auxílio-desemprego, que caíram para o menor nível em 57 anos, reforçando o viés de cautela sustentável."
+  ],
+  "detalhes": [
+   "O prazo inicial do acordo comercial EUA-China em chips era 10 de janeiro, a ser prorrogado",
+   "Howard Lutnick, secretário de comércio dos EUA, declarou apoio ao CEO da Nvidia Jensen Huang",
+   "Setor tecnológico no S&P 500 valorizou 5,5%, maior ganho entre os setores",
+   "Índices ampliaram ganhos na tarde do pregão, com máxima intradiária do Dow Jones",
+   "Pedidos iniciais de auxílio-desemprego caíram para 181 mil na semana até 12/dez",
+   "Ibovespa fechou em alta de 0,87% a 165.026,19 pontos, acompanhando Wall Street",
+   "Dólar recuou 1,72%, cotado em R$ 5,6781 após queda do dólar global"
+  ],
+  "declaracoes": [
+   {
+    "quem": "Donald Trump, presidente dos EUA",
+    "oque": "Pretende estender o acordo comercial com a China e defende fiscalização mais rígida em equipamentos"
+   },
+   {
+    "quem": "Howard Lutnick, secretário de comércio dos EUA",
+    "oque": "Não acredita que CEO da Nvidia sabia do contrabando de chips para a China"
+   },
+   {
+    "quem": "Beth Hammack, presidente do Fed de Cleveland",
+    "oque": "Prevê novos aumentos de juros para controlar inflação nos EUA"
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "17 de dezembro",
+    "oque": "Wall Street encerra em forte alta com Dow no maior nível do dia"
+   },
+   {
+    "quando": "Semana até 12 de dezembro",
+    "oque": "Pedidos de auxílio-desemprego nos EUA caem para menor nível em 57 anos"
+   },
+   {
+    "quando": "17 de dezembro, manhã",
+    "oque": "Audiência no Senado dos EUA avalia contrabando de chips da Nvidia para China"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Apetite por risco",
+    "significado": "Disposição dos investidores para assumir riscos em busca de retornos maiores"
+   },
+   {
+    "termo": "Guidance",
+    "significado": "Projeção ou previsão oficial feita por uma empresa sobre seu desempenho no futuro"
+   },
+   {
+    "termo": "Federal Reserve (Fed)",
+    "significado": "Banco central dos Estados Unidos que define a política monetária"
+   }
+  ],
+  "pergunta": "Como você vê o impacto dos anúncios de Trump no setor de tecnologia?",
+  "tamanhoTexto": 14569,
+  "numeros": [
+   {
+    "valor": "48.973,79",
+    "rotulo": "pontos do Dow Jones no fechamento"
+   },
+   {
+    "valor": "7.196,60",
+    "rotulo": "pontos do S&P 500 no fechamento"
+   },
+   {
+    "valor": "24.420,18",
+    "rotulo": "pontos do Nasdaq no fechamento"
+   },
+   {
+    "valor": "11,90%",
+    "rotulo": "alta das ações da Nvidia no dia"
+   },
+   {
+    "valor": "83%",
+    "rotulo": "probabilidade de aumento da taxa de juros dos EUA em janeiro"
+   },
+   {
+    "valor": "0,87%",
+    "rotulo": "alta do Ibovespa na sessão de 17 de dezembro"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "Dow Jones +2,21%",
+  "porQueImporta": "Essa alta das bolsas americanas, liderada pelo setor de tecnologia e pela expectativa de acordos comerciais entre EUA e China, reflete o apetite por risco dos investidores, essencial para entender os movimentos de mercado, volatilidade e a sensibilidade dos mercados a decisões políticas e econômicas globais.",
+  "impactoMercado": "Com o avanço dos índices nos EUA, ativos ligados à tecnologia e semicondutores ganham destaque, enquanto no Brasil o Ibovespa sobe e o dólar cai, influenciados por fatores globais. Porém, a possibilidade de maior aperto monetário do Fed mantém os investidores atentos às mudanças nas taxas de juros.",
+  "entenda": "Wall Street é o principal centro financeiro dos EUA, onde índices como o Dow Jones medem o desempenho das maiores empresas. O apetite por risco indica quanto os investidores estão dispostos a investir em ativos mais voláteis. O Federal Reserve define juros que impactam diretamente o custo do dinheiro e a economia global.",
+  "observar": "Fique atento a possíveis ajustes do Fed nas próximas reuniões, divulgação de resultados corporativos nos EUA, e dados econômicos como inflação e desemprego, que podem influenciar o rumo dos juros e o comportamento das bolsas.",
+  "publico": [
+   "Iniciantes",
+   "Day traders",
+   "Investidores"
+  ],
+  "angulo": "Esta notícia mostra como eventos políticos e declarações de autoridades impactam mercados globais e trazem movimento para setores específicos, despertando o interesse de traders e investidores a entenderem o mercado e buscarem educação profissional.",
+  "gancho": "*Tecnologia* e *Mercado* em alta",
+  "ideias": [
+   "Por que Wall Street subiu 2,21% em um dia?",
+   "A influência de Trump nas ações de tecnologia em 2024",
+   "Como os juros altos nos EUA afetam seu investimento"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Bolsa",
+  "icone": "foguete",
+  "fonte": "Money Times",
+  "impacto": "medio",
+  "ordem": 8,
+  "status": "nova",
+  "coletadoEm": "2026-12-17T21:59:27-03:00",
+  "url": "https://www.moneytimes.com.br/trump-impulsiona-wall-street-e-dow-jones-fecha-na-maxima-do-dia-davs/",
+  "publicadoEm": "2026-12-17T19:15:37-03:00",
+  "data": "2026-12-17",
+  "id": "2026-12-17-30"
+ },
+ {
+  "titulo": "Dólar recua 1,74% e fecha a R$ 5,67 com apetite por risco global",
+  "resumo": "O dólar à vista caiu 1,74%, fechando a R$ 5,6770 nesta quinta (17), refletindo maior apetite por ativos de risco globalmente. No mesmo dia, o Banco Central reduziu a projeção de crescimento do PIB brasileiro em 2027 de 1,4% para 0,7%.",
+  "fatos": [
+   "Dólar à vista recuou 1,74%, closing a R$ 5,6770",
+   "Dólar futuro para janeiro caiu 1,48%, a R$ 5,6880",
+   "Índice dólar (DXY) caiu 0,49%, a 106,030 pontos",
+   "Banco Central reduziu projeção do PIB 2027 de 1,4% para 0,7%",
+   "IBovespa avançou 0,87%, aos 165.026 pontos",
+   "Inflação projetada para IPCA 2028 aumentou para 3,4%",
+   "Banco Central Europeu elevou juros para 2,75%",
+   "Banco da Inglaterra manteve juros em 4%",
+   "Valorização acumulada do dólar em 2026 recuou para 3,43%"
+  ],
+  "explicacao": [
+   "Nesta quinta-feira (17), o dólar à vista recuou 1,74%, encerrando o pregão a R$ 5,6770. No mercado futuro, o dólar para janeiro registrou queda de 1,48%, cotado a R$ 5,6880 às 17h02. O índice dólar (DXY) no exterior também caiu 0,49%, acompanhando a tendência global de enfraquecimento da moeda norte-americana.",
+   "A queda do dólar ocorreu num contexto de maior apetite dos investidores por ativos de risco, incluindo ações e moedas de mercados emergentes como o real. Esse movimento foi estimulado pela busca global por retorno, diante da perda de atratividade dos títulos seguros, como os Treasuries dos EUA.",
+   "No Brasil, o Banco Central divulgou o Relatório de Política Monetária com novas projeções econômicas, reduzindo a expectativa de crescimento do Produto Interno Bruto (PIB) para 2027 de 1,4% para 0,7%, abaixo do número projetado pelo Ministério da Fazenda. Além disso, a autoridade aumentou a estimativa de inflação para o IPCA de 2028 para 3,4%, acima da meta de 3%.",
+   "O real valorizado refletiu o movimento do mercado local, com o Ibovespa subindo 0,87% e a queda das taxas dos juros futuros. No exterior, bancos centrais europeus decidiram pelos juros, com o BCE subindo para 2,75% e o BoE mantendo os juros em 4%, enquanto os investidores aguardam possíveis novos aumentos nos EUA em 2027."
+  ],
+  "detalhes": [
+   "Dólar atingiu máxima de R$ 5,7535 às 9h01 e mínima de R$ 5,6679 às 15h56",
+   "Movimento global foi de fortalecimento dos ativos de risco e queda da moeda americana",
+   "Relatório do BC indicou cenário com juros elevados por mais tempo e menor crédito",
+   "Projeção da Fazenda para crescimento em 2027 é de 1,8%, acima do BC",
+   "Mercado acompanha decisões dos bancos centrais BCE e BoE nesta quinta-feira",
+   "Mercado monitora possível novo aumento de juros nos EUA em janeiro 2027",
+   "Preocupações fiscais internas pesam sobre futuro da moeda e dos juros"
+  ],
+  "declaracoes": [
+   {
+    "quem": "Lucas Xavier, head da mesa de renda variável e sócio",
+    "oque": "Investidor teve maior apetite por risco globalmente, com bolsas subindo e dólar perdendo força frente ao real"
+   },
+   {
+    "quem": "Rafael Dadoorian, cofundador e head de renda fixa da Convexa",
+    "oque": "Atividade econômica mais fraca pode aliviar inflação, mas alerta para expectativa inflacionária ainda desafiadora"
+   },
+   {
+    "quem": "Emerson Junior, head de câmbio e contas internacionais da Convexa",
+    "oque": "Alívio no câmbio veio do exterior; risco fiscal e juros mais altos podem devolver dólar a R$ 5,80"
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "17 de dezembro de 2026",
+    "oque": "Dólar recua 1,74% e fecha a R$ 5,6770"
+   },
+   {
+    "quando": "17 de dezembro de 2026",
+    "oque": "Banco Central reduz projeção do PIB para 2027 de 1,4% para 0,7%"
+   },
+   {
+    "quando": "17 de dezembro de 2026",
+    "oque": "Banco Central Europeu sobe taxa de depósito para 2,75%"
+   },
+   {
+    "quando": "17 de dezembro de 2026",
+    "oque": "Banco da Inglaterra mantém juros em 4%"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "PIB",
+    "significado": "Valor total dos bens e serviços produzidos em um país"
+   },
+   {
+    "termo": "Dólar à vista",
+    "significado": "Compra e venda da moeda com liquidação imediata"
+   },
+   {
+    "termo": "Projeção do PIB",
+    "significado": "Estimativa oficial do crescimento econômico futuro"
+   }
+  ],
+  "pergunta": "Como você acha que a queda do dólar impacta o seu bolso ou investimentos?",
+  "tamanhoTexto": 14569,
+  "numeros": [
+   {
+    "valor": "1,74%",
+    "rotulo": "Queda percentual do dólar à vista na quinta"
+   },
+   {
+    "valor": "R$ 5,6770",
+    "rotulo": "Cotação final do dólar à vista em 17/12/2026"
+   },
+   {
+    "valor": "0,7%",
+    "rotulo": "Nova projeção de crescimento do PIB para 2027 pelo BC"
+   },
+   {
+    "valor": "3,4%",
+    "rotulo": "Projeção de inflação IPCA para 2028 pelo BC"
+   },
+   {
+    "valor": "0,87%",
+    "rotulo": "Alta do Ibovespa em 17/12/2026"
+   },
+   {
+    "valor": "2,75%",
+    "rotulo": "Taxa de depósito do BCE após aumento"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "Projeção do PIB para 2027",
+    "antes": "1,4%",
+    "depois": "0,7%"
+   }
+  ],
+  "destaque": "1,74% queda do",
+  "porQueImporta": "A queda do dólar reflete mudanças no apetite global por risco e no cenário econômico brasileiro. Para quem opera no mercado, entender a influência das projeções econômicas e das decisões de bancos centrais ajuda a antecipar movimentos na moeda e em ativos ligados a juros e câmbio.",
+  "impactoMercado": "Investidores podem ver maior força para o real e ativos locais diante do apetite por risco e respostas do BC. No entanto, incertezas fiscais e possíveis altas de juros nos EUA mantêm volatilidade, impactando bolsas, taxas e câmbio.",
+  "entenda": "O dólar à vista é a cotação do dólar para liquidação imediata; já o dólar futuro representa contratos para entrega em datas futuras. A projeção do PIB indica a expectativa de crescimento da economia, usada para decisões de investimento e política monetária.",
+  "observar": "Fique atento às próximas decisões do Fed nos EUA, novas projeções do Banco Central brasileiro e à evolução do cenário fiscal, que poderão influenciar a direção do dólar e dos ativos domésticos no curto prazo.",
+  "publico": [
+   "Iniciantes",
+   "Day traders",
+   "Investidores"
+  ],
+  "angulo": "Explicamos detalhe a detalhe o movimento do dólar e o impacto das projeções econômicas, para que quem quer operar no mercado entenda os fatores que movimentam as cotações e o cenário econômico.",
+  "gancho": "Dólar em queda: *risco*, *PIB* e *mercado*",
+  "ideias": [
+   "O que fez o dólar cair 1,74% nesta quinta?",
+   "Como a redução da projeção do PIB impacta o real e o dólar?",
+   "Entenda o apetite global por ativos de risco e suas consequências"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "categoria": "Câmbio",
+  "icone": "moeda",
+  "fonte": "BP Money; Money Times; G1 Economia",
+  "impacto": "medio",
+  "ordem": 9,
+  "status": "nova",
+  "coletadoEm": "2026-12-17T21:59:27-03:00",
+  "url": "https://bpmoney.com.br/mercado/cambio/dolar-hoje-cai-fecha-5-67-apetite-global-risco/",
+  "publicadoEm": "2026-12-17T18:00:00-03:00",
+  "data": "2026-12-17",
+  "id": "2026-12-17-31"
+ },
+ {
+  "titulo": "Allianz Trade integra operações brasileiras à joint venture Solunion",
+  "resumo": "Allianz Trade firmou acordo para unir suas atividades no Brasil à Solunion, joint venture com Mapfre. A operação depende de aprovações regulatórias e deve ser concluída até o final de 2027.",
+  "fatos": [
+   "Allianz Trade é líder global no segmento de Seguro de Crédito.",
+   "Joint venture Solunion é formada entre Allianz Trade e Mapfre com participação igualitária.",
+   "Solunion atua nos mercados de Seguro de Crédito e Seguro Garantia.",
+   "Contrato de compra e venda de ações foi assinado para viabilizar operação.",
+   "Negócio depende de aprovações regulatórias e concorrenciais para ser concluído.",
+   "Conclusão está prevista para até o final de 2027.",
+   "Solunion já opera em 15 países da América Latina, passará a 16 com a integração brasileira.",
+   "A operação visa ampliar atuação regional da Solunion e continuidade dos serviços.",
+   "Solunion oferece proteção contra inadimplência comercial e garantias judiciais.",
+   "Companhia presta serviços de análise de risco para gestão de parceiros comerciais."
+  ],
+  "explicacao": [
+   "A Allianz Trade, líder global em Seguro de Crédito, acertou a incorporação de suas operações brasileiras à Solunion, empresa conjunta que mantém com a Mapfre, com participação igualitária. A Solunion atua nos segmentos de Seguro de Crédito e Seguro Garantia.",
+   "Para concretizar a operação, foi firmado um contrato de compra e venda de ações. No entanto, a conclusão do negócio depende da aprovação dos órgãos regulatórios e de concorrência, previsto para ocorrer até o fim de 2027.",
+   "Com a integração, a Solunion ampliará sua presença regional, reunindo operações em 16 países na América Latina, e oferecerá aos clientes maior continuidade de serviços na região.",
+   "Além de Seguro de Crédito, a Solunion oferece garantias contratuais e judiciais, além de análises de risco, auxiliando empresas na avaliação e gestão dos riscos financeiros com parceiros comerciais."
+  ],
+  "detalhes": [
+   "Quem: Allianz Trade e Mapfre, líderes em Seguro de Crédito e Seguro Garantia.",
+   "O que: incorporação das atividades brasileiras da Allianz Trade pela Solunion.",
+   "Quando: contrato assinado em 17 de dezembro de 2026, conclusão prevista até final de 2027.",
+   "Onde: Brasil e outros 15 países da América Latina, totalizando presença regional ampliada.",
+   "Como: via contrato de compra e venda de ações, sujeito a aprovações regulatórias.",
+   "Contexto: operação visa oferecer maior continuidade e abrangência de serviços aos clientes.",
+   "Sem informações sobre o valor financeiro envolvido na transação."
+  ],
+  "declaracoes": [],
+  "cronologia": [
+   {
+    "quando": "17/12/2026",
+    "oque": "Assinatura do acordo para incorporação da Allianz Trade à Solunion"
+   },
+   {
+    "quando": "até final de 2027",
+    "oque": "Previsão de conclusão do negócio com aprovações regulatórias"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Seguro de Crédito",
+    "significado": "Proteção contra o não pagamento de clientes em vendas a prazo."
+   },
+   {
+    "termo": "Seguro Garantia",
+    "significado": "Garantia contratual ou judicial para obrigações específicas."
+   },
+   {
+    "termo": "Joint Venture",
+    "significado": "Parceria empresarial com participação societária entre empresas."
+   }
+  ],
+  "pergunta": "Você já conhecia a joint venture Solunion e sua atuação no Seguro de Crédito?",
+  "tamanhoTexto": 5139,
+  "numeros": [
+   {
+    "valor": "16",
+    "rotulo": "mercados latino-americanos da Solunion após integração"
+   },
+   {
+    "valor": "finail de 2027",
+    "rotulo": "previsão para conclusão da operação"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "16 mercados na",
+  "porQueImporta": "A integração fortalece a Solunion como uma marca regional importante em Seguro de Crédito e Garantia, ampliando a oferta de serviços e a competitividade no mercado. Para quem opera ou investe, isso mostra movimentos estratégicos de consolidação que podem influenciar o setor de seguros e risco no Brasil e América Latina.",
+  "impactoMercado": "A união das operações tende a aumentar a eficiência e cobertura dos serviços no mercado de Seguro de Crédito e Garantia. Investidores e empresas devem acompanhar os efeitos regulatórios e a ampliação da atuação da Solunion enquanto referência regional em proteção de risco de crédito.",
+  "entenda": "Seguro de Crédito é um serviço que protege empresas contra o risco de inadimplência de seus clientes. A joint venture Solunion atua nesse segmento e em Seguro Garantia, que oferece garantias contratuais para proteger obrigações em negócios e processos judiciais. A integração busca fortalecer essa operação no Brasil e na América Latina.",
+  "observar": "Acompanhe até o final de 2027 as aprovações regulatórias e concorrenciais para conclusão da incorporação da Allianz Trade pela Solunion no Brasil.",
+  "publico": [
+   "Investidores",
+   "Empresários",
+   "Iniciantes"
+  ],
+  "angulo": "A notícia mostra como uma operação estratégica une forças no setor de seguros, ampliando o alcance em mercados da América Latina. Esse tipo de movimento ajuda a entender decisões empresariais e o funcionamento do mercado financeiro na região.",
+  "gancho": "Joint Venture *Seguro de Crédito*",
+  "ideias": [
+   "O que é Seguro de Crédito e por que é importante?",
+   "Como funciona uma joint venture no mercado financeiro?",
+   "Impactos da integração da Allianz Trade à Solunion na América Latina"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Empresas",
+  "icone": "cadeado",
+  "fonte": "Times Brasil",
+  "impacto": "medio",
+  "ordem": 10,
+  "status": "nova",
+  "coletadoEm": "2026-12-17T21:59:27-03:00",
+  "url": "https://timesbrasil.com.br/brasil/allianz-trade-acerta-integracao-de-operacoes-brasileiras-a-joint-venture-solunion/",
+  "publicadoEm": "2026-12-17T21:17:00-03:00",
+  "data": "2026-12-17",
+  "id": "2026-12-17-32"
+ },
+ {
+  "titulo": "Sigma Lithium amplia produção e reduz custos com novos equipamentos da Sany",
+  "resumo": "Sigma Lithium renova frota com 15 caminhões e 3 escavadeiras para elevar produção. Neo Wang destaca aumento de capacidade anual de 330 mil para 580 mil toneladas em 2027.",
+  "fatos": [
+   "Acordo prevê 15 caminhões e 3 escavadeiras entregues em janeiro de 2027.",
+   "Novos caminhões transportam 25% mais carga por veículo.",
+   "Capacidade anual da Sigma aumenta de 330 mil para 580 mil toneladas.",
+   "Complexo Grota do Cirilo está localizado no Vale do Jequitinhonha, MG.",
+   "Veículos elétricos da Sany são abastecidos com energia renovável.",
+   "Parceria cria um ecossistema que integra beneficiamento do lítio e produção de baterias.",
+   "Neo Wang é presidente da Sany Brasil.",
+   "A expansão busca reduzir custos operacionais e aumentar produção.",
+   "Ganho de eficiência pode abrir espaço para novos investimentos e frota maior."
+  ],
+  "explicacao": [
+   "A mineradora Sigma Lithium fechou um acordo com a Sany Brasil para modernizar sua frota de equipamentos de mineração, entregando 15 caminhões e 3 escavadeiras no início de 2027. Os novos caminhões têm 25% mais capacidade de carga.",
+   "Essa modernização integra a expansão do complexo Grota do Cirilo, em Minas Gerais, elevando a capacidade anual da Sigma de 330 mil para 580 mil toneladas de lítio. A medida busca aumentar eficiência e reduzir custos operacionais.",
+   "Neo Wang, presidente da Sany Brasil, explica que a iniciativa cria um ciclo sustentável em que o lítio beneficiado é usado para produzir baterias, que alimentam os equipamentos elétricos da Sany usados na própria mineração.",
+   "Com os ganhos de eficiência previstos, a Sigma deve ampliar ainda mais sua produção e frota no futuro, acompanhando o destaque e a demanda crescente pelo minério de lítio no mercado."
+  ],
+  "detalhes": [
+   "Quem: Sigma Lithium e Sany Brasil, parceiros no setor de mineração e equipamentos.",
+   "Quanto: 15 caminhões e 3 escavadeiras com 25% mais capacidade de carga.",
+   "Quando: equipamentos deverão ser incorporados a partir de janeiro de 2027.",
+   "Onde: complexo Grota do Cirilo, no Vale do Jequitinhonha, MG.",
+   "Como: uso de equipamentos elétricos movidos a energia renovável para maior sustentabilidade.",
+   "Comparação: capacidade anual sobe de 330 mil para 580 mil toneladas.",
+   "Contexto: mercado de lítio em destaque exige aumento da produção e eficiência."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Neo Wang, presidente da Sany Brasil",
+    "oque": "Produção da Sigma deve aumentar com novos equipamentos e abrir espaço para mais investimentos."
+   },
+   {
+    "quem": "Neo Wang, presidente da Sany Brasil",
+    "oque": "Parceria cria um ciclo com beneficiamento do lítio e produção de baterias usadas na mineração."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "janeiro de 2027",
+    "oque": "Entrega dos 15 caminhões e 3 escavadeiras para a Sigma Lithium."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Mineração",
+    "significado": "Extração de minerais da terra."
+   },
+   {
+    "termo": "Capacidade anual",
+    "significado": "Quantidade máxima que pode ser produzida em um ano."
+   },
+   {
+    "termo": "Equipamentos elétricos",
+    "significado": "Máquinas que funcionam com energia elétrica, mais sustentáveis."
+   }
+  ],
+  "pergunta": "Como você acha que a modernização da frota impacta o preço do lítio no mercado?",
+  "tamanhoTexto": 6666,
+  "numeros": [
+   {
+    "valor": "15 caminhões e 3 escavadeiras",
+    "rotulo": "equipamentos a serem entregues"
+   },
+   {
+    "valor": "25%",
+    "rotulo": "mais carga transportada por caminhão"
+   },
+   {
+    "valor": "330 mil para 580 mil toneladas",
+    "rotulo": "capacidade anual de produção ampliada"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "Capacidade anual de produção da Sigma Lithium",
+    "antes": "330 mil toneladas",
+    "depois": "580 mil toneladas"
+   }
+  ],
+  "destaque": "Capacidade anual sobe",
+  "porQueImporta": "A expansão da Sigma Lithium com equipamentos mais modernos indica um avanço estratégico para aumentar a produção de lítio com menores custos. Para investidores, entender essa modernização ajuda a acompanhar como a cadeia produtiva do lítio movimenta o mercado e impulsiona setores ligados à energia limpa.",
+  "impactoMercado": "A maior eficiência e capacidade da Sigma podem influenciar o custo e a oferta de lítio, mineral-chave para baterias e tecnologias verdes. Setores como veículos elétricos e energias renováveis estarão atentos, assim como investidores focados em commodities e empresas de mineração.",
+  "entenda": "Lítio é um mineral usado principalmente em baterias recarregáveis. A produção depende de equipamentos de mineração modernos e eficientes para reduzir custos e aumentar oferta, fundamentais para atender à demanda das indústrias de tecnologia e energia limpa.",
+  "observar": "Fique de olho na entrega dos novos equipamentos em janeiro de 2027 e nos próximos balanços da Sigma para avaliar o impacto na produção e nos custos operacionais.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders"
+  ],
+  "angulo": "Explique como a atualização tecnológica em mineração afeta a produção e custos, despertando interesse pelo mercado financeiro e pela faculdade de mercado em estratégias reais.",
+  "gancho": "*Sigma Lithium* aumenta produção com *Sany*",
+  "ideias": [
+   "Por que a modernização de equipamentos aumenta a produção de lítio?",
+   "Entenda o impacto dos caminhões elétricos na mineração sustentável",
+   "Como a expansão da Sigma Lithium pode influenciar o mercado de baterias"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "categoria": "Commodities",
+  "icone": "foguete",
+  "fonte": "Times Brasil; Valor Econômico",
+  "impacto": "medio",
+  "ordem": 11,
+  "status": "nova",
+  "coletadoEm": "2026-12-17T21:59:27-03:00",
+  "url": "https://timesbrasil.com.br/empresas-e-negocios/sany-novos-equipamentos-ampliarao-producao-e-reduzirao-custos/",
+  "publicadoEm": "2026-12-17T21:50:04-03:00",
+  "data": "2026-12-17",
+  "id": "2026-12-17-33"
+ },
+ {
+  "titulo": "Câmara adia votação da IA para sexta; atualização do Simples segue sem acordo",
+  "resumo": "Presidente da Câmara, Hugo Motta, transferiu votação da regulamentação da IA para 18/12. Atualização do Simples Nacional não será votada em 2026 por falta de consenso com o governo.",
+  "fatos": [
+   "Hugo Motta é presidente da Câmara dos Deputados e do Republicanos-PB.",
+   "Votação sobre regulamentação da IA estava prevista para 17/12, adiada para 18/12/2026.",
+   "Atualização da tabela do Simples Nacional não será votada em 2026.",
+   "Deputado Jorge Goetten (Republicanos-SC) foi relator e não foi reeleito.",
+   "Substitutivo eleva teto do Simples Nacional de R$ 4,8 milhões para R$ 7 milhões até 2029.",
+   "Prevê contribuição previdenciária patronal de 10% para MEIs.",
+   "Estimativa de perda de arrecadação superior a R$ 50 bilhões.",
+   "O governo rejeita a proposta devido ao impacto fiscal negativo.",
+   "Orçamento está em fase de ajuste final, o que pressiona pela não aprovação da matéria agora."
+  ],
+  "explicacao": [
+   "Na noite de 17 de dezembro de 2026, o presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), anunciou o adiamento da votação sobre a regulamentação da inteligência artificial (IA) para o dia 18 de dezembro. A decisão ocorreu devido ao horário avançado da sessão conjunta do Congresso.",
+   "Além disso, Motta informou que a atualização da tabela do Simples Nacional não será apreciada ainda em 2026. O motivo principal foram divergências entre o relator, deputado Jorge Goetten, e o governo federal em relação ao impacto fiscal da proposta no orçamento público.",
+   "O substitutivo apresentado por Goetten previa o aumento gradual do teto de faturamento do Simples Nacional, de R$ 4,8 milhões para R$ 7 milhões por ano até 2029, e a cobrança de contribuição previdenciária patronal sobre MEIs. Esta tentativa de diluir o impacto fiscal não obteve consenso com a equipe econômica.",
+   "Com o fim do mandato de Goetten, que não foi reeleito, Motta terá que indicar novo relator para o texto. A indefinição aumenta o impasse sobre a aprovação da atualização do Simples Nacional, que enfrenta resistência devido a estimativas de perda de arrecadação superiores a R$ 50 bilhões."
+  ],
+  "detalhes": [
+   "A votação da IA foi transferida por causa do horário avançado da sessão e demora no Congresso.",
+   "O projeto do Simples Nacional enfrenta ruídos principalmente pelo impacto fiscal sobre as contas públicas.",
+   "Jorge Goetten apresentou o substitutivo que aumenta gradualmente o teto de faturamento.",
+   "O texto do substitutivo também impede a pejotização, prática de contratação disfarçada.",
+   "A equipe econômica e ministérios rejeitam a proposta por contrariar ajuste fiscal recente.",
+   "O deputado Goetten não poderá continuar relator por não ter sido reeleito.",
+   "Novo relator será indicado pelo presidente da Câmara para dar continuidade ao processo."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Hugo Motta, presidente da Câmara dos Deputados",
+    "oque": "Votação da IA foi transferida devido ao horário avançado; Simples Nacional não será votado por falta de acordo."
+   },
+   {
+    "quem": "Hugo Motta",
+    "oque": "Deputado Jorge Goetten fez belo trabalho, mas texto não tem consenso com o governo pelo impacto fiscal."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "17/12/2026",
+    "oque": "Adiamento da votação da IA e anúncio sobre Simples Nacional."
+   },
+   {
+    "quando": "18/12/2026",
+    "oque": "Nova votação da regulamentação da inteligência artificial na Câmara."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Simples Nacional",
+    "significado": "Regime tributário simplificado para pequenas e micro empresas."
+   },
+   {
+    "termo": "Regulamentação",
+    "significado": "Conjunto de regras oficiais que definem normas e limites para um tema."
+   },
+   {
+    "termo": "Substitutivo",
+    "significado": "Projeto ou texto alternativo apresentado para substituir um anterior."
+   }
+  ],
+  "pergunta": "Como você acha que a regulamentação da IA pode impactar o mercado financeiro?",
+  "tamanhoTexto": 7108,
+  "numeros": [
+   {
+    "valor": "18/12/2026",
+    "rotulo": "Nova data da votação da IA"
+   },
+   {
+    "valor": "R$ 4,8 milhões",
+    "rotulo": "Teto atual do Simples Nacional"
+   },
+   {
+    "valor": "R$ 7 milhões",
+    "rotulo": "Teto previsto para 2029 no substitutivo"
+   },
+   {
+    "valor": "10%",
+    "rotulo": "Contribuição previdenciária patronal sobre MEIs prevista"
+   },
+   {
+    "valor": "R$ 50 bilhões",
+    "rotulo": "Estimativa de perda de arrecadação pela equipe econômica"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "Teto de faturamento do Simples Nacional",
+    "antes": "R$ 4,8 milhões",
+    "depois": "R$ 7 milhões até 2029"
+   }
+  ],
+  "destaque": "Adiamento da votação",
+  "porQueImporta": "A votação das regras sobre inteligência artificial impacta a inovação e regulamentação tecnológica no país, enquanto o impasse no Simples Nacional afeta diretamente pequenas empresas e a arrecadação pública. Entender esses temas ajuda investidores e empreendedores a se prepararem para mudanças estruturais no mercado.",
+  "impactoMercado": "A demora na atualização da tabela do Simples Nacional pode influenciar o ambiente para micro e pequenas empresas, afetando setores que dependem desse regime tributário simplificado. A regulamentação da IA pode abrir espaço para novos negócios, mas o adiamento atrasa definições claras para o mercado tecnológico.",
+  "entenda": "Simples Nacional é um regime tributário que simplifica o pagamento de impostos para pequenos negócios, com teto de faturamento anual. Regulamentar a inteligência artificial significa definir regras para seu uso seguro e ético, fundamentais para o futuro de inovações tecnológicas.",
+  "observar": "Acompanhe a votação da regulamentação da IA no dia 18/12 e possíveis indicações de novo relator para o Simples Nacional em 2027, além de movimentações do governo sobre impacto fiscal.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Empresários",
+   "Day traders"
+  ],
+  "angulo": "A notícia esclarece temas essenciais da agenda legislativa que afetam pequenos negócios e tecnologia, incentivando o público a entender o funcionamento do mercado e o papel da legislação.",
+  "gancho": "*IA* e *Simples*: votações adiadas",
+  "ideias": [
+   "Entenda porque a votação da IA foi adiada na Câmara",
+   "Simples Nacional: o que está travando a atualização da tabela em 2026?",
+   "Impacto fiscal e mercado: desafios para o Simples Nacional em 2027"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories",
+   "Reels"
+  ],
+  "categoria": "Política monetária",
+  "icone": "grafico",
+  "fonte": "InfoMoney; Times Brasil; Valor Econômico",
+  "impacto": "medio",
+  "ordem": 12,
+  "status": "nova",
+  "coletadoEm": "2026-12-17T21:59:27-03:00",
+  "url": "https://www.infomoney.com.br/mercados/motta-marca-votacao-sobre-ia-para-sexta-e-diz-que-nao-ha-acordo-no-simples-nacional/",
+  "publicadoEm": "2026-12-17T21:48:51-03:00",
+  "data": "2026-12-17",
+  "id": "2026-12-17-34"
+ },
+ {
+  "titulo": "Ministro Fux mantém diplomação de Deltan Dallagnol e derruba liminar do TSE",
+  "resumo": "Luiz Fux suspendeu liminar do TSE que impedia a posse do senador eleito Deltan Dallagnol. Apesar da maioria contra sua candidatura, o julgamento do TSE ainda não foi concluído.",
+  "fatos": [
+   "Ministro Luiz Fux suspendeu liminar do ministro Floriano do TSE nesta quinta, 17 de dezembro de 2026.",
+   "Quatro dos sete ministros do TSE votaram contra o registro da candidatura de Deltan Dallagnol.",
+   "Ministro André Mendonça pediu vista e suspendeu julgamento no TSE.",
+   "Deltan Dallagnol foi diplomado na tarde de 17 de dezembro, com mais de 2,9 milhões de votos.",
+   "Fux também suspendeu pedido de esclarecimentos do ministro Flávio Dino ao TRE-PR.",
+   "Presidente do TRE-PR isento de responsabilidade pela cerimônia de diplomação.",
+   "O julgamento do TSE ainda não foi concluído e pode anular o diploma após decisão final.",
+   "Ministro Dino contestou liminar de Fux e alegou decisão colegiada da Primeira Turma do STF.",
+   "Julgamento sobre a responsabilização de plataformas por conteúdos segue ainda em outra instância."
+  ],
+  "explicacao": [
+   "O ministro Luiz Fux, do STF, impediu os efeitos da liminar do ministro Floriano de Azevedo Marques, do TSE, que suspendia a diplomação e posse do senador eleito Deltan Dallagnol (Novo-PR), na quinta-feira (17). O TSE formou maioria contra o registro da candidatura, mas o julgamento não foi finalizado por pedido de vista.",
+   "Fux fundamentou que apenas decisão colegiada do TSE pode invalidar o diploma de Dallagnol, pois quatro votos em um colegiado de sete ministros não configuram uma decisão definitiva. Ele criticou a decisão individual de Floriano por antecipar efeitos prejudicando o processo.",
+   "A diplomação do ex-procurador ocorreu horas após a formação da maioria contra sua candidatura. Fux também suspendeu os efeitos do pedido de esclarecimentos do ministro Flávio Dino ao TRE do Paraná e isentou o presidente do TRE-PR de responsabilidade pela cerimônia.",
+   "Contudo, Fux ressaltou que, caso o plenário do TSE confirme a inelegibilidade de Dallagnol, a decisão deverá ser imediatamente cumprida, com anulação do diploma. O processo ainda segue em análise, com possíveis desdobramentos em breve."
+  ],
+  "detalhes": [
+   "Decisão de Fux destaca que somente colegiado do TSE pode invalidar diploma.",
+   "Liminar do ministro Floriano suspendeu diplomação até finalização do julgamento no TSE.",
+   "Pedido de vista feito pelo ministro André Mendonça suspendeu julgamento da candidatura.",
+   "Diplomação do senador eleito ocorreu horas após sessão do TSE formar maioria contra ele.",
+   "Ministro Flávio Dino deu prazo de 24 horas para TRE-PR explicar diplomação.",
+   "Dallagnol recebeu 2,9 milhões de votos nas eleições de outubro de 2026.",
+   "Ministro Gilmar Mendes criticou decisões monocráticas entre ministros do STF."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Ministro Luiz Fux, STF",
+    "oque": "Apenas decisão colegiada do TSE pode invalidar diploma de Dallagnol."
+   },
+   {
+    "quem": "Ministro Luiz Fux, STF",
+    "oque": "Decisão individual do relator Floriano antecipou efeitos de julgamento ainda em andamento."
+   },
+   {
+    "quem": "Ministro Flávio Dino, STF",
+    "oque": "Decisão colegiada da primeira turma do STF sustenta suspensão da diplomação."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "16 de dezembro de 2026",
+    "oque": "Ministro Flávio Dino suspende diplomação de Dallagnol."
+   },
+   {
+    "quando": "17 de dezembro de 2026, tarde",
+    "oque": "Deltan Dallagnol é diplomado no TRE-PR."
+   },
+   {
+    "quando": "17 de dezembro de 2026",
+    "oque": "Ministro Luiz Fux suspende liminar que impedia diplomação."
+   },
+   {
+    "quando": "17 de dezembro de 2026",
+    "oque": "Ministro Floriano Marques suspende efeitos da diplomação."
+   },
+   {
+    "quando": "Ainda em 2026",
+    "oque": "Ministro André Mendonça pede vista e suspende julgamento do TSE."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Diplomação",
+    "significado": "Confirmação oficial do resultado eleitoral e habilitação do eleito para posse."
+   },
+   {
+    "termo": "Liminar",
+    "significado": "Decisão judicial provisória que suspende efeitos até julgamento final."
+   },
+   {
+    "termo": "Pedido de vista",
+    "significado": "Pedido para mais tempo de análise em um julgamento colegiado."
+   }
+  ],
+  "pergunta": "O que você acha da decisão de Fux em manter a diplomação de Dallagnol?",
+  "tamanhoTexto": 13200,
+  "numeros": [
+   {
+    "valor": "2,9 milhões",
+    "rotulo": "votos recebidos por Deltan Dallagnol nas eleições de 2026"
+   },
+   {
+    "valor": "4 de 7",
+    "rotulo": "ministros do TSE votaram contra registro da candidatura de Dallagnol"
+   },
+   {
+    "valor": "24 horas",
+    "rotulo": "prazo dado pelo ministro Flávio Dino ao TRE-PR para dar explicações"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "4 de 7",
+  "porQueImporta": "A decisão de Fux destaca a importância de decisões colegiadas no TSE para validar ou invalidar candidaturas, garantindo o devido processo. Isso afeta a segurança jurídica das eleições e a legitimidade dos poderes, além de impactar a gestão e controle político, tema que interessa investidores e operadores atentos às instabilidades políticas.",
+  "impactoMercado": "O embate judicial sobre a diplomação de Dallagnol pode gerar incertezas políticas e institucionais no Brasil, influenciando o clima de confiança do mercado. Setores sensíveis a instabilidades políticas, como ações governamentais e investimentos em setores regulados, podem acompanhar de perto o desfecho do caso no TSE e STF.",
+  "entenda": "Diplomação é o ato formal que confirma o resultado das eleições e habilita um candidato eleito a tomar posse. Liminares são decisões provisórias que podem suspender efeitos até julgamento definitivo. No caso, o ministro Fux decidiu que só uma decisão colegiada do TSE pode alterar essa confirmação, protegendo o processo democrático contra decisões isoladas.",
+  "observar": "Acompanhe o julgamento final no TSE após o pedido de vista do ministro André Mendonça. Também fique atento a possíveis decisões colegiadas no STF sobre a diplomação e posse do senador eleito, que irão definir a validade do diploma de Deltan Dallagnol.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders",
+   "Empresários"
+  ],
+  "angulo": "Essa notícia mostra o impacto das decisões judiciais e colegiadas no cenário político e na estabilidade do processo eleitoral, tema importante para entender como o ambiente político pode influenciar o mercado financeiro e o ambiente de investimentos.",
+  "gancho": "*Decisão* Judicial e *Política* Eleitoral",
+  "ideias": [
+   "Como decisões do STF influenciam o mercado político",
+   "Entenda o processo de diplomação após eleições",
+   "O que é uma liminar e seu impacto no mercado"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Política monetária",
+  "icone": "escudo",
+  "fonte": "Times Brasil; Valor Econômico; Folha Mercado",
+  "impacto": "medio",
+  "ordem": 14,
+  "status": "nova",
+  "coletadoEm": "2026-12-17T21:59:27-03:00",
+  "url": "https://timesbrasil.com.br/brasil/fux-derruba-decisao-de-ministro-do-tse-e-mantem-diplomacao-de-deltan-dallagnol/",
+  "publicadoEm": "2026-12-17T21:15:37-03:00",
+  "data": "2026-12-17",
+  "id": "2026-12-17-35"
+ },
+ {
+  "titulo": "HOFC11 confirma venda do Edifício Birmann 20 por R$ 68,7 milhões",
+  "resumo": "O fundo imobiliário HOFC11 anunciou a venda total do Edifício Birmann 20 por R$ 68,7 milhões, com novo cronograma e condições contratuais. A posse será transferida em janeiro de 2027, com pagamentos iniciando em abril de 2028.",
+  "fatos": [
+   "HOFC11 vendeu o Edifício Birmann 20 por R$ 68,7 milhões.",
+   "Venda confirmada em 17 de agosto após superar condições contratuais.",
+   "Novo aditivo contratual ajustou cronograma devido à redução da área do terreno.",
+   "Valor presente da operação foi reduzido em 1,5% por inflação e taxa Selic.",
+   "Posse transferida em 4 de janeiro de 2027, seis meses antes do previsto.",
+   "Compradora será responsável pelo IPTU, segurança e demolição do imóvel.",
+   "Pagamento inicial de R$ 6,87 milhões em 3 de abril de 2028.",
+   "R$ 61,83 milhões restantes pagos em 32 parcelas mensais corrigidas pelo IPCA até dezembro de 2030.",
+   "Número de parcelas caiu de 42 para 32 com novo acordo.",
+   "Imóvel permanece propriedade do fundo até registro da escritura definitiva."
+  ],
+  "explicacao": [
+   "O fundo imobiliário Hedge Office Income (HOFC11) confirmou em 17 de agosto a venda do edifício Birmann 20, localizado na Avenida das Nações Unidas, São Paulo, pelo valor de R$ 68,7 milhões. A operação foi formalizada após superar as condições precedentes previstas no contrato original.",
+   "A venda necessitou de um terceiro aditivo para ajustar o cronograma por conta da redução da área do terreno apontada na auditoria. Embora o preço nominal tenha sido mantido, a alteração no cronograma trouxe uma redução de 1,5% no valor presente da operação, considerando a inflação e a taxa Selic.",
+   "A posse do imóvel será repassada para a compradora em 4 de janeiro de 2027, antecipando em cerca de seis meses o previsto inicialmente. A partir desta data, a compradora assumirá os custos de IPTU, segurança e demolição do prédio, mediante licenças necessárias.",
+   "O pagamento será realizado em três etapas: 10% do valor total em abril de 2028 na assinatura da escritura definitiva, e o restante dividido em 32 parcelas mensais de R$ 1,93 milhão corrigidas pelo IPCA, com quitação prevista para dezembro de 2030. O imóvel ainda pertence ao fundo até a escritura ser registrada."
+  ],
+  "detalhes": [
+   "O edifício está na Avenida das Nações Unidas, São Paulo.",
+   "A negociação envolveu um terceiro aditivo para ajustes contratuais.",
+   "O novo cronograma anticipa a posse em janeiro de 2027.",
+   "Primeiro pagamento (10%) ocorre na sessão de escritura, em abril de 2028.",
+   "Saldo parcelado em 32 prestações corrigidas pelo IPCA.",
+   "Compradora assume custos operacionais a partir da posse.",
+   "Garantia das obrigações financeiras é da controladora da compradora."
+  ],
+  "declaracoes": [],
+  "cronologia": [
+   {
+    "quando": "17 de agosto de 2023",
+    "oque": "HOFC11 confirma venda do Birmann 20"
+   },
+   {
+    "quando": "4 de janeiro de 2027",
+    "oque": "Posse do imóvel será transferida para a compradora"
+   },
+   {
+    "quando": "3 de abril de 2028",
+    "oque": "Pagamento inicial de 10% do valor total e escritura definitiva"
+   },
+   {
+    "quando": "dezembro de 2030",
+    "oque": "Previsão de quitação das parcelas restantes"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Fundo Imobiliário (FII)",
+    "significado": "Investimento coletivo que aplica recursos em imóveis para renda."
+   },
+   {
+    "termo": "Valor Presente",
+    "significado": "Cálculo que traz valores futuros para o valor atual, considerando juros."
+   },
+   {
+    "termo": "IPCA",
+    "significado": "Índice que mede a inflação oficial no Brasil."
+   }
+  ],
+  "pergunta": "Você entende como o parcelamento na venda impacta fundos imobiliários?",
+  "tamanhoTexto": 7264,
+  "numeros": [
+   {
+    "valor": "68,7 milhões",
+    "rotulo": "Valor da venda em reais"
+   },
+   {
+    "valor": "1,5%",
+    "rotulo": "Redução no valor presente da operação"
+   },
+   {
+    "valor": "4 de janeiro de 2027",
+    "rotulo": "Data da posse do imóvel pela compradora"
+   },
+   {
+    "valor": "10%",
+    "rotulo": "Percentual pago na escritura definitiva"
+   },
+   {
+    "valor": "6,87 milhões",
+    "rotulo": "Valor do pagamento inicial"
+   },
+   {
+    "valor": "32",
+    "rotulo": "Número de parcelas mensais restantes"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "Número de parcelas",
+    "antes": "42 parcelas",
+    "depois": "32 parcelas"
+   }
+  ],
+  "destaque": "R$ 68,7 milhões",
+  "porQueImporta": "Essa transação mostra como fundos imobiliários negociam ativos e ajustam contratos para equilibrar riscos e prazos, um aprendizado importante para investidores entenderem variações na negociação de imóveis dentro dos fundos.",
+  "impactoMercado": "A venda do ativo e a reorganização do cronograma de pagamentos podem influenciar a liquidez e o fluxo de caixa do HOFC11, impactando a gestão dos fundos e estratégias dos investidores de FIIs no segmento de escritórios.",
+  "entenda": "Fundo imobiliário (FII) é uma carteira que investe em bens imóveis para gerar renda. A venda do Birmann 20 significa que o fundo está desalocando um ativo, recebendo valores parcelados e ajustando o cronograma para equilibrar fluxo financeiro.",
+  "observar": "Fique atento às datas de posse em janeiro de 2027 e início dos pagamentos em abril de 2028. Observe também futuras movimentações e anúncios do HOFC11 para impactos na carteira e rentabilidade.",
+  "publico": [
+   "Investidores",
+   "Iniciantes",
+   "Day traders"
+  ],
+  "angulo": "A notícia ensina como fundos imobiliários negociam grandes ativos, ajustando contratos para manter equilíbrio financeiro, preparando quem quer operar no mercado para entender esses processos.",
+  "gancho": "Venda *HOFC11* confirmada",
+  "ideias": [
+   "Como funciona a venda de imóveis dentro dos FIIs?",
+   "O que muda com o novo cronograma do HOFC11?",
+   "Impactos da venda do Birmann 20 para investidores do HOFC11"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "FIIs",
+  "icone": "grafico",
+  "fonte": "Suno Notícias; CNN Brasil",
+  "impacto": "medio",
+  "ordem": 16,
+  "status": "nova",
+  "coletadoEm": "2026-12-17T21:59:27-03:00",
+  "url": "https://www.suno.com.br/noticias/fundo-imobiliario-hofc11-venda-birmann-20/",
+  "publicadoEm": "2026-12-17T19:49:23-03:00",
+  "data": "2026-12-17",
+  "id": "2026-12-17-36"
+ },
+ {
+  "titulo": "Cleitinho reafirma relação positiva com Lula e PL após diplomação em MG",
+  "resumo": "Governador eleito de Minas Gerais, Cleitinho Azevedo, diz buscar bom diálogo com Lula e PL. Anuncia decreto de calamidade financeira e cortes de gastos, sem afetar servidores.",
+  "fatos": [
+   "Diplomação de Cleitinho ocorreu em 17 de dezembro de 2026.",
+   "Cleitinho pertence ao partido Republicanos.",
+   "Anúncio do decreto de calamidade financeira de Minas Gerais.",
+   "Reunião com presidente do PL em Minas, Antonio Carlos Arantes, que entregou 22 propostas.",
+   "Pedido para redução de patrocínios da Cemig ao Atlético, Cruzeiro e Minascentro.",
+   "Busca de patrocínio privado para o Carnaval substituindo a Codemge.",
+   "Defesa do deputado Euclydes Pettersen para Secretário de Governo, apesar de investigação da PGR.",
+   "Pettersen será responsável pela articulação política, mas não terá acesso ao orçamento."
+  ],
+  "explicacao": [
+   "Cleitinho Azevedo, governador eleito de Minas Gerais pelo Republicanos, confirmou em sua cerimônia de diplomação em 17/12 sua intenção de manter uma boa relação tanto com o presidente Lula (PT) quanto com o partido PL. Ele ressaltou que governará para todos os mineiros, independente do voto.",
+   "Segundo ele, o encontro com Lula ocorreu logo após a vitória nas eleições, destacando a necessidade do apoio federal para Minas Gerais. Cleitinho afirmou que visitará o presidente sempre que for necessário, e que Lula será sempre bem recebido no estado.",
+   "Além disso, Cleitinho anunciou que vai assinar um decreto de calamidade financeira assim que assumir o governo, buscando apoio da Assembleia para aprová-lo. Essa medida visa transparência sobre a crise financeira no estado, sem prejudicar servidores públicos.",
+   "No discurso, ele também detalhou cortes em patrocínios da Cemig, buscando alternativas privadas para eventos culturais, e defendeu a indicação do deputado Euclydes Pettersen, acusado pela PGR, para a Secretaria de Governo, assumindo que o orçamento ficará sob seu controle."
+  ],
+  "detalhes": [
+   "Cerimônia de diplomação ocorreu em Belo Horizonte, MG.",
+   "Cleitinho enfatizou governar para todos, não só eleitores próprios.",
+   "Ato de procurar Lula para tratar de Minas Gerais foi logo após a eleição.",
+   "As 22 propostas do PL incluem pedido por liberdade econômica.",
+   "Decreto de calamidade financeira visa expor situação das contas públicas.",
+   "Cortes em patrocínios estatais buscam evitar impacto sobre servidores.",
+   "Indicação de Euclydes Pettersen gerou polêmica por investigação judicial."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Cleitinho Azevedo, governador eleito de Minas Gerais",
+    "oque": "Governarei para todos e buscarei constantemente apoio do presidente Lula para Minas."
+   },
+   {
+    "quem": "Cleitinho Azevedo",
+    "oque": "Assumirei decreto de calamidade financeira para mostrar a real situação das contas do estado."
+   },
+   {
+    "quem": "Cleitinho Azevedo",
+    "oque": "Pettersen não tem acesso ao orçamento e, se condenado, pagará pelo que fez."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "17/12/2026",
+    "oque": "Cerimônia de diplomação de Cleitinho Azevedo em Minas Gerais."
+   },
+   {
+    "quando": "Quarta-feira antes da diplomação",
+    "oque": "Reunião de Cleitinho com Antonio Carlos Arantes do PL."
+   },
+   {
+    "quando": "12/12/2026",
+    "oque": "Cleitinho cantou em show de abertura, alvo de críticas."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Decreto de calamidade financeira",
+    "significado": "Reconhecimento oficial de crise fiscal para medidas emergenciais."
+   },
+   {
+    "termo": "Liberdade econômica",
+    "significado": "Redução de burocracias para facilitar negócios e investimentos."
+   }
+  ],
+  "pergunta": "Como você acha que a relação do governador eleito com Lula pode influenciar Minas Gerais?",
+  "tamanhoTexto": 4263,
+  "numeros": [
+   {
+    "valor": "22",
+    "rotulo": "propostas recebidas do PL para Minas Gerais"
+   },
+   {
+    "valor": "25",
+    "rotulo": "anos que Cleitinho tem de carreira como cantor"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "decreto de calamidade",
+  "porQueImporta": "A declaração de Cleitinho sobre manter diálogo aberto com Lula e o PL reflete a busca por governabilidade e atração de recursos federais para Minas Gerais. O decreto de calamidade financeira evidencia desafios fiscais do estado, importante sinal para investidores observarem a situação econômica local.",
+  "impactoMercado": "O decreto de calamidade pode influenciar a percepção de risco sobre Minas Gerais, afetando ativos estaduais e relações com fornecedores. Parcerias público-privadas e cortes em patrocínio indicam medidas para ajuste fiscal sem impactar servidores, o que pode tranquilizar o mercado.",
+  "entenda": "A calamidade financeira é uma declaração oficial de crise nas contas públicas que permite adoção de medidas emergenciais. Governadores usam esse instrumento para obter apoio legislativo e renegociar dívidas ou despesas, buscando equilibrar as finanças estaduais.",
+  "observar": "A posse de Cleitinho está prevista para início de 2027 e acompanhar a aprovação do decreto de calamidade na Assembleia será crucial para entender os próximos passos financeiros do estado.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Empresários"
+  ],
+  "angulo": "O conteúdo mostra como a política estadual se conecta diretamente com a economia, tema essencial para quem quer entender e atuar no mercado financeiro, incentivando o aprendizado sobre governança e finanças públicas.",
+  "gancho": "*Calamidade* e *Política* em Minas",
+  "ideias": [
+   "O que significa decreto de calamidade financeira?",
+   "Como governadores negociam com a União para recursos?",
+   "Impactos econômicos da nova gestão em Minas Gerais"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Política monetária",
+  "icone": "escudo",
+  "fonte": "Valor Econômico",
+  "impacto": "medio",
+  "ordem": 19,
+  "status": "nova",
+  "coletadoEm": "2026-12-17T21:59:27-03:00",
+  "url": "https://valor.globo.com/politica/noticia/2026/12/17/sempre-que-precisar-eu-vou-no-lula-e-ele-vai-ser-muito-bem-recebido-aqui-diz-cleitinho.ghtml",
+  "publicadoEm": "2026-12-17T21:17:29-03:00",
+  "data": "2026-12-17",
+  "id": "2026-12-17-37"
+ },
+ {
+  "titulo": "Brasil investirá até R$ 60 milhões em pesquisa para minerais críticos",
+  "resumo": "O governo vai destinar até R$ 60 milhões para um Centro de Competência em minerais críticos. A iniciativa foca em tecnologias para separação, refino e produção de ímãs de terras raras na transição energética.",
+  "fatos": [
+   "O investimento total pode chegar a R$ 60 milhões.",
+   "Recurso será do Fundo Nacional de Desenvolvimento Científico e Tecnológico (FNDCT).",
+   "Projeto é uma parceria entre Embrapii e o Ministério da Ciência, Tecnologia e Inovação (MCTI).",
+   "Grupo credenciado será chamado de Centro de Competência Embrapii.",
+   "O foco está em minerais críticos para a transição energética.",
+   "Linhas de pesquisa incluem separação, refino, redução de metais e produção de ligas metálicas.",
+   "Produção de ímãs permanentes de terras raras é uma prioridade.",
+   "Iniciativa integra o programa Mais Inovação Brasil."
+  ],
+  "explicacao": [
+   "O Brasil planeja investir até R$ 60 milhões na criação de um Centro de Competência focado em minerais críticos, por meio de uma chamada pública da Embrapii junto ao Ministério da Ciência, Tecnologia e Inovação. O financiamento virá do Fundo Nacional de Desenvolvimento Científico e Tecnológico (FNDCT).",
+   "Essa ação faz parte do programa Mais Inovação Brasil e credenciará um grupo de pesquisadores ligados a uma Instituição de Ciência e Tecnologia para desenvolver pesquisas em separação, processamento e transformação desses minerais.",
+   "Minerais críticos são essenciais para tecnologias de energia renovável, armazenamento e mobilidade elétrica, ajudando na descarbonização ao substituir fontes fósseis. A produção de ímãs permanentes à base de terras raras aparece como prioridade para aplicações em motores e sistemas renováveis.",
+   "Agora, o próximo passo é a seleção formal da equipe que receberá o título de Centro de Competência Embrapii para atuar nessas frentes, desenvolvendo conhecimento científico, tecnologias avançadas e soluções industriais inovadoras para o setor."
+  ],
+  "detalhes": [
+   "O projeto será desenvolvido por uma equipe ligada a Instituição de Ciência e Tecnologia.",
+   "Minerais críticos são fundamentais para energia renovável e mobilidade elétrica.",
+   "O foco inclui processos de purificação e refino dos minerais.",
+   "A fabricação de ímãs para equipamentos de transição energética será incentivada.",
+   "O investimento visa fomentar ciência, tecnologia e soluções industriais.",
+   "O programa Mais Inovação Brasil orienta a seleção e implantação do centro.",
+   "Os minerais podem ajudar na redução do uso de fontes fósseis."
+  ],
+  "declaracoes": [],
+  "cronologia": [
+   {
+    "quando": "atual",
+    "oque": "Embrapii lança chamada pública para investimento em minerais críticos"
+   },
+   {
+    "quando": "futuro próximo",
+    "oque": "Seleção do grupo que receberá título de Centro de Competência"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Minerais críticos",
+    "significado": "Materiais essenciais para tecnologia e energia, mas de oferta limitada."
+   },
+   {
+    "termo": "Embrapii",
+    "significado": "Empresa que fomenta inovação entre indústria e pesquisa no Brasil."
+   },
+   {
+    "termo": "FNDCT",
+    "significado": "Fundo que financia desenvolvimento científico e tecnológico no país."
+   }
+  ],
+  "pergunta": "Você sabia da importância dos minerais críticos na transição energética?",
+  "tamanhoTexto": 4013,
+  "numeros": [
+   {
+    "valor": "R$ 60 milhões",
+    "rotulo": "valor máximo do investimento em pesquisa"
+   },
+   {
+    "valor": "30%",
+    "rotulo": "composto de minhoca em experimento de batata lunar (exemplo da matéria)"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "R$ 60 milhões",
+  "porQueImporta": "Investir em minerais críticos é estratégico para a transição energética e economia de baixo carbono, setores que terão papel crescente. Para quem investe ou opera, o avanço em tecnologias para esses minerais pode influenciar cadeias produtivas, impulsionar inovação e atrair novos recursos para o mercado.",
+  "impactoMercado": "A iniciativa deve estimular pesquisa e indústria ligadas a energia renovável e mobilidade elétrica, setores em expansão. Pode valorizar empresas que atuem em tecnologias ambientais e influenciar setores como mineração, química e indústria de componentes tecnológicos, sem alterar preços imediatamente.",
+  "entenda": "Minerais críticos são materiais essenciais para tecnologias verdes, mas raros e complexos para processar. A Embrapii cria centros de competência para impulsionar pesquisa aplicada, unindo ciência e indústria para desenvolver novas tecnologias e soluções práticas, fomentando inovação e competitividade.",
+  "observar": "Acompanhe notícias sobre a seleção do Centro de Competência, futuros anúncios de novas chamadas públicas e relatórios sobre avanços nas pesquisas em minerais críticos para avaliar impactos no setor tecnológico e energético.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Empresários"
+  ],
+  "angulo": "Explicar a importância dos investimentos em pesquisa para minerais críticos e como isso reflete oportunidades e desafios na transição energética brasileira, conectando conteúdos que ajudam a entender o mercado e conhecer a faculdade Trader School Wendell Guimarães.",
+  "gancho": "*Minerais* e *Transição Energética*",
+  "ideias": [
+   "Por que minerais críticos importam para a energia verde?",
+   "Como o Brasil investe em inovação para a transição energética?",
+   "Conheça o papel dos ímãs de terras raras na mobilidade elétrica"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "categoria": "Economia",
+  "icone": "foguete",
+  "fonte": "BP Money",
+  "impacto": "medio",
+  "ordem": 20,
+  "status": "nova",
+  "coletadoEm": "2026-12-17T21:59:27-03:00",
+  "url": "https://bpmoney.com.br/inovacao/brasil-investe-60-milhoes-pesquisa-minerais-criticos-transicao-energetica/",
+  "publicadoEm": "2026-12-17T18:45:00-03:00",
+  "data": "2026-12-17",
+  "id": "2026-12-17-38"
+ },
+ {
+  "titulo": "Ouro fecha em alta de 2,63% após queda e dólar enfraquecido em 17/12",
+  "resumo": "O ouro recuperou as perdas da véspera e subiu 2,63%, chegando a US$ 1.734,6 por onça. A queda do dólar e a alta dos rendimentos dos Treasuries influenciaram os preços, em meio às expectativas de aperto do Fed.",
+  "fatos": [
+   "Ouro fechou em alta de 2,63% na quinta-feira, 17/12.",
+   "Preço do ouro para fevereiro ficou em US$ 1.734,6 por onça-troy.",
+   "Prata subiu 4,68%, a US$ 43,722 por onça-troy no mesmo dia.",
+   "Índice DXY do dólar recuou após atingir máxima de 21 meses na véspera.",
+   "Rendimentos dos Treasuries subiram, limitando ganhos do ouro.",
+   "Ouro acumula queda de 15% em 2026, pior ano desde 2013.",
+   "Fed tem 83% de chance de elevar juros em janeiro de 2027.",
+   "Banco Central Europeu elevou juros em 25 pontos-base recentemente.",
+   "Banco da Inglaterra manteve taxa de juros inalterada, surpreendendo o mercado."
+  ],
+  "explicacao": [
+   "Na quinta-feira, 17 de dezembro, o ouro fechou em alta de 2,63% na bolsa Comex, em Nova York, cotado a US$ 1.734,6 por onça-troy. A prata também subiu 4,68%, a US$ 43,722 por onça-troy. Isso ocorreu após uma queda que levou o ouro ao menor nível em duas semanas.",
+   "A valorização do metal precioso ocorreu devido ao enfraquecimento do dólar, que recuou após o índice DXY atingir máxima em 21 meses no pregão anterior. Entretanto, a alta dos rendimentos dos títulos do Tesouro dos EUA (Treasuries), impulsionada pela expectativa de continuidade no ciclo de aperto monetário do Federal Reserve, limitou os ganhos.",
+   "Apesar da alta do dia, o ouro caminha para seu pior desempenho anual desde 2013, com queda de 15% em 2026 até o momento. Isso reflete a pressão causada pelos juros elevados e pela melhora no sentimento de risco, que reduz a procura pelo ativo.",
+   "O futuro do ouro depende das decisões do Fed, onde há 83% probabilidade de nova alta dos juros em janeiro de 2027, segundo a ferramenta FedWatch. Também influenciam fatores globais, como a elevação dos juros pelo Banco Central Europeu e a decisão do Banco da Inglaterra de manter taxa estável."
+  ],
+  "detalhes": [
+   "O ouro operado na Comex em Nova York, referência para o mercado global.",
+   "O movimento de queda recente levou o ouro ao menor preço em duas semanas.",
+   "A desvalorização do dólar favoreceu a alta do ouro nesta sessão.",
+   "Alta dos rendimentos dos títulos americanos reflete expectativa de juros mais altos.",
+   "Dados de 2026 indicam pior desempenho anual do ouro desde 2013.",
+   "Decisões dos bancos centrais globais influenciam a cotação do ouro.",
+   "Probabilidade de nova alta de juros pelo Fed em janeiro aumenta a pressão sobre o metal."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Tony Sage, CEO da Critical Metals",
+    "oque": "Comentou que a alta das bolsas diminui demanda por títulos, mas a melhora do sentimento é limitada, deixando o ouro vulnerável."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "quarta-feira, 16/12",
+    "oque": "Ouro caiu para menor nível em duas semanas."
+   },
+   {
+    "quando": "quinta-feira, 17/12",
+    "oque": "Ouro fechou em alta de 2,63% recuperando perdas."
+   },
+   {
+    "quando": "data atual/2026",
+    "oque": "Expectativa de aperto monetário do Fed continua, influenciando os yields e o ouro."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Yield",
+    "significado": "Rendimento dos títulos públicos, influencia o custo de oportunidade do ouro."
+   },
+   {
+    "termo": "Fed",
+    "significado": "Banco central dos EUA, responsável por definir a taxa de juros."
+   },
+   {
+    "termo": "DXY",
+    "significado": "Índice que mede o valor do dólar frente a seis moedas estrangeiras."
+   }
+  ],
+  "pergunta": "Como você acha que o ciclo de juros do Fed impacta o preço do ouro?",
+  "tamanhoTexto": 12598,
+  "numeros": [
+   {
+    "valor": "2,63%",
+    "rotulo": "alta do ouro em 17/12"
+   },
+   {
+    "valor": "US$ 1.734,6",
+    "rotulo": "preço do ouro por onça-troy em 17/12"
+   },
+   {
+    "valor": "4,68%",
+    "rotulo": "alta da prata em 17/12"
+   },
+   {
+    "valor": "15%",
+    "rotulo": "queda acumulada do ouro em 2026"
+   },
+   {
+    "valor": "83%",
+    "rotulo": "chance de alta dos juros pelo Fed em janeiro 2027"
+   },
+   {
+    "valor": "25 pontos-base",
+    "rotulo": "elevação dos juros pelo BCE"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "2,63% alta do",
+  "porQueImporta": "A alta do ouro, influenciada pela queda do dólar e os rendimentos dos Treasuries, reflete as expectativas de juros do Fed, crucial para quem investe ou opera, pois afeta preços e volatilidade do metal e ativos correlatos.",
+  "impactoMercado": "Os movimentos do ouro indicam o sentimento dos investidores ante políticas monetárias globais. Juros altos pressionam o metal, impactando investimentos em commodities e ativos considerados refúgio, importante para diversificação e gerenciamento de risco.",
+  "entenda": "O ouro é um metal precioso usado como proteção contra inflação e incertezas. Seu preço é afetado pelo dólar e pelos juros nos EUA: dólar fraco e juros baixos tendem a valorizar o ouro, já que aumenta sua atratividade para investidores.",
+  "observar": "Fique atento às reuniões do Fed e dados de inflação nos EUA, além das decisões dos bancos centrais Europeu e do Reino Unido, para avaliar movimentos futuros do ouro e volatilidade do dólar.",
+  "publico": [
+   "Investidores",
+   "Day traders",
+   "Iniciantes"
+  ],
+  "angulo": "Explicar a interação entre dólar, juros e ouro ajuda a entender como políticas globais influenciam ativos, despertando interesse na faculdade para operar com conhecimento sólido.",
+  "gancho": "*Ouro* se recupera, dólar e juros influenciam",
+  "ideias": [
+   "Por que o ouro sobe quando o dólar cai?",
+   "Como juros elevados afetam o ouro?",
+   "O que esperar do ouro em 2027 com o Fed?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Commodities",
+  "icone": "moeda",
+  "fonte": "Money Times; Folha Mercado; Bora Investir (B3)",
+  "impacto": "medio",
+  "ordem": 22,
+  "status": "nova",
+  "coletadoEm": "2026-12-17T21:59:27-03:00",
+  "url": "https://www.moneytimes.com.br/ouro-recupera-folego-e-fecha-em-alta-de-263-com-dolar-fraco-davs/",
+  "publicadoEm": "2026-12-17T16:19:27-03:00",
+  "data": "2026-12-17",
+  "id": "2026-12-17-39"
+ },
+ {
+  "tipo": "sinal",
+  "slug": "bank-of-japan-decision-in-december-20260918",
+  "titulo": "Mercado de previsões vê 98,8% de chance de aumento de 25 bps pelo Banco do Japão em dezembro.",
+  "resumo": "A expectativa é de que o Banco do Japão eleve os juros, segundo apostadores. Não é previsão oficial.",
+  "probs": [
+   {
+    "opcao": "aumento de 25 bps",
+    "prob": 98.8
+   },
+   {
+    "opcao": "aumento de 50+ bps",
+    "prob": 0.9
+   },
+   {
+    "opcao": "sem mudança",
+    "prob": 0.4
+   },
+   {
+    "opcao": "redução de 50+ bps",
+    "prob": 0.1
+   }
+  ],
+  "prazo": "2026-12-18",
+  "volume24h": "US$ 415 mil",
+  "fatos": [
+   "aumento de 25 bps: 98,8%",
+   "aumento de 50+ bps: 0,9%",
+   "sem mudança: 0,4%",
+   "redução de 50+ bps: 0,1%"
+  ],
+  "numeros": [
+   {
+    "valor": "98,8%",
+    "rotulo": "aumento de 25 bps"
+   },
+   {
+    "valor": "0,9%",
+    "rotulo": "aumento de 50+ bps"
+   },
+   {
+    "valor": "0,4%",
+    "rotulo": "sem mudança"
+   },
+   {
+    "valor": "0,1%",
+    "rotulo": "redução de 50+ bps"
+   }
+  ],
+  "destaque": "98,8%",
+  "gancho": "Decisão do *Banco do Japão*",
+  "entenda": "O Banco do Japão pode aumentar os juros para lidar com a inflação e estimular a economia, o que impacta o mercado financeiro global.",
+  "categoria": "Previsões",
+  "icone": "alvo",
+  "impacto": "medio",
+  "ordem": 50,
+  "fonte": "Polymarket (mercado de previsões)",
+  "url": "https://polymarket.com/event/bank-of-japan-decision-in-december-20260918",
+  "publicadoEm": "2026-12-17T21:59:27-03:00",
+  "horaEstimada": true,
+  "coletadoEm": "2026-12-17T21:59:27-03:00",
+  "data": "2026-12-17",
+  "status": "nova",
+  "id": "2026-12-17-p1"
+ },
+ {
   "titulo": "Durigan projeta déficit de 0,4% do PIB e R$ 60 bi em subsídios a combustíveis em",
   "resumo": "Ministro da Fazenda prevê déficit primário de 0,4% do PIB em 2026, entre R$ 50 e 60 bilhões, com subsídios a combustíveis. Estimativa foi apresentada em café da manhã com jornalistas, em Brasília.",
   "fatos": [
@@ -7329,53 +9359,53 @@
  {
   "tipo": "sinal",
   "slug": "what-price-will-ethereum-hit-in-december-2026",
-  "titulo": "What price will Ethereum hit in December?",
-  "resumo": "Os apostadores estimam 64% de chance de Ethereum cair abaixo de 1,400 em dezembro de 2026. Essa é uma probabilidade refletida por investidores, não uma previsão oficial.",
+  "titulo": "Mercado de previsões vê 79,5% de chance de Ethereum abaixo de 1,400 em dezembro.",
+  "resumo": "Apostadores esperam que o preço do Ethereum permaneça abaixo de um determinado patamar. Não é uma previsão oficial.",
   "probs": [
    {
-    "opcao": "↓ 1.400",
-    "prob": 64.0
+    "opcao": "↓ 1,400",
+    "prob": 79.5
    },
    {
-    "opcao": "↑ 1.600",
-    "prob": 54.5
+    "opcao": "↓ 1,300",
+    "prob": 44.2
    },
    {
-    "opcao": "↓ 1.300",
-    "prob": 32.8
+    "opcao": "↑ 1,600",
+    "prob": 41.5
    },
    {
-    "opcao": "↑ 1.700",
-    "prob": 25.5
+    "opcao": "↓ 1,200",
+    "prob": 22.5
    }
   ],
   "prazo": "2027-01-01",
-  "volume24h": "US$ 197 mil",
+  "volume24h": "US$ 212 mil",
   "fatos": [
-   "↓ 1.400: 64,0%",
-   "↑ 1.600: 54,5%",
-   "↓ 1.300: 32,8%",
-   "↑ 1.700: 25,5%"
+   "↓ 1,400: 79,5%",
+   "↓ 1,300: 44,2%",
+   "↑ 1,600: 41,5%",
+   "↓ 1,200: 22,5%"
   ],
   "numeros": [
    {
-    "valor": "64,0%",
-    "rotulo": "↓ 1.400"
+    "valor": "79,5%",
+    "rotulo": "↓ 1,400"
    },
    {
-    "valor": "54,5%",
-    "rotulo": "↑ 1.600"
+    "valor": "44,2%",
+    "rotulo": "↓ 1,300"
    },
    {
-    "valor": "32,8%",
-    "rotulo": "↓ 1.300"
+    "valor": "41,5%",
+    "rotulo": "↑ 1,600"
    },
    {
-    "valor": "25,5%",
-    "rotulo": "↑ 1.700"
+    "valor": "22,5%",
+    "rotulo": "↓ 1,200"
    }
   ],
-  "destaque": "64,0%",
+  "destaque": "79,5%",
   "gancho": "*Expectativa de valor* do Ethereum",
   "entenda": "As flutuações de Ethereum estão ligadas a tendências de mercado e a adoção da criptomoeda pelas empresas.",
   "categoria": "Previsões",
@@ -7390,7 +9420,7 @@
   "data": "2026-12-15",
   "status": "atualizada",
   "id": "2026-12-15-p3",
-  "atualizadoEm": "2026-12-17T16:58:42-03:00"
+  "atualizadoEm": "2026-12-17T21:59:27-03:00"
  },
  {
   "titulo": "Santander prevê recessão técnica e prioriza renda fixa para 2027",
@@ -21210,53 +23240,53 @@
  {
   "tipo": "sinal",
   "slug": "what-price-will-bitcoin-hit-in-december-2026",
-  "titulo": "What price will Bitcoin hit in December?",
-  "resumo": "Os apostadores veem 88,5% de chance de o preço do Bitcoin ficar abaixo de 45,000 em dezembro. Esse número é uma estimativa do mercado, não uma garantia.",
+  "titulo": "Mercado de previsões vê 67,5% de chance de Bitcoin superar 47,500 em dezembro.",
+  "resumo": "Os apostadores consideram provável uma alta do Bitcoin, mas não é uma previsão oficial.",
   "probs": [
    {
-    "opcao": "↓ 45.000",
-    "prob": 88.5
+    "opcao": "↑ 47,500",
+    "prob": 67.5
    },
    {
-    "opcao": "↑ 47.500",
-    "prob": 77.5
+    "opcao": "↓ 42,500",
+    "prob": 63.4
    },
    {
-    "opcao": "↓ 42.500",
-    "prob": 56.4
+    "opcao": "↑ 50,000",
+    "prob": 38.5
    },
    {
-    "opcao": "↑ 50.000",
-    "prob": 46.5
+    "opcao": "↓ 40,000",
+    "prob": 37.5
    }
   ],
   "prazo": "2027-01-01",
-  "volume24h": "US$ 762 mil",
+  "volume24h": "US$ 866 mil",
   "fatos": [
-   "↓ 45.000: 88,5%",
-   "↑ 47.500: 77,5%",
-   "↓ 42.500: 56,4%",
-   "↑ 50.000: 46,5%"
+   "↑ 47,500: 67,5%",
+   "↓ 42,500: 63,4%",
+   "↑ 50,000: 38,5%",
+   "↓ 40,000: 37,5%"
   ],
   "numeros": [
    {
-    "valor": "88,5%",
-    "rotulo": "↓ 45.000"
+    "valor": "67,5%",
+    "rotulo": "↑ 47,500"
    },
    {
-    "valor": "77,5%",
-    "rotulo": "↑ 47.500"
+    "valor": "63,4%",
+    "rotulo": "↓ 42,500"
    },
    {
-    "valor": "56,4%",
-    "rotulo": "↓ 42.500"
+    "valor": "38,5%",
+    "rotulo": "↑ 50,000"
    },
    {
-    "valor": "46,5%",
-    "rotulo": "↑ 50.000"
+    "valor": "37,5%",
+    "rotulo": "↓ 40,000"
    }
   ],
-  "destaque": "88,5%",
+  "destaque": "67,5%",
   "gancho": "*Cuidado* com as criptos!",
   "entenda": "Bitcoin é uma criptomoeda altamente volátil. As expectativas de preços refletem a confiança dos investidores em relação ao mercado cripto.",
   "categoria": "Previsões",
@@ -21271,7 +23301,7 @@
   "data": "2026-12-10",
   "status": "atualizada",
   "id": "2026-12-10-p2",
-  "atualizadoEm": "2026-12-17T16:58:42-03:00"
+  "atualizadoEm": "2026-12-17T21:59:27-03:00"
  },
  {
   "titulo": "Senado adia votação da PEC que prevê corte em emendas parlamentares",

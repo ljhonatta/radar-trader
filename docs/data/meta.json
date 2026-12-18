@@ -1,15 +1,16 @@
 {
  "coleta": {
-  "ultimaColeta": "2026-12-17T16:58:42-03:00",
-  "novas": 15,
+  "ultimaColeta": "2026-12-17T21:59:27-03:00",
+  "novas": 17,
   "atualizadas": 2,
   "status": "ok",
-  "mensagem": "15 nova(s) e 2 atualizada(s): Déficit e subsídios 2026; Ouro e Fed: impacto em alta; Simples e fiscal: R$ 100 bi de impacto.",
+  "mensagem": "17 nova(s) e 2 atualizada(s): Reajustes salariais no Público até 2029; Minha Casa limites e juros; CSN busca empréstimo de R$ 6 bi.",
   "falhas": [
-   "Sem cotação confiável: Ibovespa, Dólar comercial, Euro, S&P 500, Nasdaq 100, Petróleo Brent, Ouro"
+   "Sem cotação confiável: Ibovespa, Dólar comercial, Euro, S&P 500, Nasdaq 100, Petróleo Brent"
   ],
   "manual": false,
   "historico": [
+   "2026-12-17T21:59:27-03:00",
    "2026-12-17T16:58:42-03:00",
    "2026-12-17T13:04:38-03:00",
    "2026-12-16T22:55:10-03:00",
@@ -20,20 +21,25 @@
    "2026-12-16T01:33:18-03:00",
    "2026-12-15T12:42:55-03:00",
    "2026-12-15T09:12:51-03:00",
-   "2026-12-15T04:06:16-03:00",
-   "2026-12-14T06:41:18-03:00"
+   "2026-12-15T04:06:16-03:00"
   ],
   "modelo": "gpt-4o-mini",
   "modeloEscrita": "gpt-4.1-mini",
-  "textosCompletos": 21
+  "textosCompletos": 19
  },
  "placar": {
   "itens": [
    {
     "k": "BTC",
     "nome": "Bitcoin",
-    "v": "US$ 45,8 mil",
-    "var": "+4,79%"
+    "v": "US$ 45,1 mil",
+    "var": "+1,77%"
+   },
+   {
+    "k": "OURO",
+    "nome": "Ouro",
+    "v": "US$ 3.709,10",
+    "var": "+0,53%"
    },
    {
     "k": "SELIC",
@@ -49,13 +55,13 @@
    }
   ],
   "obs": "Último fechamento",
-  "hora": "qui 16h",
+  "hora": "qui 21h",
   "data": "2026-12-17",
-  "atualizadoEm": "2026-12-17T16:58:42-03:00",
+  "atualizadoEm": "2026-12-17T21:59:27-03:00",
   "ibov": "",
   "ibovVar": "",
   "dolar": "",
   "dolarVar": "",
-  "btc": "US$ 45,8 mil"
+  "btc": "US$ 45,1 mil"
  }
 }
