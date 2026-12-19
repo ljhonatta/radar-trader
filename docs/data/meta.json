@@ -1,15 +1,16 @@
 {
  "coleta": {
-  "ultimaColeta": "2026-12-19T12:12:43-03:00",
+  "ultimaColeta": "2026-12-19T16:18:41-03:00",
   "novas": 4,
-  "atualizadas": 2,
+  "atualizadas": 1,
   "status": "ok",
-  "mensagem": "4 nova(s) e 2 atualizada(s): BC limita transferências à noite; Premier League: jogo chave Liverpool x Tottenham; Diversidade e Transparência nas Estatais.",
+  "mensagem": "4 nova(s) e 1 atualizada(s): inadimplência sobe e alerta mercado; Investimento GM em fábrica no Ceará; GM amplia produção de carros elétricos.",
   "falhas": [
    "Sem cotação confiável: Ibovespa, Dólar comercial, Euro, S&P 500, Nasdaq 100, Petróleo Brent, Ouro"
   ],
   "manual": false,
   "historico": [
+   "2026-12-19T16:18:41-03:00",
    "2026-12-19T12:12:43-03:00",
    "2026-12-18T21:53:17-03:00",
    "2026-12-18T17:04:28-03:00",
@@ -20,20 +21,19 @@
    "2026-12-16T22:55:10-03:00",
    "2026-12-16T19:46:39-03:00",
    "2026-12-16T16:39:47-03:00",
-   "2026-12-16T06:37:13-03:00",
-   "2026-12-16T04:28:53-03:00"
+   "2026-12-16T06:37:13-03:00"
   ],
   "modelo": "gpt-4o-mini",
   "modeloEscrita": "gpt-4.1-mini",
-  "textosCompletos": 7
+  "textosCompletos": 5
  },
  "placar": {
   "itens": [
    {
     "k": "BTC",
     "nome": "Bitcoin",
-    "v": "US$ 47,3 mil",
-    "var": "+5,47%"
+    "v": "US$ 46,9 mil",
+    "var": "+2,49%"
    },
    {
     "k": "SELIC",
@@ -49,13 +49,13 @@
    }
   ],
   "obs": "Último fechamento",
-  "hora": "sáb 12h",
+  "hora": "sáb 16h",
   "data": "2026-12-19",
-  "atualizadoEm": "2026-12-19T12:12:43-03:00",
+  "atualizadoEm": "2026-12-19T16:18:41-03:00",
   "ibov": "",
   "ibovVar": "",
   "dolar": "",
   "dolarVar": "",
-  "btc": "US$ 47,3 mil"
+  "btc": "US$ 46,9 mil"
  }
 }
