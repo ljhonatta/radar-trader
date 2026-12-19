@@ -1,15 +1,16 @@
 {
  "coleta": {
-  "ultimaColeta": "2026-12-18T21:53:17-03:00",
-  "novas": 17,
+  "ultimaColeta": "2026-12-19T12:12:43-03:00",
+  "novas": 4,
   "atualizadas": 2,
   "status": "ok",
-  "mensagem": "17 nova(s) e 2 atualizada(s): BRB, linha de crédito e acordo; Salário mínimo sobe em 2027; BTG entra em rodovias.",
+  "mensagem": "4 nova(s) e 2 atualizada(s): BC limita transferências à noite; Premier League: jogo chave Liverpool x Tottenham; Diversidade e Transparência nas Estatais.",
   "falhas": [
    "Sem cotação confiável: Ibovespa, Dólar comercial, Euro, S&P 500, Nasdaq 100, Petróleo Brent, Ouro"
   ],
   "manual": false,
   "historico": [
+   "2026-12-19T12:12:43-03:00",
    "2026-12-18T21:53:17-03:00",
    "2026-12-18T17:04:28-03:00",
    "2026-12-18T12:57:21-03:00",
@@ -20,20 +21,19 @@
    "2026-12-16T19:46:39-03:00",
    "2026-12-16T16:39:47-03:00",
    "2026-12-16T06:37:13-03:00",
-   "2026-12-16T04:28:53-03:00",
-   "2026-12-16T01:33:18-03:00"
+   "2026-12-16T04:28:53-03:00"
   ],
   "modelo": "gpt-4o-mini",
   "modeloEscrita": "gpt-4.1-mini",
-  "textosCompletos": 19
+  "textosCompletos": 7
  },
  "placar": {
   "itens": [
    {
     "k": "BTC",
     "nome": "Bitcoin",
-    "v": "US$ 46,1 mil",
-    "var": "+2,15%"
+    "v": "US$ 47,3 mil",
+    "var": "+5,47%"
    },
    {
     "k": "SELIC",
@@ -49,13 +49,13 @@
    }
   ],
   "obs": "Último fechamento",
-  "hora": "sex 21h",
-  "data": "2026-12-18",
-  "atualizadoEm": "2026-12-18T21:53:17-03:00",
+  "hora": "sáb 12h",
+  "data": "2026-12-19",
+  "atualizadoEm": "2026-12-19T12:12:43-03:00",
   "ibov": "",
   "ibovVar": "",
   "dolar": "",
   "dolarVar": "",
-  "btc": "US$ 46,1 mil"
+  "btc": "US$ 47,3 mil"
  }
 }
