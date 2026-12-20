@@ -1,15 +1,16 @@
 {
  "coleta": {
-  "ultimaColeta": "2026-12-19T16:18:41-03:00",
+  "ultimaColeta": "2026-12-19T21:00:17-03:00",
   "novas": 4,
-  "atualizadas": 1,
+  "atualizadas": 0,
   "status": "ok",
-  "mensagem": "4 nova(s) e 1 atualizada(s): inadimplência sobe e alerta mercado; Investimento GM em fábrica no Ceará; GM amplia produção de carros elétricos.",
+  "mensagem": "4 nova(s): BRB e R$ 24 bilhões: socorro financeiro; Venda Raízen e bancos Moelis e Citi; Ibovespa e Juros: desafios 2024.",
   "falhas": [
    "Sem cotação confiável: Ibovespa, Dólar comercial, Euro, S&P 500, Nasdaq 100, Petróleo Brent, Ouro"
   ],
   "manual": false,
   "historico": [
+   "2026-12-19T21:00:17-03:00",
    "2026-12-19T16:18:41-03:00",
    "2026-12-19T12:12:43-03:00",
    "2026-12-18T21:53:17-03:00",
@@ -20,20 +21,19 @@
    "2026-12-17T13:04:38-03:00",
    "2026-12-16T22:55:10-03:00",
    "2026-12-16T19:46:39-03:00",
-   "2026-12-16T16:39:47-03:00",
-   "2026-12-16T06:37:13-03:00"
+   "2026-12-16T16:39:47-03:00"
   ],
   "modelo": "gpt-4o-mini",
   "modeloEscrita": "gpt-4.1-mini",
-  "textosCompletos": 5
+  "textosCompletos": 7
  },
  "placar": {
   "itens": [
    {
     "k": "BTC",
     "nome": "Bitcoin",
-    "v": "US$ 46,9 mil",
-    "var": "+2,49%"
+    "v": "US$ 47,1 mil",
+    "var": "+2,93%"
    },
    {
     "k": "SELIC",
@@ -49,13 +49,13 @@
    }
   ],
   "obs": "Último fechamento",
-  "hora": "sáb 16h",
+  "hora": "sáb 21h",
   "data": "2026-12-19",
-  "atualizadoEm": "2026-12-19T16:18:41-03:00",
+  "atualizadoEm": "2026-12-19T21:00:17-03:00",
   "ibov": "",
   "ibovVar": "",
   "dolar": "",
   "dolarVar": "",
-  "btc": "US$ 46,9 mil"
+  "btc": "US$ 47,1 mil"
  }
 }

@@ -1,5 +1,440 @@
 [
  {
+  "titulo": "Governo publica MP para socorrer BRB após fraude do Banco Master",
+  "resumo": "MP institui regime jurídico para acordo entre União e DF visando salvar BRB, envolvendo R$ 24 bilhões em depósitos judiciais e linha de crédito de R$ 3 bilhões da Caixa.",
+  "fatos": [
+   "MP publicada em 19 de dezembro de 2026 pelo governo Lula.",
+   "R$ 24 bilhões em depósitos judiciais e obrigações transferidos para empresa pública distrital.",
+   "Linha de crédito de R$ 3 bilhões da Caixa com prazo de dez anos e juros até 100% do CDI.",
+   "Cinco Tribunais de Justiça precisam aderir ao acordo: DF, Alagoas, Bahia, Maranhão e Paraíba.",
+   "A Caixa administrará fundo extraordinário para pagar as obrigações transferidas.",
+   "Novos contratos dos tribunais com a Caixa terão duração mínima de 15 anos e limite de 75% da taxa Selic.",
+   "Governo do DF mantém controle do BRB e assumirá as dívidas.",
+   "MP renega qualquer garantia ou obrigação financeira direta da União.",
+   "Metade dos dividendos obrigatórios do BRB será incorporada ao patrimônio da nova empresa pública.",
+   "Garantia do empréstimo será feita por ativos do Distrito Federal e entidades relacionadas."
+  ],
+  "explicacao": [
+   "O governo federal publicou em 19 de dezembro de 2026 uma medida provisória (MP) que regulamenta o acordo entre a União e o Distrito Federal para o socorro ao Banco de Brasília (BRB). Esta MP cria um regime jurídico para transferir cerca de R$ 24 bilhões em depósitos judiciais e outras obrigações para uma nova empresa pública distrital.",
+   "A medida ocorre após o rombo provocado por operações fraudulentas envolvendo o Banco Master, ligado a Daniel Vorcaro. O acordo, homologado pelo ministro Luiz Fux do STF, prevê que a Caixa Econômica Federal conceda uma linha de crédito de R$ 3 bilhões ao BRB com prazo de dez anos e juros limitados a 100% do CDI.",
+   "O acordo estabelecerá a continuidade do BRB sob controle do governo do Distrito Federal, sem que a União assuma obrigações financeiras diretas ou vagas. Além disso, cinco tribunais de Justiça (DF, Alagoas, Bahia, Maranhão e Paraíba) precisarão aderir formalmente ao regime para transferência das obrigações e firmar novos contratos com a Caixa.",
+   "O próximo passo inclui a criação de uma empresa pública para administrar os depósitos judiciais, a formação de um fundo de reserva extraordinário para pagar as obrigações e a celebração dos novos contratos pelos tribunais, garantindo o pagamento e a sustentabilidade do BRB no futuro."
+  ],
+  "detalhes": [
+   "Medida provisória visa formalizar juridicamente o acordo após rombo no BRB por fraudes do Banco Master.",
+   "Linha crédito da Caixa é para dar liquidez ao BRB e permitir sua operação normal sob controle do DF.",
+   "A nova empresa pública distrital vai gerir valores judiciais atualmente sob responsabilidade do BRB.",
+   "Tribunais parceiros deverão aderir para transferir contratos e depósitos judiciais.",
+   "O acordo impede que União assuma débitos ou responsabilidades do governo local ou do BRB.",
+   "Será criado fundo de reserva abastecido com recursos do governo distrital e receitas de ativos.",
+   "Os contratos com a Caixa têm remuneração menor que a Selic (75%) e novo empréstimo limitado a 100% do CDI."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Ministro Luiz Fux, do STF",
+    "oque": "Homologou o acordo entre União, DF e BRB como parte do processo judicial."
+   },
+   {
+    "quem": "Governo do Distrito Federal",
+    "oque": "Manterá controle do BRB e assumirá as dívidas da instituição."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "18 de dezembro de 2026",
+    "oque": "Ministro Luiz Fux homologou o acordo para socorrer o BRB."
+   },
+   {
+    "quando": "19 de dezembro de 2026",
+    "oque": "Governo federal publicou a medida provisória formalizando o acordo."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Medida Provisória (MP)",
+    "significado": "Ato com força de lei do governo, válido imediatamente, mas que precisa ser aprovado pelo Congresso."
+   },
+   {
+    "termo": "Depósitos judiciais",
+    "significado": "Quantias mantidas em contas vinculadas a processos judiciais em andamento."
+   },
+   {
+    "termo": "Linha de crédito",
+    "significado": "Empréstimo concedido para garantir liquidez temporária."
+   }
+  ],
+  "pergunta": "Você já sabia como funcionam os depósitos judiciais em bancos públicos?",
+  "tamanhoTexto": 14047,
+  "numeros": [
+   {
+    "valor": "R$ 24 bilhões",
+    "rotulo": "Valor aproximado em depósitos judiciais e obrigações do BRB"
+   },
+   {
+    "valor": "R$ 3 bilhões",
+    "rotulo": "Linha de crédito da Caixa para o BRB"
+   },
+   {
+    "valor": "10 anos",
+    "rotulo": "Prazo para pagamento da linha de crédito"
+   },
+   {
+    "valor": "75%",
+    "rotulo": "Limite da remuneração dos depósitos judiciais em relação à taxa Selic"
+   },
+   {
+    "valor": "15 anos",
+    "rotulo": "Prazo mínimo dos novos contratos entre tribunais e Caixa"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "R$ 24 bilhões",
+  "porQueImporta": "O socorro ao BRB é fundamental para proteger o sistema financeiro local e evitar impactos nos tribunais e no governo do Distrito Federal. A medida provisória traz segurança jurídica para a operação, isolando riscos da União e organizando o pagamento das dívidas originadas de fraudes recentes.",
+  "impactoMercado": "O acordo pode fortalecer a liquidez do BRB e garantir continuidade operacional, preservando contratos e evitando risco sistêmico local. Também estabiliza relações financeiras com tribunais e contribui para a confiança no sistema bancário público regional.",
+  "entenda": "Depósitos judiciais são valores bloqueados vinculados a processos judiciais e administrados por bancos para garantir pagamentos futuros. A medida prevê transferência desses depósitos para nova empresa pública para garantir segurança financeira e continuidade dos serviços do banco.",
+  "observar": "A adesão dos tribunais à MP e a aprovação pelo Congresso serão essenciais para a efetividade do acordo. Também é importante acompanhar a criação da nova empresa pública e a primeira utilização da linha de crédito da Caixa.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Empresários",
+   "CLT"
+  ],
+  "angulo": "Conteúdo que explica como o governo organiza o socorro a um banco público afetado por fraudes, mostrando mecanismos jurídicos e financeiros para proteger ativos e garantir funcionamento, aproximando o público ao mundo das finanças e da regulação.",
+  "gancho": "*BRB* e *R$ 24 bilhões*: socorro financeiro",
+  "ideias": [
+   "O que é a MP que salvou o BRB?",
+   "Como funciona o acordo entre União, DF e Caixa para o BRB",
+   "Depósitos judiciais e o papel do BRB explicado de forma simples"
+  ],
+  "formatos": [
+   "Carrossel"
+  ],
+  "categoria": "Empresas",
+  "icone": "escudo",
+  "fonte": "Folha Mercado; Valor Econômico; G1 Economia",
+  "impacto": "alto",
+  "ordem": 1,
+  "status": "nova",
+  "coletadoEm": "2026-12-19T21:00:17-03:00",
+  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/governo-lula-publica-medida-provisoria-que-regulamenta-acordo-para-socorrer-brb.shtml",
+  "publicadoEm": "2026-12-19T18:06:00-03:00",
+  "data": "2026-12-19",
+  "id": "2026-12-19-08"
+ },
+ {
+  "titulo": "Raízen contrata Moelis e Citi para vender unidade de combustíveis",
+  "resumo": "Raízen escolheu Moelis e Citigroup para vender sua unidade de distribuição de combustíveis. O negócio pode valer entre R$40 bilhões e R$51 bilhões, segundo fontes próximas.",
+  "fatos": [
+   "Raízen escolheu Moelis e Citi para vender unidade de distribuição de combustíveis.",
+   "Negócio estimado entre R$40 bilhões e R$51 bilhões.",
+   "A transação está alinhada, mas contrato ainda não assinado.",
+   "Venda ocorre após reestruturação extrajudicial que dividiu Raízen em duas empresas.",
+   "Moelis assessorou os detentores de títulos na reestruturação da Raízen.",
+   "Citigroup trabalhou com o grupo Raízen em 2025.",
+   "Moelis e Citi foram selecionados entre 16 bancos.",
+   "Data da notícia: 19 de dezembro de 2026.",
+   "Consultadas, Raízen, Moelis e Citi não comentaram a operação."
+  ],
+  "explicacao": [
+   "A Raízen decidiu contratar os bancos Moelis & Company e Citigroup para coordenar a venda da sua unidade de distribuição de combustíveis e lubrificantes. O acordo já foi alinhado, mas ainda depende de assinatura formal, conforme apurado em 19 de dezembro de 2026.",
+   "A venda acontece após a empresa passar por uma reestruturação extrajudicial que dividiu a Raízen em duas: a Raízen SA para distribuição de combustíveis e a Raízen Energia para produção de etanol e açúcar. Essa reorganização impactou diretamente a decisão de vender essa parte do negócio.",
+   "A avaliação estimada para o negócio de distribuição está entre R$40 bilhões e R$51 bilhões, segundo duas pessoas próximas à operação. Moelis e Citigroup foram escolhidos por sua experiência e conhecimento prévio da Raízen, incluindo serviços prestados durante a reestruturação.",
+   "Agora, a Raízen e os bancos vão formalizar a contratação e iniciar o processo de venda dessa unidade. O mercado acompanha essa movimentação por seu potencial impacto no setor de combustíveis e no valor de mercado da Raízen."
+  ],
+  "detalhes": [
+   "Quem: Raízen, Moelis & Company, Citigroup.",
+   "Quanto: avaliação entre R$40 bilhões e R$51 bilhões.",
+   "Quando: notícia divulgada em 19/12/2026.",
+   "Onde: operação vinculada à estrutura empresarial da Raízen no Brasil.",
+   "Como: contratação dos bancos para assessorar a venda do negócio de distribuição.",
+   "Comparação: Moelis e Citi escolhidos entre 16 bancos pela experiência com Raízen.",
+   "Contexto: venda após reestruturação que separou produção de etanol e distribuição."
+  ],
+  "declaracoes": [],
+  "cronologia": [
+   {
+    "quando": "2025",
+    "oque": "Citigroup trabalhou com a Raízen no grupo."
+   },
+   {
+    "quando": "data não especificada em 2026",
+    "oque": "Raízen passa por reestruturação extrajudicial, dividindo-se."
+   },
+   {
+    "quando": "19/12/2026",
+    "oque": "Raízen contrata Moelis e Citi para venda da unidade de distribuição."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Reestruturação Extrajudicial",
+    "significado": "Acordo entre credores e empresa para reordenar dívidas sem processos judiciais."
+   },
+   {
+    "termo": "Distribuição de combustíveis",
+    "significado": "Atividade de transportar e vender combustíveis para pontos de venda."
+   }
+  ],
+  "pergunta": "Você acha que a venda da unidade de combustíveis vai mudar o mercado da Raízen?",
+  "tamanhoTexto": 1391,
+  "numeros": [
+   {
+    "valor": "R$40 bilhões a R$51 bilhões",
+    "rotulo": "avaliação da unidade de distribuição de combustíveis"
+   },
+   {
+    "valor": "16",
+    "rotulo": "bancos considerados para assessoramento"
+   },
+   {
+    "valor": "19/12/2026",
+    "rotulo": "data da notícia sobre a contratação"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "R$40-51 bilhões avaliados",
+  "porQueImporta": "Essa venda pode alterar a estrutura e o valor de mercado da Raízen, impactando investidores e o setor de distribuição de combustíveis no Brasil. Além disso, o processo mostra como grandes empresas usam bancos especializados para operações financeiras complexas.",
+  "impactoMercado": "A desinvestimento na unidade de distribuição pode afetar setores ligados a combustíveis e logística, influenciando ações da Raízen e concorrentes. Bancos atuando na venda indicam um movimento estratégico importante para o mercado de energia e commodities.",
+  "entenda": "A reestruturação dividiu a Raízen em duas empresas para focar melhor em produção e distribuição. A venda da unidade de distribuição envolve bancos que ajudam a encontrar compradores e conduzir negociações para maximizar o valor da operação.",
+  "observar": "Acompanhe a formalização do contrato com os bancos e os próximos passos da venda, que podem envolver outras etapas de negociação e anúncios oficiais nos próximos meses.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Empresários",
+   "Day traders"
+  ],
+  "angulo": "Notícia mostra como operações financeiras estruturadas influenciam grandes empresas e ilustram o papel dos bancos no mercado financeiro, despertando interesse em entender esses processos na faculdade.",
+  "gancho": "*Venda* Raízen e *bancos* Moelis e Citi",
+  "ideias": [
+   "Entenda a venda da Raízen e o papel dos bancos",
+   "Como a reestruturação da Raízen está mudando o mercado",
+   "O que a venda da unidade de combustíveis significa para investidores"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Empresas",
+  "icone": "grafico",
+  "fonte": "InfoMoney",
+  "impacto": "medio",
+  "ordem": 6,
+  "status": "nova",
+  "coletadoEm": "2026-12-19T21:00:17-03:00",
+  "url": "https://www.infomoney.com.br/mercados/raizen-contrata-moelis-e-citi-para-vender-unidade-de-distribuicao-de-combustiveis/",
+  "publicadoEm": "2026-12-19T18:50:00-03:00",
+  "data": "2026-12-19",
+  "id": "2026-12-19-09"
+ },
+ {
+  "titulo": "Ibovespa fecha semana em queda com desafio fiscal e juros elevados",
+  "resumo": "O Ibovespa caiu 0,07% na última semana, encerrando em 165.061 pontos, em meio a incertezas fiscais e juros altos globais. Dólar desvalorizou 1,57% contra real, fechando a R$ 5,6603.",
+  "fatos": [
+   "Ibovespa caiu 0,07% na semana.",
+   "Ibovespa fechou em 165.061,41 pontos.",
+   "Dólar à vista fechou a R$ 5,6603.",
+   "Dólar desvalorizou 1,57% na semana frente ao real.",
+   "Selic mantida em 13,75% ao ano pelo Copom.",
+   "PIB de 2027 projetado em 0,7%, revisado do 1,4%.",
+   "Inflação em 2027 esperada em 5,1%, acima do teto da meta.",
+   "Projeto de Lei Orçamentária de 2027 aprovado pelo Congresso.",
+   "Despesas previstas no orçamento de R$ 7,5 trilhões.",
+   "Emendas parlamentares somam R$ 57,4 bilhões no orçamento."
+  ],
+  "explicacao": [
+   "Na última semana, o Ibovespa registrou queda de 0,07%, terminando aos 165.061,41 pontos, enquanto o dólar caiu 1,57% frente ao real, chegando a R$ 5,6603. O mercado teve pouca liquidez típica do fim de ano, com poucas notícias domésticas relevantes.",
+   "A instabilidade no cenário nacional está ligada às preocupações fiscais e à manutenção da política monetária restritiva. O Banco Central manteve a Selic em 13,75% ao ano, prometendo juros elevados por mais tempo para conter a inflação.",
+   "O Banco Central revisou para baixo a expectativa de crescimento do PIB para 2027, de 1,4% para 0,7%, e reajustou a inflação para cima, prevendo 5,1% para o próximo ano, acima do teto da meta. Isso indica que a inflação pode permanecer alta por mais tempo.",
+   "Além disso, o Congresso aprovou o Orçamento 2027, com despesas de R$ 7,5 trilhões e salário mínimo de R$ 1.743, incluindo R$ 57,4 bilhões em emendas parlamentares. O mercado aguarda as sinalizações da nova equipe econômica para decisões mais firmes."
+  ],
+  "detalhes": [
+   "Ibovespa reflete o desempenho das ações mais negociadas na B3, principal bolsa brasileira.",
+   "A política monetária mantém juros altos para controlar a inflação que ultrapassa a meta.",
+   "O orçamento aprovado inclui medidas de ajuste fiscal recentes para conter gastos.",
+   "A economia global enfrenta juros elevados, como BC do Japão e BCE que também subiram taxas.",
+   "Dólar acumula queda frente ao real apesar da instabilidade, impactando exportadores e importadores.",
+   "O Copom decidiu manter a taxa básica de juros pela segunda vez consecutiva de forma unânime.",
+   "A previsão de superávit fiscal para 2027 é de R$ 73,2 bilhões, representando 0,5% do PIB."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Bruna Sene, analista de renda variável da Rico",
+    "oque": "Semana teve baixa liquidez típica do fim do ano e espera-se sinais da nova equipe econômica em 2024."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "17 de dezembro",
+    "oque": "Copom manteve Selic em 13,75% ao ano e divulgou Relatório de Política Monetária."
+   },
+   {
+    "quando": "17 de dezembro",
+    "oque": "Congresso aprovou Projeto de Lei Orçamentária Anual para 2027."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Selic",
+    "significado": "Taxa básica de juros da economia brasileira, usada para controlar a inflação."
+   },
+   {
+    "termo": "PIB",
+    "significado": "Produto Interno Bruto, soma dos bens e serviços produzidos no país."
+   },
+   {
+    "termo": "IPCA",
+    "significado": "Índice Nacional de Preços ao Consumidor Amplo, medidor oficial da inflação."
+   }
+  ],
+  "pergunta": "Como você acha que juros altos e orçamento apertado vão afetar seus investimentos em 2024?",
+  "tamanhoTexto": 5932,
+  "numeros": [
+   {
+    "valor": "0,07%",
+    "rotulo": "queda do Ibovespa na semana"
+   },
+   {
+    "valor": "165.061,41",
+    "rotulo": "pontos do Ibovespa no fechamento da semana"
+   },
+   {
+    "valor": "5,6603",
+    "rotulo": "cotação do dólar em reais"
+   },
+   {
+    "valor": "1,57%",
+    "rotulo": "desvalorização do dólar frente ao real na semana"
+   },
+   {
+    "valor": "13,75%",
+    "rotulo": "taxa Selic mantida pelo Copom"
+   },
+   {
+    "valor": "0,7%",
+    "rotulo": "projeção do PIB para 2027"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "Projeção PIB 2027",
+    "antes": "1,4%",
+    "depois": "0,7%"
+   },
+   {
+    "item": "Projeção inflação 2027 (IPCA)",
+    "antes": "3,9%",
+    "depois": "5,1%"
+   },
+   {
+    "item": "Projeção crescimento PIB 2026",
+    "antes": "1,8%",
+    "depois": "1,7%"
+   },
+   {
+    "item": "Projeção inflação 2023 (IPCA)",
+    "antes": "5,2%",
+    "depois": "5,5%"
+   }
+  ],
+  "destaque": "165.061 pontos do",
+  "porQueImporta": "A performance do Ibovespa mostra como o mercado brasileiro reage à combinação de desafios fiscais e juros altos, algo que influencia o custo de capital, o investimento e o retorno esperado dos ativos. A revisão das projeções econômicas impacta o planejamento de investidores e empresas.",
+  "impactoMercado": "Juros elevados prolongados e incertezas fiscais mantêm a cautela no mercado acionário, podendo afetar setores mais sensíveis a crédito e consumo. A política monetária global também deve influenciar a entrada e saída de capital, alterando a cotação do dólar e os fluxos no mercado brasileiro.",
+  "entenda": "O Ibovespa é o principal índice da bolsa brasileira, representando as ações mais negociadas. A taxa Selic é o principal instrumento do Banco Central para controlar a inflação. Quando a inflação fica acima da meta, o BC tende a manter os juros altos, o que pode desacelerar o crescimento da economia.",
+  "observar": "Fique atento a sinais da nova equipe econômica em 2024 e às decisões do Banco Central para reajustes nos juros, além da evolução das projeções fiscais e do cenário global de inflação.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders"
+  ],
+  "angulo": "Mostramos como a política fiscal e monetária impactam o Ibovespa e o dólar, ensinando a interpretar esses dados essenciais para operar e investir de forma consciente.",
+  "gancho": "*Ibovespa* e *Juros*: desafios 2024",
+  "ideias": [
+   "O que a Selic alta significa para o Ibovespa?",
+   "Entenda o impacto do orçamento 2027 para o mercado",
+   "Como a inflação afeta seus investimentos na bolsa?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Bolsa",
+  "icone": "seta",
+  "fonte": "Money Times",
+  "impacto": "medio",
+  "ordem": 7,
+  "status": "nova",
+  "coletadoEm": "2026-12-19T21:00:17-03:00",
+  "url": "https://www.moneytimes.com.br/ibovespa-destaque-da-semana-51-lils/",
+  "publicadoEm": "2026-12-19T08:22:00-03:00",
+  "data": "2026-12-19",
+  "id": "2026-12-19-10"
+ },
+ {
+  "tipo": "sinal",
+  "slug": "how-high-will-30-year-treasury-yield-go-before-2027",
+  "titulo": "Mercado de previsões vê 17.2% de chance de rendimento dos Treasuries a 5.50%",
+  "resumo": "Até 35 palavras, deixando claro que é probabilidade precificada por apostadores, não previsão oficial.",
+  "probs": [
+   {
+    "opcao": "5.50%",
+    "prob": 17.2
+   },
+   {
+    "opcao": "5.60%",
+    "prob": 3.2
+   },
+   {
+    "opcao": "5.80%",
+    "prob": 1.4
+   },
+   {
+    "opcao": "5.90%",
+    "prob": 1.4
+   }
+  ],
+  "prazo": "2026-12-31",
+  "volume24h": "US$ 8 mil",
+  "fatos": [
+   "5.50%: 17,2%",
+   "5.60%: 3,2%",
+   "5.80%: 1,4%",
+   "5.90%: 1,4%"
+  ],
+  "numeros": [
+   {
+    "valor": "17,2%",
+    "rotulo": "5.50%"
+   },
+   {
+    "valor": "3,2%",
+    "rotulo": "5.60%"
+   },
+   {
+    "valor": "1,4%",
+    "rotulo": "5.80%"
+   },
+   {
+    "valor": "1,4%",
+    "rotulo": "5.90%"
+   }
+  ],
+  "destaque": "17,2%",
+  "gancho": "*Expectativas* sobre Treasuries!",
+  "entenda": "Os rendimentos das obrigações públicas refletem a saúde econômica e a confiança dos investidores em relação ao futuro econômico.",
+  "categoria": "Previsões",
+  "icone": "alvo",
+  "impacto": "medio",
+  "ordem": 50,
+  "fonte": "Polymarket (mercado de previsões)",
+  "url": "https://polymarket.com/event/how-high-will-30-year-treasury-yield-go-before-2027",
+  "publicadoEm": "2026-12-19T21:00:17-03:00",
+  "horaEstimada": true,
+  "coletadoEm": "2026-12-19T21:00:17-03:00",
+  "data": "2026-12-19",
+  "status": "nova",
+  "id": "2026-12-19-p2"
+ },
+ {
   "titulo": "Inadimplência atinge 9,5 milhões de empresas em outubro, alerta Serasa",
   "resumo": "Em outubro, 9,5 milhões de empresas brasileiras estavam inadimplentes, um aumento de 1% ante setembro, segundo Serasa Experian. Dívidas somaram R$ 254,2 bilhões, com micro e pequenas empresas representando a maior parte.",
   "fatos": [
