@@ -1,15 +1,16 @@
 {
  "coleta": {
-  "ultimaColeta": "2026-12-20T12:27:23-03:00",
-  "novas": 10,
-  "atualizadas": 2,
+  "ultimaColeta": "2026-12-20T16:35:32-03:00",
+  "novas": 4,
+  "atualizadas": 0,
   "status": "ok",
-  "mensagem": "10 nova(s) e 2 atualizada(s): Juros caem com risco de recessão; Reforma e Adiamento Tributário; Investimento público em inovação telecom.",
+  "mensagem": "4 nova(s): Hezbollah e protestos no Líbano; Chips e controle de exportação.",
   "falhas": [
-   "Sem cotação confiável: Ibovespa, Dólar comercial, Euro, S&P 500, Petróleo Brent, Ouro"
+   "Sem cotação confiável: Ibovespa, Dólar comercial, Euro, Nasdaq 100, Petróleo Brent, Ouro"
   ],
   "manual": false,
   "historico": [
+   "2026-12-20T16:35:32-03:00",
    "2026-12-20T12:27:23-03:00",
    "2026-12-19T21:00:17-03:00",
    "2026-12-19T16:18:41-03:00",
@@ -20,26 +21,25 @@
    "2026-12-17T21:59:27-03:00",
    "2026-12-17T16:58:42-03:00",
    "2026-12-17T13:04:38-03:00",
-   "2026-12-16T22:55:10-03:00",
-   "2026-12-16T19:46:39-03:00"
+   "2026-12-16T22:55:10-03:00"
   ],
   "modelo": "gpt-4o-mini",
   "modeloEscrita": "gpt-4.1-mini",
-  "textosCompletos": 10
+  "textosCompletos": 5
  },
  "placar": {
   "itens": [
    {
     "k": "BTC",
     "nome": "Bitcoin",
-    "v": "US$ 46,3 mil",
-    "var": "-2,11%"
+    "v": "US$ 46,8 mil",
+    "var": "-0,40%"
    },
    {
-    "k": "NDX",
-    "nome": "Nasdaq 100",
-    "v": "27.827",
-    "var": "+5,75%"
+    "k": "SPX",
+    "nome": "S&P 500",
+    "v": "7.301",
+    "var": "+3,33%"
    },
    {
     "k": "SELIC",
@@ -55,13 +55,13 @@
    }
   ],
   "obs": "Último fechamento",
-  "hora": "dom 12h",
+  "hora": "dom 16h",
   "data": "2026-12-20",
-  "atualizadoEm": "2026-12-20T12:27:23-03:00",
+  "atualizadoEm": "2026-12-20T16:35:32-03:00",
   "ibov": "",
   "ibovVar": "",
   "dolar": "",
   "dolarVar": "",
-  "btc": "US$ 46,3 mil"
+  "btc": "US$ 46,8 mil"
  }
 }
