@@ -1,15 +1,16 @@
 {
  "coleta": {
-  "ultimaColeta": "2026-12-20T16:35:32-03:00",
-  "novas": 4,
+  "ultimaColeta": "2026-12-20T21:43:32-03:00",
+  "novas": 0,
   "atualizadas": 0,
-  "status": "ok",
-  "mensagem": "4 nova(s): Hezbollah e protestos no Líbano; Chips e controle de exportação.",
+  "status": "erro",
+  "mensagem": "OpenAI sem resposta depois de 3 tentativas",
   "falhas": [
-   "Sem cotação confiável: Ibovespa, Dólar comercial, Euro, Nasdaq 100, Petróleo Brent, Ouro"
+   "Sem cotação confiável: Ibovespa, Dólar comercial, Euro, S&P 500, Nasdaq 100, Petróleo Brent, Ouro"
   ],
   "manual": false,
   "historico": [
+   "2026-12-20T21:43:32-03:00",
    "2026-12-20T16:35:32-03:00",
    "2026-12-20T12:27:23-03:00",
    "2026-12-19T21:00:17-03:00",
@@ -20,26 +21,19 @@
    "2026-12-18T12:57:21-03:00",
    "2026-12-17T21:59:27-03:00",
    "2026-12-17T16:58:42-03:00",
-   "2026-12-17T13:04:38-03:00",
-   "2026-12-16T22:55:10-03:00"
+   "2026-12-17T13:04:38-03:00"
   ],
   "modelo": "gpt-4o-mini",
   "modeloEscrita": "gpt-4.1-mini",
-  "textosCompletos": 5
+  "textosCompletos": 0
  },
  "placar": {
   "itens": [
    {
     "k": "BTC",
     "nome": "Bitcoin",
-    "v": "US$ 46,8 mil",
-    "var": "-0,40%"
-   },
-   {
-    "k": "SPX",
-    "nome": "S&P 500",
-    "v": "7.301",
-    "var": "+3,33%"
+    "v": "US$ 46,1 mil",
+    "var": "-1,73%"
    },
    {
     "k": "SELIC",
@@ -55,13 +49,13 @@
    }
   ],
   "obs": "Último fechamento",
-  "hora": "dom 16h",
+  "hora": "dom 21h",
   "data": "2026-12-20",
-  "atualizadoEm": "2026-12-20T16:35:32-03:00",
+  "atualizadoEm": "2026-12-20T21:43:32-03:00",
   "ibov": "",
   "ibovVar": "",
   "dolar": "",
   "dolarVar": "",
-  "btc": "US$ 46,8 mil"
+  "btc": "US$ 46,1 mil"
  }
 }
