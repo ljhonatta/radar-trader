@@ -1,15 +1,18 @@
 {
  "coleta": {
-  "ultimaColeta": "2026-12-21T23:52:05-03:00",
+  "ultimaColeta": "2026-12-22T14:16:07-03:00",
   "novas": 0,
   "atualizadas": 0,
   "status": "erro",
   "mensagem": "OpenAI sem resposta depois de 3 tentativas",
   "falhas": [
-   "Sem cotação confiável: Ibovespa, Dólar comercial, Euro, S&P 500, Nasdaq 100, Petróleo Brent, Ouro"
+   "Sem cotação confiável: Ibovespa, Dólar comercial, Euro, S&P 500, Nasdaq 100, Petróleo Brent, Ouro",
+   "Google Notícias 'Boletim Focus' (HTTPError)",
+   "Google Notícias 'CNN Brasil economia' (HTTPError)"
   ],
   "manual": false,
   "historico": [
+   "2026-12-22T14:16:07-03:00",
    "2026-12-21T23:52:05-03:00",
    "2026-12-21T19:44:45-03:00",
    "2026-12-21T16:29:12-03:00",
@@ -20,8 +23,7 @@
    "2026-12-19T16:18:41-03:00",
    "2026-12-19T12:12:43-03:00",
    "2026-12-18T21:53:17-03:00",
-   "2026-12-18T17:04:28-03:00",
-   "2026-12-18T12:57:21-03:00"
+   "2026-12-18T17:04:28-03:00"
   ],
   "modelo": "gpt-4o-mini",
   "modeloEscrita": "gpt-4.1-mini",
@@ -32,8 +34,8 @@
    {
     "k": "BTC",
     "nome": "Bitcoin",
-    "v": "US$ 45,4 mil",
-    "var": "-0,56%"
+    "v": "US$ 45,1 mil",
+    "var": "-1,28%"
    },
    {
     "k": "SELIC",
@@ -49,13 +51,13 @@
    }
   ],
   "obs": "Último fechamento",
-  "hora": "seg 23h",
-  "data": "2026-12-21",
-  "atualizadoEm": "2026-12-21T23:52:05-03:00",
+  "hora": "ter 14h",
+  "data": "2026-12-22",
+  "atualizadoEm": "2026-12-22T14:16:07-03:00",
   "ibov": "",
   "ibovVar": "",
   "dolar": "",
   "dolarVar": "",
-  "btc": "US$ 45,4 mil"
+  "btc": "US$ 45,1 mil"
  }
 }
