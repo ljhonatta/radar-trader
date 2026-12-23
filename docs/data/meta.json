@@ -1,15 +1,14 @@
 {
  "coleta": {
-  "ultimaColeta": "2026-12-23T15:12:38-03:00",
-  "novas": 22,
+  "ultimaColeta": "2026-12-23T17:53:46-03:00",
+  "novas": 17,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "22 nova(s): IPCA-15 de dezembro sai nesta quarta; B3 e bancos mudam horário no Natal; UBS vê cenário difícil para Bolsa brasileira em 2027 e prefere ativos globais; CVM eleva limite de RLP de 15% para 20% em minicontratos do Ibovespa. Coleta feita sem IA (OpenAI sem crédito).",
-  "falhas": [
-   "Google Notícias 'day trade B3' (HTTPError)"
-  ],
-  "manual": true,
+  "mensagem": "17 nova(s): Wall Street prevê queda no preço do petróleo em 2027 com volta de exportações do Oriente Médio; B3: Axia (AXIA3) resgata R$ 2,2 bi; Petrobras retoma campos; Ouro tem leve alta com demanda após queda recente, apesar de PCE reforçar Fed ‘hawkish’. Coleta feita sem IA (OpenAI sem crédito).",
+  "falhas": [],
+  "manual": false,
   "historico": [
+   "2026-12-23T17:53:46-03:00",
    "2026-12-23T15:12:38-03:00",
    "2026-12-23T15:09:43-03:00",
    "2026-12-23T13:53:01-03:00",
@@ -20,8 +19,7 @@
    "2026-12-21T19:44:45-03:00",
    "2026-12-21T16:29:12-03:00",
    "2026-12-20T21:43:32-03:00",
-   "2026-12-20T16:35:32-03:00",
-   "2026-12-20T12:27:23-03:00"
+   "2026-12-20T16:35:32-03:00"
   ],
   "modelo": "gpt-4o-mini",
   "modeloEscrita": "gpt-4.1-mini",
@@ -32,50 +30,50 @@
    {
     "k": "IBOV",
     "nome": "Ibovespa",
-    "v": "167.026",
-    "var": "+0,65%"
+    "v": "166.757",
+    "var": "+0,49%"
    },
    {
     "k": "USD",
     "nome": "Dólar comercial",
     "v": "R$ 5,65",
-    "var": "+0,09%"
+    "var": "+0,13%"
    },
    {
     "k": "EUR",
     "nome": "Euro",
-    "v": "R$ 6,02",
-    "var": "-0,34%"
+    "v": "R$ 6,03",
+    "var": "-0,22%"
    },
    {
     "k": "BTC",
     "nome": "Bitcoin",
-    "v": "US$ 46,8 mil",
-    "var": "-2,43%"
+    "v": "US$ 47,0 mil",
+    "var": "-2,03%"
    },
    {
     "k": "SPX",
     "nome": "S&P 500",
-    "v": "7.349",
-    "var": "+0,43%"
+    "v": "7.374",
+    "var": "+0,76%"
    },
    {
     "k": "NDX",
     "nome": "Nasdaq 100",
-    "v": "27.729",
-    "var": "+0,73%"
+    "v": "27.835",
+    "var": "+1,11%"
    },
    {
     "k": "BRENT",
     "nome": "Petróleo Brent",
-    "v": "US$ 88,64",
-    "var": "-2,96%"
+    "v": "US$ 88,57",
+    "var": "-3,03%"
    },
    {
     "k": "OURO",
     "nome": "Ouro",
-    "v": "US$ 3.623,10",
-    "var": "+0,44%"
+    "v": "US$ 3.631,20",
+    "var": "+0,66%"
    },
    {
     "k": "SELIC",
@@ -90,14 +88,14 @@
     "var": ""
    }
   ],
-  "obs": "Parcial do pregão",
-  "hora": "qua 15h",
+  "obs": "Fechamento",
+  "hora": "qua 17h",
   "data": "2026-12-23",
-  "atualizadoEm": "2026-12-23T15:12:38-03:00",
-  "ibov": "167.026",
-  "ibovVar": "+0,65%",
+  "atualizadoEm": "2026-12-23T17:53:46-03:00",
+  "ibov": "166.757",
+  "ibovVar": "+0,49%",
   "dolar": "R$ 5,65",
-  "dolarVar": "+0,09%",
-  "btc": "US$ 46,8 mil"
+  "dolarVar": "+0,13%",
+  "btc": "US$ 47,0 mil"
  }
 }
