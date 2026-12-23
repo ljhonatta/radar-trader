@@ -1,0 +1,85 @@
+{
+ "layout": "cinema",
+ "tema": "Mini contratos",
+ "slides": [
+  {
+   "t": "capa",
+   "img": "touro",
+   "titulo": "Você sabe quanto vale *um ponto?*",
+   "texto": "A conta que todo mundo devia fazer antes do primeiro clique no mini índice e no mini dólar."
+  },
+  {
+   "t": "numero",
+   "valor": "R$ 0,20",
+   "titulo": "Mini índice (WIN)",
+   "texto": "É quanto vale cada ponto, por contrato. O preço anda de 5 em 5 pontos, então cada passo do gráfico mexe R$ 1,00."
+  },
+  {
+   "t": "numero",
+   "valor": "R$ 10",
+   "titulo": "Mini dólar (WDO)",
+   "texto": "É quanto vale cada ponto, por contrato. O preço anda de meio em meio ponto. Cada passo mexe R$ 5,00."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Um stop de *200 pontos* no WIN",
+   "cab": [
+    "Contratos",
+    "Perda"
+   ],
+   "linhas": [
+    [
+     "1",
+     "R$ 40"
+    ],
+    [
+     "5",
+     "R$ 200"
+    ],
+    [
+     "10",
+     "R$ 400"
+    ],
+    [
+     "20",
+     "R$ 800"
+    ]
+   ],
+   "texto": "O gráfico é o mesmo. Quem muda o tamanho do prejuízo é a sua mão. Valores sem custos."
+  },
+  {
+   "t": "ponto",
+   "img": "mesa",
+   "titulo": "Comece pela perda",
+   "texto": "Decida em reais quanto aceita perder na operação. Divida pelo valor do stop de 1 contrato. O resultado é o máximo de contratos."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Na prática",
+   "cab": [
+    "Passo",
+    "Valor"
+   ],
+   "linhas": [
+    [
+     "Perda máxima",
+     "R$ 100"
+    ],
+    [
+     "Stop de 200 pontos",
+     "R$ 40"
+    ],
+    [
+     "100 ÷ 40",
+     "2,5"
+    ],
+    [
+     "Sua mão",
+     "2 contratos"
+    ]
+   ],
+   "texto": "Sempre arredonde para baixo."
+  }
+ ],
+ "legenda": "Quanto custa um stop de 200 pontos no mini índice?\n\nCom 1 contrato, R$ 40. Com 10 contratos, R$ 400. O gráfico é igual. O que muda é a sua mão.\n\nAntes de entrar, faça a conta nesta ordem:\n1. Quanto aceito perder, em reais\n2. Quanto custa o stop de 1 contrato\n3. Divido um pelo outro e arredondo para baixo\n\nSalva para consultar antes do pregão.\n\nConteúdo educativo. Não é recomendação de compra ou venda.\n\n#daytrade #miniindice #minidolar #gestaoderisco #mercadofinanceiro"
+}

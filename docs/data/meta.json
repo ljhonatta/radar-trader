@@ -1,15 +1,14 @@
 {
  "coleta": {
-  "ultimaColeta": "2026-12-23T13:53:01-03:00",
-  "novas": 0,
+  "ultimaColeta": "2026-12-23T15:09:43-03:00",
+  "novas": 22,
   "atualizadas": 0,
-  "status": "erro",
-  "mensagem": "OpenAI sem resposta depois de 3 tentativas",
-  "falhas": [
-   "Sem cotação confiável: Ibovespa, Dólar comercial, Euro, S&P 500, Nasdaq 100, Petróleo Brent, Ouro"
-  ],
+  "status": "ok",
+  "mensagem": "22 nova(s): Mercado financeiro hoje: BC soma 25 liquidações em 2026; investidores esperam dados de inflação em último pregão antes do Natal; Mercado acompanha inflação no Brasil e nos EUA; Ibovespa em dólar sobe hoje (23); Ibovespa B3 cai 0,86%, pressionado por Vale, bancos e exterior; dólar fica em R$ 5,65. Coleta feita sem IA (sem chave da OpenAI).",
+  "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-23T15:09:43-03:00",
    "2026-12-23T13:53:01-03:00",
    "2026-12-22T22:44:31-03:00",
    "2026-12-22T18:02:59-03:00",
@@ -20,8 +19,7 @@
    "2026-12-20T21:43:32-03:00",
    "2026-12-20T16:35:32-03:00",
    "2026-12-20T12:27:23-03:00",
-   "2026-12-19T21:00:17-03:00",
-   "2026-12-19T16:18:41-03:00"
+   "2026-12-19T21:00:17-03:00"
   ],
   "modelo": "gpt-4o-mini",
   "modeloEscrita": "gpt-4.1-mini",
@@ -30,10 +28,52 @@
  "placar": {
   "itens": [
    {
+    "k": "IBOV",
+    "nome": "Ibovespa",
+    "v": "167.040",
+    "var": "+0,66%"
+   },
+   {
+    "k": "USD",
+    "nome": "Dólar comercial",
+    "v": "R$ 5,64",
+    "var": "+0,04%"
+   },
+   {
+    "k": "EUR",
+    "nome": "Euro",
+    "v": "R$ 6,02",
+    "var": "-0,34%"
+   },
+   {
     "k": "BTC",
     "nome": "Bitcoin",
     "v": "US$ 46,8 mil",
-    "var": "+3,26%"
+    "var": "-2,41%"
+   },
+   {
+    "k": "SPX",
+    "nome": "S&P 500",
+    "v": "7.349",
+    "var": "+0,42%"
+   },
+   {
+    "k": "NDX",
+    "nome": "Nasdaq 100",
+    "v": "27.732",
+    "var": "+0,74%"
+   },
+   {
+    "k": "BRENT",
+    "nome": "Petróleo Brent",
+    "v": "US$ 88,67",
+    "var": "-2,92%"
+   },
+   {
+    "k": "OURO",
+    "nome": "Ouro",
+    "v": "US$ 3.625,20",
+    "var": "+0,50%"
    },
    {
     "k": "SELIC",
@@ -48,14 +88,14 @@
     "var": ""
    }
   ],
-  "obs": "Último fechamento",
-  "hora": "qua 13h",
+  "obs": "Parcial do pregão",
+  "hora": "qua 15h",
   "data": "2026-12-23",
-  "atualizadoEm": "2026-12-23T13:53:01-03:00",
-  "ibov": "",
-  "ibovVar": "",
-  "dolar": "",
-  "dolarVar": "",
+  "atualizadoEm": "2026-12-23T15:09:43-03:00",
+  "ibov": "167.040",
+  "ibovVar": "+0,66%",
+  "dolar": "R$ 5,64",
+  "dolarVar": "+0,04%",
   "btc": "US$ 46,8 mil"
  }
 }

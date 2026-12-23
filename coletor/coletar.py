@@ -8,7 +8,7 @@
 4. Atualiza o painel de cotações (Yahoo Finance, AwesomeAPI e Banco Central).
 5. Grava docs/data/noticias.json e docs/data/meta.json, que o painel lê.
 """
-import json, os, re, sys, time, unicodedata
+import calendar, json, os, re, sys, time, unicodedata
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
@@ -92,7 +92,7 @@ def data_item(e):
     for k in ("published_parsed", "updated_parsed"):
         v = e.get(k)
         if v:
-            return datetime.fromtimestamp(time.mktime(v), tz=timezone.utc)
+            return datetime.fromtimestamp(calendar.timegm(v), tz=timezone.utc)  # o feed já vem em UTC
     for k in ("published", "updated"):
         v = e.get(k)
         if v:
@@ -245,6 +245,10 @@ def preparar(c):
 ESCRITA_OK = [True]
 
 
+class SemIA(RuntimeError):
+    """OpenAI sem crédito ou sem chave: a coleta segue no modo sem IA."""
+
+
 def ia(sistema, usuario, modelo=None):
     modelo = modelo or MODELO
     for tentativa in range(3):
@@ -255,6 +259,8 @@ def ia(sistema, usuario, modelo=None):
                   "messages": [{"role": "system", "content": sistema}, {"role": "user", "content": usuario}]},
             timeout=150,
         )
+        if r.status_code == 429 and "insufficient_quota" in r.text:
+            raise SemIA("OpenAI sem crédito")  # esperar não adianta
         if r.status_code == 429 or r.status_code >= 500:
             time.sleep(10 * (tentativa + 1))
             continue
@@ -264,7 +270,7 @@ def ia(sistema, usuario, modelo=None):
         if r.status_code != 200:
             raise RuntimeError(f"OpenAI {r.status_code}: {r.text[:300]}")
         return json.loads(r.json()["choices"][0]["message"]["content"])
-    raise RuntimeError("OpenAI sem resposta depois de 3 tentativas")
+    raise SemIA("OpenAI sem resposta depois de 3 tentativas")
 
 
 def triagem(candidatos, recentes):
@@ -380,6 +386,53 @@ def deduplicar(novos, recentes):
         return novos
     print("repetidas descartadas:", [novos[i]["titulo"] for i in sorted(tirar) if 0 <= i < len(novos)])
     return [d for i, d in enumerate(novos) if i not in tirar]
+
+
+# ---------------- modo sem IA ----------------
+# Só entra o que fala de mercado financeiro: peso 3 = pregão e day trade, 2 = o que mexe com o pregão, 1 = apoio
+PESOS = [(3, r"ibovespa|mini.?[ií]ndice|mini.?d[oó]lar|day ?trade|\bb3\b|preg[aã]o|bolsas?\b|circuit breaker|wall street|nasdaq|s&p ?500|dow jones"),
+         (2, r"d[oó]lar|\bselic\b|copom|\bfed\b|fomc|juros|ipca|infla[cç][aã]o|payroll|\bdis?\b|petr[oó]leo|min[eé]rio|banco central|focus|treasur"),
+         (1, r"\ba[cç][oõ]es\b|\ba[cç][aã]o\b|petrobras|\bvale\b|ita[uú]|bradesco|investidor|mercados?\b|bitcoin|\bouro\b|dividendos?|balan[cç]o")]
+FORA = re.compile(r"\binss\b|bolsa fam[ií]lia|bolsas? de estudo|concurso|loteria|mega|hor[oó]scopo|cart[aã]o de cr[eé]dito|\bmei\b|imposto de renda|vagas?\b|"
+                  r"aposentad|sal[aá]rio m[ií]nimo|supermercado|receita|futebol|s[eé]rie|filme|pre[cç]o do ouro 18k|patrocinado|publieditorial|"
+                  r"\bcompre\b|\bvenda [A-Z]|recomenda|carteira|para ganhar|onde investir", re.I)
+CAT_SIMPLES = [("Day trade", r"day ?trade|mini.?[ií]ndice|mini.?d[oó]lar"), ("Bolsa", r"ibovespa|\bb3\b|preg[aã]o|bolsas?\b"), ("Câmbio", r"d[oó]lar|c[aâ]mbio"),
+               ("Juros", r"selic|copom|juros|\bdis?\b"), ("Inflação", r"ipca|infla[cç][aã]o"), ("Global", r"\bfed\b|wall street|nasdaq|s&p|payroll|treasur"),
+               ("Commodities", r"petr[oó]leo|min[eé]rio|\bouro\b"), ("Cripto", r"bitcoin|cripto"), ("Dividendos", r"dividendo"), ("Empresas", r".")]
+
+
+def coleta_simples(candidatos, noticias, coleta, maximo=MAX_NOTICIAS, serve=None):
+    """Escolhe as notícias por regra, sem IA: guarda título, resumo curto do próprio feed e o link da matéria."""
+    def palavras(t):
+        return {w for w in norm(t).split() if len(w) > 3}
+    limite = iso(coleta - timedelta(days=2))
+    vistas = [palavras(n["titulo"]) for n in noticias if n.get("coletadoEm", "") >= limite]
+    notas = []
+    for c in candidatos:
+        tx = c["titulo"]
+        if FORA.search(tx) or RUIDO.search(tx) or (serve and not serve(tx)):
+            continue
+        nota = sum(p for p, r in PESOS if re.search(r, tx, re.I))
+        if nota >= 2:
+            notas.append((nota + (0.5 if c["direto"] else 0), c["publicado"].timestamp(), c))
+    notas.sort(key=lambda x: (-x[0], -x[1]))
+    docs = []
+    for nota, _, c in notas:
+        pal = palavras(c["titulo"])
+        if any(len(pal & v) >= max(3, 0.45 * min(len(pal), len(v))) for v in vistas):
+            continue  # mesma história em outro veículo
+        vistas.append(pal)
+        res = re.split(r"(?<=[.!?])\s|\s*The post ", c["resumo"] or "")[0]
+        docs.append({"titulo": c["titulo"], "resumo": corta(res, 30) if len(res) > 40 else "", "fatos": [], "numeros": [],
+                     "categoria": next(k for k, r in CAT_SIMPLES if re.search(r, c["titulo"], re.I)), "icone": "grafico", "gancho": "", "destaque": "",
+                     "fonte": c["fonte"], "impacto": "alto" if nota >= 5 and sum(d["impacto"] == "alto" for d in docs) < MAX_ALTO else "medio",
+                     "ordem": len(docs) + 1, "status": "nova", "semIA": True, "coletadoEm": iso(coleta), "publicadoEm": iso(c["publicado"]),
+                     "data": c["publicado"].astimezone(BRT).strftime("%Y-%m-%d"),
+                     **({"url": c["url"]} if c["direto"] and c["url"] else
+                        {"url": "https://www.google.com/search?q=" + quote_plus(f"{c['titulo']} {c['fonte']}"), "urlBusca": True})})
+        if len(docs) >= maximo:
+            break
+    return docs
 
 
 def atualizar(doc, c, texto):
@@ -559,8 +612,8 @@ def var_pct(atual, ant):
 def yahoo(simbolo):
     for host in ("query1", "query2"):
         try:
-            r = requests.get(f"https://{host}.finance.yahoo.com/v8/finance/chart/{quote_plus(simbolo)}?range=5d&interval=1d",
-                             headers=UA, timeout=20)
+            r = requests.get(f"https://{host}.finance.yahoo.com/v8/finance/chart/{quote_plus(simbolo)}?range=1d&interval=1d",
+                             headers={"User-Agent": "radar-trader/2.0"}, timeout=20)
             r.raise_for_status()
             m = r.json()["chart"]["result"][0]["meta"]
             p, ant = m.get("regularMarketPrice"), m.get("chartPreviousClose") or m.get("previousClose")
@@ -568,24 +621,6 @@ def yahoo(simbolo):
                 return float(p), float(ant) if ant else None, m.get("regularMarketTime")
         except Exception:
             continue
-    return None
-
-
-def google(cod):
-    """Reserva quando o Yahoo bloqueia: lê o preço e o fechamento anterior da página do Google Finance."""
-    try:
-        t = requests.get(f"https://www.google.com/finance/quote/{cod}", headers=UA, timeout=20).text
-        if ":" in cod:  # índices e futuros, ex.: IBOV:INDEXBVMF
-            a, b = cod.split(":")
-            ini = rf'\["{re.escape(a)}","{re.escape(b)}"\],"[^"]*"'
-        else:  # moedas, ex.: USD-BRL
-            a, b = cod.split("-")
-            ini = rf'"{re.escape(a)} / {re.escape(b)}"'
-        m = re.search(ini + r',\d+,(?:null|"[A-Z]+"),\[(-?[\d.E-]+),(-?[\d.E-]+),(-?[\d.E-]+)[^\]]*\],null,(-?[\d.E-]+)(?:,null)*,\[(\d+)\]', t)
-        if m:
-            return float(m.group(1)), float(m.group(4)), int(m.group(5))
-    except Exception:
-        pass
     return None
 
 
@@ -611,8 +646,7 @@ def placar(coleta, antigo, falhas):
     ultimo_pregao = None
     for k, nome, sim, gcod, fmt in ATIVOS:
         moeda = {"USD": "USDBRL", "EUR": "EURBRL", "BTC": "BTCUSD"}.get(k)
-        # moedas: a AwesomeAPI traz a variação do dia certa; o Google fica de última reserva
-        y = yahoo(sim) or (None if moeda and moeda in awesome else google(gcod))
+        y = yahoo(sim)  # reserva das moedas: AwesomeAPI, logo abaixo
         if y:
             v, ant, ts = y
             # o Google não traz o fechamento anterior das moedas (vem igual ao preço): sem variação em vez de um falso 0,00%
@@ -676,8 +710,6 @@ def main():
         falhas.append(f"Painel de cotações ({type(ex).__name__})")
 
     try:
-        if not API_KEY:
-            raise RuntimeError("Falta o segredo OPENAI_API_KEY no repositório (Settings → Secrets and variables → Actions).")
         inicio = coleta - timedelta(hours=24)
         if m.get("ultimaColeta"):
             try:
@@ -690,7 +722,13 @@ def main():
         cand = [c for c in coletar(fontes, inicio, falhas) if c["url"] not in urls and norm(c["titulo"])[:60] not in titulos]
         recentes = sorted([n for n in noticias if n.get("tipo") != "sinal"], key=lambda n: n["id"], reverse=True)[:60]
         print(f"{len(cand)} candidatas desde {iso(inicio)}")
-        escolhidas = triagem(cand, recentes) if cand else []
+        sem_ia = "" if API_KEY else "sem chave da OpenAI"
+        escolhidas = []
+        if cand and API_KEY:
+            try:
+                escolhidas = triagem(cand, recentes)
+            except SemIA as e:
+                sem_ia = str(e)
         ids = {n["id"]: n for n in noticias}
         nn = max([int(n["id"].rsplit("-", 1)[1]) for n in noticias if re.fullmatch(rf"{hoje}-\d+", n["id"])] or [0])
         textos = {}
@@ -724,6 +762,14 @@ def main():
         with ThreadPoolExecutor(4) as ex:
             resultados = list(ex.map(trabalhar, escolhidas))
         destaques = []
+        if sem_ia:
+            print("modo sem IA:", sem_ia)
+            for r in coleta_simples(cand, noticias, coleta):
+                nn += 1
+                r["id"] = f"{hoje}-{nn:02d}"
+                noticias.append(r)
+                novas += 1
+                destaques.append(r["titulo"])
         prontos = deduplicar([r for tipo, esc, alvo, r in resultados if tipo == "novo" and r],
                              [n for n in noticias if n.get("tipo") != "sinal" and n.get("coletadoEm", "") >= iso(coleta - timedelta(days=2))])
         ok_ids = {id(x) for x in prontos}
@@ -749,7 +795,7 @@ def main():
                 destaques.append(r.get("gancho") or r["titulo"])
 
         try:
-            sn, su = sinais(fontes, noticias, coleta, falhas)
+            sn, su = ([], 0) if sem_ia else sinais(fontes, noticias, coleta, falhas)
             pn = max([int(n["id"].rsplit("-p", 1)[1]) for n in noticias if n["id"].startswith(f"{hoje}-p")] or [0])
             for s in sn:
                 pn += 1
@@ -764,6 +810,8 @@ def main():
             msg = f"{novas} nova(s)" + (f" e {atualizadas} atualizada(s)" if atualizadas else "")
             if destaques:
                 msg += ": " + "; ".join(d.replace("*", "") for d in destaques[:3]) + "."
+            if sem_ia:
+                msg += " Coleta feita sem IA (" + sem_ia + ")."
         else:
             status = "sem_novas"
             ant = m.get("ultimaColeta")

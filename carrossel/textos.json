@@ -1,0 +1,65 @@
+{
+ "importa": {
+  "Bolsa": [
+   "Quando a bolsa se mexe, muda o valor das empresas e também de fundos de investimento e de previdência que têm ações.",
+   "O Ibovespa reúne as ações mais negociadas do país. É o termômetro que o mini índice acompanha minuto a minuto."
+  ],
+  "Câmbio": [
+   "O dólar entra no preço do combustível, do trigo e do eletrônico. Também é o que move o mini dólar.",
+   "Dólar mais caro encarece o que vem de fora. Dólar mais barato alivia. O efeito aparece nas compras do mês."
+  ],
+  "Juros": [
+   "Juro alto encarece o financiamento e o cartão, e faz muita gente trocar a bolsa pela renda fixa.",
+   "A taxa de juros define o custo do crédito no país. Por isso o mercado reage antes mesmo da decisão sair."
+  ],
+  "Inflação": [
+   "Inflação é o seu salário comprando menos. Ela também pesa na decisão do Banco Central sobre os juros.",
+   "Quando o preço sobe mais que o salário, sobra menos no fim do mês. O mercado olha esse dado para prever os juros."
+  ],
+  "Global": [
+   "O que acontece nos Estados Unidos chega aqui pelo dólar e pelo dinheiro estrangeiro que entra e sai da B3.",
+   "Nova York costuma dar o tom do dia. Quem opera o mini índice acompanha as bolsas de lá."
+  ],
+  "Commodities": [
+   "Petróleo e minério pesam em Petrobras e Vale, duas das maiores empresas do Ibovespa.",
+   "O preço do barril chega no posto e no frete. E mexe com ações de peso na bolsa."
+  ],
+  "Day trade": [
+   "Day trade é comprar e vender no mesmo dia. Sem método e sem limite de perda, o risco é alto."
+  ],
+  "Empresas": [
+   "Ação é um pedaço de empresa. Notícia que muda a expectativa de lucro muda o preço na hora.",
+   "Entender por que uma ação sobe ou cai é o primeiro passo para parar de seguir palpite."
+  ],
+  "Dividendos": [
+   "Dividendo é a parte do lucro que a empresa divide com quem tem a ação."
+  ]
+ },
+ "ponte": [
+  {
+   "titulo": "Seu dinheiro já está *no mercado*",
+   "texto": "Aluguel, combustível, cartão, previdência. Tudo isso reage a essas notícias, mesmo que você nunca tenha comprado uma ação.",
+   "img": "caderno"
+  },
+  {
+   "titulo": "Ninguém te ensinou isso *na escola*",
+   "texto": "Aprendemos a trabalhar por dinheiro. Quase ninguém aprendeu como ele funciona. Dá para começar agora, do zero.",
+   "img": "caderno"
+  },
+  {
+   "titulo": "Ler a notícia é *só o começo*",
+   "texto": "O que muda o jogo é entender o que a notícia faz com o preço. E saber a hora de ficar de fora.",
+   "img": "xadrez"
+  },
+  {
+   "titulo": "Pagar boleto não é *plano de vida*",
+   "texto": "Conhecimento não promete dinheiro fácil. Ele te dá escolha. E escolha começa entendendo o mercado.",
+   "img": "tenso"
+  },
+  {
+   "titulo": "Quem entende *decide melhor*",
+   "texto": "Você não precisa virar trader para usar isso. Entender juros, dólar e bolsa já muda como você cuida do que ganha.",
+   "img": "relogio"
+  }
+ ]
+}

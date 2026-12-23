@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wdth,wght@62..125,400..900&family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&display=block');
+*{box-sizing:border-box;margin:0;padding:0}body{width:1080px;-webkit-font-smoothing:antialiased}
+section{position:relative;width:1080px;height:1350px;overflow:hidden;padding:72px;display:flex;flex-direction:column;--o:#ff6a13}
+section>*{position:relative}.foto{position:absolute;inset:0;background-size:cover;background-position:center}
+header,footer{display:flex;justify-content:space-between;align-items:center;flex:none;z-index:2}
+main{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center;z-index:2;padding:36px 0}
+em{font-style:normal;color:var(--o)}ol{list-style:none}table{width:100%;border-collapse:collapse}th{text-align:left}td:last-child,th:last-child{text-align:right}
+h1{text-wrap:balance}.valor{white-space:nowrap}.logo{width:330px;display:block}
+.seta{display:flex;align-items:center;gap:16px}.seta i{width:64px;height:3px;background:currentColor;position:relative}
+.seta i:after{content:"";position:absolute;right:0;top:-7px;width:14px;height:14px;border:solid currentColor;border-width:3px 3px 0 0;transform:rotate(45deg)}
+
+/* 1. CINEMA: foto inteira, preto, título condensado gigante */
+.cinema{background:#050505;color:#fff;font:500 38px/1.42 Inter}
+.cinema header,.cinema footer{font:600 25px Inter;color:#ffffffb8}
+.cinema main{justify-content:flex-end}
+.cinema h1{font:400 112px/1.06 Anton;text-transform:uppercase}
+.cinema p{margin-top:30px;color:#ffffffd0;max-width:880px}
+.cinema.capa h1{font-size:150px}.cinema.capa .foto{top:70px}.cinema.com-foto:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(#0009 0,#0000 22%,#0000 38%,#050505f2 74%,#050505)}
+.cinema.sem-foto:before{content:"";position:absolute;left:72px;top:150px;width:120px;height:10px;background:var(--o)}
+.cinema .valor{font:400 270px/1.1 Anton;color:var(--o)}.cinema.numero h1{font-size:76px}
+.cinema table{margin-top:34px}.cinema th{font:600 26px Inter;color:#ffffff90;padding-bottom:14px}
+.cinema td{font:400 60px/1 Anton;padding:25px 0;border-top:2px solid #ffffff2b}.cinema td:last-child{color:var(--o)}
+.cinema li{display:flex;gap:34px;padding:26px 0;border-top:2px solid #ffffff2b;font-size:42px;line-height:1.25}.cinema ol{margin-top:36px}.cinema li b{font:400 46px Anton;color:var(--o)}
+
+/* 2. IMPACTO: laranja chapado, tipo largo e pesado, cortes retos */
+.impacto{background:var(--o);color:#0a0a0a;font:500 39px/1.4 Archivo}
+.impacto header,.impacto footer{font:700 25px Archivo}
+.impacto em{color:#fff}
+.impacto h1{font:900 92px/.98 Archivo;font-stretch:112%;letter-spacing:-.035em}
+.impacto p{margin-top:34px;max-width:900px}
+.impacto.par{background:#0a0a0a;color:#fff}.impacto.par em{color:var(--o)}
+.impacto.capa .foto{height:690px;bottom:auto;background-position:50% 22%}.impacto.capa header{color:#fff}
+.impacto.capa main{margin-top:618px;padding:52px 0 20px;justify-content:flex-start}.impacto.capa h1{font-size:86px}.impacto.capa p{margin-top:24px;font-size:34px}
+.impacto.ponto.com-foto .foto{left:auto;width:430px}.impacto.ponto.com-foto header span:last-child,.impacto.ponto.com-foto footer .seta{color:#fff}
+.impacto.ponto.com-foto main{width:545px}.impacto.ponto.com-foto h1{font-size:76px}
+.impacto .valor{font:900 330px/.9 Archivo;font-stretch:100%;letter-spacing:-.06em;margin-bottom:30px}.impacto.par .valor{color:var(--o)}
+.impacto.numero h1{font-size:70px}
+.impacto table{margin-top:46px}.impacto th{font:700 27px Archivo;padding-bottom:14px}.impacto td{font:900 56px/1 Archivo;letter-spacing:-.02em;padding:24px 0;border-top:5px solid currentColor}
+.impacto ol{margin-top:50px}.impacto li{display:flex;gap:36px;align-items:baseline;border-top:5px solid currentColor;padding:32px 0;font:700 46px/1.15 Archivo}.impacto li b{font-weight:900}
+
+/* 3. JORNAL: papel claro, serifa, foto emoldurada */
+.jornal{background:#f3eee4;color:#17130e;font:400 41px/1.42 Newsreader;--o:#c8440a}
+.jornal header,.jornal footer{font:500 25px Inter;color:#17130ea8}.jornal header{border-bottom:2px solid #17130e;padding-bottom:24px;color:#17130e}
+.jornal h1{font:500 98px/1.02 Newsreader;letter-spacing:-.03em}.jornal em{font-style:italic}
+.jornal p{margin-top:32px;max-width:860px}
+.jornal.capa .foto{inset:auto;left:0;top:0;order:1;position:relative;width:100%;height:560px;margin-top:36px;flex:none;background-position:50% 30%}.jornal.capa.f-caderno .foto{background-position:50% 72%}.jornal.f-touro .foto{background-position:50% 8%!important}.mesa.capa.f-touro .foto{background-position:50% 0}
+.jornal.capa header{order:0}.jornal.capa main{order:2;padding:34px 0 16px}.jornal.capa footer{order:3}.jornal.capa h1{font-size:104px}.jornal.capa p{margin-top:22px;font-size:37px}
+.jornal.ponto.com-foto .foto{position:relative;inset:auto;order:1;height:500px;margin-top:36px;flex:none;background-position:50% 48%}.jornal.ponto header{order:0}.jornal.ponto main{order:2}.jornal.ponto footer{order:3}
+.jornal.ponto.com-foto h1{font-size:80px}.jornal.ponto.sem-foto h1{font-size:128px}
+.jornal .valor{font:400 270px/1 Newsreader;letter-spacing:-.06em;color:var(--o)}.jornal.numero h1{font-size:72px;margin-top:20px}
+.jornal table{margin-top:44px}.jornal th{font:500 26px Inter;padding-bottom:16px;color:#17130ea8}.jornal td{font-size:56px;line-height:1.1;padding:26px 0;border-top:1px solid #17130e66}.jornal tr.total td{border-top:3px solid #17130e;font-weight:600}
+.jornal ol{margin-top:46px}.jornal li{display:flex;gap:40px;align-items:baseline;border-top:1px solid #17130e66;padding:30px 0;font-size:48px;line-height:1.2}.jornal li b{font:italic 500 44px Newsreader;color:var(--o)}
+
+/* 4. MESA: tela de operação, grade, números em mono */
+.mesa{background:#0b0c0d;color:#e9e9e6;font:400 37px/1.45 Inter;background-image:linear-gradient(#ffffff0d 1px,#0000 1px),linear-gradient(90deg,#ffffff0d 1px,#0000 1px);background-size:90px 90px;background-position:-1px -1px}
+.mesa header,.mesa footer{font:400 24px 'JetBrains Mono';color:#a9a9a4}
+.mesa h1{font:700 104px/.96 'Barlow Condensed';letter-spacing:-.01em}
+.mesa p{margin-top:28px;max-width:860px;color:#c9c9c4}
+.mesa.capa .foto{inset:0 0 auto auto;width:648px;height:640px;background-position:45% 50%}.mesa.capa header span:last-child{color:#fff}
+.mesa.capa main{justify-content:flex-end}.mesa.capa h1{font-size:148px;background:#0b0c0d;align-self:flex-start;padding:26px 30px 0 0}.mesa.capa p{margin-top:0;padding-top:26px;background:#0b0c0d}
+.mesa .valor{font:600 236px/1 'JetBrains Mono';letter-spacing:-.09em;color:var(--o)}.mesa.numero h1{font-size:82px;margin-top:26px}
+.mesa.numero main{justify-content:flex-start;padding-top:100px}.mesa .velas{position:absolute;left:0;right:0;bottom:150px;width:1080px;height:330px;opacity:.75}
+.mesa.ponto.com-foto .foto,.mesa.lista.com-foto .foto{height:560px;bottom:auto;background-position:50% 28%;-webkit-mask:linear-gradient(#000 60%,#0000)}.mesa.lista.com-foto main,.mesa.ponto.com-foto main{justify-content:flex-end}
+.mesa table{margin-top:40px}.mesa th{font:400 25px 'JetBrains Mono';color:#a9a9a4;padding-bottom:14px}.mesa td{font:600 46px/1 'JetBrains Mono';letter-spacing:-.04em;padding:28px 0;border-top:1px solid #ffffff38}.mesa td:last-child{color:var(--o)}
+.mesa ol{margin-top:34px}.mesa li{display:flex;gap:34px;align-items:baseline;border-top:1px solid #ffffff38;padding:27px 0;font-size:41px;line-height:1.25}.mesa li b{font:600 32px 'JetBrains Mono';color:var(--o)}
+
+/* notícia: manchete com a fonte + por que importa, sempre com foto */
+.fonte{margin-top:22px;font-size:27px;opacity:.72}.noticia p strong{font-weight:700;color:var(--o)}
+.cinema.noticia h1{font-size:84px;line-height:1.1}
+.impacto.noticia .foto{height:500px;bottom:auto;background-position:50% 35%}.impacto.noticia header{color:#fff}.impacto.noticia main{margin-top:430px;padding:46px 0 20px}
+.impacto.noticia h1{font-size:62px;line-height:1.04}.impacto.noticia p{margin-top:26px;font-size:36px}.impacto.impar.noticia p strong{color:#fff}
+.jornal.noticia .foto{position:relative;inset:auto;order:1;height:430px;margin-top:36px;flex:none;background-position:50% 40%}.jornal.noticia header{order:0}.jornal.noticia main{order:2}.jornal.noticia footer{order:3}
+.jornal.noticia h1{font-size:70px;line-height:1.08}.jornal.noticia p{font-size:38px}.jornal .fonte{font-family:Inter;font-size:25px}
+.mesa.noticia .foto{height:620px;bottom:auto;background-position:50% 35%;-webkit-mask:linear-gradient(#000 60%,#0000)}.mesa.noticia main{justify-content:flex-end}.mesa.noticia h1{font-size:78px;line-height:1}.mesa .fonte{font-family:'JetBrains Mono';font-size:24px}
+td:nth-child(2):not(:last-child),th:nth-child(2):not(:last-child){text-align:right}
+/* final da Trader School */
+.cta{background:#000;padding:0}.cta .foto{background-size:1080px auto;background-position:0 -408px}
+.cta:after{content:"";position:absolute;left:0;right:0;top:0;height:230px;background:linear-gradient(#000 40%,#0000)}
+.cta .logo{position:absolute;left:50%;top:28px;width:210px;transform:translateX(-50%);z-index:3}
+.cta .bio{z-index:3;background:#ff6a13;color:#0a0a0a;text-align:center;padding:24px 20px 30px;font:500 38px/1.25 Inter}.cta .bio b{display:block;font:800 52px/1.15 Archivo;letter-spacing:-.02em}
+.com-foto:not(.jornal):not(.cinema) header,.mesa.com-foto header{color:#fff;text-shadow:0 0 6px #000,0 0 18px #000}
+.impacto.capa.impar header,.impacto.ponto.com-foto header span:first-child{text-shadow:none}.impacto.ponto.com-foto.impar header span:first-child{color:#0a0a0a}
+.impacto.capa header{text-shadow:0 0 6px #000,0 0 18px #000!important}.impacto.ponto.sem-foto h1{font-size:128px}

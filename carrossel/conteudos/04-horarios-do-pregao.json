@@ -1,0 +1,47 @@
+{
+ "layout": "mesa",
+ "tema": "Agenda do pregão",
+ "slides": [
+  {
+   "t": "capa",
+   "img": "relogio",
+   "titulo": "Os horários que *mexem no mini índice*",
+   "texto": "Quatro momentos do dia em que o preço costuma acelerar. Horário de Brasília."
+  },
+  {
+   "t": "numero",
+   "valor": "09h00",
+   "titulo": "Abre o futuro e saem dados do IBGE",
+   "texto": "O mini índice começa a negociar. Em dia de IPCA ou PIB, o número sai no mesmo horário."
+  },
+  {
+   "t": "numero",
+   "valor": "10h00",
+   "titulo": "Abrem as ações na B3",
+   "texto": "Vale, Petrobras e bancos começam a negociar. São os papéis que mais pesam no Ibovespa."
+  },
+  {
+   "t": "numero",
+   "valor": "10h30",
+   "titulo": "Dados dos Estados Unidos",
+   "texto": "Payroll e inflação americana costumam sair neste horário entre novembro e março. No horário de verão de lá, é 09h30."
+  },
+  {
+   "t": "numero",
+   "valor": "11h30",
+   "titulo": "Abre Nova York",
+   "texto": "Entra o volume de fora. No horário de verão americano, a abertura passa para 10h30."
+  },
+  {
+   "t": "lista",
+   "img": "mesa",
+   "titulo": "Antes de *abrir a boleta*",
+   "itens": [
+    "Veja a agenda econômica do dia",
+    "Marque no papel os horários de risco",
+    "Decida se vai operar a notícia ou esperar"
+   ]
+  }
+ ],
+ "legenda": "Já tomou um stop em segundos sem entender de onde veio?\n\nProvavelmente tinha dado saindo naquele minuto.\n\n09h00 abre o futuro e saem dados do IBGE\n10h00 abrem as ações\n10h30 dados dos EUA (09h30 no horário de verão de lá)\n11h30 abre Nova York (10h30 no horário de verão de lá)\n\nConfira sempre a grade no site da B3, porque ela pode mudar.\n\nSalva para olhar antes do pregão.\n\nConteúdo educativo. Não é recomendação de compra ou venda.\n\n#daytrade #miniindice #agendaeconomica #b3 #mercadofinanceiro"
+}

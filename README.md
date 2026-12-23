@@ -30,3 +30,13 @@ Fábrica de conteúdo financeiro: coleta as notícias do mercado 3 vezes por dia
 - **Mexer no painel:** edite `fonte/montar.py` e rode `python3 fonte/montar.py` para gerar `docs/index.html`.
 
 Um "verde" no Actions não garante notícias novas: o resultado de cada coleta aparece no topo do painel e em `docs/data/meta.json`.
+
+## Carrosséis prontos (sem IA)
+
+`carrossel/gerar.py` monta carrosséis em JPG 1080x1350 com 4 layouts em rodízio (cinema, impacto, jornal, mesa) e o final padrão da Trader School. Roda no Mac, usado pelo VPR Insta Full, que posta 3 edições por dia.
+
+- `.venv/bin/python carrossel/gerar.py --edicao manha|tarde|noite`: 3 notícias coletadas na hora + cotações
+- `.venv/bin/python carrossel/gerar.py`: próximo conteúdo educativo de `carrossel/conteudos`
+- Textos de "por que importa" e da ponte para a escola: `carrossel/textos.json`. Imagens: `carrossel/imagens`.
+
+Sem crédito na OpenAI, a coleta segue no modo sem IA: escolhe por regra e guarda título, resumo do feed e link.

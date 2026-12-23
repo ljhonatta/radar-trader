@@ -1,0 +1,67 @@
+{
+ "layout": "jornal",
+ "tema": "Rotina do trader",
+ "slides": [
+  {
+   "t": "capa",
+   "img": "caderno",
+   "titulo": "O que anotar *depois de cada trade*",
+   "texto": "Cinco minutos de caderno mostram o que o extrato da corretora esconde."
+  },
+  {
+   "t": "ponto",
+   "titulo": "O extrato só conta o final",
+   "texto": "Ele mostra quanto entrou e quanto saiu. Não mostra se você seguiu o plano, se dobrou a mão ou se entrou com raiva do stop anterior."
+  },
+  {
+   "t": "lista",
+   "titulo": "Antes de *entrar*",
+   "itens": [
+    "Horário e ativo",
+    "Motivo da entrada em uma frase",
+    "Preço do stop e do alvo",
+    "Número de contratos"
+   ]
+  },
+  {
+   "t": "lista",
+   "titulo": "Depois de *sair*",
+   "itens": [
+    "Resultado em pontos e em reais",
+    "Segui o plano? Sim ou não",
+    "O que senti durante a operação",
+    "Print do gráfico"
+   ]
+  },
+  {
+   "t": "ponto",
+   "img": "relogio",
+   "titulo": "Na sexta, procure o padrão",
+   "texto": "Separe os trades dentro do plano dos trades fora do plano. Some cada grupo. Essa diferença é o preço da sua indisciplina, em reais."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Exemplo de uma *semana*",
+   "cab": [
+    "Grupo",
+    "Resultado"
+   ],
+   "linhas": [
+    [
+     "12 no plano",
+     "+ R$ 310"
+    ],
+    [
+     "5 fora do plano",
+     "- R$ 480"
+    ],
+    [
+     "Total",
+     "- R$ 170"
+    ]
+   ],
+   "texto": "Números de exemplo. O método dava lucro. O impulso comeu tudo."
+  }
+ ],
+ "legenda": "Você sabe quanto te custam os trades fora do plano?\n\nAnota por uma semana: motivo da entrada, stop, alvo, contratos e se seguiu o plano. Na sexta, soma os dois grupos separados.\n\nEsse número costuma doer. E costuma resolver.\n\nSalva este post e começa no próximo pregão.\n\nConteúdo educativo. Não é recomendação de compra ou venda.\n\n#daytrade #diariodetrade #disciplina #trader #mercadofinanceiro"
+}

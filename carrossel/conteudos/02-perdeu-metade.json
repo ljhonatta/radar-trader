@@ -1,0 +1,70 @@
+{
+ "layout": "impacto",
+ "tema": "Gestão de risco",
+ "slides": [
+  {
+   "t": "capa",
+   "img": "tenso",
+   "titulo": "Perdeu 50%? Agora precisa *ganhar 100%*",
+   "texto": "A matemática do prejuízo que ninguém mostra no print de lucro."
+  },
+  {
+   "t": "ponto",
+   "titulo": "A conta não é simétrica",
+   "texto": "R$ 10.000 viraram R$ 5.000. Para voltar ao começo, os R$ 5.000 que sobraram precisam dobrar."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Quanto falta para *empatar*",
+   "cab": [
+    "Você perdeu",
+    "Precisa ganhar"
+   ],
+   "linhas": [
+    [
+     "10%",
+     "11%"
+    ],
+    [
+     "20%",
+     "25%"
+    ],
+    [
+     "30%",
+     "43%"
+    ],
+    [
+     "50%",
+     "100%"
+    ],
+    [
+     "70%",
+     "233%"
+    ]
+   ],
+   "texto": "Quanto maior o buraco, mais rápido cresce o esforço para sair dele."
+  },
+  {
+   "t": "numero",
+   "valor": "97%",
+   "titulo": "terminaram no prejuízo",
+   "texto": "Entre as pessoas que fizeram day trade de mini índice por mais de 300 pregões. Estudo de Chague, De-Losso e Giovannetti, com dados de 2013 a 2015."
+  },
+  {
+   "t": "ponto",
+   "img": "xadrez",
+   "titulo": "Proteja o capital primeiro",
+   "texto": "Quem perde pouco no dia ruim ainda tem dinheiro para operar no dia bom."
+  },
+  {
+   "t": "lista",
+   "titulo": "Três limites para *escrever hoje*",
+   "itens": [
+    "Perda máxima por operação, em reais",
+    "Perda máxima do dia. Bateu, desligou",
+    "Perda máxima do mês, para parar e revisar"
+   ]
+  }
+ ],
+ "legenda": "Perder 50% e ganhar 50% não te devolve ao zero a zero.\n\nR$ 10.000 menos 50% são R$ 5.000. Mais 50%, são R$ 7.500. Para empatar, precisa de 100%.\n\nPor isso o limite de perda vem antes de qualquer setup.\n\nQual é o seu limite do dia? Conta aqui nos comentários.\n\nConteúdo educativo. Não é recomendação de compra ou venda.\n\n#daytrade #gestaoderisco #trader #mercadofinanceiro #psicologiadotrader"
+}
