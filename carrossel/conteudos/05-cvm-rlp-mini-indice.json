@@ -1,0 +1,46 @@
+{
+ "layout": "cinema",
+ "tema": "Mini índice, 23/12",
+ "slides": [
+  {
+   "t": "capa",
+   "img": "mesa",
+   "titulo": "Sua corretora pode estar *do outro lado* do seu trade",
+   "texto": "A CVM ampliou esse limite no mini índice. Entenda o que muda para você."
+  },
+  {
+   "t": "numero",
+   "valor": "20%",
+   "titulo": "É o novo limite do RLP no mini índice",
+   "texto": "Antes era 15% do volume negociado. A CVM aprovou na terça, 22/12, em caráter experimental. Fonte: InfoMoney."
+  },
+  {
+   "t": "ponto",
+   "img": "touro",
+   "titulo": "O que é esse *RLP?*",
+   "texto": "É a corretora fazendo a outra ponta. Você compra, ela vende para você. Você vende, ela compra de você."
+  },
+  {
+   "t": "ponto",
+   "img": "relogio",
+   "titulo": "Existe uma *regra de preço*",
+   "texto": "A ordem precisa sair pelo mesmo preço do livro de ofertas da bolsa, ou por um preço melhor. E depende da sua autorização."
+  },
+  {
+   "t": "lista",
+   "titulo": "O que fazer *agora*",
+   "itens": [
+    "Pergunte à sua corretora se o RLP está ativo na sua conta",
+    "Leia o termo antes de autorizar",
+    "Confira o preço em que a sua ordem saiu"
+   ]
+  },
+  {
+   "t": "ponto",
+   "img": "xadrez",
+   "titulo": "Conheça o jogo *antes de jogar*",
+   "texto": "Muita gente opera mini índice sem saber quem está do outro lado. Entender isso vem antes do primeiro clique."
+  }
+ ],
+ "legenda": "Você sabia que a sua corretora pode ser a outra ponta do seu trade no mini índice?\n\nIsso se chama RLP. Na terça (22/12), a CVM aumentou o limite dessas operações nos minicontratos de Ibovespa: de 15% para 20% do volume, em caráter experimental.\n\nA regra é clara: o preço precisa ser igual ou melhor que o do livro da bolsa, e o cliente precisa autorizar.\n\nVocê já sabia disso? Conta aqui nos comentários.\n\nFonte: InfoMoney\n\nConteúdo educativo. Não é recomendação de investimento.\n\n#miniindice #daytrade #mercadofinanceiro #b3 #traderschool"
+}
