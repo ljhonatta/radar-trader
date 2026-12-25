@@ -1,13 +1,16 @@
 {
  "coleta": {
-  "ultimaColeta": "2026-12-24T22:48:47-03:00",
-  "novas": 12,
+  "ultimaColeta": "2026-12-25T13:52:12-03:00",
+  "novas": 22,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "12 nova(s): Sem ajuste fiscal, dólar pode chegar a R$ 6,50 e agravar inflação em 2027, diz Sérgio Vale; Wall Street encerra positiva em segunda semana consecutiva de ganhos; Banco do Japão diz que demanda por IA pressiona inflação e pode influenciar altas de juros. Coleta feita sem IA (OpenAI sem crédito).",
-  "falhas": [],
+  "mensagem": "22 nova(s): Cotação do dólar hoje, euro, Ibovespa e ações | meionews.com; Dólar PTAX fecha a R$ 5,6779 na véspera de Natal e Ibovespa encerra a 166.987 pontos; Ações caem no Japão e na China no pregão de Natal. Coleta feita sem IA (OpenAI sem crédito).",
+  "falhas": [
+   "E-Investidor (HTTPError)"
+  ],
   "manual": false,
   "historico": [
+   "2026-12-25T13:52:12-03:00",
    "2026-12-24T22:48:47-03:00",
    "2026-12-24T17:51:53-03:00",
    "2026-12-24T13:51:58-03:00",
@@ -18,8 +21,7 @@
    "2026-12-23T13:53:01-03:00",
    "2026-12-22T22:44:31-03:00",
    "2026-12-22T18:02:59-03:00",
-   "2026-12-22T14:16:07-03:00",
-   "2026-12-21T23:52:05-03:00"
+   "2026-12-22T14:16:07-03:00"
   ],
   "modelo": "gpt-4o-mini",
   "modeloEscrita": "gpt-4.1-mini",
@@ -36,20 +38,20 @@
    {
     "k": "USD",
     "nome": "Dólar comercial",
-    "v": "R$ 5,64",
-    "var": ""
+    "v": "R$ 5,65",
+    "var": "+0,10%"
    },
    {
     "k": "EUR",
     "nome": "Euro",
-    "v": "R$ 6,05",
-    "var": "-0,02%"
+    "v": "R$ 6,04",
+    "var": "-0,05%"
    },
    {
     "k": "BTC",
     "nome": "Bitcoin",
-    "v": "US$ 49,5 mil",
-    "var": "+0,53%"
+    "v": "US$ 49,4 mil",
+    "var": "+0,46%"
    },
    {
     "k": "SPX",
@@ -89,13 +91,13 @@
    }
   ],
   "obs": "Último fechamento",
-  "hora": "qui 22h",
-  "data": "2026-12-24",
-  "atualizadoEm": "2026-12-24T22:48:47-03:00",
+  "hora": "sex 13h",
+  "data": "2026-12-25",
+  "atualizadoEm": "2026-12-25T13:52:12-03:00",
   "ibov": "166.987",
   "ibovVar": "+0,63%",
-  "dolar": "R$ 5,64",
-  "dolarVar": "",
-  "btc": "US$ 49,5 mil"
+  "dolar": "R$ 5,65",
+  "dolarVar": "+0,10%",
+  "btc": "US$ 49,4 mil"
  }
 }
