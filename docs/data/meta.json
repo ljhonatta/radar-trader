@@ -1,13 +1,14 @@
 {
  "coleta": {
-  "ultimaColeta": "2026-12-24T17:51:53-03:00",
-  "novas": 15,
+  "ultimaColeta": "2026-12-24T22:48:47-03:00",
+  "novas": 12,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "15 nova(s): Petróleo cai com redução das tensões EUA-Irã e pregão reduzido por recesso de Natal; Na véspera de Natal, Wall Street sobe com recuperação de ações de IA e chance de rali de final de ano; Das 10 gigantes da B3, só 4 subiram em 2026; Petrobras liderou com 33%. Coleta feita sem IA (OpenAI sem crédito).",
+  "mensagem": "12 nova(s): Sem ajuste fiscal, dólar pode chegar a R$ 6,50 e agravar inflação em 2027, diz Sérgio Vale; Wall Street encerra positiva em segunda semana consecutiva de ganhos; Banco do Japão diz que demanda por IA pressiona inflação e pode influenciar altas de juros. Coleta feita sem IA (OpenAI sem crédito).",
   "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-24T22:48:47-03:00",
    "2026-12-24T17:51:53-03:00",
    "2026-12-24T13:51:58-03:00",
    "2026-12-23T22:54:08-03:00",
@@ -18,8 +19,7 @@
    "2026-12-22T22:44:31-03:00",
    "2026-12-22T18:02:59-03:00",
    "2026-12-22T14:16:07-03:00",
-   "2026-12-21T23:52:05-03:00",
-   "2026-12-21T19:44:45-03:00"
+   "2026-12-21T23:52:05-03:00"
   ],
   "modelo": "gpt-4o-mini",
   "modeloEscrita": "gpt-4.1-mini",
@@ -36,20 +36,20 @@
    {
     "k": "USD",
     "nome": "Dólar comercial",
-    "v": "R$ 5,65",
-    "var": "+0,02%"
+    "v": "R$ 5,64",
+    "var": ""
    },
    {
     "k": "EUR",
     "nome": "Euro",
     "v": "R$ 6,05",
-    "var": "+0,39%"
+    "var": "-0,02%"
    },
    {
     "k": "BTC",
     "nome": "Bitcoin",
-    "v": "US$ 48,4 mil",
-    "var": "+2,91%"
+    "v": "US$ 49,5 mil",
+    "var": "+0,53%"
    },
    {
     "k": "SPX",
@@ -67,13 +67,13 @@
     "k": "BRENT",
     "nome": "Petróleo Brent",
     "v": "US$ 88,22",
-    "var": "-0,26%"
+    "var": "+0,00%"
    },
    {
     "k": "OURO",
     "nome": "Ouro",
     "v": "US$ 3.646,70",
-    "var": "+0,78%"
+    "var": "+0,00%"
    },
    {
     "k": "SELIC",
@@ -89,13 +89,13 @@
    }
   ],
   "obs": "Último fechamento",
-  "hora": "qui 17h",
+  "hora": "qui 22h",
   "data": "2026-12-24",
-  "atualizadoEm": "2026-12-24T17:51:53-03:00",
+  "atualizadoEm": "2026-12-24T22:48:47-03:00",
   "ibov": "166.987",
   "ibovVar": "+0,63%",
-  "dolar": "R$ 5,65",
-  "dolarVar": "+0,02%",
-  "btc": "US$ 48,4 mil"
+  "dolar": "R$ 5,64",
+  "dolarVar": "",
+  "btc": "US$ 49,5 mil"
  }
 }
