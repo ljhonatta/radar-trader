@@ -1,15 +1,14 @@
 {
  "coleta": {
-  "ultimaColeta": "2026-12-25T13:52:12-03:00",
-  "novas": 22,
+  "ultimaColeta": "2026-12-25T17:52:40-03:00",
+  "novas": 18,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "22 nova(s): Cotação do dólar hoje, euro, Ibovespa e ações | meionews.com; Dólar PTAX fecha a R$ 5,6779 na véspera de Natal e Ibovespa encerra a 166.987 pontos; Ações caem no Japão e na China no pregão de Natal. Coleta feita sem IA (OpenAI sem crédito).",
-  "falhas": [
-   "E-Investidor (HTTPError)"
-  ],
+  "mensagem": "18 nova(s): Notícias do Mercado: Dólar recua e Bolsa sobe após anúncio da equipe econômica de Luiz Carlos Trabuco; SpaceNow ao vivo (25/12): Ibovespa, dólar, bolsas e cripto hoje; O Bitcoin pode preservar seu espírito na era de Wall Street?. Coleta feita sem IA (OpenAI sem crédito).",
+  "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-25T17:52:40-03:00",
    "2026-12-25T13:52:12-03:00",
    "2026-12-24T22:48:47-03:00",
    "2026-12-24T17:51:53-03:00",
@@ -20,8 +19,7 @@
    "2026-12-23T15:09:43-03:00",
    "2026-12-23T13:53:01-03:00",
    "2026-12-22T22:44:31-03:00",
-   "2026-12-22T18:02:59-03:00",
-   "2026-12-22T14:16:07-03:00"
+   "2026-12-22T18:02:59-03:00"
   ],
   "modelo": "gpt-4o-mini",
   "modeloEscrita": "gpt-4.1-mini",
@@ -51,7 +49,7 @@
     "k": "BTC",
     "nome": "Bitcoin",
     "v": "US$ 49,4 mil",
-    "var": "+0,46%"
+    "var": "+0,35%"
    },
    {
     "k": "SPX",
@@ -91,9 +89,9 @@
    }
   ],
   "obs": "Último fechamento",
-  "hora": "sex 13h",
+  "hora": "sex 17h",
   "data": "2026-12-25",
-  "atualizadoEm": "2026-12-25T13:52:12-03:00",
+  "atualizadoEm": "2026-12-25T17:52:40-03:00",
   "ibov": "166.987",
   "ibovVar": "+0,63%",
   "dolar": "R$ 5,65",
