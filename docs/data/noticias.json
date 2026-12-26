@@ -1,5 +1,432 @@
 [
  {
+  "titulo": "Ibovespa sobe 1,17% na semana do Natal e encerra sequência de perdas",
+  "resumo": "Ibovespa fechou a última semana de dezembro em alta de 1,17%, aos 166.987 pontos, e o dólar terminou a R$ 5,65. Foco esteve na reforma tributária e no novo time econômico do governo Lula.",
+  "fatos": [
+   "Ibovespa subiu 1,17% na semana do Natal, encerrando em 166.987,43 pontos",
+   "No mês de dezembro, o índice registrou queda de 6,37%",
+   "No ano, o Ibovespa teve alta acumulada de 3,64%",
+   "Dólar à vista terminou a R$ 5,6476, com alta semanal de 1,43%",
+   "STF suspendeu por 60 dias julgamento que adiava reforma tributária",
+   "Ministro da Fazenda Luiz Carlos Trabuco anunciou equipe econômica com Samuel Pessôa e Laura Carvalho",
+   "IPCA-15 subiu 0,67% em dezembro, fechando 2026 com alta de 5,08%",
+   "Índice PCE dos EUA subiu 3,8% em novembro, acima do esperado",
+   "PIB dos EUA cresceu 4,3% no terceiro trimestre, conforme terceira estimativa",
+   "Juros nos EUA estão entre 4% e 4,25% ao ano"
+  ],
+  "explicacao": [
+   "Na semana do Natal, o Ibovespa quebrou sua sequência negativa e fechou com alta de 1,17%, alcançando 166.987,43 pontos, mesmo com baixo volume por conta do feriado. Apesar disso, o índice acumulou queda de 6,37% no mês e alta de 3,64% no ano.",
+   "A movimentação ocorreu em meio à atenção ao cenário fiscal, atrasos na reforma tributária e à formação da equipe econômica de Lula 4. O STF suspendeu o julgamento que adiava a reforma devido a possíveis inconstitucionalidades, enquanto o novo Ministério da Fazenda foi anunciado.",
+   "Os dados no Brasil mostraram inflação em linha com as expectativas, enquanto nos EUA, a inflação PCE continuou persistente, reforçando pressão para aumento nos juros pelo Federal Reserve. Esses fatores influenciam a cautela do mercado local e global.",
+   "Para frente, os investidores esperam medidas concretas para melhorar as contas públicas no Brasil e acompanham a reação do mercado às decisões do STF e às ações do novo governo, além dos dados econômicos internacionais que impactam os juros e câmbio."
+  ],
+  "detalhes": [
+   "Ibovespa: índice principal da bolsa brasileira que refletiu alta na semana com poucos pregões devido ao Natal",
+   "Dólar valorizado em relação ao real, terminando a R$ 5,6476 na última sessão da semana",
+   "STF viu possível inconstitucionalidade no adiamento da reforma tributária sem aprovação do Congresso",
+   "Equipe econômica nomeada pelo ministro Luiz Carlos Trabuco inclui profissionais técnicos com histórico em políticas econômicas",
+   "IPCA-15 é uma prévia da inflação oficial e fechou o ano dentro do esperado pelo mercado",
+   "Inflação PCE dos EUA é principal índice para decisões do Fed sobre juros",
+   "Mercado internacional influenciado por dados de inflação e PIB dos EUA, que permanecem resistentes"
+  ],
+  "declaracoes": [
+   {
+    "quem": "Rafael Dadoorian, head de renda fixa da Convexa Investimentos",
+    "oque": "Perfil técnico da nova equipe deve reduzir prêmios de risco, mas mercado espera medidas para as finanças públicas"
+   },
+   {
+    "quem": "Ministro Flávio Dino, STF",
+    "oque": "Suspendeu julgamento por 'circunstâncias atípicas e inéditas' e possível inconstitucionalidade no adiamento da reforma tributária"
+   },
+   {
+    "quem": "Ministro Dias Toffoli, STF",
+    "oque": "Homologou acordo que adia para março de 2027 o início de novos impostos federais e estaduais"
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "22 de dezembro",
+    "oque": "STF suspendeu julgamento da reforma tributária por 60 dias"
+   },
+   {
+    "quando": "21 de dezembro",
+    "oque": "Acordo foi homologado adiando impostos para 2027"
+   },
+   {
+    "quando": "Última semana de dezembro",
+    "oque": "Ibovespa fechou em alta após sequência de quedas"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Ibovespa",
+    "significado": "Principal índice da bolsa brasileira que reúne ações mais negociadas"
+   },
+   {
+    "termo": "IPCA-15",
+    "significado": "Prévia da inflação oficial brasileira, calculada mensalmente"
+   },
+   {
+    "termo": "Fed",
+    "significado": "Banco Central dos Estados Unidos, responsável pela política monetária"
+   }
+  ],
+  "pergunta": "Como você vê o impacto da reforma tributária no mercado em 2027?",
+  "tamanhoTexto": 12149,
+  "numeros": [
+   {
+    "valor": "1,17%",
+    "rotulo": "alta do Ibovespa na semana do Natal"
+   },
+   {
+    "valor": "166.987,43",
+    "rotulo": "pontos do Ibovespa na última sessão da semana"
+   },
+   {
+    "valor": "6,37%",
+    "rotulo": "queda do Ibovespa no acumulado de dezembro"
+   },
+   {
+    "valor": "3,64%",
+    "rotulo": "alta do Ibovespa no acumulado do ano"
+   },
+   {
+    "valor": "5,6476",
+    "rotulo": "cotação do dólar em reais na última sessão"
+   },
+   {
+    "valor": "0,67%",
+    "rotulo": "IPCA-15 em dezembro"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "1,17% de alta",
+  "porQueImporta": "O movimento do Ibovespa e as decisões do STF sobre a reforma tributária são essenciais para o cenário fiscal do Brasil, impactando o risco país e a confiança dos investidores. Além disso, a formação da equipe econômica sinaliza a direção da política econômica dos próximos anos.",
+  "impactoMercado": "A alta do Ibovespa e as movimentações no cenário fiscal podem influenciar setores sensíveis à tributação e ao desempenho econômico, afetando ativos de renda variável. O dólar e a inflação doméstica, junto aos dados internacionais, também impactam o custo de capital e decisões de investimento.",
+  "entenda": "O Ibovespa é o principal índice da bolsa brasileira, refletindo o desempenho das ações mais negociadas. A reforma tributária refere-se a mudanças no sistema de impostos, que podem afetar empresas e consumidores. O IPCA-15 é a prévia da inflação, e as decisões do Fed nos EUA influenciam a economia global.",
+  "observar": "Nos próximos dias, acompanhe decisões do STF sobre tributação, avanços do novo governo com o Ministério da Fazenda e divulgação de dados econômicos no Brasil e EUA que podem mexer no mercado.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders"
+  ],
+  "angulo": "Esta notícia é oportunidade para entender como dados econômicos e política fiscal afetam o mercado, mostrando o valor de aprender a interpretar notícias para tomar decisões mais conscientes.",
+  "gancho": "*Ibovespa* rompe queda no Natal",
+  "ideias": [
+   "O que fez o Ibovespa virar para alta na semana do Natal?",
+   "Reforma tributária: por que o STF adiou a votação?",
+   "Como o dólar e a inflação impactam seu investimento em 2027"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Bolsa",
+  "icone": "grafico",
+  "fonte": "Seu Dinheiro; Money Times",
+  "impacto": "alto",
+  "ordem": 2,
+  "status": "nova",
+  "coletadoEm": "2026-12-26T16:42:50-03:00",
+  "url": "https://www.seudinheiro.com/2026/bolsa-dolar/ibovespa-quebra-sequencia-negativa-de-dezembro-e-sobe-1-na-semana-do-natal-vamos-vamo3-e-assai-asai3-sao-destaques-ffgo/",
+  "publicadoEm": "2026-12-26T09:48:34-03:00",
+  "data": "2026-12-26",
+  "id": "2026-12-26-05"
+ },
+ {
+  "titulo": "Morgan Stanley vê potencial no real em 2027, mas alerta para riscos fiscais",
+  "resumo": "O real se desvalorizou na segunda metade de 2026 devido à piora do risco fiscal. Ioana Zamfir, do Morgan Stanley, recomenda cautela com dólar acima de R$ 6.",
+  "fatos": [
+   "A desvalorização do real ocorreu na segunda metade de 2026.",
+   "Motivo principal foi a piora na percepção de risco fiscal do Brasil.",
+   "Real ficou mais barato frente ao dólar no período citado.",
+   "Ioana Zamfir é diretora de estratégia macro para América Latina no Morgan Stanley.",
+   "Ela reconhece boas condições para apostar na moeda brasileira.",
+   "Alerta sobre possibilidade de dólar passar de R$ 6 devido a riscos fiscais."
+  ],
+  "explicacao": [
+   "No segundo semestre de 2026, o real brasileiro sofreu desvalorização frente ao dólar, motivada por piora na percepção do risco fiscal do país, o que tornou a moeda nacional mais barata.",
+   "A diretora de estratégia macro para América Latina no Morgan Stanley, Ioana Zamfir, destaca que apesar disso, há boas oportunidades para apostar no real, mas alerta que os problemas fiscais podem pressionar o dólar a superar R$ 6 novamente.",
+   "Essa situação indica que, embora o mercado veja potencial de valorização do real, a instabilidade fiscal brasileira gera incertezas e volatilidade no câmbio que precisam ser monitoradas.",
+   "Para o futuro, investidores e operadores devem acompanhar como as políticas fiscais se desenvolvem, pois elas impactam diretamente a cotação do dólar e a confiança na moeda local."
+  ],
+  "detalhes": [
+   "O Morgan Stanley analisa o cenário cambial brasileiro para o ano de 2027.",
+   "A depreciação da moeda é reflexo direto da percepção do mercado sobre o risco fiscal.",
+   "Risco fiscal envolve preocupação com desequilíbrio financeiro do governo.",
+   "Desvalorização do real impacta importações, inflação e investimentos estrangeiros.",
+   "A cotação acima de R$ 6 para o dólar simboliza aumento da volatilidade.",
+   "Investidores estrangeiros ficam atentos às decisões e resultados fiscais do Brasil.",
+   "O diagnóstico da diretora é baseado no contexto recente do mercado financeiro nacional."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Ioana Zamfir, diretora de estratégia macro para América Latina do",
+    "oque": "Vê com bons olhos as apostas no real, mas alerta para riscos fiscais que podem levar dólar acima de R$ 6."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "Segunda metade de 2026",
+    "oque": "Ocorrida desvalorização do real devido ao risco fiscal"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Risco Fiscal",
+    "significado": "Perigo de desequilíbrio nas contas públicas que afeta confiança do mercado"
+   },
+   {
+    "termo": "Depreciação Cambial",
+    "significado": "Quando a moeda perde valor frente a outra, encarecendo importações"
+   }
+  ],
+  "pergunta": "Você acha que o real vai se valorizar ou o dólar vai seguir acima de R$ 6 em 2027?",
+  "tamanhoTexto": 1594,
+  "numeros": [
+   {
+    "valor": "6",
+    "rotulo": "patamar do dólar em reais que pode ser ultrapassado"
+   },
+   {
+    "valor": "41",
+    "rotulo": "pastas do governo – contexto geral da reportagem"
+   },
+   {
+    "valor": "6 a 11",
+    "rotulo": "estimativa de mulheres em pastas – contexto geral"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "R$ 6 -",
+  "porQueImporta": "A percepção sobre risco fiscal e o comportamento do real influenciam diretamente a confiança dos investidores e a estabilidade econômica. Para quem opera ou investe em dólar ou ativos brasileiros, entender essa relação é fundamental para avaliar riscos e oportunidades em 2027.",
+  "impactoMercado": "Riscos fiscais elevados podem aumentar a volatilidade do dólar e afetar setores sensíveis à importação e crédito. A desvalorização da moeda pode mexer com ações, fundos e operações cambiais, exigindo atenção redobrada no controle de risco.",
+  "entenda": "O câmbio indica a relação entre duas moedas, aqui o real e o dólar. Depreciação é quando o real perde valor, ficando mais caro comprar dólares, geralmente causada por incertezas fiscais e econômicas que provocam desconfiança dos investidores.",
+  "observar": "Fique de olho nas decisões fiscais e nos indicadores econômicos em 2027 para avaliar a estabilidade do real e a oscilação do dólar frente ao real.",
+  "publico": [
+   "Investidores",
+   "Day traders",
+   "Iniciantes"
+  ],
+  "angulo": "Explicamos como a saúde fiscal brasileira influencia o câmbio e por que isso é essencial para entender o mercado financeiro, conectando a teoria à prática para quem quer dominar investimentos em moedas e ativos brasileiros.",
+  "gancho": "*Real* vs *Dólar*: Risco Fiscal",
+  "ideias": [
+   "Por que o real caiu frente ao dólar em 2026?",
+   "Como o risco fiscal afeta o câmbio brasileiro?",
+   "Morgan Stanley analisa cenário cambial para 2027"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Câmbio",
+  "icone": "moeda",
+  "fonte": "Valor Econômico",
+  "impacto": "medio",
+  "ordem": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-26T16:42:50-03:00",
+  "url": "https://valor.globo.com/financas/noticia/2026/12/26/morgan-stanley-aposta-no-real-em-2027-mas-alerta-para-fragilidade-fiscal.ghtml",
+  "publicadoEm": "2026-12-26T10:03:01-03:00",
+  "data": "2026-12-26",
+  "id": "2026-12-26-06"
+ },
+ {
+  "titulo": "Plataforma da Petrobras em Búzios alcança 180 mil barris por dia",
+  "resumo": "A plataforma P-79 atingiu sua capacidade máxima de 180 mil barris diários no campo de Búzios, no pré-sal da Bacia de Santos, com produção iniciada há pouco mais de sete meses.",
+  "fatos": [
+   "A plataforma P-79 atingiu 180 mil barris por dia em 23/12/2026.",
+   "Produção começou pouco mais de sete meses antes da data.",
+   "Capacidade foi alcançada dois meses antes do cronograma previsto.",
+   "Quatro poços produtores entram em operação para alcançar a marca.",
+   "P-79 tem o segundo menor tempo para atingir capacidade máxima entre plataformas da Petrobras.",
+   "O campo de Búzios fica na Bacia de Santos, a 180 km da costa do RJ.",
+   "Campo está em águas ultraprofundas, mais de 2 mil metros de profundidade.",
+   "P-80 entrou no campo em dezembro de 2026 e P-82 está a caminho para produção em 2027.",
+   "Consórcio de Búzios é formado por Petrobras, CNOOC, CNODC e PPSA.",
+   "Estão previstos 12 FPSOs ao total no campo de Búzios."
+  ],
+  "explicacao": [
+   "A Petrobras anunciou que a plataforma P-79, também chamada Búzios 8, alcançou a marca de 180 mil barris de petróleo por dia em 23 de dezembro de 2026, atingindo sua capacidade nominal.",
+   "Esse resultado foi atingido pouco mais de sete meses após o início das operações, antecipando em mais de dois meses o cronograma previsto no Plano de Negócios 2027-2031, graças à entrada em operação do quarto poço produtor.",
+   "A antecipação é fruto da integração das equipes, do planejamento rigoroso e da capacidade técnica da Petrobras, que busca maximizar a produção e o retorno dos investimentos de forma segura e eficiente.",
+   "Além disso, a diretora de Exploração e Produção informou que a P-79 pode ultrapassar a capacidade atual, pois análises internas estão em andamento para ampliar sua produção, alinhadas com a estratégia da empresa para o campo de Búzios."
+  ],
+  "detalhes": [
+   "P-79 é a oitava plataforma instalada no campo de Búzios.",
+   "A marca foi alcançada com o início do quarto poço produtor.",
+   "P-76 detém o recorde da plataforma que mais rápido atingiu capacidade máxima.",
+   "Campo de Búzios é o maior do Brasil em reservas e produção.",
+   "FPSO significa unidade flutuante que produz, armazena e transfere petróleo.",
+   "Plano de Negócios da Petrobras para 2027-2031 previa cronograma mais lento.",
+   "Análises para aumento da capacidade da P-79 ainda estão em curso internamente."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Renata Baruzzi, diretora de Engenharia, Tecnologia e Inovação da Petrobras",
+    "oque": "Antecipar a produção gera valor para a empresa e sociedade, consolidando aprendizados para desafios maiores."
+   },
+   {
+    "quem": "Sylvia Anjos, diretora de Exploração e Produção da Petrobras",
+    "oque": "P-79 poderá superar atual limite com análises internas para ampliar capacidade produtiva."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "23/12/2026",
+    "oque": "P-79 atinge 180 mil barris por dia, capacidade máxima nominal."
+   },
+   {
+    "quando": "Dezembro 2026",
+    "oque": "P-80 (Búzios 9) chega ao campo de Búzios."
+   },
+   {
+    "quando": "2027 (previsto)",
+    "oque": "P-80 e P-82 iniciam produção no campo de Búzios."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "FPSO",
+    "significado": "Unidade flutuante para produzir, armazenar e transferir petróleo no mar."
+   },
+   {
+    "termo": "Pré-sal",
+    "significado": "Camada de petróleo localizada abaixo de sal marinho em águas profundas."
+   },
+   {
+    "termo": "Plano de Negócios",
+    "significado": "Estratégia definida para investimentos e operações futuras da empresa."
+   }
+  ],
+  "pergunta": "Você sabia da importância das FPSOs no pré-sal para o mercado de petróleo?",
+  "tamanhoTexto": 5100,
+  "numeros": [
+   {
+    "valor": "180.000",
+    "rotulo": "barris diários produzidos pela P-79"
+   },
+   {
+    "valor": "7",
+    "rotulo": "meses desde início da produção até atingir o pico"
+   },
+   {
+    "valor": "2",
+    "rotulo": "meses antes do previsto no planejamento"
+   },
+   {
+    "valor": "4",
+    "rotulo": "número de poços produtores ativos na P-79"
+   },
+   {
+    "valor": "180",
+    "rotulo": "quilômetros da costa do Rio até o campo de Búzios"
+   },
+   {
+    "valor": "2.000",
+    "rotulo": "metros de profundidade aproximada da Bacia de Santos"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "180 mil barris/dia",
+  "porQueImporta": "Esta produção máxima da P-79 indica eficiência e antecipação operacional da Petrobras, o que resulta em melhor retorno dos investimentos e maior oferta de petróleo no mercado nacional. Investidores acompanham porque impacta a geração de fluxo de caixa da empresa.",
+  "impactoMercado": "O avanço operacional na plataforma ajuda a consolidar o potencial produtivo do pré-sal, influenciando setores ligados a energia e petróleo. Pode pressionar decisões futuras sobre oferta e investimentos na cadeia de produção e refinarias brasileiras.",
+  "entenda": "A produção em FPSOs é uma forma flutuante de extrair e armazenar petróleo em águas profundas. Atingir a capacidade máxima indica que o equipamento está operando no limite projetado, resultado do desenvolvimento e planejamento tecnológico da empresa.",
+  "observar": "Fique atento aos próximos resultados das análises para ampliação da P-79 e lançamentos de produção das plataformas P-80 e P-82, previstos para 2027, que podem alterar a capacidade produtiva do campo.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Empresários"
+  ],
+  "angulo": "Esta notícia mostra como a Petrobras consegue antecipar metas de produção, inspirando interesse em entender operações no pré-sal, estratégias de produção e impactos nos resultados financeiros da empresa.",
+  "gancho": "*Búzios 8* bate recorde de produção",
+  "ideias": [
+   "Como a P-79 alcançou a capacidade máxima em tempo recorde?",
+   "Entenda o que é um FPSO e sua importância no pré-sal",
+   "Conheça o campo de Búzios, o maior do Brasil em petróleo"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "categoria": "Empresas",
+  "icone": "foguete",
+  "fonte": "Times Brasil",
+  "impacto": "medio",
+  "ordem": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-26T16:42:50-03:00",
+  "url": "https://timesbrasil.com.br/brasil/economia-brasileira/petrobras-plataforma-buzios-180-mil-barris-por-dia/",
+  "publicadoEm": "2026-12-26T15:30:00-03:00",
+  "data": "2026-12-26",
+  "id": "2026-12-26-07"
+ },
+ {
+  "tipo": "sinal",
+  "slug": "what-price-will-bitcoin-hit-in-december-2026",
+  "titulo": "Mercado de previsões vê 86.5% de chance de Bitcoin atingir $50,000 em dezembro de 2026",
+  "resumo": "Os investidores demonstram forte confiança no aumento do preço do Bitcoin até o final de 2026.",
+  "probs": [
+   {
+    "opcao": "↑ 50,000",
+    "prob": 86.5
+   },
+   {
+    "opcao": "↓ 47,500",
+    "prob": 57.5
+   },
+   {
+    "opcao": "↑ 52,500",
+    "prob": 38.5
+   },
+   {
+    "opcao": "↓ 45,000",
+    "prob": 20.5
+   }
+  ],
+  "prazo": "2027-01-01",
+  "volume24h": "US$ 378 mil",
+  "fatos": [
+   "↑ 50,000: 86,5%",
+   "↓ 47,500: 57,5%",
+   "↑ 52,500: 38,5%",
+   "↓ 45,000: 20,5%"
+  ],
+  "numeros": [
+   {
+    "valor": "86,5%",
+    "rotulo": "↑ 50,000"
+   },
+   {
+    "valor": "57,5%",
+    "rotulo": "↓ 47,500"
+   },
+   {
+    "valor": "38,5%",
+    "rotulo": "↑ 52,500"
+   },
+   {
+    "valor": "20,5%",
+    "rotulo": "↓ 45,000"
+   }
+  ],
+  "destaque": "86,5%",
+  "gancho": "*ocorrência positiva* no Bitcoin",
+  "entenda": "O preço do Bitcoin é volátil e influenciado por diversas condições de mercado, incluindo a adoção e regulação.",
+  "categoria": "Previsões",
+  "icone": "alvo",
+  "impacto": "medio",
+  "ordem": 50,
+  "fonte": "Polymarket (mercado de previsões)",
+  "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-in-december-2026",
+  "publicadoEm": "2026-12-26T16:42:50-03:00",
+  "horaEstimada": true,
+  "coletadoEm": "2026-12-26T16:42:50-03:00",
+  "data": "2026-12-26",
+  "status": "nova",
+  "id": "2026-12-26-p5"
+ },
+ {
   "titulo": "Investidores estrangeiros retiram US$ 666 mi da Bolsa em semana até 18/12",
   "resumo": "Na semana encerrada em 18 de dezembro, investidores estrangeiros saíram da Bolsa brasileira com US$ 666 milhões em retiradas líquidas, liderando vendas entre emergentes fora da Ásia, aponta Goldman Sachs.",
   "fatos": [
