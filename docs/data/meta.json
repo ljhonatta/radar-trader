@@ -1,13 +1,14 @@
 {
  "coleta": {
-  "ultimaColeta": "2026-12-25T17:52:40-03:00",
-  "novas": 18,
+  "ultimaColeta": "2026-12-25T22:45:21-03:00",
+  "novas": 10,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "18 nova(s): Notícias do Mercado: Dólar recua e Bolsa sobe após anúncio da equipe econômica de Luiz Carlos Trabuco; SpaceNow ao vivo (25/12): Ibovespa, dólar, bolsas e cripto hoje; O Bitcoin pode preservar seu espírito na era de Wall Street?. Coleta feita sem IA (OpenAI sem crédito).",
+  "mensagem": "10 nova(s): Ouro deve se recuperar em 2027 após liquidação brutal no fim de 2026, dizem bancos de Wall Street; B3: reforma tributária no STF e ação contra Lula no TSE entram no radar do mercado; O ouro fica estável, com o risco de alta dos juros pelo Fed e a alta dos rendimentos dos EUA em foco. Coleta feita sem IA (OpenAI sem crédito).",
   "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-25T22:45:21-03:00",
    "2026-12-25T17:52:40-03:00",
    "2026-12-25T13:52:12-03:00",
    "2026-12-24T22:48:47-03:00",
@@ -18,8 +19,7 @@
    "2026-12-23T15:12:38-03:00",
    "2026-12-23T15:09:43-03:00",
    "2026-12-23T13:53:01-03:00",
-   "2026-12-22T22:44:31-03:00",
-   "2026-12-22T18:02:59-03:00"
+   "2026-12-22T22:44:31-03:00"
   ],
   "modelo": "gpt-4o-mini",
   "modeloEscrita": "gpt-4.1-mini",
@@ -36,20 +36,20 @@
    {
     "k": "USD",
     "nome": "Dólar comercial",
-    "v": "R$ 5,65",
-    "var": "+0,10%"
+    "v": "R$ 5,64",
+    "var": "+0,03%"
    },
    {
     "k": "EUR",
     "nome": "Euro",
     "v": "R$ 6,04",
-    "var": "-0,05%"
+    "var": "-0,02%"
    },
    {
     "k": "BTC",
     "nome": "Bitcoin",
-    "v": "US$ 49,4 mil",
-    "var": "+0,35%"
+    "v": "US$ 50,0 mil",
+    "var": "+0,21%"
    },
    {
     "k": "SPX",
@@ -89,13 +89,13 @@
    }
   ],
   "obs": "Último fechamento",
-  "hora": "sex 17h",
+  "hora": "sex 22h",
   "data": "2026-12-25",
-  "atualizadoEm": "2026-12-25T17:52:40-03:00",
+  "atualizadoEm": "2026-12-25T22:45:21-03:00",
   "ibov": "166.987",
   "ibovVar": "+0,63%",
-  "dolar": "R$ 5,65",
-  "dolarVar": "+0,10%",
-  "btc": "US$ 49,4 mil"
+  "dolar": "R$ 5,64",
+  "dolarVar": "+0,03%",
+  "btc": "US$ 50,0 mil"
  }
 }
