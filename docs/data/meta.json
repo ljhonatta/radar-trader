@@ -1,13 +1,14 @@
 {
  "coleta": {
-  "ultimaColeta": "2026-12-25T22:45:21-03:00",
-  "novas": 10,
-  "atualizadas": 0,
+  "ultimaColeta": "2026-12-26T12:55:10-03:00",
+  "novas": 8,
+  "atualizadas": 1,
   "status": "ok",
-  "mensagem": "10 nova(s): Ouro deve se recuperar em 2027 após liquidação brutal no fim de 2026, dizem bancos de Wall Street; B3: reforma tributária no STF e ação contra Lula no TSE entram no radar do mercado; O ouro fica estável, com o risco de alta dos juros pelo Fed e a alta dos rendimentos dos EUA em foco. Coleta feita sem IA (OpenAI sem crédito).",
+  "mensagem": "8 nova(s) e 1 atualizada(s): Saída de estrangeiros na Bolsa; Renda fixa: investimento para renda mensal; Petrobras volta à energia eólica.",
   "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-26T12:55:10-03:00",
    "2026-12-25T22:45:21-03:00",
    "2026-12-25T17:52:40-03:00",
    "2026-12-25T13:52:12-03:00",
@@ -18,12 +19,11 @@
    "2026-12-23T17:53:46-03:00",
    "2026-12-23T15:12:38-03:00",
    "2026-12-23T15:09:43-03:00",
-   "2026-12-23T13:53:01-03:00",
-   "2026-12-22T22:44:31-03:00"
+   "2026-12-23T13:53:01-03:00"
   ],
   "modelo": "gpt-4o-mini",
   "modeloEscrita": "gpt-4.1-mini",
-  "textosCompletos": 0
+  "textosCompletos": 7
  },
  "placar": {
   "itens": [
@@ -48,8 +48,8 @@
    {
     "k": "BTC",
     "nome": "Bitcoin",
-    "v": "US$ 50,0 mil",
-    "var": "+0,21%"
+    "v": "US$ 49,3 mil",
+    "var": "-1,08%"
    },
    {
     "k": "SPX",
@@ -89,13 +89,13 @@
    }
   ],
   "obs": "Último fechamento",
-  "hora": "sex 22h",
-  "data": "2026-12-25",
-  "atualizadoEm": "2026-12-25T22:45:21-03:00",
+  "hora": "sáb 12h",
+  "data": "2026-12-26",
+  "atualizadoEm": "2026-12-26T12:55:10-03:00",
   "ibov": "166.987",
   "ibovVar": "+0,63%",
   "dolar": "R$ 5,64",
   "dolarVar": "+0,03%",
-  "btc": "US$ 50,0 mil"
+  "btc": "US$ 49,3 mil"
  }
 }
