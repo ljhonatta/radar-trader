@@ -1,0 +1,438 @@
+{
+ "noticiaId": "2026-12-26-01",
+ "titulo": "Investidores estrangeiros retiram US$ 666 mi da Bolsa em semana até 18/12",
+ "perfil": "@traderjhonatta",
+ "voz": "JBFqnCBsd6RMkjVDRZzb",
+ "modelo": "eleven_v4",
+ "criadoEm": "2026-12-26T13:39:24-03:00",
+ "cenas": [
+  {
+   "cap": "A NOTÍCIA",
+   "narracao": "Você sabia que investidores estrangeiros tiraram seiscentos e sessenta e seis milhões de dólares da Bolsa brasileira só na semana até dezoito de dezembro?",
+   "visual": {
+    "tipo": "cena",
+    "topico": "SAÍDA DE INVESTIDORES",
+    "continua": false,
+    "atores": [
+     {
+      "tipo": "numero",
+      "valor": "666",
+      "rotulo": "milhões de dólares",
+      "gatilho": "seiscentos e sessenta e seis milhões"
+     },
+     {
+      "tipo": "objeto",
+      "objeto": "seta-baixo",
+      "rotulo": "retirada estrangeira",
+      "direcao": "cai",
+      "gatilho": "tiraram"
+     },
+     {
+      "tipo": "etiqueta",
+      "texto": "mercados emergentes",
+      "gatilho": "Bolsa brasileira"
+     }
+    ]
+   },
+   "audio": "cena-01.mp3",
+   "dur": 9.43,
+   "tw": [
+    0.08,
+    0.36,
+    0.8,
+    1.04,
+    1.6,
+    2.32,
+    2.8,
+    3.48,
+    3.6,
+    4.0,
+    4.12,
+    4.4,
+    4.96,
+    5.16,
+    5.6,
+    5.76,
+    6.12,
+    6.8,
+    7.04,
+    7.2,
+    7.6,
+    7.84,
+    8.32,
+    8.48
+   ]
+  },
+  {
+   "cap": "O QUE ACONTECEU",
+   "narracao": "E sabe o que aconteceu depois? O Brasil liderou as vendas entre os emergentes fora da Ásia, segundo o Goldman Sachs.",
+   "visual": {
+    "tipo": "cena",
+    "topico": "LIDERANÇA EM VENDAS",
+    "continua": false,
+    "atores": [
+     {
+      "tipo": "etiqueta",
+      "texto": "Golman Sachs",
+      "gatilho": "segundo"
+     },
+     {
+      "tipo": "objeto",
+      "objeto": "balanca",
+      "rotulo": "Brasil vs. outros",
+      "direcao": "sobe",
+      "gatilho": "liderou"
+     }
+    ]
+   },
+   "audio": "cena-02.mp3",
+   "dur": 7.35,
+   "tw": [
+    0.128,
+    0.2,
+    0.44,
+    0.507,
+    0.56,
+    1.12,
+    2.0,
+    2.08,
+    2.56,
+    2.96,
+    3.16,
+    3.52,
+    3.76,
+    3.92,
+    4.56,
+    4.88,
+    5.12,
+    5.6,
+    5.947,
+    6.0,
+    6.4
+   ]
+  },
+  {
+   "cap": "OS NÚMEROS",
+   "narracao": "Mas calma! No acumulado do ano, estrangeiros trouxeram dois bilhões e trezentos milhões de dólares para cá.",
+   "visual": {
+    "tipo": "cena",
+    "topico": "FLUXO ACUMULADO",
+    "continua": false,
+    "atores": [
+     {
+      "tipo": "numero",
+      "valor": "2300",
+      "rotulo": "milhões de dólares",
+      "gatilho": "dois bilhões e trezentos milhões"
+     },
+     {
+      "tipo": "objeto",
+      "objeto": "seta-cima",
+      "rotulo": "entrada líquida",
+      "direcao": "sobe",
+      "gatilho": "trouxeram"
+     }
+    ]
+   },
+   "audio": "cena-03.mp3",
+   "dur": 7.67,
+   "tw": [
+    0.08,
+    0.4,
+    1.28,
+    1.44,
+    2.08,
+    2.24,
+    2.68,
+    3.4,
+    4.0,
+    4.32,
+    4.933,
+    5.04,
+    5.68,
+    6.16,
+    6.32,
+    6.8,
+    7.08
+   ]
+  },
+  {
+   "cap": "OS NÚMEROS",
+   "narracao": "E não parou aí… Os investidores locais injetaram seiscentos e sessenta e nove milhões na mesma semana!",
+   "visual": {
+    "tipo": "cena",
+    "topico": "INVESTIDORES LOCAIS",
+    "continua": true,
+    "atores": [
+     {
+      "tipo": "numero",
+      "valor": "669",
+      "rotulo": "milhões de dólares",
+      "gatilho": "seiscentos e sessenta e nove milhões"
+     },
+     {
+      "tipo": "objeto",
+      "objeto": "seta-cima",
+      "rotulo": "aportes locais",
+      "direcao": "sobe",
+      "gatilho": "injetaram"
+     }
+    ]
+   },
+   "audio": "cena-04.mp3",
+   "dur": 6.95,
+   "tw": [
+    0.067,
+    0.16,
+    0.4,
+    0.72,
+    1.387,
+    1.52,
+    2.16,
+    2.64,
+    3.24,
+    3.92,
+    4.0,
+    4.44,
+    4.52,
+    4.88,
+    5.44,
+    5.72,
+    6.0
+   ]
+  },
+  {
+   "cap": "POR QUE IMPORTA",
+   "narracao": "Por que isso importa? Saídas estrangeiras mostram cautela global nos emergentes. Isso mexe na liquidez e na volatilidade do mercado.",
+   "visual": {
+    "tipo": "cena",
+    "topico": "IMPACTO GLOBAL",
+    "continua": false,
+    "atores": [
+     {
+      "tipo": "objeto",
+      "objeto": "relógio",
+      "rotulo": "tempo e riscos",
+      "direcao": "cai",
+      "gatilho": "cautela"
+     },
+     {
+      "tipo": "objeto",
+      "objeto": "barras",
+      "rotulo": "volatilidade",
+      "direcao": "sobe",
+      "gatilho": "volatilidade"
+     }
+    ]
+   },
+   "audio": "cena-05.mp3",
+   "dur": 9.51,
+   "tw": [
+    0.08,
+    0.28,
+    0.4,
+    0.64,
+    1.8,
+    2.24,
+    3.12,
+    3.56,
+    4.24,
+    4.56,
+    4.72,
+    5.84,
+    6.12,
+    6.48,
+    6.68,
+    7.307,
+    7.36,
+    7.6,
+    8.36,
+    8.48
+   ]
+  },
+  {
+   "cap": "O QUE MUDA",
+   "narracao": "Para quem investe, isso significa que dias de vendas externas podem pressionar os preços, enquanto locais tentam segurar o mercado.",
+   "visual": {
+    "tipo": "cena",
+    "topico": "DINÂMICA DO MERCADO",
+    "continua": false,
+    "atores": [
+     {
+      "tipo": "objeto",
+      "objeto": "grupo",
+      "rotulo": "investidores locais",
+      "direcao": "sobe",
+      "gatilho": "locais"
+     },
+     {
+      "tipo": "objeto",
+      "objeto": "seta-baixo",
+      "rotulo": "vendas externas",
+      "direcao": "cai",
+      "gatilho": "vendas externas"
+     }
+    ]
+   },
+   "audio": "cena-06.mp3",
+   "dur": 9.19,
+   "tw": [
+    0.192,
+    0.32,
+    0.76,
+    1.44,
+    1.8,
+    2.4,
+    2.6,
+    2.92,
+    3.04,
+    3.44,
+    4.24,
+    4.76,
+    5.2,
+    5.36,
+    6.08,
+    6.52,
+    7.12,
+    7.52,
+    7.96,
+    8.16
+   ]
+  },
+  {
+   "cap": "ENTENDA",
+   "narracao": "Vamos lembrar: entrada líquida é quando compra-se mais que vende. Saída é o contrário. O Ibovespa é o termômetro da Bolsa brasileira.",
+   "visual": {
+    "tipo": "cena",
+    "topico": "CONCEITOS BÁSICOS",
+    "continua": false,
+    "atores": [
+     {
+      "tipo": "etiqueta",
+      "texto": "entrada líquida",
+      "gatilho": "entrada líquida"
+     },
+     {
+      "tipo": "etiqueta",
+      "texto": "saída líquida",
+      "gatilho": "saída"
+     },
+     {
+      "tipo": "objeto",
+      "objeto": "monitor",
+      "rotulo": "Ibovespa",
+      "direcao": "sobe",
+      "gatilho": "Ibovespa"
+     }
+    ]
+   },
+   "audio": "cena-07.mp3",
+   "dur": 9.51,
+   "tw": [
+    0.08,
+    0.4,
+    1.36,
+    1.68,
+    2.2,
+    2.28,
+    2.68,
+    3.28,
+    3.52,
+    3.68,
+    4.48,
+    5.04,
+    5.16,
+    5.36,
+    6.12,
+    6.24,
+    7.0,
+    7.12,
+    7.36,
+    7.92,
+    8.08,
+    8.4
+   ]
+  },
+  {
+   "cap": "O QUE OBSERVAR",
+   "narracao": "Fique de olho nos próximos dados econômicos do Brasil e dos EUA. A reação do mercado às medidas fiscais de 2027 será chave.",
+   "visual": {
+    "tipo": "cena",
+    "topico": "PRÓXIMOS PASSOS",
+    "continua": false,
+    "atores": [
+     {
+      "tipo": "objeto",
+      "objeto": "calendario",
+      "rotulo": "dados econômicos",
+      "direcao": "sobe",
+      "gatilho": "próximos dados"
+     },
+     {
+      "tipo": "objeto",
+      "objeto": "megafone",
+      "rotulo": "medidas fiscais",
+      "direcao": "sobe",
+      "gatilho": "medidas fiscais"
+     }
+    ]
+   },
+   "audio": "cena-08.mp3",
+   "dur": 9.35,
+   "tw": [
+    0.08,
+    0.4,
+    0.56,
+    0.84,
+    1.04,
+    1.52,
+    1.84,
+    2.52,
+    2.64,
+    3.2,
+    3.28,
+    3.52,
+    4.32,
+    4.4,
+    4.92,
+    5.12,
+    5.48,
+    5.68,
+    6.08,
+    6.64,
+    6.76,
+    8.12,
+    8.4
+   ]
+  },
+  {
+   "cap": "FECHAMENTO",
+   "narracao": "Quer ficar por dentro do mercado todo dia? Segue o perfil e não perde nenhuma novidade!",
+   "visual": {
+    "tipo": "fim",
+    "texto": "Seguir"
+   },
+   "audio": "cena-09.mp3",
+   "dur": 5.67,
+   "tw": [
+    0.067,
+    0.24,
+    0.56,
+    0.8,
+    1.04,
+    1.24,
+    1.68,
+    2.0,
+    2.72,
+    3.0,
+    3.28,
+    3.56,
+    3.68,
+    3.92,
+    4.28,
+    4.72
+   ]
+  }
+ ],
+ "legenda": "Investidores estrangeiros retiraram seiscentos e sessenta e seis milhões de dólares da Bolsa brasileira em uma semana agitada, segundo o Goldman Sachs. Apesar disso, o acumulado do ano ainda é positivo, com duas bilhões e trezentos milhões de dólares entrando no mercado.\n\nEsses movimentos mostram a cautela global com emergentes, afetando a liquidez e a volatilidade. Acompanhe os próximos dados econômicos do Brasil e dos EUA para entender como o mercado vai reagir ao cenário que se desenha em 2027.\nFonte: Money Times; Seu Dinheiro\n\n#mercadofinanceiro #investimento #BolsaDeValores #Ibovespa #economia"
+}
