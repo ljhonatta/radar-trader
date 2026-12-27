@@ -1,13 +1,23 @@
 {
  "coleta": {
-  "ultimaColeta": "2026-12-26T16:42:50-03:00",
-  "novas": 4,
+  "ultimaColeta": "2026-12-26T22:01:19-03:00",
+  "novas": 8,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "4 nova(s): Ibovespa rompe queda no Natal; Real vs Dólar: Risco Fiscal; Búzios 8 bate recorde de produção.",
-  "falhas": [],
+  "mensagem": "8 nova(s): BRB assume R$ 22 bilhões; Ouro em queda e alta do Fed; Seguros em nova fase 2027.",
+  "falhas": [
+   "Google Notícias 'mini dólar hoje' (HTTPError)",
+   "Google Notícias 'Ibovespa hoje' (HTTPError)",
+   "Google Notícias 'dólar hoje fechamento' (HTTPError)",
+   "Google Notícias 'IPCA IBGE' (HTTPError)",
+   "Google Notícias 'Wall Street hoje' (HTTPError)",
+   "Google Notícias 'minério de ferro' (HTTPError)",
+   "Google Notícias 'Vale ações' (HTTPError)",
+   "Google Notícias 'CVM day trade' (HTTPError)"
+  ],
   "manual": false,
   "historico": [
+   "2026-12-26T22:01:19-03:00",
    "2026-12-26T16:42:50-03:00",
    "2026-12-26T12:55:10-03:00",
    "2026-12-25T22:45:21-03:00",
@@ -18,12 +28,11 @@
    "2026-12-24T13:51:58-03:00",
    "2026-12-23T22:54:08-03:00",
    "2026-12-23T17:53:46-03:00",
-   "2026-12-23T15:12:38-03:00",
-   "2026-12-23T15:09:43-03:00"
+   "2026-12-23T15:12:38-03:00"
   ],
   "modelo": "gpt-4o-mini",
   "modeloEscrita": "gpt-4.1-mini",
-  "textosCompletos": 5
+  "textosCompletos": 8
  },
  "placar": {
   "itens": [
@@ -48,8 +57,8 @@
    {
     "k": "BTC",
     "nome": "Bitcoin",
-    "v": "US$ 49,4 mil",
-    "var": "-0,89%"
+    "v": "US$ 49,2 mil",
+    "var": "-0,24%"
    },
    {
     "k": "SPX",
@@ -66,8 +75,8 @@
    {
     "k": "BRENT",
     "nome": "Petróleo Brent",
-    "v": "US$ 88,22",
-    "var": "+0,00%"
+    "v": "US$ 87,94",
+    "var": "-0,32%"
    },
    {
     "k": "OURO",
@@ -89,13 +98,13 @@
    }
   ],
   "obs": "Último fechamento",
-  "hora": "sáb 16h",
+  "hora": "sáb 22h",
   "data": "2026-12-26",
-  "atualizadoEm": "2026-12-26T16:42:50-03:00",
+  "atualizadoEm": "2026-12-26T22:01:19-03:00",
   "ibov": "166.987",
   "ibovVar": "+0,63%",
   "dolar": "R$ 5,64",
   "dolarVar": "+0,03%",
-  "btc": "US$ 49,4 mil"
+  "btc": "US$ 49,2 mil"
  }
 }
