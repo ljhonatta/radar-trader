@@ -1,0 +1,410 @@
+{
+ "noticiaId": "2026-12-26-05",
+ "titulo": "Ibovespa sobe 1,17% na semana do Natal e encerra sequência de perdas",
+ "perfil": "@traderjhonatta",
+ "voz": "JBFqnCBsd6RMkjVDRZzb",
+ "modelo": "eleven_v4",
+ "criadoEm": "2026-12-27T14:06:36-03:00",
+ "cenas": [
+  {
+   "cap": "A NOTÍCIA",
+   "narracao": "O Ibovespa tinha uma sequência de perdas, e aí, na semana do Natal, a bolsa deu a volta por cima!",
+   "visual": {
+    "tipo": "cena",
+    "topico": "IBOVESPA SUBIU NA SEMANA",
+    "continua": false,
+    "atores": [
+     {
+      "tipo": "etiqueta",
+      "texto": "Ibovespa",
+      "gatilho": "Ibovespa"
+     },
+     {
+      "tipo": "seta-cima",
+      "rotulo": "Alta",
+      "direcao": "sobe",
+      "gatilho": "subiu"
+     },
+     {
+      "tipo": "numero",
+      "valor": "1,17%",
+      "rotulo": "Alta semanal",
+      "gatilho": "1,17%"
+     }
+    ]
+   },
+   "audio": "cena-01.mp3",
+   "dur": 6.95,
+   "tw": [
+    0.069,
+    0.16,
+    0.853,
+    1.04,
+    1.2,
+    1.84,
+    2.0,
+    2.72,
+    2.88,
+    3.36,
+    3.52,
+    3.88,
+    3.96,
+    4.6,
+    4.72,
+    5.2,
+    5.4,
+    5.6,
+    5.96,
+    6.16
+   ]
+  },
+  {
+   "cap": "A CONTINUAÇÃO",
+   "narracao": "O índice fechou em cento e sessenta e seis mil novecentos e oitenta e sete pontos. E sabe o que aconteceu depois?",
+   "visual": {
+    "tipo": "cena",
+    "topico": "FECHAMENTO DO ÍNDICE",
+    "continua": true,
+    "atores": [
+     {
+      "tipo": "numero",
+      "valor": "166987,43",
+      "rotulo": "Pontos do Ibovespa",
+      "gatilho": "fechou"
+     }
+    ]
+   },
+   "audio": "cena-02.mp3",
+   "dur": 7.27,
+   "tw": [
+    0.08,
+    0.24,
+    0.72,
+    1.16,
+    1.4,
+    1.573,
+    1.68,
+    2.08,
+    2.2,
+    2.48,
+    2.72,
+    3.4,
+    3.52,
+    3.84,
+    4.0,
+    4.32,
+    5.2,
+    5.36,
+    5.56,
+    5.627,
+    5.68,
+    6.16
+   ]
+  },
+  {
+   "cap": "OS NÚMEROS",
+   "narracao": "No mês, o Ibovespa caiu seis vírgula trinta e sete por cento, mas no ano acumulou alta de três vírgula sessenta e quatro por cento.",
+   "visual": {
+    "tipo": "cena",
+    "topico": "NÚMEROS DO IBOVESPA",
+    "continua": false,
+    "atores": [
+     {
+      "tipo": "numero",
+      "valor": "6,37%",
+      "rotulo": "Queda em dezembro",
+      "gatilho": "queda"
+     },
+     {
+      "tipo": "numero",
+      "valor": "3,64%",
+      "rotulo": "Alta no ano",
+      "gatilho": "alta acumulada"
+     }
+    ]
+   },
+   "audio": "cena-03.mp3",
+   "dur": 9.11,
+   "tw": [
+    0.08,
+    0.28,
+    0.84,
+    0.96,
+    1.68,
+    2.08,
+    2.4,
+    2.84,
+    3.12,
+    3.28,
+    3.52,
+    3.76,
+    4.48,
+    4.72,
+    4.88,
+    5.28,
+    5.92,
+    6.16,
+    6.32,
+    6.64,
+    7.16,
+    7.52,
+    7.64,
+    8.0,
+    8.32
+   ]
+  },
+  {
+   "cap": "O QUE IMPORTA",
+   "narracao": "Nada disso aconteceu por acaso. O foco está todo na reforma tributária e na nova equipe econômica do governo Lula.",
+   "visual": {
+    "tipo": "cena",
+    "topico": "CENÁRIO ECONÔMICO",
+    "continua": false,
+    "atores": [
+     {
+      "tipo": "pessoa",
+      "rotulo": "Governo Lula",
+      "gatilho": "governo Lula"
+     },
+     {
+      "tipo": "placa-pare",
+      "rotulo": "Reforma tributária",
+      "gatilho": "reforma tributária"
+     },
+     {
+      "tipo": "grupo",
+      "rotulo": "Nova equipe",
+      "gatilho": "nova equipe econômica"
+     }
+    ]
+   },
+   "audio": "cena-04.mp3",
+   "dur": 7.99,
+   "tw": [
+    0.16,
+    0.56,
+    0.92,
+    1.44,
+    1.64,
+    2.44,
+    2.64,
+    3.04,
+    3.36,
+    3.68,
+    3.84,
+    4.24,
+    5.0,
+    5.12,
+    5.28,
+    5.64,
+    5.96,
+    6.56,
+    6.68,
+    7.12
+   ]
+  },
+  {
+   "cap": "IMPACTO DIRETO",
+   "narracao": "Essas mudanças podem mexer no bolso de empresas e investidores. O mercado fica de olho em tudo.",
+   "visual": {
+    "tipo": "cena",
+    "topico": "IMPACTO NO MERCADO",
+    "continua": false,
+    "atores": [
+     {
+      "tipo": "moedas",
+      "rotulo": "Dinheiro em jogo",
+      "gatilho": "de olho"
+     },
+     {
+      "tipo": "grupo",
+      "rotulo": "Investidores atentos",
+      "gatilho": "investidores"
+     }
+    ]
+   },
+   "audio": "cena-05.mp3",
+   "dur": 6.95,
+   "tw": [
+    0.192,
+    0.4,
+    1.04,
+    1.28,
+    1.76,
+    1.92,
+    2.28,
+    2.44,
+    3.04,
+    3.12,
+    4.44,
+    4.56,
+    5.08,
+    5.36,
+    5.52,
+    5.68,
+    5.88
+   ]
+  },
+  {
+   "cap": "EXPLICAÇÃO PRÁTICA",
+   "narracao": "Ibovespa é o termômetro da bolsa aqui no Brasil, mostrando como as ações estão se comportando.",
+   "visual": {
+    "tipo": "cena",
+    "topico": "ENTENDENDO O IBOVESPA",
+    "continua": false,
+    "atores": [
+     {
+      "tipo": "barras",
+      "rotulo": "Índice Ibovespa",
+      "gatilho": "Ibovespa"
+     }
+    ]
+   },
+   "audio": "cena-06.mp3",
+   "dur": 6.39,
+   "tw": [
+    0.08,
+    0.96,
+    1.013,
+    1.12,
+    1.84,
+    1.96,
+    2.32,
+    2.48,
+    2.6,
+    3.36,
+    4.0,
+    4.16,
+    4.44,
+    4.72,
+    5.0,
+    5.12
+   ]
+  },
+  {
+   "cap": "E AGORA",
+   "narracao": "Fique ligado nas decisões do STF e nos passos do novo Ministério da Fazenda. Isso vai mexer no mercado.",
+   "visual": {
+    "tipo": "cena",
+    "topico": "PRÓXIMOS PASSOS",
+    "continua": false,
+    "atores": [
+     {
+      "tipo": "relogio",
+      "rotulo": "Tempo é chave",
+      "gatilho": "próximos"
+     },
+     {
+      "tipo": "predio",
+      "rotulo": "Ministério da Fazenda",
+      "gatilho": "Ministério"
+     }
+    ]
+   },
+   "audio": "cena-07.mp3",
+   "dur": 7.59,
+   "tw": [
+    0.08,
+    0.48,
+    0.88,
+    1.16,
+    1.68,
+    1.92,
+    2.68,
+    2.84,
+    3.04,
+    3.52,
+    3.64,
+    3.92,
+    4.44,
+    4.56,
+    5.52,
+    5.813,
+    5.96,
+    6.4,
+    6.48
+   ]
+  },
+  {
+   "cap": "DATA IMPORTANTE",
+   "narracao": "Ah, e não esqueça: o dólar fechou a semana em cinco vírgula sessenta e quatro reais, com alta de mais de um por cento.",
+   "visual": {
+    "tipo": "cena",
+    "topico": "DÓLAR NA SEMANA",
+    "continua": false,
+    "atores": [
+     {
+      "tipo": "numero",
+      "valor": "5,6476",
+      "rotulo": "Cotação do dólar",
+      "gatilho": "dólar"
+     },
+     {
+      "tipo": "numero",
+      "valor": "1,43%",
+      "rotulo": "Alta semanal",
+      "gatilho": "alta semanal"
+     }
+    ]
+   },
+   "audio": "cena-08.mp3",
+   "dur": 7.99,
+   "tw": [
+    0.256,
+    0.52,
+    0.64,
+    0.84,
+    1.68,
+    1.8,
+    2.16,
+    2.52,
+    2.64,
+    3.04,
+    3.36,
+    3.68,
+    4.2,
+    4.56,
+    4.72,
+    4.96,
+    5.68,
+    5.84,
+    6.16,
+    6.32,
+    6.56,
+    6.68,
+    6.8,
+    7.04
+   ]
+  },
+  {
+   "cap": "FECHAMENTO",
+   "narracao": "Quer entender o mercado todo dia de um jeito simples? Segue o perfil para não perder nada!",
+   "visual": {
+    "tipo": "fim",
+    "texto": "Seguir"
+   },
+   "audio": "cena-09.mp3",
+   "dur": 5.67,
+   "tw": [
+    0.067,
+    0.24,
+    0.667,
+    0.72,
+    1.28,
+    1.6,
+    1.84,
+    1.96,
+    2.04,
+    2.4,
+    3.28,
+    3.56,
+    3.8,
+    4.12,
+    4.28,
+    4.48,
+    4.96
+   ]
+  }
+ ],
+ "legenda": "O Ibovespa deu uma arrancada de um vírgula dezessete por cento na semana do Natal, encerrando uma sequência de perdas. Mesmo com a alta semanal, no acumulado de dezembro o índice caiu quase seis e meio por cento, mas ainda assim soma uma alta de quase quatro por cento no ano.\n\nO foco do mercado está na reforma tributária, que foi parcialmente suspensa pelo STF, e no novo time econômico do governo Lula, que promete movimentar as finanças públicas. Fique atento ao dólar, que fechou a semana em valores mais altos, e às decisões que devem impactar o cenário econômico brasileiro."
+}
