@@ -1,22 +1,14 @@
 {
  "coleta": {
-  "ultimaColeta": "2026-12-26T22:01:19-03:00",
+  "ultimaColeta": "2026-12-27T13:39:17-03:00",
   "novas": 8,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "8 nova(s): BRB assume R$ 22 bilhões; Ouro em queda e alta do Fed; Seguros em nova fase 2027.",
-  "falhas": [
-   "Google Notícias 'mini dólar hoje' (HTTPError)",
-   "Google Notícias 'Ibovespa hoje' (HTTPError)",
-   "Google Notícias 'dólar hoje fechamento' (HTTPError)",
-   "Google Notícias 'IPCA IBGE' (HTTPError)",
-   "Google Notícias 'Wall Street hoje' (HTTPError)",
-   "Google Notícias 'minério de ferro' (HTTPError)",
-   "Google Notícias 'Vale ações' (HTTPError)",
-   "Google Notícias 'CVM day trade' (HTTPError)"
-  ],
+  "mensagem": "8 nova(s): BB apoia vítimas das chuvas em MS; Barsi defende Banco do Brasil; Incêndio em casa de repouso.",
+  "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-27T13:39:17-03:00",
    "2026-12-26T22:01:19-03:00",
    "2026-12-26T16:42:50-03:00",
    "2026-12-26T12:55:10-03:00",
@@ -27,12 +19,11 @@
    "2026-12-24T17:51:53-03:00",
    "2026-12-24T13:51:58-03:00",
    "2026-12-23T22:54:08-03:00",
-   "2026-12-23T17:53:46-03:00",
-   "2026-12-23T15:12:38-03:00"
+   "2026-12-23T17:53:46-03:00"
   ],
   "modelo": "gpt-4o-mini",
   "modeloEscrita": "gpt-4.1-mini",
-  "textosCompletos": 8
+  "textosCompletos": 9
  },
  "placar": {
   "itens": [
@@ -45,8 +36,8 @@
    {
     "k": "USD",
     "nome": "Dólar comercial",
-    "v": "R$ 5,64",
-    "var": "+0,03%"
+    "v": "R$ 5,65",
+    "var": "+0,12%"
    },
    {
     "k": "EUR",
@@ -57,8 +48,8 @@
    {
     "k": "BTC",
     "nome": "Bitcoin",
-    "v": "US$ 49,2 mil",
-    "var": "-0,24%"
+    "v": "US$ 49,9 mil",
+    "var": "+1,15%"
    },
    {
     "k": "SPX",
@@ -81,8 +72,8 @@
    {
     "k": "OURO",
     "nome": "Ouro",
-    "v": "US$ 3.646,70",
-    "var": "+0,00%"
+    "v": "US$ 3.651,50",
+    "var": "+0,13%"
    },
    {
     "k": "SELIC",
@@ -98,13 +89,13 @@
    }
   ],
   "obs": "Último fechamento",
-  "hora": "sáb 22h",
-  "data": "2026-12-26",
-  "atualizadoEm": "2026-12-26T22:01:19-03:00",
+  "hora": "dom 13h",
+  "data": "2026-12-27",
+  "atualizadoEm": "2026-12-27T13:39:17-03:00",
   "ibov": "166.987",
   "ibovVar": "+0,63%",
-  "dolar": "R$ 5,64",
-  "dolarVar": "+0,03%",
-  "btc": "US$ 49,2 mil"
+  "dolar": "R$ 5,65",
+  "dolarVar": "+0,12%",
+  "btc": "US$ 49,9 mil"
  }
 }
