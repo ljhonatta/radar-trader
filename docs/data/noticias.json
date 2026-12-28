@@ -1,5 +1,200 @@
 [
  {
+  "tipo": "sinal",
+  "slug": "fed-decision-in-april-2027",
+  "titulo": "Mercado de previsões vê 58,5% de chance de não haver mudança nas taxas em abril de 2027",
+  "resumo": "A probabilidade indica uma expectativa de estabilidade nas taxas de juros do Fed para a reunião de abril.",
+  "probs": [
+   {
+    "opcao": "Sem mudança",
+    "prob": 58.5
+   },
+   {
+    "opcao": "Aumento de 25 bps",
+    "prob": 31.0
+   },
+   {
+    "opcao": "Redução de 25 bps",
+    "prob": 6.5
+   },
+   {
+    "opcao": "Aumento de 50+ bps",
+    "prob": 1.6
+   }
+  ],
+  "prazo": "2027-04-28",
+  "volume24h": "US$ 36 mil",
+  "fatos": [
+   "Sem mudança: 58,5%",
+   "Aumento de 25 bps: 31,0%",
+   "Redução de 25 bps: 6,5%",
+   "Aumento de 50+ bps: 1,6%"
+  ],
+  "numeros": [
+   {
+    "valor": "58,5%",
+    "rotulo": "Sem mudança"
+   },
+   {
+    "valor": "31,0%",
+    "rotulo": "Aumento de 25 bps"
+   },
+   {
+    "valor": "6,5%",
+    "rotulo": "Redução de 25 bps"
+   },
+   {
+    "valor": "1,6%",
+    "rotulo": "Aumento de 50+ bps"
+   }
+  ],
+  "destaque": "58,5%",
+  "gancho": "*Estabilidade esperada* nas taxas de juros",
+  "entenda": "Uma decisão de manter as taxas pode ser interpretada como uma sinalização de cautela em relação à economia.",
+  "categoria": "Previsões",
+  "icone": "alvo",
+  "impacto": "medio",
+  "ordem": 50,
+  "fonte": "Polymarket (mercado de previsões)",
+  "url": "https://polymarket.com/event/fed-decision-in-april-2027",
+  "publicadoEm": "2026-12-28T17:21:02-03:00",
+  "horaEstimada": true,
+  "coletadoEm": "2026-12-28T17:21:02-03:00",
+  "data": "2026-12-28",
+  "status": "nova",
+  "id": "2026-12-28-p1"
+ },
+ {
+  "tipo": "sinal",
+  "slug": "how-many-fed-rate-hikes-in-2027",
+  "titulo": "Mercado de previsões vê 45,5% de chance de 2 aumentos de taxas pelo Fed em 2027",
+  "resumo": "Os apostadores antecipam uma possível trajetória de aumentos moderados nas taxas de juros ao longo do ano.",
+  "probs": [
+   {
+    "opcao": "2",
+    "prob": 45.5
+   },
+   {
+    "opcao": "1",
+    "prob": 21.5
+   },
+   {
+    "opcao": "3",
+    "prob": 19.5
+   },
+   {
+    "opcao": "0",
+    "prob": 4.2
+   }
+  ],
+  "prazo": "2028-01-01",
+  "volume24h": "US$ 24 mil",
+  "fatos": [
+   "2: 45,5%",
+   "1: 21,5%",
+   "3: 19,5%",
+   "0: 4,2%"
+  ],
+  "numeros": [
+   {
+    "valor": "45,5%",
+    "rotulo": "2"
+   },
+   {
+    "valor": "21,5%",
+    "rotulo": "1"
+   },
+   {
+    "valor": "19,5%",
+    "rotulo": "3"
+   },
+   {
+    "valor": "4,2%",
+    "rotulo": "0"
+   }
+  ],
+  "destaque": "45,5%",
+  "gancho": "*Aumentos moderados* no horizonte",
+  "entenda": "As especulações sobre o número de aumentos indicam a direção da política monetária e podem impactar investimentos e gastos.",
+  "categoria": "Previsões",
+  "icone": "alvo",
+  "impacto": "medio",
+  "ordem": 50,
+  "fonte": "Polymarket (mercado de previsões)",
+  "url": "https://polymarket.com/event/how-many-fed-rate-hikes-in-2027",
+  "publicadoEm": "2026-12-28T17:21:02-03:00",
+  "horaEstimada": true,
+  "coletadoEm": "2026-12-28T17:21:02-03:00",
+  "data": "2026-12-28",
+  "status": "nova",
+  "id": "2026-12-28-p2"
+ },
+ {
+  "tipo": "sinal",
+  "slug": "what-price-will-ethereum-hit-in-december-2026",
+  "titulo": "Mercado de previsões vê 59% de chance de Ethereum ultrapassar $1.600 em dezembro de 2026",
+  "resumo": "A probabilidade indica otimismo sobre a valorização do Ethereum no final de 2026.",
+  "probs": [
+   {
+    "opcao": "↑ 1,600",
+    "prob": 59.0
+   },
+   {
+    "opcao": "↓ 1,500",
+    "prob": 52.5
+   },
+   {
+    "opcao": "↑ 1,700",
+    "prob": 13.0
+   },
+   {
+    "opcao": "↓ 1,400",
+    "prob": 12.0
+   }
+  ],
+  "prazo": "2027-01-01",
+  "volume24h": "US$ 71 mil",
+  "fatos": [
+   "↑ 1,600: 59,0%",
+   "↓ 1,500: 52,5%",
+   "↑ 1,700: 13,0%",
+   "↓ 1,400: 12,0%"
+  ],
+  "numeros": [
+   {
+    "valor": "59,0%",
+    "rotulo": "↑ 1,600"
+   },
+   {
+    "valor": "52,5%",
+    "rotulo": "↓ 1,500"
+   },
+   {
+    "valor": "13,0%",
+    "rotulo": "↑ 1,700"
+   },
+   {
+    "valor": "12,0%",
+    "rotulo": "↓ 1,400"
+   }
+  ],
+  "destaque": "59,0%",
+  "gancho": "*Expectativas positivas* para Ethereum",
+  "entenda": "O preço do Ethereum é influenciado por tendências de mercado e adoção de tecnologia blockchain, impactando o setor de criptomoedas.",
+  "categoria": "Previsões",
+  "icone": "alvo",
+  "impacto": "medio",
+  "ordem": 50,
+  "fonte": "Polymarket (mercado de previsões)",
+  "url": "https://polymarket.com/event/what-price-will-ethereum-hit-in-december-2026",
+  "publicadoEm": "2026-12-28T17:21:02-03:00",
+  "horaEstimada": true,
+  "coletadoEm": "2026-12-28T17:21:02-03:00",
+  "data": "2026-12-28",
+  "status": "nova",
+  "id": "2026-12-28-p3"
+ },
+ {
   "titulo": "Ataques hackers com IA crescem e alertam bancos globalmente",
   "resumo": "Ataques cibernéticos com IA duplicaram na Europa em 2026 e atingiram mais de 50 instituições na China. Prejuízos milionários e riscos sistêmicos levam bancos a reforçarem segurança digital.",
   "fatos": [
@@ -7391,1016 +7586,5 @@
   "data": "2026-12-23",
   "url": "https://exame.com/invest/mercados/inflacao-no-brasil-e-nos-eua-e-pib-americano-o-que-move-os-mercados-antes-do-natal/",
   "id": "2026-12-23-22"
- },
- {
-  "titulo": "Hezbollah intensifica protestos contra desarmamento no Líbano",
-  "resumo": "O líder do Hezbollah, Naim Qassem, afirmou que os protestos contra o desarmamento “não têm limites”, com até 200 mil participantes em Beirute.",
-  "fatos": [
-   "Naim Qassem é líder do Hezbollah.",
-   "O protesto reuniu entre 150 mil e 200 mil pessoas em Beirute.",
-   "Manifestação ocorreu em várias praças da capital libanesa.",
-   "Qassem defendeu a expulsão do embaixador americano Michel Issa.",
-   "Protestos são contra o desarmamento do Hezbollah.",
-   "Hezbollah tem apoio do Irã e é considerado terrorista pelos EUA.",
-   "Protestos já duram várias semanas.",
-   "Hezbollah mantém estrutura militar própria no Líbano.",
-   "Pressão pelo desarmamento tenta centralizar o controle das forças armadas do Líbano."
-  ],
-  "explicacao": [
-   "O Hezbollah realizou um grande protesto em Beirute, envolvendo entre 150 mil e 200 mil pessoas, contra a tentativa do governo libanês de desarmar o grupo. Naim Qassem, líder da organização, falou por vídeo para a multidão, defendendo ainda a expulsão do embaixador americano Michel Issa.",
-   "A pressão para desarmar o Hezbollah ocorre porque o país busca centralizar o controle das forças armadas, diante da influência política e militar do grupo, que possui apoio do Irã e é considerado terrorista pelos Estados Unidos. O movimento vem se mantendo por semanas, demonstrando a resistência ferrenha do grupo.",
-   "Esse cenário representa um desafio para o governo do Líbano e cria uma tensão diplomática maior, especialmente com a sugestão de Qassem de expulsar o embaixador dos EUA, aumentando a influência geopolítica dos conflitos no Oriente Médio.",
-   "O desenrolar desses protestos e a resposta das autoridades libanesas terão impacto significativo na estabilidade política do país e nas relações internacionais, principalmente com os Estados Unidos e o Irã."
-  ],
-  "detalhes": [
-   "O protesto ocorreu no centro de Beirute, capital do Líbano.",
-   "O discurso de Qassem foi transmitido por vídeo a milhares de apoiadores.",
-   "A resistência do Hezbollah evidencia a disputa política interna no Líbano.",
-   "O governo busca que o Estado controle exclusivamente as forças armadas.",
-   "A expulsão do embaixador americano representa um passo diplomático agressivo.",
-   "A questão do desarmamento é central para a estabilidade do Líbano.",
-   "A pressão externa dos EUA é visível na tentativa de desarmar o Hezbollah."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Naim Qassem, líder do Hezbollah",
-    "oque": "Os protestos contra o desarmamento do grupo não têm limites."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "De semanas atrás até 20/12/2026",
-    "oque": "Manifestação contínua contra desarmamento do Hezbollah."
-   },
-   {
-    "quando": "20/12/2026",
-    "oque": "Discurso de Naim Qassem e grande protesto em Beirute."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "Desarmamento",
-    "significado": "Retirada ou controle de armas para reduzir poder militar."
-   },
-   {
-    "termo": "Embaixador",
-    "significado": "Representante diplomático de um país no exterior."
-   },
-   {
-    "termo": "Hezbollah",
-    "significado": "Grupo político e paramilitar libanês apoiado pelo Irã."
-   }
-  ],
-  "pergunta": "Como o desarmamento do Hezbollah pode afetar o mercado global?",
-  "tamanhoTexto": 1977,
-  "numeros": [
-   {
-    "valor": "150 mil a 200 mil",
-    "rotulo": "manifestantes nas praças de Beirute"
-   }
-  ],
-  "comparativo": [],
-  "destaque": "150 mil a",
-  "porQueImporta": "A resistência do Hezbollah ao desarmamento expõe a complexidade política e militar do Líbano, essencial para entender riscos locais e internacionais que impactam investidores em mercados emergentes e geopolítica.",
-  "impactoMercado": "A instabilidade no Líbano e no Oriente Médio pode influenciar preços de commodities e ativos de risco, além de aumentar a cautela entre investidores sobre setores geopolíticos sensíveis, como energia e defesa.",
-  "entenda": "O Hezbollah é um grupo político-militar no Líbano que mantém armas próprias. O debate do desarmamento envolve centralizar o controle das forças armadas do país para a segurança nacional e estabilidade política.",
-  "observar": "Próximos dias podem trazer novas mobilizações ou respostas do governo e diplomáticas, especialmente sobre a posição dos EUA e de aliados do Líbano.",
-  "publico": [
-   "Iniciantes",
-   "Investidores",
-   "Empresários"
-  ],
-  "angulo": "A notícia mostra o impacto de conflitos geopolíticos na estabilidade econômica e na segurança, importante para quem quer entender o mercado financeiro global e suas relações políticas.",
-  "gancho": "*Hezbollah* e protestos no Líbano",
-  "ideias": [
-   "O que é o Hezbollah e seu peso no Líbano?",
-   "Impactos dos protestos do Hezbollah para o mercado financeiro",
-   "Como a política no Oriente Médio influencia investidores"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Reels",
-   "Stories"
-  ],
-  "categoria": "Global",
-  "icone": "globo",
-  "fonte": "Times Brasil",
-  "impacto": "medio",
-  "ordem": 3,
-  "status": "nova",
-  "coletadoEm": "2026-12-20T16:35:32-03:00",
-  "url": "https://timesbrasil.com.br/mundo/lider-do-hezbollah-diz-que-protestos-contra-o-desarmamento-do-grupo-nao-tem-limites/",
-  "publicadoEm": "2026-12-20T16:03:36-03:00",
-  "data": "2026-12-20",
-  "id": "2026-12-20-10"
- },
- {
-  "titulo": "Senado dos EUA aprova restrições a exportação de chips após escândalo da Nvidia",
-  "resumo": "Senado dos EUA aprovou três leis para endurecer controle sobre exportação de chips, após escândalo com CEO da Nvidia, Jensen Huang. Propostas avançam para votação na Câmara e podem reacender tensões comerciais com a China.",
-  "fatos": [
-   "Senado dos EUA aprovou três projetos de lei para controle de exportação de chips em 20/12/2026.",
-   "Escândalo envolvendo Jensen Huang, CEO da Nvidia, motivou as propostas.",
-   "Propostas têm apoio de democratas e republicanos, contrário a Donald Trump.",
-   "Lei de Segurança dos Chips estabelece mecanismos para verificar destino dos semicondutores.",
-   "Lei de Supervisão da IA aumenta fiscalização do Departamento de Comércio sobre exportações.",
-   "Lei MATCH impõe restrições a exportações de países aliados, visando conter vendas à China.",
-   "Países Baixos e União Europeia resistem às medidas, preocupados com impacto na ASML.",
-   "Votação na Câmara dos Representantes prevista para 21 de dezembro.",
-   "Se não aprovada, tramitação será reiniciada em janeiro com nova composição do Congresso."
-  ],
-  "explicacao": [
-   "No dia 20 de dezembro de 2026, o Senado dos Estados Unidos aprovou três projetos de lei que intensificam o controle sobre a exportação de semicondutores. Essas medidas foram motivadas pelo escândalo envolvendo Jensen Huang, CEO da Nvidia, com suspeitas de contrabando de chips para a China.",
-   "As propostas receberam apoio bipartidário, contrariando a posição do ex-presidente Donald Trump, e incluem temas como a criação de mecanismos de fiscalização e restrições para países aliados que negociem com a China. A União Europeia, especialmente os Países Baixos, manifestou resistência, por impacto na empresa ASML.",
-   "Essas medidas indicam um fortalecimento da segurança nacional dos EUA no setor tecnológico e visam evitar que tecnologias avançadas cheguem a rivais estratégicos. O endurecimento pode afetar relações internacionais e cadeias globais de fornecimento de semicondutores.",
-   "Agora, os projetos seguem para votação na Câmara dos Representantes em 21 de dezembro, com prazo apertado antes do recesso de Natal. Caso não sejam aprovados, o processo terá que ser reiniciado em janeiro, com uma nova composição parlamentar favorável aos democratas."
-  ],
-  "detalhes": [
-   "Quem: Senado dos EUA, Jensen Huang (Nvidia), Departamento de Comércio, senadores como Elizabeth Warren e Tom Cotton.",
-   "O quê: aprovação de três projetos de lei para controle mais rígido da exportação de chips.",
-   "Quando: aprovação pelo Senado em 20 de dezembro de 2026; votação na Câmara em 21 de dezembro.",
-   "Por quê: reação ao escândalo de suposto contrabando de chips para a China e espionagem.",
-   "Como: leis criam mecanismos de fiscalização, ampliam supervisão e estendem restrições a aliados.",
-   "Impacto setor: preocupa fornecedores globais como a ASML, dos Países Baixos.",
-   "Contexto: tensão crescente na disputa tecnológica entre EUA e China, com risco para cadeias de suprimentos."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Elizabeth Warren, senadora democrata",
-    "oque": "Chamar a aprovação dos projetos de lei de passo fundamental para proteger tecnologia americana."
-   },
-   {
-    "quem": "Tom Cotton, senador republicano",
-    "oque": "Alertar que esforços da China para obter tecnologias representam ameaça à segurança nacional dos EUA."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "20 de dezembro de 2026",
-    "oque": "Senado dos EUA aprovou três projetos de lei para restringir exportação de chips."
-   },
-   {
-    "quando": "21 de dezembro de 2026",
-    "oque": "Votação prevista na Câmara dos Representantes dos EUA sobre as propostas."
-   },
-   {
-    "quando": "Janeiro de 2027",
-    "oque": "Tramitação recomeça caso projetos não sejam aprovados antes do recesso de Natal."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "Semicondutores",
-    "significado": "Componentes eletrônicos essenciais para dispositivos digitais e chips de computador."
-   },
-   {
-    "termo": "Lei MATCH",
-    "significado": "Proposta que impõe restrições a países aliados para limitar vendas de chips à China."
-   },
-   {
-    "termo": "ASML",
-    "significado": "Empresa neerlandesa líder na fabricação de máquinas para produção de semicondutores."
-   }
-  ],
-  "pergunta": "Como as restrições à exportação de chips podem impactar o mercado de tecnologia?",
-  "tamanhoTexto": 5651,
-  "numeros": [
-   {
-    "valor": "3",
-    "rotulo": "projetos de lei aprovados pelo Senado"
-   },
-   {
-    "valor": "20/12/2026",
-    "rotulo": "data de aprovação dos projetos no Senado"
-   },
-   {
-    "valor": "21/12/2026",
-    "rotulo": "data prevista para votação na Câmara"
-   }
-  ],
-  "comparativo": [],
-  "destaque": "3 projetos de",
-  "porQueImporta": "Essa notícia mostra a intensificação do controle tecnológico dos EUA sobre exportações estratégicas, especialmente chips, fundamentais para avanços em inteligência artificial. Para investidores e traders, entender esse movimento ajuda a avaliar impactos nas áreas de tecnologia, semicondutores e comércio internacional.",
-  "impactoMercado": "As restrições podem restringir a atuação de empresas do setor de semicondutores, afetar ações de fabricantes e fornecedores globais, e alterar a dinâmica comercial entre EUA, China e aliados, gerando volatilidade em mercados relacionados a tecnologia e trade wars.",
-  "entenda": "Exportação de chips refere-se à venda desses componentes eletrônicos para outros países, controlada para proteger tecnologia sensível. Projetos que restringem essas vendas buscam evitar que concorrentes estratégicos obtenham tecnologia avançada, preservando vantagens competitivas e segurança nacional.",
-  "observar": "Acompanhe a votação na Câmara dos Representantes em 21 de dezembro e possíveis impactos no recesso de Natal. Fique atento à reação da China e aliados quanto às novas restrições, que podem influenciar acordos comerciais.",
-  "publico": [
-   "Investidores",
-   "Day traders",
-   "Iniciantes"
-  ],
-  "angulo": "Entenda como a política de controle tecnológico dos EUA influencia o mercado global de chips, afetando cadeias produtivas e relações comerciais, conectando atualidades a conceitos essenciais do mercado financeiro.",
-  "gancho": "*Chips* e *controle* de exportação",
-  "ideias": [
-   "Impactos das novas restrições americanas a chips",
-   "Por que o escândalo da Nvidia mexeu com exportações",
-   "Entenda a Lei MATCH e o controle do comércio de chips"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Política monetária",
-  "icone": "escudo",
-  "fonte": "Exame",
-  "impacto": "medio",
-  "ordem": 4,
-  "status": "nova",
-  "coletadoEm": "2026-12-20T16:35:32-03:00",
-  "url": "https://exame.com/mundo/senado-dos-eua-aprova-novas-restricoes-a-exportacao-de-chips-apos-escandalo-da-nvidia/",
-  "publicadoEm": "2026-12-20T12:04:33-03:00",
-  "data": "2026-12-20",
-  "id": "2026-12-20-11"
- },
- {
-  "titulo": "Deterioração na economia reduz juros no Brasil em dezembro de 2026",
-  "resumo": "As piores perspectivas econômicas e maior demanda estrangeira impulsionaram a queda das taxas de juros domésticas em dezembro de 2026, apesar de desafios fiscais.",
-  "fatos": [
-   "A deterioração das perspectivas econômicas ocorreu em dezembro de 2026.",
-   "O mercado doméstico de juros apresentou recuperação com queda nas taxas nessa mesma semana.",
-   "O governo federal aceitou adiar o início da reforma tributária para 1º de março de 2027, busca aprovar acordo no STF.",
-   "O novo imposto sobre consumo CBS e o imposto seletivo terão início previsto para março de 2027 caso o acordo seja aceito.",
-   "As entidades empresariais apoiaram o adiamento para permitir melhor adaptação das pequenas e médias empresas.",
-   "O Ministério da Fazenda informou que, até a aprovação do acordo, o calendário para 1º de janeiro de 2027 permanece válido.",
-   "Entram em vigor testes da reforma tributária em janeiro e fevereiro, com tributos atuais vigentes neste período.",
-   "O apetite estrangeiro por papéis da dívida brasileira ajudou a sustentar a queda das taxas.",
-   "A decisão de retardar o imposto do pecado busca mitigar riscos e assegurar transição mais segura.",
-   "O imposto seletivo é para produtos que causam danos à saúde e ao meio ambiente."
-  ],
-  "explicacao": [
-   "Em dezembro de 2026, o mercado brasileiro de juros apresentou recuperação com queda nas taxas, impulsionada pela piora das expectativas sobre a atividade econômica. Mesmo com dificuldades para as medidas fiscais do governo terem efeito, o sentimento recessivo trouxe alívio aos investidores.",
-   "Essa queda nas taxas se explica pela revisão para baixo do desempenho econômico, que suaviza as pressões inflacionárias e reduz juros futuros. Além disso, o apetite dos investidores estrangeiros pela dívida local ajudou a sustentar essa retomada do mercado doméstico.",
-   "Para o mercado financeiro, essa situação significa um ambiente mais favorável para os ativos de renda fixa brasileiros, com diminuição do custo do dinheiro. No entanto, isso também reflete incertezas sobre crescimento econômico e riscos de atividade menos robusta.",
-   "Nas próximas semanas, o cenário continuará sensível, com investidores atentos ao andamento das reformas fiscais, decisões do Supremo sobre a reforma tributária e indicadores de atividade econômica que podem mudar as expectativas e influenciar novamente as taxas de juros."
-  ],
-  "detalhes": [
-   "Quem: governo federal, investidores estrangeiros, entidades empresariais, STF, Ministério da Fazenda.",
-   "Quando: queda das taxas em dezembro de 2026; reforma fiscal adiada para 1º de março de 2027.",
-   "Onde: mercado financeiro brasileiro e decisões no Supremo Tribunal Federal.",
-   "Como: piora nas previsões econômicas causou impacto maior que medidas fiscais; apoio estrangeiro no mercado de dívida.",
-   "Comparação: medidas fiscais até então pouco eficazes para conter a deterioração; queda nas taxas contrária ao movimento global.",
-   "Contexto: ambiente global de renda fixa indigesto; Brasil se destaca com redução de juros internos.",
-   "Reforma tributária: adiamento visa permitir adaptação e redução de riscos operacionais para empresas."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Ministério da Fazenda",
-    "oque": "O acordo para adiar a reforma tributária está condicionado à aprovação do STF, mantendo o calendário atual até lá."
-   },
-   {
-    "quem": "Entidades empresariais da CNC, CNI, CNA e CNT",
-    "oque": "O adiamento da reforma tributária representa avanço para uma transição mais segura e organizada para empresas."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "19/12/2026",
-    "oque": "Governo aceitou propor adiamento da reforma tributária ao STF."
-   },
-   {
-    "quando": "20/12/2026",
-    "oque": "Notícia divulgada da diminuição das taxas de juros no mercado doméstico."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "CBS",
-    "significado": "Contribuição sobre Bens e Serviços, novo imposto federal sobre consumo."
-   },
-   {
-    "termo": "Imposto do pecado",
-    "significado": "Tributo sobre produtos que causam danos à saúde ou ao meio ambiente."
-   },
-   {
-    "termo": "Juros futuros",
-    "significado": "Taxas esperadas de juros para períodos futuros, usadas para precificar títulos."
-   }
-  ],
-  "pergunta": "Você acredita que o adiamento da reforma tributária trará mais segurança para os investidores?",
-  "tamanhoTexto": 11573,
-  "numeros": [
-   {
-    "valor": "1º de março de 2027",
-    "rotulo": "Nova data proposta para início da reforma tributária."
-   },
-   {
-    "valor": "10,5%",
-    "rotulo": "Alíquota fixada para o imposto federal sobre consumo (CBS)."
-   },
-   {
-    "valor": "R$ 65,1 bilhões",
-    "rotulo": "Valor renegociado em dívidas pela companhia citada na matéria."
-   },
-   {
-    "valor": "526",
-    "rotulo": "Número de docas do centro logístico da Shopee em Guarulhos."
-   }
-  ],
-  "comparativo": [],
-  "destaque": "queda dos juros",
-  "porQueImporta": "A queda dos juros internos indica mudanças nas expectativas econômicas que afetam a renda fixa e o custo do dinheiro no país, impactando diretamente investidores e tomadores de crédito, além de refletir a percepção de riscos e crescimento da economia para 2027.",
-  "impactoMercado": "A redução das taxas pode estimular a demanda por ativos de renda fixa no Brasil e influenciar a precificação dos títulos públicos, enquanto o adiamento da reforma tributária reduz incertezas no curto prazo para empresas e investidores do mercado financeiro.",
-  "entenda": "O mercado de juros brasileiro reage às expectativas econômicas. Quando as perspectivas pioram, a probabilidade de cortes nos juros aumenta, o que reduz as taxas futuras. A reforma tributária pode impactar empresas e, assim, a economia e o mercado financeiro. A CBS é um imposto federal sobre consumo que substitui tributos anteriores.",
-  "observar": "Fique atento à decisão do STF sobre o adiamento da reforma tributária e aos indicadores econômicos que poderão alterar as expectativas e o comportamento do mercado de juros brasileiro nas próximas semanas.",
-  "publico": [
-   "Investidores",
-   "Empresários",
-   "Day traders",
-   "Iniciantes"
-  ],
-  "angulo": "Explicamos de forma clara como a deterioração econômica e o apetite estrangeiro influenciam a queda dos juros no Brasil e o que isso significa para o mercado, mostrando a importância de entender política fiscal e mercado financeiro para decidir com",
-  "gancho": "*Juros* caem com *risco* de recessão",
-  "ideias": [
-   "Por que a queda dos juros em 2026 não é só boa notícia?",
-   "Entenda como a reforma tributária afeta o mercado de juros",
-   "O que significa a alta demanda estrangeira por dívidas brasileiras?"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Juros",
-  "icone": "seta",
-  "fonte": "Valor Econômico; Estadão Economia; G1 Economia",
-  "impacto": "alto",
-  "ordem": 1,
-  "status": "nova",
-  "coletadoEm": "2026-12-20T12:27:23-03:00",
-  "url": "https://valor.globo.com/financas/intraday/post/2026/12/risco-de-recessao-e-apetite-estrangeiro-derrubam-juros-no-brasil.ghtml",
-  "publicadoEm": "2026-12-20T08:03:00-03:00",
-  "data": "2026-12-20",
-  "id": "2026-12-20-01"
- },
- {
-  "titulo": "BNDES receberá até R$ 213,1 milhões do fundo público de telecomunicações",
-  "resumo": "Ministério das Comunicações vai repassar até R$ 213,1 milhões ao BNDES pelo Funttel para inovação em telecom. Investimento visa modernizar empresas e pesquisa no setor.",
-  "fatos": [
-   "Contrato firmado entre Ministério das Comunicações e BNDES para repasse financeiro.",
-   "Valor do repasse: até R$ 213,1 milhões provenientes do Funttel.",
-   "Funttel é o Fundo para o Desenvolvimento Tecnológico das Telecomunicações, coordenado pela pasta.",
-   "Medida será publicada no Diário Oficial da União em 21/12/2026.",
-   "Recursos vêm do orçamento de 2026 e créditos extras liberados pelo governo federal.",
-   "O ministro das Comunicações é Frederico de Siqueira Filho.",
-   "BNDES atuará diretamente ou via subsidiárias e agentes financeiros credenciados.",
-   "Outro repasse semelhante de até R$ 213,1 milhões foi feito à Finep, também via Funttel.",
-   "Todas as operações obedecerão ao Conselho Gestor do Funttel.",
-   "Meta: incentivar inovação tecnológica e infraestrutura de telecom no Brasil."
-  ],
-  "explicacao": [
-   "O Ministério das Comunicações firmou contrato com o BNDES para repassar até R$ 213,1 milhões do Funttel, fundo público coordenado pelo ministério dedicado ao desenvolvimento tecnológico das telecomunicações.",
-   "Esse repasse amplia os recursos disponíveis do fundo, oriundos do orçamento de 2026 e créditos extras liberados pelo governo, para financiar projetos e empresas do setor de telecomunicações brasileiro.",
-   "O objetivo central é fomentar a inovação e modernização das companhias, reduzindo dependência de equipamentos importados e promovendo uma infraestrutura conectiva mais robusta no país.",
-   "Com a assinatura do contrato, o BNDES atuará diretamente ou por agentes financeiros, ampliando o alcance do financiamento em todo o Brasil para apoiar novas soluções estratégicas."
-  ],
-  "detalhes": [
-   "Quem: Ministério das Comunicações e BNDES.",
-   "Quanto: até R$ 213,1 milhões.",
-   "Quando: contrato publicado no DOU em 21 de dezembro de 2026.",
-   "Onde: fundos nacionais, operação pelo BNDES em todo o Brasil.",
-   "Como: recursos do Funttel, ampliados pelo orçamento e créditos extras.",
-   "Contexto: parte dos esforços para reduzir dependência de equipamentos importados.",
-   "Comparação: outro repasse idêntico recentemente destinado à Finep."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Frederico de Siqueira Filho, ministro das Comunicações",
-    "oque": "Investir mais de R$ 200 milhões em inovação aposta na capacidade brasileira e fortalece a economia."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "18/12/2026",
-    "oque": "Contrato similar assinado com a Finep para repasse do Funttel."
-   },
-   {
-    "quando": "21/12/2026",
-    "oque": "Publicação do contrato com o BNDES no Diário Oficial da União."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "Funttel",
-    "significado": "Fundo público para financiar tecnologia no setor de telecomunicações"
-   },
-   {
-    "termo": "BNDES",
-    "significado": "Banco Nacional de Desenvolvimento Econômico e Social, que financia projetos"
-   }
-  ],
-  "pergunta": "Você acha que investir em inovação nas telecomunicações pode acelerar a transformação digital no Brasil?",
-  "tamanhoTexto": 5842,
-  "numeros": [
-   {
-    "valor": "R$ 213,1 milhões",
-    "rotulo": "Valor do repasse do Funttel ao BNDES"
-   },
-   {
-    "valor": "2026",
-    "rotulo": "Ano do orçamento que reforçou o fundo"
-   }
-  ],
-  "comparativo": [],
-  "destaque": "R$ 213,1 milhões",
-  "porQueImporta": "Esse repasse é importante porque traz mais recursos para inovação no setor de telecomunicações, essencial para modernizar a infraestrutura nacional e reduzir dependência externa. Para investidores e operadores, setores tecnológicos com financiamento público podem apresentar avanços e maior competitividade.",
-  "impactoMercado": "O aumento do financiamento pode incentivar desenvolvimento de novas tecnologias e serviços no setor de telecom, beneficiando empresas ligadas à inovação, infraestrutura e tecnologia. Isso pode influenciar investimentos em ações ligadas ao segmento e impactar a digitalização no Brasil.",
-  "entenda": "O Funttel é um fundo público que financia projetos tecnológicos em telecomunicações. O BNDES, banco de fomento, receberá recursos para repassar a empresas que investem em inovação, ajudando a modernizar redes e equipamentos e ampliando o acesso a internet de qualidade no país.",
-  "observar": "Fique atento à publicação no Diário Oficial em 21 de dezembro e a possíveis projetos financiados via BNDES. Também observe futuros balanços e notícias sobre investimentos em inovação e infraestrutura do setor.",
-  "publico": [
-   "Iniciantes",
-   "Investidores",
-   "Empresários"
-  ],
-  "angulo": "Notícia mostra como o investimento público em inovação no setor de telecomunicações pode abrir oportunidades para entender financiamentos, tecnologia e impacto econômico, aproximando o público do funcionamento dos mercados financeiros e da importância da modernização.",
-  "gancho": "Investimento público em *inovação* telecom",
-  "ideias": [
-   "Como o Funttel e o BNDES apoiam inovação em telecom",
-   "Por que mais recursos para tecnologia de telecom importam no Brasil",
-   "Entenda o impacto do investimento em infraestrutura digital pelo governo"
-  ],
-  "formatos": [
-   "Carrossel"
-  ],
-  "categoria": "Empresas",
-  "icone": "foguete",
-  "fonte": "Folha Mercado",
-  "impacto": "medio",
-  "ordem": 3,
-  "status": "nova",
-  "coletadoEm": "2026-12-20T12:27:23-03:00",
-  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/bndes-recebera-ate-r-213-milhoes-de-fundo-publico-de-telecomunicacoes.shtml",
-  "publicadoEm": "2026-12-20T10:00:00-03:00",
-  "data": "2026-12-20",
-  "id": "2026-12-20-03"
- },
- {
-  "titulo": "LCI, LCA e renda fixa perdem isenção de IR a partir de 2027",
-  "resumo": "A Lei 15.588 de 2026 institui imposto de 5% sobre ganhos de LCI, LCA e outros títulos a partir de janeiro de 2027. Aplicações feitas até dezembro de 2026 mantêm isenção.",
-  "fatos": [
-   "Lei nº 15.588 foi publicada em 16/12/2026.",
-   "Tributação de 5% de IR sobre rendimentos em LCI, LCA e similares desde 1º/01/2027.",
-   "Aplicações feitas até 31/12/2026 mantêm isenção de IR.",
-   "CSLL dos bancos aumenta de 20% para 25% a partir de 1º/04/2027.",
-   "LCI simulada com rendimento de 12% a.a., LCA com 11,5% a.a., CDB com 13,5% a.a.",
-   "IR sobre CDB segue tabela regressiva: até 180 dias 22,5%, acima de 720 dias 15%.",
-   "Rendimento líquido do CDB será maior que o da LCA após a mudança.",
-   "Isenção continuará para debêntures incentivadas e Letra de Crédito do Desenvolvimento.",
-   "Imposto será retido na fonte sobre os rendimentos, não sobre o capital investido."
-  ],
-  "explicacao": [
-   "A partir de 1º de janeiro de 2027, novos títulos de renda fixa como LCI, LCA, CRI, CRA e LIG terão 5% de Imposto de Renda (IR) sobre os rendimentos, segundo a Lei nº 15.588 publicada em dezembro de 2026.",
-   "Essa alteração no IR ocorre porque a legislação removeu a isenção sobre esses investimentos, que ficavam livres de tributos para pessoas físicas, mantendo a isenção apenas para aplicações emitidas até 31 de dezembro de 2026.",
-   "Significa que os investidores começarão a pagar uma cobrança sobre seus ganhos, reduzindo o rendimento líquido desses ativos. Esse ajuste pode tornar outros produtos, como CDBs, mais competitivos, já que continuam tributados pelo IR progressivo.",
-   "Além disso, a lei eleva a CSLL dos bancos de 20% para 25% em abril de 2027, podendo impactar o custo do crédito e os juros cobrados em financiamentos imobiliários e rurais, além de empréstimos pessoais."
-  ],
-  "detalhes": [
-   "Quem já tem investimento em LCI ou LCA antes de 2027 não será tributado na renovação ou vencimento desses títulos.",
-   "O IR será cobrado somente sobre os ganhos, por exemplo, num investimento que rendeu R$ 6 mil, o imposto será de R$ 300.",
-   "A CSLL é um tributo federal sobre lucro das empresas, com recursos para previdência, saúde e assistência social.",
-   "O aumento do IR pode obrigar bancos a reajustar taxas para manter a atratividade dos títulos.",
-   "Simulações indicam que CDBs podem se tornar melhores opções para o investidor frente à tributação fixa das LCIs e LCAs.",
-   "Financiamentos imobiliários e rurais podem ficar mais caros devido ao aumento da CSLL e custos dos bancos.",
-   "A concorrência entre bancos poderá mediar as possíveis repasses desses custos aos consumidores."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Tatiane Garcia, advogada especialista em Direito Bancário e do Consumidor",
-    "oque": "Quem já investiu pode manter aplicação sem pagar imposto, se respeitadas as regras de transição."
-   },
-   {
-    "quem": "Tatiane Garcia",
-    "oque": "Fim da isenção exige que investidores façam contas cuidadosas antes de aplicar."
-   },
-   {
-    "quem": "Tatiane Garcia",
-    "oque": "Aumento da CSLL pode pressionar preços e taxas cobradas pelos bancos."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "16/12/2026",
-    "oque": "Publicação da Lei nº 15.588 que modifica isenção de IR."
-   },
-   {
-    "quando": "01/01/2027",
-    "oque": "Entrada em vigor da tributação de 5% sobre rendimentos de LCI, LCA e similares."
-   },
-   {
-    "quando": "01/04/2027",
-    "oque": "Aumento da alíquota da CSLL dos bancos de 20% para 25%."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "LCI",
-    "significado": "Letra de Crédito Imobiliário: título para financiar imóveis."
-   },
-   {
-    "termo": "LCA",
-    "significado": "Letra de Crédito do Agronegócio: título para financiar atividades agrícolas."
-   },
-   {
-    "termo": "CSLL",
-    "significado": "Contribuição Social sobre o Lucro Líquido: tributo sobre lucro das empresas."
-   }
-  ],
-  "pergunta": "Você sabia que LCI e LCA terão imposto a partir de 2027? Como pensa em agir?",
-  "tamanhoTexto": 12000,
-  "numeros": [
-   {
-    "valor": "5%",
-    "rotulo": "Alíquota de Imposto de Renda sobre os rendimentos"
-   },
-   {
-    "valor": "31/12/2026",
-    "rotulo": "Data limite para aplicações manterem isenção"
-   },
-   {
-    "valor": "25%",
-    "rotulo": "Nova alíquota da CSLL dos bancos a partir de abril de 2027"
-   },
-   {
-    "valor": "12%",
-    "rotulo": "Taxa simulada anual da LCI"
-   },
-   {
-    "valor": "11,5%",
-    "rotulo": "Taxa simulada anual da LCA"
-   },
-   {
-    "valor": "13,5%",
-    "rotulo": "Taxa simulada anual do CDB"
-   }
-  ],
-  "comparativo": [],
-  "destaque": "5% de IR",
-  "porQueImporta": "Essa mudança na tributação das LCIs, LCAs e similares reduz a rentabilidade líquida desses investimentos e pode afetar decisões de quem investe ou pretende começar, pois altera a vantagem fiscal histórica desses produtos e influencia o planejamento financeiro e a diversificação da carteira.",
-  "impactoMercado": "Com a nova tributação e aumento da CSLL bancária, o custo do crédito pode subir e os bancos podem ajustar as taxas para balances suas despesas, afetando setores como imóveis e agronegócio, além de potencialmente mudar a competição entre investimentos de renda fixa.",
-  "entenda": "LCI e LCA são investimentos de renda fixa que financiavam imóveis e agronegócio e eram isentos de IR. Agora terão 5% de imposto sobre os ganhos. A CSLL é um tributo sobre lucro dos bancos que subirá, podendo impactar os custos do crédito para pessoas físicas e empresas.",
-  "observar": "Fique atento a 1º de janeiro de 2027 para a tributação dos novos títulos e ao ajuste da CSLL em 1º de abril de 2027. Acompanhe comunicados dos bancos e regras sobre transição para aplicações antigas.",
-  "publico": [
-   "Iniciantes",
-   "Investidores",
-   "Day traders"
-  ],
-  "angulo": "Explicamos as mudanças no IR para LCI e LCA para ajudar o investidor a entender melhor como o mercado financeiro evolui e para que se prepare para ajustar suas estratégias financeiras.",
-  "gancho": "*IR* muda *LCI/LCA*",
-  "ideias": [
-   "O que muda no IR das LCIs e LCAs em 2027?",
-   "Como fica a rentabilidade dos investimentos de renda fixa com a nova taxação?",
-   "Impactos do aumento da CSLL para bancos e crédito em 2027"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Renda fixa",
-  "icone": "moeda",
-  "fonte": "G1 Economia",
-  "impacto": "medio",
-  "ordem": 4,
-  "status": "nova",
-  "coletadoEm": "2026-12-20T12:27:23-03:00",
-  "url": "https://g1.globo.com/economia/noticia/2026/12/20/lci-lca-e-outros-perdem-isencao-de-imposto-de-renda-em-2027-veja-o-que-muda-nos-investimentos.ghtml",
-  "publicadoEm": "2026-12-20T05:00:00-03:00",
-  "data": "2026-12-20",
-  "id": "2026-12-20-04"
- },
- {
-  "titulo": "Universitária chinesa envia 500 currículos e enfrenta desemprego recorde",
-  "resumo": "Xiao Zhang tentou 500 vagas em um ano sem sucesso. Desemprego juvenil em 18,9% em agosto na China.",
-  "fatos": [
-   "Xiao Zhang tentou mais de 500 empregos em um ano, sem sucesso efetivo.",
-   "Desemprego entre jovens chineses de 16 a 24 anos atingiu 18,9% em agosto.",
-   "Ela morou em um hostel em Pequim por quatro semanas, pagando o equivalente a R$ 90 por noite.",
-   "Graduados em 2024 representam 60,8% entre a faixa etária relevante no ensino superior.",
-   "A região nordeste da China, incluindo Acheng, sofre com declínio industrial e êxodo populacional.",
-   "Mais de 12 milhões de graduados disputam empregos de qualidade na China atualmente.",
-   "Governo implementa incentivos para contratar recém-formados, diante do alto desemprego jovem.",
-   "Xiao Zhang aceitou um emprego temporário que sofreu ghosting e voltou para casa antes de conseguir um emprego definitivo.",
-   "A nova função é em agência de streaming gerenciando criadores de conteúdo, e posterior oferecimento por empresa de tecnologia em Pequim.",
-   "Aluguel consome um terço do salário de Xiao Zhang em Pequim, num quarto de apenas cinco metros quadrados."
-  ],
-  "explicacao": [
-   "Xiao Zhang, estudante de comunicação de 22 anos, se candidatou a mais de 500 vagas de emprego durante um ano, mas não conseguiu nenhuma oferta ideal. A busca aconteceu inicialmente em Pequim e depois em sua terra natal, numa região industrial decadente.",
-   "A dificuldade decorre da desaceleração econômica chinesa, da crise imobiliária que afeta confiança e renda, e da crescente automação, que diminui vagas para recém-formados. A pandemia agravou o cenário, e o desemprego entre jovens de 16 a 24 anos chegou a 18,9% em agosto.",
-   "Esse contexto mostra que ter diploma universitário não garante mais emprego de qualidade na China, refletindo um mercado de trabalho apertado e em transição. Muitos jovens enfrentam frustração, baixas perspectivas e até vergonha em suas famílias.",
-   "O governo chinês prioriza o combate ao desemprego juvenil com benefícios fiscais e incentivos a contratações, enquanto jovens se adaptam a trabalhos temporários e novas formas de inserção profissional, como agências de emprego em fábricas, buscando alternativas diante do cenário difícil."
-  ],
-  "detalhes": [
-   "Xiao Zhang é estudante de comunicação de 22 anos, de universidade renomada.",
-   "A busca começou em um quarto de alojamento universitário em Pequim, depois retornou a Acheng, no nordeste da China, próxima da Rússia.",
-   "O desemprego recorde atinge principalmente jovens, em um país onde o ensino superior cresce rapidamente: passou de 12,5% em 2000 para 60,8% em 2024.",
-   "A desaceleração econômica está ligada a crise imobiliária e avanço da automação, reduzindo oportunidades de trabalho para recém-formados.",
-   "Além da dificuldade nas entrevistas, Xiao Zhang tentou vagas em redes como KFC e cafés para trabalhos de meio período, sem sucesso.",
-   "Ela recebeu três propostas, nenhuma ideal: estágio, venda de aulas particulares, e empresa de brinquedos sexuais, que desapareceu após contato inicial.",
-   "Ela e outra graduada criaram uma agência conectando candidatos a empregos em fábricas, que cresce diante do cenário complicado."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Xiao Zhang, universitária",
-    "oque": "Muitos da minha geração sentem que nasceram na época errada diante das dificuldades atuais."
-   },
-   {
-    "quem": "Mãe de Xiao Zhang",
-    "oque": "Você é uma guerreira. Vá e mostre a eles do que você é capaz."
-   },
-   {
-    "quem": "Motorista de táxi anônimo",
-    "oque": "Com um diploma da Universidade de Pequim, eu conseguiria um emprego bem remunerado facilmente."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "setembro do ano passado",
-    "oque": "Xiao Zhang iniciou a busca por emprego em Pequim."
-   },
-   {
-    "quando": "agosto do ano passado",
-    "oque": "Desemprego jovem na China chegou a recorde de 18,9%."
-   },
-   {
-    "quando": "durante um ano",
-    "oque": "Xiao Zhang enviou cerca de 500 currículos de emprego."
-   },
-   {
-    "quando": "últimos meses",
-    "oque": "Xiao Zhang recebeu oferta de empresa de tecnologia em Pequim."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "ghosting",
-    "significado": "quando uma empresa ou pessoa some sem explicação após contato inicial."
-   },
-   {
-    "termo": "automação",
-    "significado": "uso de tecnologia para substituir trabalho humano em processos."
-   },
-   {
-    "termo": "desemprego juvenil",
-    "significado": "percentual de jovens sem trabalho mas que buscam emprego."
-   }
-  ],
-  "pergunta": "Você acha que o ensino superior ainda garante emprego hoje?",
-  "tamanhoTexto": 12000,
-  "numeros": [
-   {
-    "valor": "500",
-    "rotulo": "vagas para as quais Xiao Zhang se candidatou"
-   },
-   {
-    "valor": "18,9%",
-    "rotulo": "desemprego entre jovens na China em agosto"
-   },
-   {
-    "valor": "21 milhões",
-    "rotulo": "habitantes da capital chinesa Pequim"
-   },
-   {
-    "valor": "60,8%",
-    "rotulo": "percentual da faixa etária cursando ensino superior em 2024"
-   },
-   {
-    "valor": "R$ 90",
-    "rotulo": "custo por noite do hostel onde Xiao Zhang residiu"
-   },
-   {
-    "valor": "12 milhões",
-    "rotulo": "graduados em busca de emprego na China atualmente"
-   }
-  ],
-  "comparativo": [],
-  "destaque": "500 vagas sem",
-  "porQueImporta": "A dificuldade extrema de jovens como Xiao Zhang encontra reflexo direto no mercado de trabalho, mostrando que diplomas não garantem emprego. Investidores devem acompanhar essas mudanças, pois elas impactam consumo, confiança e setores dependentes do emprego jovem na China, segunda maior economia mundial.",
-  "impactoMercado": "O alto desemprego juvenil e a desaceleração econômica chinesa podem reduzir consumo interno, afetando empresas ligadas ao varejo e serviços. A automação crescente pode alterar demanda por mão de obra, enquanto incentivos do governo tentam conter instabilidade social e econômica, influenciando mercados globais.",
-  "entenda": "O desemprego juvenil mede a quantidade de jovens entre 16 e 24 anos sem emprego, mas procurando trabalho. Na China, o crescimento do ensino superior não acompanha o ritmo da criação de vagas, agravado por mudanças econômicas e tecnológicas, dificultando início de carreira para recém-formados.",
-  "observar": "Fique atento aos próximos dados oficiais de desemprego e à evolução da economia chinesa, assim como às políticas governamentais para estimular contratações e ao impacto da automação na oferta de empregos para jovens.",
-  "publico": [
-   "Iniciantes",
-   "Investidores",
-   "Empresários"
-  ],
-  "angulo": "A notícia aprofunda a crise de inserção profissional de jovens diplômés na China, elucidando desafios econômicos e sociais que influenciam o mercado global, convidando a entender como o mercado de trabalho impacta finanças e investimentos.",
-  "gancho": "*desemprego* juvenil e *mercado* na China",
-  "ideias": [
-   "Desemprego juvenil recorde na China: o que muda?",
-   "Por que diplomas não garantem emprego na China?",
-   "Como a automação afeta recém-formados chineses?"
-  ],
-  "formatos": [
-   "Carrossel"
-  ],
-  "categoria": "Economia",
-  "icone": "globo",
-  "fonte": "G1 Economia",
-  "impacto": "medio",
-  "ordem": 6,
-  "status": "nova",
-  "coletadoEm": "2026-12-20T12:27:23-03:00",
-  "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/20/500-curriculos-enviados-e-nada-a-luta-de-uma-universitaria-para-encontrar-emprego-na-china.ghtml",
-  "publicadoEm": "2026-12-20T03:00:00-03:00",
-  "data": "2026-12-20",
-  "id": "2026-12-20-06"
- },
- {
-  "titulo": "Medicamentos para emagrecer reduzem gastos natalinos de supermercados ingleses",
-  "resumo": "Medicamentos GLP-1 já cortaram £ 1 bilhão em gastos com alimentação no Reino Unido. Natal pode registrar quase £ 100 milhões a menos em compras de comestíveis e bebidas festivas.",
-  "fatos": [
-   "2,6 milhões de adultos no Reino Unido usam medicamentos GLP-1 para emagrecer.",
-   "Os GLP-1 já reduziram em £ 1 bilhão os gastos com alimentação no Reino Unido.",
-   "A consultoria Baringa projeta queda de quase £ 100 milhões em gastos natalinos em 2023 devido aos GLP-1.",
-   "Redução prevista de £ 15 milhões nas vendas de carne, incluindo peru de Natal.",
-   "Gastos com chocolates e sobremesas devem cair cerca de £ 16 milhões.",
-   "Alguns alimentos como chocolate quente e refeições prontas tiveram aumento nas vendas entre usuários de GLP-1.",
-   "Supermercados como Tesco e Sainsbury lançaram versões menores e mais nutritivas de refeições natalinas.",
-   "Algumas pessoas ajustam o uso dos medicamentos para aproveitar mais as festas, prática observada nos EUA também.",
-   "Prescrições de remédios como Wegovy e Mounjaro caíram cerca de 13% durante a semana de Ação de Graças nos EUA."
-  ],
-  "explicacao": [
-   "Medicamentos para perda de peso conhecidos como GLP-1 têm mudado os hábitos de consumo natalinos no Reino Unido. Cerca de 2,6 milhões de adultos usam esses remédios, que reduzem a fome e o desejo por alimentos e bebidas mais calóricos.",
-   "Isso ocorre porque os GLP-1 agem diminuindo o apetite, o que impacta diretamente o volume e a variedade de produtos consumidos nas festividades. Por exemplo, as vendas de carnes e chocolates, tradicionais no Natal britânico, devem sofrer quedas significativas.",
-   "Para os supermercados, isso representa um desafio: precisam adaptar seus estoques e ofertas a um perfil de consumidor com apetite reduzido e preferência por porções menores e alimentos mais saudáveis, como refeições prontas e mini porções.",
-   "Nas próximas datas festivas, o mercado deve observar ainda mais essa adaptação, já que o impacto em 2023 pode acelerar mudanças nos hábitos de compra, influenciando setores de alimentos, bebidas e até bebidas alcoólicas."
-  ],
-  "detalhes": [
-   "Ashley Williams, recepcionista do NHS, perdeu 63 kg após usar GLP-1 e mudou seus hábitos alimentares no Natal.",
-   "Medicamentos GLP-1 reduzem o desejo por alimentos gordurosos e bebidas alcoólicas, afetando a cesta natalina.",
-   "Supermercados estão comercializando porções especiais, como mini tortas e chocolates em tamanhos reduzidos.",
-   "No Natal, usuários tendem a consumir porções menores e preferem alimentos mais leves e práticos.",
-   "Em 2023, estimativa que bebidas alcoólicas sofram o maior impacto em queda de vendas.",
-   "Usuários dos remédios enfrentam efeitos como constipação, influenciando suas escolhas alimentares.",
-   "Desafios da adaptação envolvem redução do apetite e mudança nas preferências de sabores e porções."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Ashley Williams, recepcionista do NHS",
-    "oque": "Comemorar o Natal é uma grande adaptação, já prefiro coisas leves e simples nas refeições."
-   },
-   {
-    "quem": "Ashley Williams",
-    "oque": "É sempre um medo volumoso ganhar peso no Natal, então tento comer um pouco e evitar exageros."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "dois anos atrás",
-    "oque": "Ashley Williams começou a usar injeções para emagrecer GLP-1."
-   },
-   {
-    "quando": "início de 2023",
-    "oque": "Tim Cooper iniciou o uso dos medicamentos para emagrecer."
-   },
-   {
-    "quando": "semana do Ação de Graças nos",
-    "oque": "Prescrições dos medicamentos para emagrecer caíram consideravelmente."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "GLP-1",
-    "significado": "Medicamentos que reduzem o apetite, usados para perda de peso."
-   }
-  ],
-  "pergunta": "Como você acha que medicamentos para emagrecer podem mudar o consumo no Natal?",
-  "tamanhoTexto": 5304,
-  "numeros": [
-   {
-    "valor": "2,6 milhões",
-    "rotulo": "adultos no Reino Unido usuários de GLP-1"
-   },
-   {
-    "valor": "£ 1 bilhão",
-    "rotulo": "redução já causada nos gastos com alimentação no Reino Unido"
-   },
-   {
-    "valor": "£ 100 milhões",
-    "rotulo": "queda projetada nos gastos com comidas e bebidas festivas no Natal 2023"
-   },
-   {
-    "valor": "£ 15 milhões",
-    "rotulo": "redução prevista nas vendas de carne natalina"
-   },
-   {
-    "valor": "£ 16 milhões",
-    "rotulo": "queda estimada nas vendas de chocolates e sobremesas"
-   },
-   {
-    "valor": "63 kg",
-    "rotulo": "peso perdido por Ashley Williams com GLP-1"
-   }
-  ],
-  "comparativo": [],
-  "destaque": "£ 100 milhões",
-  "porQueImporta": "Essa mudança mostra que novos medicamentos influenciam diretamente os hábitos de consumo em datas tradicionais, afetando setores de alimentação e bebidas. Investidores devem observar como empresas e supermercados respondem a esse perfil de consumidor em evolução para ajustar estratégias.",
-  "impactoMercado": "Redução nos gastos com carnes, chocolates e bebidas alcoólicas pode impactar vendas do varejo alimentar e manufatura. Empresas adaptam produtos para porções menores e mais nutritivas, beneficiando setores de alimentos saudáveis e refeições prontas.",
-  "entenda": "GLP-1 são medicamentos que ajudam na perda de peso ao reduzir o apetite e o desejo por alimentos calóricos. Eles influenciam as escolhas de consumo, reduzindo o volume de alimentos ingeridos, o que pode alterar padrões de compra no varejo alimentar.",
-  "observar": "Fique atento às próximas datas festivas e aos relatórios de vendas do varejo alimentar, que podem mostrar continuidade na adaptação ao menor consumo em função dos GLP-1.",
-  "publico": [
-   "Iniciantes",
-   "Investidores",
-   "Empresários",
-   "CLT"
-  ],
-  "angulo": "Explique como medicamentos para emagrecer influenciam o consumo e impulsionam inovações no varejo alimentar, conectando hábitos que impactam o mercado financeiro.",
-  "gancho": "*Medicamentos* mudam gastos *Natal*",
-  "ideias": [
-   "Como GLP-1 alteram o comércio no Natal britânico",
-   "Impacto dos remédios para emagrecer no varejo de alimentos",
-   "Tendências natalinas: porções menores e hábitos mudados"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Reels"
-  ],
-  "categoria": "Empresas",
-  "icone": "grafico",
-  "fonte": "InvestNews",
-  "impacto": "medio",
-  "ordem": 10,
-  "status": "nova",
-  "coletadoEm": "2026-12-20T12:27:23-03:00",
-  "url": "https://investnews.com.br/economia/natal-do-mounjaro-supermercados-ingleses-correm-para-se-adaptar-a-novos-habitos/",
-  "publicadoEm": "2026-12-20T08:30:54-03:00",
-  "data": "2026-12-20",
-  "id": "2026-12-20-08"
- },
- {
-  "titulo": "Cuba promete “inferno na Terra” para invasores em meio a pressão dos EUA",
-  "resumo": "O presidente cubano Díaz-Canel avisou que a ilha será um 'inferno na Terra' para invasores. A declaração ocorre após Trump prever mudanças dramáticas e a intensificação de tensões militares entre EUA e Cuba.",
-  "fatos": [
-   "Díaz-Canel falou na Assembleia Nacional em 19/12/2026.",
-   "Trump previu mudanças \"dramáticas\" em Cuba antes de dois anos, em 18/12/2026.",
-   "Pentágono discutiu operação militar em Cuba, segundo CNN e ABC News.",
-   "Centenas de militares foram enviados à base de Guantánamo para exercícios futuros.",
-   "PIB cubano deve encolher 12% em 2026, segundo governo de Cuba.",
-   "Cuba ampliou treinamento de reservistas e milícias, conforme o general Roberto Legrá.",
-   "Trump aumentou pressão após captura do presidente venezuelano Nicolás Maduro."
-  ],
-  "explicacao": [
-   "No dia 19 de dezembro de 2026, Díaz-Canel afirmou que Cuba se preparou para tornar qualquer ataque militar em um \"inferno na Terra\" para invasores, durante a sessão de encerramento do ano legislativo em Havana.",
-   "A declaração segue o aumento da pressão dos EUA, com Trump prevendo uma mudança rápida e 'dramática' no regime cubano e alegações de planejamento militar discutido em alto nível no Pentágono.",
-   "O contexto revela um cenário de tensão, onde ambos os países mostram preparo militar e diálogo complicado, enquanto Cuba enfrenta uma severa crise econômica, com queda de 12% do PIB e escassez de combustível.",
-   "O futuro próximo poderá trazer mais negociações ou até desdobramentos militares, enquanto o mundo observa o equilíbrio delicado entre confronto e diplomacia na região caribenha."
-  ],
-  "detalhes": [
-   "Declaração feita durante sessão legislativa em Havana.",
-   "Trump falou na Flórida a jornalistas em 18/12/2026.",
-   "Pentágono e Comando Sul discutiram operações em reuniões internas.",
-   "Deslocamento militar em Guantánamo é parte da manutenção rotineira, segundo o Pentágono.",
-   "Cubanos aumentaram defesa territorial e revisão de planos para proteger a população.",
-   "A deterioração econômica inclui apagões e sanções mais rigorosas dos EUA.",
-   "O bloqueio ao petróleo venezuelano afeta o abastecimento de Cuba."
-  ],
-  "declaracoes": [
-   {
-    "quem": "Miguel Díaz-Canel, presidente de Cuba",
-    "oque": "Cuba não busca confronto, mas será um 'inferno na Terra' para invasores."
-   },
-   {
-    "quem": "Donald Trump, presidente dos Estados Unidos",
-    "oque": "Algo muito dramático e positivo acontecerá em Cuba nos próximos dois anos."
-   },
-   {
-    "quem": "General Roberto Legrá Sotolongo, primeiro vice-ministro das Forças Armadas Revolucionárias",
-    "oque": "Cuba reforçou defesa, treinamento de reservistas e revisa proteção da população."
-   }
-  ],
-  "cronologia": [
-   {
-    "quando": "17/12/2026",
-    "oque": "General cubano informou reforço da defesa territorial."
-   },
-   {
-    "quando": "18/12/2026",
-    "oque": "Trump comentou em entrevista sobre mudanças em Cuba."
-   },
-   {
-    "quando": "19/12/2026",
-    "oque": "Díaz-Canel fez declaração na Assembleia Nacional."
-   },
-   {
-    "quando": "2026",
-    "oque": "PIB de Cuba deve encolher 12% no ano."
-   }
-  ],
-  "glossario": [
-   {
-    "termo": "PIB",
-    "significado": "Produto Interno Bruto: total de bens e serviços produzidos em um país."
-   },
-   {
-    "termo": "Pentágono",
-    "significado": "Sede do Departamento de Defesa dos EUA, responsável por estratégias militares."
-   },
-   {
-    "termo": "Forças Armadas Revolucionárias",
-    "significado": "Exército oficial de defesa de Cuba."
-   }
-  ],
-  "pergunta": "Como você acha que essa tensão EUA-Cuba pode impactar os mercados?",
-  "tamanhoTexto": 3158,
-  "numeros": [
-   {
-    "valor": "12%",
-    "rotulo": "queda prevista do PIB cubano em 2026"
-   }
-  ],
-  "comparativo": [],
-  "destaque": "12% queda do",
-  "porQueImporta": "As tensões entre EUA e Cuba podem impactar as relações comerciais e a estabilidade regional, afetando setores sensíveis e as decisões de investidores que acompanham riscos geopolíticos. A crise econômica cubana agrava este cenário, influenciando o ambiente para ativos relacionados à região.",
-  "impactoMercado": "O aumento da pressão e o possível confronto afetam ativos ligados à América Latina, comércio internacional e setores como energia, devido ao bloqueio do petróleo. Investidores e traders devem monitorar a volatilidade dos mercados globais diante da escalada das tensões militares e suas consequências econômicas.",
-  "entenda": "A tensão geopolítica envolve ameaças de intervenção militar e resposta de defesa, impactando a economia local. PIB é a soma de riquezas geradas, e queda indica recessão. Sanções e bloqueios limitam o comércio, enquanto o diálogo busca evitar conflitos diretos.",
-  "observar": "Acompanhe declarações oficiais dos governos e dados econômicos futuros de Cuba e EUA. Monitorar exercícios militares nas próximas semanas e notícias sobre eventuais negociações diplomáticas ou escaladas militares.",
-  "publico": [
-   "Iniciantes",
-   "Investidores",
-   "Day traders"
-  ],
-  "angulo": "Essa notícia mostra como eventos geopolíticos afetam mercados e economia, incentivando a entender riscos e relações internacionais no mercado financeiro, motivando o estudo na Trader School Wendell Guimarães.",
-  "gancho": "*Cuba*, *Tensão*, *Mercado*",
-  "ideias": [
-   "Entenda a escalada da crise EUA-Cuba e seu impacto financeiro",
-   "Por que Cuba se prepara para invasão e o que isso significa para o mercado",
-   "A relação entre política internacional e variações econômicas em Cuba"
-  ],
-  "formatos": [
-   "Carrossel",
-   "Stories"
-  ],
-  "categoria": "Global",
-  "icone": "globo",
-  "fonte": "InfoMoney",
-  "impacto": "medio",
-  "ordem": 11,
-  "status": "nova",
-  "coletadoEm": "2026-12-20T12:27:23-03:00",
-  "url": "https://www.infomoney.com.br/mundo/cuba-promete-inferno-na-terra-a-invasores-em-meio-a-pressao-de-trump/",
-  "publicadoEm": "2026-12-20T09:52:34-03:00",
-  "data": "2026-12-20",
-  "id": "2026-12-20-09"
- },
- {
-  "tipo": "sinal",
-  "slug": "mexico-gdp-growth-in-q4-2026",
-  "titulo": "Mercado de previsões vê 50.7% de chance de crescimento do PIB do México entre 2.5-3.0%",
-  "resumo": "As apostas indicam expectativas sobre o crescimento econômico do México no quarto trimestre de 2026.",
-  "probs": [
-   {
-    "opcao": "2.5-3.0%",
-    "prob": 50.7
-   },
-   {
-    "opcao": "2.0-2.5%",
-    "prob": 20.5
-   },
-   {
-    "opcao": "<1.5%",
-    "prob": 8.5
-   },
-   {
-    "opcao": "3.5-4.0%",
-    "prob": 4.7
-   }
-  ],
-  "prazo": "2027-01-29",
-  "volume24h": "US$ 6 mil",
-  "fatos": [
-   "2.5-3.0%: 50,7%",
-   "2.0-2.5%: 20,5%",
-   "<1.5%: 8,5%",
-   "3.5-4.0%: 4,7%"
-  ],
-  "numeros": [
-   {
-    "valor": "50,7%",
-    "rotulo": "2.5-3.0%"
-   },
-   {
-    "valor": "20,5%",
-    "rotulo": "2.0-2.5%"
-   },
-   {
-    "valor": "8,5%",
-    "rotulo": "<1.5%"
-   },
-   {
-    "valor": "4,7%",
-    "rotulo": "3.5-4.0%"
-   }
-  ],
-  "destaque": "50,7%",
-  "gancho": "*Expectativas* para o PIB mexicano!",
-  "entenda": "O PIB é um indicador importante da saúde econômica de um país e as previsões ajudam a entender o futuro econômico do México.",
-  "categoria": "Previsões",
-  "icone": "alvo",
-  "impacto": "medio",
-  "ordem": 50,
-  "fonte": "Polymarket (mercado de previsões)",
-  "url": "https://polymarket.com/event/mexico-gdp-growth-in-q4-2026",
-  "publicadoEm": "2026-12-20T12:27:23-03:00",
-  "horaEstimada": true,
-  "coletadoEm": "2026-12-20T12:27:23-03:00",
-  "data": "2026-12-20",
-  "status": "nova",
-  "id": "2026-12-20-p1"
  }
 ]
