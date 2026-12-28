@@ -2,37 +2,57 @@
  "importa": {
   "Bolsa": [
    "Quando a bolsa se mexe, muda o valor das empresas e também de fundos de investimento e de previdência que têm ações.",
-   "O Ibovespa reúne as ações mais negociadas do país. É o termômetro que o mini índice acompanha minuto a minuto."
+   "O Ibovespa reúne as ações mais negociadas do país. É o termômetro que o mini índice acompanha minuto a minuto.",
+   "Bolsa é expectativa. O preço de hoje mostra o que o mercado espera para os próximos meses.",
+   "Quem investe em fundo ou previdência costuma ter ações sem perceber. O que acontece na bolsa aparece no extrato.",
+   "Bolsa sobe e cai todo dia. O que separa o trader do apostador é ter um plano antes de clicar."
   ],
   "Câmbio": [
    "O dólar entra no preço do combustível, do trigo e do eletrônico. Também é o que move o mini dólar.",
-   "Dólar mais caro encarece o que vem de fora. Dólar mais barato alivia. O efeito aparece nas compras do mês."
+   "Dólar mais caro encarece o que vem de fora. Dólar mais barato alivia. O efeito aparece nas compras do mês.",
+   "Dólar em alta ajuda quem exporta e pesa para quem importa. Por isso cada ação reage de um jeito.",
+   "Quando o investidor fica com medo, costuma correr para o dólar. O câmbio mostra o humor do mercado."
   ],
   "Juros": [
    "Juro alto encarece o financiamento e o cartão, e faz muita gente trocar a bolsa pela renda fixa.",
-   "A taxa de juros define o custo do crédito no país. Por isso o mercado reage antes mesmo da decisão sair."
+   "A taxa de juros define o custo do crédito no país. Por isso o mercado reage antes mesmo da decisão sair.",
+   "Juros mexem na parcela da casa, no limite do cartão e no valor das empresas. Tudo ao mesmo tempo.",
+   "O mercado negocia hoje a taxa que espera para daqui a anos. É disso que fala a curva de juros.",
+   "Com juro alto, a renda fixa paga mais e a bolsa precisa oferecer mais para atrair o investidor."
   ],
   "Inflação": [
    "Inflação é o seu salário comprando menos. Ela também pesa na decisão do Banco Central sobre os juros.",
-   "Quando o preço sobe mais que o salário, sobra menos no fim do mês. O mercado olha esse dado para prever os juros."
+   "Quando o preço sobe mais que o salário, sobra menos no fim do mês. O mercado olha esse dado para prever os juros.",
+   "Dinheiro parado perde valor quando os preços sobem. Entender isso é o básico de quem quer investir.",
+   "Dado de inflação fora do esperado costuma mexer com juros, dólar e bolsa em poucos minutos.",
+   "Inflação alta costuma pedir juro alto. E juro alto deixa o crédito mais caro para todo mundo."
   ],
   "Global": [
    "O que acontece nos Estados Unidos chega aqui pelo dólar e pelo dinheiro estrangeiro que entra e sai da B3.",
-   "Nova York costuma dar o tom do dia. Quem opera o mini índice acompanha as bolsas de lá."
+   "Nova York costuma dar o tom do dia. Quem opera o mini índice acompanha as bolsas de lá.",
+   "O investidor estrangeiro tem peso grande na B3. Quando o humor muda lá fora, o preço muda aqui.",
+   "Decisão de juros nos Estados Unidos mexe com o dólar no mundo inteiro. Inclusive no seu bolso."
   ],
   "Commodities": [
    "Petróleo e minério pesam em Petrobras e Vale, duas das maiores empresas do Ibovespa.",
-   "O preço do barril chega no posto e no frete. E mexe com ações de peso na bolsa."
+   "O preço do barril chega no posto e no frete. E mexe com ações de peso na bolsa.",
+   "O Brasil exporta petróleo, minério e grãos. O preço lá fora mexe com empresas, empregos e com o dólar.",
+   "Commodity tem preço definido no mundo todo. Uma decisão longe daqui pode mudar o valor de uma ação na B3."
   ],
   "Day trade": [
-   "Day trade é comprar e vender no mesmo dia. Sem método e sem limite de perda, o risco é alto."
+   "Day trade é comprar e vender no mesmo dia. Sem método e sem limite de perda, o risco é alto.",
+   "No mini índice, cada ponto vale R$ 0,20 por contrato. Conhecer a conta vem antes de operar.",
+   "Ler notícia ajuda, mas não substitui controle. Quem opera precisa saber quanto aceita perder antes de entrar."
   ],
   "Empresas": [
    "Ação é um pedaço de empresa. Notícia que muda a expectativa de lucro muda o preço na hora.",
-   "Entender por que uma ação sobe ou cai é o primeiro passo para parar de seguir palpite."
+   "Entender por que uma ação sobe ou cai é o primeiro passo para parar de seguir palpite.",
+   "Resultado, dívida e novos contratos mudam o que o mercado espera de uma empresa. E o preço acompanha.",
+   "Por trás de cada código na tela existe um negócio de verdade. Conhecer o negócio ajuda a entender o preço."
   ],
   "Dividendos": [
-   "Dividendo é a parte do lucro que a empresa divide com quem tem a ação."
+   "Dividendo é a parte do lucro que a empresa divide com quem tem a ação.",
+   "Dividendo cai na conta, mas o preço da ação costuma ser ajustado no mesmo valor. Vale entender antes de comprar."
   ]
  },
  "ponte": [
@@ -60,6 +80,33 @@
    "titulo": "Quem entende *decide melhor*",
    "texto": "Você não precisa virar trader para usar isso. Entender juros, dólar e bolsa já muda como você cuida do que ganha.",
    "img": "relogio"
+  },
+  {
+   "titulo": "Notícia todo mundo lê. *Preço, poucos entendem*",
+   "texto": "A mesma manchete faz um comprar e outro vender. A diferença está em quem tem método.",
+   "img": "mesa"
+  },
+  {
+   "titulo": "O mercado *não espera você* aprender",
+   "texto": "Ele abre todo dia útil. Quem estuda antes chega com plano. Quem não estuda chega com palpite.",
+   "img": "relogio"
+  },
+  {
+   "titulo": "Trabalhar mais *nem sempre resolve*",
+   "texto": "Se você nunca aprendeu a cuidar do que ganha, o fim do mês chega igual. Educação financeira muda essa conta.",
+   "img": "tenso"
+  },
+  {
+   "titulo": "Primeiro o risco. *Depois o ganho*",
+   "texto": "Trader que dura no mercado sabe quanto pode perder antes de entrar. Isso se aprende.",
+   "img": "xadrez"
   }
+ ],
+ "virada": [
+  "O que isso *muda para você*",
+  "Por que isso *importa*",
+  "Onde isso *pega no seu bolso*",
+  "O que está *por trás disso*",
+  "Por que o mercado *olha para isso*"
  ]
 }

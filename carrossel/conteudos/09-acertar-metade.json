@@ -1,0 +1,52 @@
+{
+ "tema": "Estatística",
+ "slides": [
+  {
+   "t": "capa",
+   "img": "xadrez",
+   "titulo": "Dá para errar mais do que acerta *e não perder dinheiro*",
+   "texto": "Tudo depende de quanto você ganha quando acerta."
+  },
+  {
+   "t": "ponto",
+   "titulo": "Risco e *retorno*",
+   "texto": "Se você arrisca 100 pontos para buscar 200, sua relação é de 1 para 2.",
+   "img": "caderno"
+  },
+  {
+   "t": "tabela",
+   "titulo": "Acerto para *empatar*",
+   "cab": [
+    "Risco e retorno",
+    "Acerto"
+   ],
+   "linhas": [
+    [
+     "1 para 1",
+     "50%"
+    ],
+    [
+     "1 para 2",
+     "33,3%"
+    ],
+    [
+     "1 para 3",
+     "25%"
+    ]
+   ]
+  },
+  {
+   "t": "ponto",
+   "titulo": "Faltam *os custos*",
+   "texto": "Os números da tabela não contam taxas nem imposto. Na vida real, você precisa acertar um pouco mais que isso.",
+   "img": "relogio"
+  },
+  {
+   "t": "ponto",
+   "titulo": "Alvo maior *não é mágica*",
+   "texto": "Quanto mais longe o alvo, mais difícil chegar nele. O equilíbrio se descobre testando e anotando.",
+   "img": "mesa"
+  }
+ ],
+ "legenda": "Taxa de acerto sozinha não diz se uma estratégia funciona. O tamanho do ganho e da perda completa a conta.\n\nCom relação de 1 para 2, acertar 33,3% das vezes já empata, antes dos custos.\n\nVocê sabe a sua taxa de acerto?\n\nConteúdo educativo. Não é recomendação de investimento.\n\n#daytrade #miniindice #mercadofinanceiro #educacaofinanceira #traderschool"
+}

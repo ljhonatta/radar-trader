@@ -1,0 +1,39 @@
+{
+ "tema": "Primeiros passos",
+ "slides": [
+  {
+   "t": "capa",
+   "img": "mesa",
+   "titulo": "Quatro informações *em uma única barra*",
+   "texto": "Aprenda a ler um candle em menos de um minuto."
+  },
+  {
+   "t": "lista",
+   "titulo": "O que ele *mostra*",
+   "itens": [
+    "Abertura: o primeiro preço do período",
+    "Fechamento: o último preço do período",
+    "Máxima e mínima: até onde o preço foi"
+   ]
+  },
+  {
+   "t": "ponto",
+   "titulo": "O corpo mostra *a força*",
+   "texto": "Fechou acima da abertura, é um candle de alta. Fechou abaixo, é de baixa.",
+   "img": "touro"
+  },
+  {
+   "t": "ponto",
+   "titulo": "O pavio mostra *a disputa*",
+   "texto": "Ele marca preços que foram visitados, mas não se mantiveram até o fechamento.",
+   "img": "relogio"
+  },
+  {
+   "t": "ponto",
+   "titulo": "Um candle *não decide nada*",
+   "texto": "Ele precisa de contexto: tendência, região do gráfico e horário. Sozinho, é só uma barra.",
+   "img": "xadrez"
+  }
+ ],
+ "legenda": "Abertura, fechamento, máxima e mínima. É isso que cada candle conta.\n\nO corpo mostra quem venceu o período. O pavio mostra onde houve disputa.\n\nSalve para treinar no próximo pregão.\n\nConteúdo educativo. Não é recomendação de investimento.\n\n#daytrade #miniindice #mercadofinanceiro #educacaofinanceira #traderschool"
+}

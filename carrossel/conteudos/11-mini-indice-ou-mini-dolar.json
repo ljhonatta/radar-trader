@@ -1,0 +1,56 @@
+{
+ "tema": "Day trade",
+ "slides": [
+  {
+   "t": "capa",
+   "img": "dolar",
+   "titulo": "Mini índice ou mini dólar: *qual é a diferença?*",
+   "texto": "Os dois são muito operados no day trade. Mas cada ponto pesa diferente."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Lado *a lado*",
+   "cab": [
+    "Por contrato",
+    "Índice",
+    "Dólar"
+   ],
+   "linhas": [
+    [
+     "1 ponto",
+     "R$ 0,20",
+     "R$ 10"
+    ],
+    [
+     "Mínimo",
+     "5 pts",
+     "0,5 pt"
+    ],
+    [
+     "Em reais",
+     "R$ 1",
+     "R$ 5"
+    ]
+   ]
+  },
+  {
+   "t": "ponto",
+   "titulo": "Mini *índice*",
+   "texto": "Acompanha a expectativa para o Ibovespa. Reage às ações de maior peso, aos juros e às bolsas de fora.",
+   "img": "touro"
+  },
+  {
+   "t": "ponto",
+   "titulo": "Mini *dólar*",
+   "texto": "Acompanha a cotação do dólar. Reage a juros aqui e nos Estados Unidos e ao humor do investidor estrangeiro.",
+   "img": "novayork"
+  },
+  {
+   "t": "ponto",
+   "titulo": "Escolha *um para começar*",
+   "texto": "Conhecer bem o comportamento de um ativo vale mais do que pular de um para outro.",
+   "img": "caderno"
+  }
+ ],
+ "legenda": "No mini índice, 1 ponto vale R$ 0,20 por contrato. No mini dólar, vale R$ 10.\n\nMesma tela, contas bem diferentes. Por isso o stop de um não serve para o outro.\n\nVocê prefere índice ou dólar?\n\nConteúdo educativo. Não é recomendação de investimento.\n\n#daytrade #miniindice #mercadofinanceiro #educacaofinanceira #traderschool"
+}

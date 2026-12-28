@@ -35,7 +35,8 @@ Um "verde" no Actions não garante notícias novas: o resultado de cada coleta a
 
 `carrossel/gerar.py` monta carrosséis em JPG 1080x1350 com 4 layouts em rodízio (cinema, impacto, jornal, mesa) e o final padrão da Trader School. Roda no Mac, usado pelo VPR Insta Full, que posta 3 edições por dia.
 
-- `.venv/bin/python carrossel/gerar.py --edicao manha|tarde|noite`: 3 notícias coletadas na hora + cotações
+- `.venv/bin/python carrossel/gerar.py --edicao manha|noite`: a manchete principal na capa, mais notícias e cotações
+- `.venv/bin/python carrossel/gerar.py --edicao tarde`: próximo tema de day trade (também entra quando falta notícia)
 - `.venv/bin/python carrossel/gerar.py`: próximo conteúdo educativo de `carrossel/conteudos`
 - Textos de "por que importa" e da ponte para a escola: `carrossel/textos.json`. Imagens: `carrossel/imagens`.
 

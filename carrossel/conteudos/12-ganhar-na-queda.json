@@ -1,0 +1,56 @@
+{
+ "tema": "Day trade",
+ "slides": [
+  {
+   "t": "capa",
+   "img": "touro",
+   "titulo": "A bolsa caiu. *Todo mundo perdeu?*",
+   "texto": "No mercado futuro, dá para operar também a queda."
+  },
+  {
+   "t": "ponto",
+   "titulo": "O que é operar *vendido*",
+   "texto": "Você vende primeiro e compra depois. Se o preço cair no caminho, a diferença é o ganho. Se subir, é a perda.",
+   "img": "mesa"
+  },
+  {
+   "t": "tabela",
+   "titulo": "Exemplo no *mini índice*",
+   "cab": [
+    "1 contrato",
+    "Pontos"
+   ],
+   "linhas": [
+    [
+     "Vende em",
+     "167.000"
+    ],
+    [
+     "Compra em",
+     "166.700"
+    ],
+    [
+     "Diferença",
+     "300"
+    ],
+    [
+     "Total",
+     "R$ 60"
+    ]
+   ]
+  },
+  {
+   "t": "ponto",
+   "titulo": "O risco *também existe*",
+   "texto": "Se o preço sobe, o prejuízo cresce. Vendido sem stop é tão perigoso quanto comprado sem stop.",
+   "img": "tenso"
+  },
+  {
+   "t": "ponto",
+   "titulo": "O trader *não torce*",
+   "texto": "Ele tem um plano para a alta, um para a queda e um para ficar de fora.",
+   "img": "xadrez"
+  }
+ ],
+ "legenda": "Subiu ou caiu, o mercado futuro permite operar os dois lados.\n\nNo exemplo, 300 pontos em 1 contrato de mini índice são R$ 60, antes dos custos. Se o preço fosse para o outro lado, seria uma perda.\n\nVocê sabia que dava para vender antes de comprar?\n\nConteúdo educativo. Não é recomendação de investimento.\n\n#daytrade #miniindice #mercadofinanceiro #educacaofinanceira #traderschool"
+}

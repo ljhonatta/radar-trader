@@ -81,3 +81,7 @@ td:nth-child(2):not(:last-child),th:nth-child(2):not(:last-child){text-align:rig
 .com-foto:not(.jornal):not(.cinema) header,.mesa.com-foto header{color:#fff;text-shadow:0 0 6px #000,0 0 18px #000}
 .impacto.capa.impar header,.impacto.ponto.com-foto header span:first-child{text-shadow:none}.impacto.ponto.com-foto.impar header span:first-child{color:#0a0a0a}
 .impacto.capa header{text-shadow:0 0 6px #000,0 0 18px #000!important}.impacto.ponto.sem-foto h1{font-size:128px}
+
+/* manchete comprida na capa: letra menor para a foto continuar aparecendo */
+.cinema.capa.longa h1{font-size:108px}.mesa.capa.longa h1{font-size:98px}.jornal.capa.longa h1{font-size:82px}.impacto.capa.longa h1{font-size:72px}
+th:first-child{white-space:nowrap}td+td,th+th{padding-left:22px!important}

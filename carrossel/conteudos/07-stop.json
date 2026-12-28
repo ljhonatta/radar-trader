@@ -1,0 +1,39 @@
+{
+ "tema": "Risco",
+ "slides": [
+  {
+   "t": "capa",
+   "img": "tenso",
+   "titulo": "Quem não aceita perder pouco *acaba perdendo muito*",
+   "texto": "O stop existe para o erro continuar pequeno."
+  },
+  {
+   "t": "ponto",
+   "titulo": "O que é *o stop*",
+   "texto": "É uma ordem que encerra a operação quando o preço chega no limite de perda que você escolheu.",
+   "img": "cofre"
+  },
+  {
+   "t": "lista",
+   "titulo": "Três erros *com o stop*",
+   "itens": [
+    "Colocar só depois de entrar",
+    "Afastar quando o preço chega perto",
+    "Escolher o tamanho pelo medo, não pelo gráfico"
+   ]
+  },
+  {
+   "t": "ponto",
+   "titulo": "Ele não é *perfeito*",
+   "texto": "Em movimento muito rápido, a ordem pode sair em um preço pior que o marcado. Por isso o tamanho da mão também conta.",
+   "img": "relogio"
+  },
+  {
+   "t": "ponto",
+   "titulo": "A perda faz parte *do jogo*",
+   "texto": "O trabalho do trader é decidir o tamanho dela antes de entrar.",
+   "img": "xadrez"
+  }
+ ],
+ "legenda": "Afastar o stop parece dar mais uma chance para a operação. Na prática, dá mais tamanho para a perda.\n\nDefina antes de entrar, respeite depois.\n\nVocê já afastou o stop e se arrependeu?\n\nConteúdo educativo. Não é recomendação de investimento.\n\n#daytrade #miniindice #mercadofinanceiro #educacaofinanceira #traderschool"
+}

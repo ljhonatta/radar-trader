@@ -1,0 +1,36 @@
+{
+ "tema": "Risco",
+ "slides": [
+  {
+   "t": "capa",
+   "img": "predios",
+   "titulo": "Você sabe quanto dinheiro *está movimentando?*",
+   "texto": "A margem é pequena. O contrato não é."
+  },
+  {
+   "t": "numero",
+   "valor": "R$ 33.400",
+   "titulo": "É o tamanho de 1 mini índice",
+   "texto": "Com o índice em 167.000 pontos, multiplicado por R$ 0,20. A corretora pede só uma parte disso como margem."
+  },
+  {
+   "t": "ponto",
+   "titulo": "Isso é *alavancagem*",
+   "texto": "Você controla um valor grande com pouco dinheiro na conta. O ganho aumenta. A perda também.",
+   "img": "mesa"
+  },
+  {
+   "t": "numero",
+   "valor": "R$ 334",
+   "titulo": "É o que 1% de movimento representa",
+   "texto": "Em apenas 1 contrato. Com 5 contratos, o mesmo movimento vale R$ 1.670."
+  },
+  {
+   "t": "ponto",
+   "titulo": "Margem não é *limite de perda*",
+   "texto": "Dependendo do movimento, a perda pode passar do valor da margem. Quem define o risco é você, com stop e mão certa.",
+   "img": "cofre"
+  }
+ ],
+ "legenda": "Com o índice em 167.000 pontos, 1 mini contrato representa R$ 33.400.\n\nPor isso um movimento de 1% mexe R$ 334 por contrato, para o bem ou para o mal.\n\nVocê já tinha feito essa conta?\n\nConteúdo educativo. Não é recomendação de investimento.\n\n#daytrade #miniindice #mercadofinanceiro #educacaofinanceira #traderschool"
+}

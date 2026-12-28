@@ -1,0 +1,56 @@
+{
+ "tema": "Risco",
+ "slides": [
+  {
+   "t": "capa",
+   "img": "mesa",
+   "titulo": "Quantos contratos você *pode operar?*",
+   "texto": "A resposta está na sua conta. E é um cálculo simples."
+  },
+  {
+   "t": "numero",
+   "valor": "1%",
+   "titulo": "Do capital por operação",
+   "texto": "É um limite usado por muita gente para começar. Em uma conta de R$ 5.000, são R$ 50 de risco."
+  },
+  {
+   "t": "tabela",
+   "titulo": "Exemplo no *mini índice*",
+   "cab": [
+    "Conta",
+    "Valor"
+   ],
+   "linhas": [
+    [
+     "Risco aceito",
+     "R$ 50"
+    ],
+    [
+     "Stop",
+     "125 pontos"
+    ],
+    [
+     "Perda por contrato",
+     "R$ 25"
+    ],
+    [
+     "Total",
+     "2 contratos"
+    ]
+   ]
+  },
+  {
+   "t": "ponto",
+   "titulo": "O stop vem *antes da mão*",
+   "texto": "Primeiro o gráfico mostra onde fica o stop. Depois você calcula quantos contratos cabem no risco.",
+   "img": "xadrez"
+  },
+  {
+   "t": "ponto",
+   "titulo": "Mão grande *tira a calma*",
+   "texto": "Quando o valor pesa, você deixa de seguir o plano e começa a torcer.",
+   "img": "tenso"
+  }
+ ],
+ "legenda": "Conta rápida no mini índice: cada ponto vale R$ 0,20 por contrato. Um stop de 125 pontos custa R$ 25 por contrato, sem contar os custos.\n\nSe o seu risco é R$ 50, cabem 2 contratos.\n\nSalve para usar antes do próximo pregão.\n\nConteúdo educativo. Não é recomendação de investimento.\n\n#daytrade #miniindice #mercadofinanceiro #educacaofinanceira #traderschool"
+}
