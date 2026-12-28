@@ -1,0 +1,475 @@
+{
+ "noticiaId": "2026-12-27-07",
+ "titulo": "Projeto de GNL de US$ 13,85 bilhões aprovado em Papua-Nova Guiné",
+ "perfil": "@traderjhonatta",
+ "voz": "JBFqnCBsd6RMkjVDRZzb",
+ "modelo": "eleven_v4",
+ "criadoEm": "2026-12-28T18:09:40-03:00",
+ "cenas": [
+  {
+   "cap": "A NOTÍCIA",
+   "narracao": "Você sabia que um mega projeto de gás natural foi aprovado em Papua-Nova Guiné? É isso mesmo, um investimento de quase quatorze bilhões de dólares.",
+   "visual": {
+    "tipo": "cena",
+    "topico": "PROJETO GNL PAPUA-NOVA GUINÉ",
+    "continua": false,
+    "atores": [
+     {
+      "tipo": "numero",
+      "valor": "13.85",
+      "rotulo": "bilhões de dólares"
+     },
+     {
+      "tipo": "objeto",
+      "objeto": "cifrao",
+      "rotulo": "Investimento",
+      "direcao": "sobe",
+      "gatilho": "investimento"
+     },
+     {
+      "tipo": "etiqueta",
+      "texto": "Gás Natural Liquefeito",
+      "gatilho": "gás natural"
+     }
+    ]
+   },
+   "audio": "cena-01.mp3",
+   "dur": 9.83,
+   "tw": [
+    0.08,
+    0.36,
+    0.8,
+    1.0,
+    1.28,
+    1.56,
+    2.0,
+    2.12,
+    2.56,
+    2.84,
+    3.04,
+    3.6,
+    3.733,
+    4.2,
+    5.04,
+    5.2,
+    5.44,
+    6.04,
+    6.16,
+    6.88,
+    7.0,
+    7.28,
+    8.08,
+    8.68,
+    8.8
+   ]
+  },
+  {
+   "cap": "O QUE ACONTECEU",
+   "narracao": "As gigantes ExxonMobil, TotalEnergies e Santos se uniram para produzir até seis milhões de toneladas de GNL por ano.",
+   "visual": {
+    "tipo": "cena",
+    "topico": "PARCERIA E PRODUÇÃO",
+    "continua": false,
+    "atores": [
+     {
+      "tipo": "objeto",
+      "objeto": "grupo",
+      "rotulo": "ExxonMobil, TotalEnergies e Santos",
+      "direcao": "cai",
+      "gatilho": "ExxonMobil"
+     },
+     {
+      "tipo": "numero",
+      "valor": "6",
+      "rotulo": "milhões toneladas/ano"
+     },
+     {
+      "tipo": "etiqueta",
+      "texto": "GNL",
+      "gatilho": "GNL"
+     }
+    ]
+   },
+   "audio": "cena-02.mp3",
+   "dur": 8.71,
+   "tw": [
+    0.08,
+    0.28,
+    0.88,
+    2.08,
+    2.88,
+    3.04,
+    3.68,
+    3.84,
+    4.32,
+    4.52,
+    4.96,
+    5.28,
+    5.6,
+    6.08,
+    6.24,
+    6.88,
+    7.04,
+    7.76,
+    7.92
+   ]
+  },
+  {
+   "cap": "OS NÚMEROS",
+   "narracao": "Quer saber os números? O investimento total é de treze vírgula oitenta e cinco bilhões, com Santos investindo cerca de dois vírgula nove bilhões.",
+   "visual": {
+    "tipo": "cena",
+    "topico": "INVESTIMENTOS PRINCIPAIS",
+    "continua": false,
+    "atores": [
+     {
+      "tipo": "numero",
+      "valor": "13.85",
+      "rotulo": "Bilhões totais"
+     },
+     {
+      "tipo": "numero",
+      "valor": "2.9",
+      "rotulo": "Bilhões da Santos"
+     },
+     {
+      "tipo": "objeto",
+      "objeto": "cifrao",
+      "rotulo": "Dólares",
+      "direcao": "sobe",
+      "gatilho": "dólares"
+     }
+    ]
+   },
+   "audio": "cena-03.mp3",
+   "dur": 9.67,
+   "tw": [
+    0.064,
+    0.24,
+    0.56,
+    0.68,
+    1.56,
+    1.76,
+    2.48,
+    2.8,
+    3.0,
+    3.2,
+    3.52,
+    3.96,
+    4.32,
+    4.48,
+    4.8,
+    5.76,
+    6.0,
+    6.4,
+    7.04,
+    7.36,
+    7.6,
+    7.92,
+    8.32,
+    8.64
+   ]
+  },
+  {
+   "cap": "PARTICIPAÇÃO",
+   "narracao": "A participação da Santos será de vinte e um vírgula zero dois por cento, ExxonMobil vai de trinta e quatro vírgula um por cento, e TotalEnergies com vinte por cento.",
+   "visual": {
+    "tipo": "cena",
+    "topico": "PARTICIPAÇÃO NO PROJETO",
+    "continua": false,
+    "atores": [
+     {
+      "tipo": "numero",
+      "valor": "21.02",
+      "rotulo": "Santos"
+     },
+     {
+      "tipo": "numero",
+      "valor": "34.1",
+      "rotulo": "ExxonMobil"
+     },
+     {
+      "tipo": "numero",
+      "valor": "20",
+      "rotulo": "TotalEnergies"
+     }
+    ]
+   },
+   "audio": "cena-04.mp3",
+   "dur": 11.19,
+   "tw": [
+    0.064,
+    0.2,
+    0.92,
+    1.08,
+    1.6,
+    2.0,
+    2.12,
+    2.48,
+    2.56,
+    2.72,
+    3.32,
+    3.52,
+    3.76,
+    4.0,
+    4.8,
+    5.6,
+    5.84,
+    6.0,
+    6.28,
+    6.4,
+    6.8,
+    7.24,
+    7.36,
+    7.6,
+    8.32,
+    8.6,
+    9.48,
+    9.64,
+    9.92,
+    10.16
+   ]
+  },
+  {
+   "cap": "POR QUE IMPORTA",
+   "narracao": "E por que isso é importante? Porque o GNL é uma peça chave para a transição energética e aumenta a oferta mundial de energia mais limpa.",
+   "visual": {
+    "tipo": "cena",
+    "topico": "TRANSIÇÃO ENERGÉTICA",
+    "continua": false,
+    "atores": [
+     {
+      "tipo": "objeto",
+      "objeto": "barras",
+      "rotulo": "Energia limpa",
+      "direcao": "sobe",
+      "gatilho": "energia"
+     },
+     {
+      "tipo": "objeto",
+      "objeto": "grupo",
+      "rotulo": "Demanda crescente",
+      "direcao": "cai",
+      "gatilho": "demanda"
+     }
+    ]
+   },
+   "audio": "cena-05.mp3",
+   "dur": 9.67,
+   "tw": [
+    0.08,
+    0.16,
+    0.4,
+    0.56,
+    0.8,
+    1.067,
+    2.16,
+    2.4,
+    2.56,
+    3.32,
+    3.48,
+    3.68,
+    4.0,
+    4.48,
+    4.587,
+    4.64,
+    5.32,
+    6.16,
+    6.24,
+    6.693,
+    6.84,
+    7.28,
+    7.8,
+    8.0,
+    8.44,
+    8.76
+   ]
+  },
+  {
+   "cap": "O QUE MUDA",
+   "narracao": "Para quem investe, significa movimentação forte no mercado de commodities e impacto no preço global do gás natural.",
+   "visual": {
+    "tipo": "cena",
+    "topico": "IMPACTO NO MERCADO",
+    "continua": false,
+    "atores": [
+     {
+      "tipo": "objeto",
+      "objeto": "moedas",
+      "rotulo": "Mercado de commodities",
+      "direcao": "sobe",
+      "gatilho": "mercado"
+     },
+     {
+      "tipo": "etiqueta",
+      "texto": "Preço do gás",
+      "gatilho": "preço"
+     }
+    ]
+   },
+   "audio": "cena-06.mp3",
+   "dur": 7.75,
+   "tw": [
+    0.133,
+    0.24,
+    0.64,
+    1.28,
+    1.84,
+    2.72,
+    3.12,
+    3.36,
+    3.68,
+    3.84,
+    4.56,
+    4.92,
+    5.36,
+    5.52,
+    5.84,
+    6.32,
+    6.48,
+    6.72
+   ]
+  },
+  {
+   "cap": "ENTENDA",
+   "narracao": "Gás natural liquefeito é o gás resfriado até virar líquido, facilitando o transporte em navios e aumentando a exportação.",
+   "visual": {
+    "tipo": "cena",
+    "topico": "O QUE É GNL?",
+    "continua": false,
+    "atores": [
+     {
+      "tipo": "objeto",
+      "objeto": "termometro",
+      "rotulo": "Resfriamento",
+      "direcao": "cai",
+      "gatilho": "resfriado"
+     },
+     {
+      "tipo": "objeto",
+      "objeto": "carrinho",
+      "rotulo": "Transporte",
+      "direcao": "sobe",
+      "gatilho": "transporte"
+     },
+     {
+      "tipo": "etiqueta",
+      "texto": "Exportação facilitada",
+      "gatilho": "exportação"
+     }
+    ]
+   },
+   "audio": "cena-07.mp3",
+   "dur": 8.71,
+   "tw": [
+    0.16,
+    0.64,
+    1.08,
+    1.84,
+    1.96,
+    2.08,
+    2.44,
+    3.04,
+    3.28,
+    3.6,
+    4.4,
+    5.08,
+    5.36,
+    5.72,
+    5.92,
+    6.48,
+    6.56,
+    7.22,
+    7.42
+   ]
+  },
+  {
+   "cap": "O QUE OBSERVAR",
+   "narracao": "Fique atento ao avanço das obras e ao início dos embarques previsto para 2031, eventos que podem agitar o setor.",
+   "visual": {
+    "tipo": "cena",
+    "topico": "FIQUE DE OLHO",
+    "continua": false,
+    "atores": [
+     {
+      "tipo": "numero",
+      "valor": "2031",
+      "rotulo": "Ano dos embarques"
+     },
+     {
+      "tipo": "objeto",
+      "objeto": "relogio",
+      "rotulo": "Tempo",
+      "direcao": "sobe",
+      "gatilho": "tempo"
+     },
+     {
+      "tipo": "etiqueta",
+      "texto": "Avanço das obras",
+      "gatilho": "avanço"
+     }
+    ]
+   },
+   "audio": "cena-08.mp3",
+   "dur": 8.79,
+   "tw": [
+    0.08,
+    0.4,
+    0.88,
+    1.12,
+    1.44,
+    1.68,
+    2.16,
+    2.28,
+    2.4,
+    2.88,
+    3.08,
+    3.68,
+    4.28,
+    4.48,
+    6.0,
+    6.64,
+    6.8,
+    7.12,
+    7.64,
+    7.84
+   ]
+  },
+  {
+   "cap": "E AGORA",
+   "narracao": "Quer entender tudo isso no dia a dia do mercado? Segue o perfil para ficar por dentro das novidades do mercado todo dia!",
+   "visual": {
+    "tipo": "fim",
+    "texto": "Seguir"
+   },
+   "audio": "cena-09.mp3",
+   "dur": 7.43,
+   "tw": [
+    0.067,
+    0.24,
+    0.8,
+    1.12,
+    1.44,
+    1.6,
+    1.76,
+    1.92,
+    2.04,
+    2.16,
+    3.12,
+    3.4,
+    3.64,
+    3.92,
+    4.08,
+    4.4,
+    4.64,
+    4.96,
+    5.2,
+    5.72,
+    5.92,
+    6.52,
+    6.72
+   ]
+  }
+ ],
+ "legenda": "Um projeto bilionário de gás natural liquefeito foi aprovado em Papua-Nova Guiné com participação das gigantes ExxonMobil, TotalEnergies e Santos. A iniciativa deve elevar a oferta global de energia mais limpa e movimentar diversos mercados.\n\nA expectativa é que a produção comece em 2031, com impactos significativos em preços e logística do setor energético. Fique atento a essa movimentação estratégica no mercado global.\nFonte: Times Brasil, InfoMoney\n#GNL #MercadoFinanceiro #Energia #Investimento #PapuaNovaGuiné"
+}
