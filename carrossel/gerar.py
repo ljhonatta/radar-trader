@@ -76,7 +76,7 @@ def pct(i):
 ESTRANGEIRA = re.compile(r"wall street|nasdaq|s&p|dow jones|\bfed\b|\bbce\b|zona do euro|payroll|europ|[aá]sia|\beua\b|estados unidos|\bchina|jap[aã]o|treasur", re.I)
 BRASIL = re.compile(r"ibovespa|\bb3\b|brasil|copom|selic|ipca", re.I)
 # manchete de sobe e desce envelhece em horas e pode contradizer a capa: o movimento já está nos números
-MOVIMENTO = re.compile(r"(ibovespa|\bbolsa\b|d[oó]lar|wall street|nasdaq|s&p|dow jones|petr[oó]leo|bitcoin|\bouro\b|bolsas).{0,40}"
+MOVIMENTO = re.compile(r"(ibovespa|min[eé]rio|\bsoja\b|\bprata\b|\bcobre\b|\bbolsa\b|d[oó]lar|wall street|nasdaq|s&p|dow jones|petr[oó]leo|bitcoin|\bouro\b|bolsas).{0,40}"
                        r"(\bsob|\bced|\bca[ií]|queda|\balta|avan[cç]|recu|\bperd|\bganh|\bvira|\bfecha|\babre|\bopera|\bdispara|tombo|desab|\bmist|est[aá]vel|m[aá]xima|m[ií]nima|sess[aã]o|renova|ensaia|melhora|desempenho)", re.I)
 # nos posts só entra notícia de veículo conhecido
 VEICULOS = re.compile(r"infomoney|bora investir|exame|money ?times|folha|estad[aã]o|valor|\bg1\b|cnn|bloomberg|seu dinheiro|veja|investnews|bp ?money|reuters|uol|globo|ag[eê]ncia brasil|investing|poder360", re.I)
@@ -125,6 +125,8 @@ def do_edicao(turno, est):
                 t = n["titulo"].strip().rstrip(".")
                 if ESTRANGEIRA.search(t) and not BRASIL.search(t):
                     n["categoria"] = "Global"
+                elif re.search(r"petr[oó]leo|min[eé]rio|commodit", t, re.I):  # senão a explicação falaria só de bolsa
+                    n["categoria"] = "Commodities"
                 if len(escolhidas) == 3:
                     break
                 if not VEICULOS.search(n["fonte"]) or n["categoria"] not in textos["importa"]:
@@ -148,7 +150,7 @@ def do_edicao(turno, est):
         if (ib >= 0.1 and us >= 0.1) or (ib <= -0.1 and us <= -0.1):
             return f"Ibovespa e dólar *{sobem if ib > 0 else caem}*"
         return f"Ibovespa {v(ib, sobe, cai, lado)} e dólar *{v(us, 'sobe', 'cai', 'fica parado')}*"
-    mercado = "O mercado *em números*"
+    mercado, fechou = "O mercado *em números*", ""
     if pl["obs"] == "Parcial do pregão":
         quando, curto = f"Parcial das {agora.hour}h, {d}", f"Parcial das {agora.hour}h"
         if g["USD"]["var"]:
@@ -160,7 +162,8 @@ def do_edicao(turno, est):
     else:  # sem pregão hoje (ou ainda não abriu): a data é a do último pregão, não a de hoje
         y = C.yahoo("^BVSP")
         du = f"{datetime.fromtimestamp(y[2], tz=C.BRT):%d/%m}" if y and y[2] else ""
-        quando, curto = "Último fechamento" + (f", {du}" if du else ""), f"Fechou {du}" if du else "Fechamento"
+        quando, curto = "Mercado antes da abertura" if turno == "manha" and agora.weekday() < 5 else "Últimos preços", "Último preço"
+        fechou = f", fechamento de {du}" if du else ""
     p = textos["ponte"][dia % len(textos["ponte"])]
     fotos_usadas = {p["img"]}
 
@@ -188,7 +191,7 @@ def do_edicao(turno, est):
     slides.append({"t": "ponto", "img": p["img"], "titulo": p["titulo"], "texto": p["texto"]})
     nome = {"manha": "Manhã", "tarde": "Tarde", "noite": "Noite"}[turno]
     cot = lambda k: g[k]["v"] + (f" ({g[k]['var']})" if g[k]["var"] else "")
-    leg = (f"{lider['titulo']}.\n\n{dois}\n\n{quando}\nIbovespa: {cot('IBOV')}\nDólar: {cot('USD')}\n\nNotícias desta edição:\n"
+    leg = (f"{lider['titulo']}.\n\n{dois}\n\n{quando}\nIbovespa: {cot('IBOV')}{fechou}\nDólar: {cot('USD')}\n\nNotícias desta edição:\n"
            + "\n".join(f"{i}. {e['titulo']} ({e['fonte']})" for i, e in enumerate(escolhidas, 1))
            + f"\n\n{p['texto']}\n\n{CHAMADA}\n\nConteúdo educativo. Não é recomendação de investimento.\n\n"
              "#mercadofinanceiro #ibovespa #dolar #daytrade #traderschool")
