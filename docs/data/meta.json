@@ -1,18 +1,14 @@
 {
  "coleta": {
-  "ultimaColeta": "2026-12-27T17:01:43-03:00",
-  "novas": 3,
-  "atualizadas": 1,
+  "ultimaColeta": "2026-12-27T22:42:08-03:00",
+  "novas": 7,
+  "atualizadas": 0,
   "status": "ok",
-  "mensagem": "3 nova(s) e 1 atualizada(s): GNL em Papua-Nova Guiné: investimento bilionário; TikTok Shop cresce no e-commerce.",
-  "falhas": [
-   "Google Notícias 'Boletim Focus' (HTTPError)",
-   "Google Notícias 'IPCA IBGE' (HTTPError)",
-   "Google Notícias 'Wall Street hoje' (HTTPError)",
-   "Google Notícias 'petróleo Brent' (HTTPError)"
-  ],
+  "mensagem": "7 nova(s): IA e Segurança Bancária; IA domina código e ações sobem; Oracle e IA: aposta bilionária.",
+  "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-27T22:42:08-03:00",
    "2026-12-27T17:01:43-03:00",
    "2026-12-27T13:39:17-03:00",
    "2026-12-26T22:01:19-03:00",
@@ -23,12 +19,11 @@
    "2026-12-25T13:52:12-03:00",
    "2026-12-24T22:48:47-03:00",
    "2026-12-24T17:51:53-03:00",
-   "2026-12-24T13:51:58-03:00",
-   "2026-12-23T22:54:08-03:00"
+   "2026-12-24T13:51:58-03:00"
   ],
   "modelo": "gpt-4o-mini",
   "modeloEscrita": "gpt-4.1-mini",
-  "textosCompletos": 9
+  "textosCompletos": 14
  },
  "placar": {
   "itens": [
@@ -41,20 +36,20 @@
    {
     "k": "USD",
     "nome": "Dólar comercial",
-    "v": "R$ 5,64",
-    "var": "+0,03%"
+    "v": "R$ 5,65",
+    "var": "+0,09%"
    },
    {
     "k": "EUR",
     "nome": "Euro",
     "v": "R$ 6,04",
-    "var": "-0,02%"
+    "var": "-0,03%"
    },
    {
     "k": "BTC",
     "nome": "Bitcoin",
-    "v": "US$ 50,0 mil",
-    "var": "+1,51%"
+    "v": "US$ 48,9 mil",
+    "var": "-0,66%"
    },
    {
     "k": "SPX",
@@ -71,14 +66,14 @@
    {
     "k": "BRENT",
     "nome": "Petróleo Brent",
-    "v": "US$ 87,94",
-    "var": "-0,32%"
+    "v": "US$ 87,52",
+    "var": "-0,79%"
    },
    {
     "k": "OURO",
     "nome": "Ouro",
-    "v": "US$ 3.651,50",
-    "var": "+0,13%"
+    "v": "US$ 3.633,40",
+    "var": "-0,36%"
    },
    {
     "k": "SELIC",
@@ -94,13 +89,13 @@
    }
   ],
   "obs": "Último fechamento",
-  "hora": "dom 17h",
+  "hora": "dom 22h",
   "data": "2026-12-27",
-  "atualizadoEm": "2026-12-27T17:01:43-03:00",
+  "atualizadoEm": "2026-12-27T22:42:08-03:00",
   "ibov": "166.987",
   "ibovVar": "+0,63%",
-  "dolar": "R$ 5,64",
-  "dolarVar": "+0,03%",
-  "btc": "US$ 50,0 mil"
+  "dolar": "R$ 5,65",
+  "dolarVar": "+0,09%",
+  "btc": "US$ 48,9 mil"
  }
 }
