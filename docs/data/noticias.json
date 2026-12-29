@@ -1,5 +1,491 @@
 [
  {
+  "titulo": "Ibovespa fecha em alta com troca no comando do Banco do Brasil e dados econômicos",
+  "resumo": "Ibovespa subiu 0,74%, alcançando 168.224 pontos, com destaque para ações do Banco do Brasil após mudança de presidente. Taxa de desemprego caiu a 5%, menor nível histórico, sustentando o mercado local.",
+  "fatos": [
+   "Ibovespa subiu 0,74% e fechou a 168.224,93 pontos na terça-feira, 29 de dezembro de 2026.",
+   "Rossano Maranhão foi indicado presidente do Banco do Brasil, substituindo Tarciana Medeiros.",
+   "Ações do Banco do Brasil subiram 2,54%, chegando a mais de 4% na máxima do dia.",
+   "Taxa de desemprego caiu a 5%, menor nível desde 2012, segundo IBGE.",
+   "Dólar recuou 0,03%, cotado a R$ 5,6778, apesar da alta do dólar no exterior.",
+   "Petrobras PN subiu 1,15%, e Petrobras ON avançou 1,26%, mesmo com queda do Brent para US$ 87,18 por barril.",
+   "Magazine Luiza caiu quase 20% após negar negociação com grupo chinês JD.",
+   "Wall Street fechou em baixa: Dow Jones -0,05%, S&P 500 -0,34%, Nasdaq -0,62%.",
+   "Índice Financeiro (IFNC) avançou 0,68%, impulsionado por bancos como BB e BTG Pactual."
+  ],
+  "explicacao": [
+   "Na terça-feira (29/12/2026), o Ibovespa encerrou o penúltimo pregão do ano em alta de 0,74%, aos 168.224,93 pontos, marcado por baixa liquidez pelo fim de ano. O avanço foi puxado por ações da Petrobras, bancos e a notícia da troca no comando do Banco do Brasil, além de indicadores econômicos positivos.",
+   "O presidente Lula anunciou a saída de Tarciana Medeiros do Banco do Brasil e indicou Rossano Maranhão, ex-presidente da instituição, para o cargo. A notícia impulsionou os papéis do BB, que subiram 2,54%, atingindo máxima de mais de 4% durante o dia.",
+   "Além disso, o IBGE divulgou que a taxa de desemprego caiu para 5%, récorde da série histórica iniciada em 2012, confirmando a recuperação do mercado de trabalho e dando suporte ao otimismo local, mesmo com bolsas de Nova York em queda pressionadas pela expectativa da ata do Fed.",
+   "Na sequência, o mercado acompanha a divulgação da ata do Federal Reserve, previstos para o dia 30, que pode indicar o rumo da política monetária dos EUA, além das já anunciadas mudanças em ministérios no Brasil para 2027, que podem afetar o ambiente econômico e político."
+  ],
+  "detalhes": [
+   "Data base da alta do Ibovespa: 29/12/2026, penúltimo pregão do ano.",
+   "Rossano Maranhão já foi presidente do Banco do Brasil, trazendo experiência para o cargo.",
+   "Liquidez do pregão foi reduzida com volume financeiro de R$19,41 bilhões, abaixo da média de dezembro.",
+   "O IBGE apontou taxa de desemprego para os três meses até novembro de 2026.",
+   "Queda do dólar contra real ocorreu mesmo com alta da moeda americana frente a moedas fortes (índice DXY +0,39%).",
+   "Petrobras manteve ganhos em bolsa apesar da queda nos preços do petróleo no exterior.",
+   "Magazine Luiza teve a maior queda no Ibovespa após desmentir acordo com a JD.com."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Rebecca Nossig, estrategista de ações da Nomad",
+    "oque": "Indicou que a taxa de desemprego em 5% deu fôlego ao pregão local, vindo em linha com expectativas."
+   },
+   {
+    "quem": "Emerson Junior, head de Câmbio e Contas Internacionais da Convexa",
+    "oque": "Alertou que um tom mais duro na ata do Fed pode reacender temores de novos aumentos de juros em 2027."
+   },
+   {
+    "quem": "Thiago Gentil, operador sênior da Blue3 Investimentos",
+    "oque": "Comentou que o pregão teve volume reduzido e que o Ibovespa fica suscetível a pequenos fluxos."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "29/12/2026",
+    "oque": "Ibovespa fechou em alta de 0,74%, aos 168.224,93 pontos."
+   },
+   {
+    "quando": "29/12/2026",
+    "oque": "Presidente Lula anunciou Rossano Maranhão como novo presidente do Banco do Brasil."
+   },
+   {
+    "quando": "29/12/2026",
+    "oque": "IBGE divulgou taxa de desemprego recorde de 5% para o trimestre até novembro."
+   },
+   {
+    "quando": "30/12/2026 (previsto)",
+    "oque": "Divulgação da ata da última reunião do Federal Reserve dos EUA."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Ibovespa",
+    "significado": "Índice das principais ações negociadas na Bolsa do Brasil."
+   },
+   {
+    "termo": "Taxa de desemprego",
+    "significado": "Percentual de pessoas sem trabalho que procuram emprego."
+   },
+   {
+    "termo": "Ata do Fed",
+    "significado": "Relatório detalhado da reunião do banco central dos EUA."
+   }
+  ],
+  "pergunta": "Como você acha que a mudança no Banco do Brasil vai afetar a bolsa em 2027?",
+  "tamanhoTexto": 13100,
+  "numeros": [
+   {
+    "valor": "0,74%",
+    "rotulo": "Alta do Ibovespa no pregão de 29/12/2026"
+   },
+   {
+    "valor": "168.224,93",
+    "rotulo": "Pontos do Ibovespa no fechamento do pregão"
+   },
+   {
+    "valor": "2,54%",
+    "rotulo": "Valorização das ações do Banco do Brasil no dia"
+   },
+   {
+    "valor": "5%",
+    "rotulo": "Taxa de desemprego no trimestre encerrado em novembro"
+   },
+   {
+    "valor": "0,03%",
+    "rotulo": "Queda do dólar frente ao real no pregão"
+   },
+   {
+    "valor": "1,15%",
+    "rotulo": "Alta das ações preferenciais da Petrobras (PETR4)"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "0,74% alta do",
+  "porQueImporta": "A alta do Ibovespa impulsionada pela troca no comando do Banco do Brasil e o menor índice de desemprego em anos mostram que indicadores políticos e econômicos internos seguem fundamentais para o mercado brasileiro. Investidores atentos a esses sinais podem melhor compreender a direção das ações de bancos e do setor financeiro.",
+  "impactoMercado": "Com a alta das ações do Banco do Brasil e Petrobras, o setor financeiro e de commodities chamou atenção no pregão, enquanto o dólar recuou frente ao real, beneficiando ativos locais. A expectativa pela ata do Fed mantém o mercado internacional volátil, exigindo cautela em ações expostas ao cenário externo.",
+  "entenda": "O Ibovespa é o principal índice da bolsa brasileira, refletindo o desempenho das ações mais negociadas na B3. Quando o presidente do Banco do Brasil muda, impacta as ações do banco e pode alterar a confiança dos investidores. A taxa de desemprego é um indicador que mostra a saúde do mercado de trabalho, influenciando o consumo e a economia local.",
+  "observar": "Acompanhe a ata do Federal Reserve prevista para 30/12/2026, que pode influenciar a volatilidade do mercado global e as decisões de política monetária. No Brasil, observe a continuidade das reações às nomeações em ministérios e os dados econômicos que podem alterar o cenário para 2027.",
+  "publico": [
+   "Iniciantes",
+   "Day traders",
+   "Investidores",
+   "Empresários",
+   "CLT"
+  ],
+  "angulo": "Explicamos como a troca de presidente no Banco do Brasil e dados econômicos recentes influenciam o mercado, possibilitando entender melhor movimentos da bolsa e preparação para 2027, com foco em quem quer aprender sobre investimentos.",
+  "gancho": "Ibovespa, *Banco do Brasil* e Dados Econômicos",
+  "ideias": [
+   "Troca de presidente no Banco do Brasil: impacto no mercado",
+   "Como a taxa de desemprego afeta a bolsa brasileira?",
+   "Ibovespa fecha 2026 em alta com ações da Petrobras e bancos"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "categoria": "Bolsa",
+  "icone": "grafico",
+  "fonte": "Money Times; InfoMoney; BP Money",
+  "impacto": "alto",
+  "ordem": 1,
+  "status": "nova",
+  "coletadoEm": "2026-12-29T18:55:31-03:00",
+  "url": "https://www.moneytimes.com.br/ibovespa-fecha-em-alta-de-074-com-mudanca-de-comando-do-banco-do-brasil-bbas3-e-indicadores-economicos-davs/",
+  "publicadoEm": "2026-12-29T18:47:06-03:00",
+  "data": "2026-12-29",
+  "id": "2026-12-29-10"
+ },
+ {
+  "titulo": "Magazine Luiza cai 14% após negar acordo com gigante chinesa JD.com",
+  "resumo": "As ações da Magazine Luiza (MGLU3) caíram 14,20% nesta terça (29), após a empresa negar negociações com a JD.com. Na segunda (28), as ações haviam subido 12,39% com rumores de entrada da chinesa.",
+  "fatos": [
+   "Ação MGLU3 subiu 12,39% em 28 de dezembro, fechando a R$ 10,07.",
+   "Em 29 de dezembro às 15h08, ação caiu 14,20%, cotada a R$ 8,64.",
+   "Segundo comunicado, Magazine Luiza e controladores não assinaram acordo com JD.com.",
+   "Em 2 de dezembro, empresa retirou cláusula 'poison pill' do estatuto.",
+   "Magazine Luiza teve prejuízo líquido de R$ 10,7 milhões no 3° trimestre de 2026.",
+   "Receita líquida da varejista caiu 0,9%, para R$ 8,9 bilhões no 3° trimestre.",
+   "No pregão de 29 de dezembro, ação chegou a recuar quase 20%, fechando a R$ 8,08.",
+   "Negociações dormiam rumores de venda minoritária para a JD.com, com Goldman Sachs e Bank of America assessorando as partes."
+  ],
+  "explicacao": [
+   "Nesta semana, as ações do Magazine Luiza (MGLU3) apresentaram forte volatilidade: subiram 12,39% na segunda-feira (28) e caíram 14,20% na terça-feira (29), chegando a R$ 8,64, após comunicações oficiais da companhia.",
+   "O movimento foi motivado por uma reportagem do Valor Econômico que indicava que o Magazine Luiza negociava a venda de uma fatia minoritária para a JD.com, gigante chinesa do e-commerce, o que foi desmentido pela empresa no comunicado enviado antes da abertura da Bolsa na terça.",
+   "A companhia afirmou que nem ela nem seus controladores assinaram qualquer acordo ou documento comprometendo a venda de participação à JD.com e que atualmente não há negociações em curso. Os controladores descartam vender o controle da empresa, mas não excluem futuramente avaliar oportunidades estratégicas.",
+   "Essa instabilidade no preço reflete os impactos de rumores e confirmações no mercado financeiro, mostrando que mudanças no estatuto da empresa - como a retirada da 'poison pill' em dezembro - aumentam a possibilidade de entrada de investidores externos, afetando a percepção dos acionistas sobre o valor da ação."
+  ],
+  "detalhes": [
+   "Ações subiram forte na segunda após reportagem de possível entrada da JD.com.",
+   "Magazine Luiza negou negociação com a JD.com no comunicado com horário antes da abertura da Bolsa na terça.",
+   "A 'poison pill' impedia compra relevante mantendo estabilidade; sua retirada amplia possibilidades futuras.",
+   "Prejuízo no terceiro trimestre indica desafios financeiros da varejista neste ano.",
+   "O limite para emissão de novas ações foi ampliado para 1,55 bilhão em assembleia de dezembro.",
+   "Controladores afirmam manter compromisso com valor de longo prazo e controladoria da empresa.",
+   "Após a queda, ações do Magalu valem menos que antes do rumor da chinesa."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Magazine Luiza",
+    "oque": "Nenhum acordo ou negociação está em curso com a JD.com, e controladores não pretendem vender o controle."
+   },
+   {
+    "quem": "Magazine Luiza",
+    "oque": "Avaliam oportunidades com investidores e parceiros estratégicos de forma recorrente para gerar valor."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "2 de dezembro de 2026",
+    "oque": "Retirada da cláusula 'poison pill' no estatuto da companhia."
+   },
+   {
+    "quando": "28 de dezembro de 2026",
+    "oque": "Reportagem sobre possível negociação do Magazine Luiza com JD.com."
+   },
+   {
+    "quando": "28 de dezembro de 2026",
+    "oque": "Ações sobem 12,39% com rumores do acordo."
+   },
+   {
+    "quando": "29 de dezembro de 2026 antes",
+    "oque": "Magazine Luiza nega negociação com JD.com em comunicado oficial."
+   },
+   {
+    "quando": "29 de dezembro de 2026 à",
+    "oque": "Ações caem até 19,76%, devolvendo os ganhos do dia anterior."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Poison pill (pílula de veneno)",
+    "significado": "Mecanismo que protege empresa de aquisições hostis, exigindo oferta para todos acionistas."
+   },
+   {
+    "termo": "Participação minoritária",
+    "significado": "Compra de parte das ações sem controlar a empresa."
+   },
+   {
+    "termo": "Leilão",
+    "significado": "Momento no pregão para acalmar ações com oscilações muito altas."
+   }
+  ],
+  "pergunta": "Você acha que o Magazine Luiza deve abrir capital para sócios estratégicos?",
+  "tamanhoTexto": 14962,
+  "numeros": [
+   {
+    "valor": "12,39%",
+    "rotulo": "Alta das ações em 28 de dezembro"
+   },
+   {
+    "valor": "14,20%",
+    "rotulo": "Queda das ações em 29 de dezembro às 15h08"
+   },
+   {
+    "valor": "R$ 8,64",
+    "rotulo": "Cotação da ação às 15h08 do dia 29"
+   },
+   {
+    "valor": "R$ 10,07",
+    "rotulo": "Cotação da ação em 28 de dezembro"
+   },
+   {
+    "valor": "R$ 10,7 milhões",
+    "rotulo": "Prejuízo líquido no 3º trimestre de 2026"
+   },
+   {
+    "valor": "R$ 8,9 bilhões",
+    "rotulo": "Receita líquida no 3º trimestre de 2026"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "Cotação da MGLU3",
+    "antes": "R$ 8,96",
+    "depois": "R$ 8,64"
+   }
+  ],
+  "destaque": "14,20% queda em",
+  "porQueImporta": "Essa movimentação mostra como notícias e rumores podem gerar grandes oscilações no mercado financeiro, impactando o preço das ações e a percepção de risco. Para investidores e traders, entender a dinâmica de notícias e comunicados oficiais é essencial para acompanhar oportunidades e riscos de ativos como MGLU3.",
+  "impactoMercado": "A volatilidade nas ações da Magazine Luiza pode afetar o Ibovespa e o setor de varejo, influenciando decisões de investidores que buscam acompanhar mudanças na estrutura societária e estratégia da empresa. Movimentos regulatórios e estratégicos como retirada da poison pill refletem maior abertura para investidores externos, aumentando a atenção do mercado.",
+  "entenda": "A 'poison pill' é uma cláusula que dificulta a aquisição de participação relevante numa empresa, protegendo o controle acionário. Sua retirada facilita a entrada de investidores estratégicos, o que pode alterar a participação e valor das ações. Além disso, notícias falsas ou rumores têm forte impacto no preço das ações, mostrando a importância dos comunicados oficiais.",
+  "observar": "Fique de olho em futuros comunicados do Magazine Luiza que podem indicar negociações reais com investidores e na evolução dos resultados financeiros trimestrais. Além disso, o comportamento das ações MGLU3 em janeiro deve mostrar o impacto das confirmações ou novas notícias sobre parcerias internacionais.",
+  "publico": [
+   "Iniciantes",
+   "Day traders",
+   "Investidores"
+  ],
+  "angulo": "Essa notícia explora como rumores e comunicados oficiais impactam diretamente o preço das ações e a dinâmica de investimento, mostrando a importância da análise fundamentalista e a gestão de riscos para quem quer operar ou investir no mercado financeiro.",
+  "gancho": "*Magazine Luiza* e *ataques* na Bolsa",
+  "ideias": [
+   "Entenda os impactos da 'poison pill' para acionistas",
+   "Por que rumores mexem tanto com o preço das ações?",
+   "Magazine Luiza e a busca por sócios estratégicos"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Bolsa",
+  "icone": "queda",
+  "fonte": "Suno Notícias; Seu Dinheiro; Exame Invest",
+  "impacto": "alto",
+  "ordem": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-29T18:55:31-03:00",
+  "url": "https://www.suno.com.br/noticias/magazine-luiza-mglu3-acoes-queda-jd-com/",
+  "publicadoEm": "2026-12-29T15:28:47-03:00",
+  "data": "2026-12-29",
+  "id": "2026-12-29-11"
+ },
+ {
+  "titulo": "Governo aciona Lei de Reciprocidade contra UE por restrições ao agro",
+  "resumo": "Brasil pediu em 28/12 contramedidas contra União Europeia por barreiras à carne de aves e mel. A ação responde à manutenção das restrições mesmo após auditoria favorável do bloco europeu.",
+  "fatos": [
+   "Pedido formalizado em 28/12/2026 pelo Ministério da Agricultura e Itamaraty.",
+   "Solicitação encaminhada ao Comitê Interministerial vinculado ao MDIC.",
+   "Restrições europeias atingem carne de aves e mel brasileiras desde 3/9/2026.",
+   "Auditoria da Comissão Europeia feita em setembro apontou controle sanitário favorável ao Brasil.",
+   "UE manteve barreiras apesar dos resultados da auditoria.",
+   "Regras da UE para uso de antimicrobianos na produção animal são citadas como discriminatórias.",
+   "Nova reavaliação da UE marcada para janeiro de 2027.",
+   "Lei de Reciprocidade Econômica foi sancionada em abril de 2025.",
+   "Exportações de carne de aves e mel brasileiras suspensas para a UE desde setembro de 2026.",
+   "Associação Brasileira de Proteína Animal apoia iniciativa, mas deseja retomada sem contramedidas."
+  ],
+  "explicacao": [
+   "Em 28 de dezembro de 2026, o governo brasileiro, por meio do Ministério da Agricultura e do Itamaraty, solicitou formalmente a aplicação da Lei de Reciprocidade Econômica contra a União Europeia. O pedido foi encaminhado ao Comitê Interministerial vinculado ao MDIC para analisar contramedidas provisórias.",
+   "Essa decisão foi motivada pela manutenção das barreiras comerciais europeias às exportações brasileiras de carne de aves e mel, mesmo após auditoria da Comissão Europeia ter considerado os controles sanitários do Brasil satisfatórios. O governo também denunciou tratamento discriminatório nas regras sobre o uso de antimicrobianos na produção animal.",
+   "A Lei de Reciprocidade Econômica permite que o Brasil responda a ações unilaterais prejudiciais nos mercados externos para proteger sua competitividade. Apesar do acionamento, ainda não há decisão definitiva de quais medidas serão aplicadas e o país se mantém aberto ao diálogo.",
+   "Uma nova avaliação da União Europeia está prevista para janeiro de 2027, quando poderão ser revistas as restrições às exportações brasileiras. O governo brasileiro busca evitar prejuízos maiores ao setor agropecuário e preservar as condições negociadas no acordo Mercosul-UE."
+  ],
+  "detalhes": [
+   "Pedido enviado ao Comitê Interministerial de Negociação e Contramedidas Econômicas e Comerciais.",
+   "Lei de Reciprocidade Econômica visa responder a ações unilaterais que prejudiquem produtos nacionais.",
+   "Medidas provisórias têm caráter de acelerar resposta comercial brasileira às restrições da UE.",
+   "Auditoria europeia ocorreu entre 24/8 e 4/9, com resultados divulgados em 28/9 favoráveis ao Brasil.",
+   "União Europeia não aprovou em 9/12 retomada das importações brasileiras de carne de aves e mel.",
+   "Governo brasileiro relata falta de transparência e previsibilidade das regras europeias.",
+   "EUDR, outra medida da UE contra o desmatamento, começa a valer em 30/12, mas sem ligação com a medida de reciprocidade."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Ministérios da Agricultura e do Itamaraty",
+    "oque": "O Brasil não se furtará a usar instrumentos jurídicos para defender seus interesses comerciais."
+   },
+   {
+    "quem": "Associação Brasileira de Proteína Animal",
+    "oque": "Esperamos que a iniciativa contribua para o restabelecimento das exportações sem necessidade de contramedidas."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "3 de setembro de 2026",
+    "oque": "Entraram em vigor restrições europeias às carnes de aves e mel brasileiras."
+   },
+   {
+    "quando": "24 de agosto a 4 de",
+    "oque": "Auditoria européia foi realizada no Brasil nos sistemas sanitários."
+   },
+   {
+    "quando": "28 de setembro de 2026",
+    "oque": "Divulgado relatório favorável da auditoria europeia ao Brasil."
+   },
+   {
+    "quando": "9 de dezembro de 2026",
+    "oque": "Países europeus não aprovaram retomada das importações brasileiras."
+   },
+   {
+    "quando": "28 de dezembro de 2026",
+    "oque": "Governo brasileiro solicita ativação da Lei de Reciprocidade Econômica."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Lei de Reciprocidade Econômica",
+    "significado": "Permite medidas em resposta a barreiras comerciais unilaterais contra produtos brasileiros."
+   },
+   {
+    "termo": "Antimicrobianos",
+    "significado": "Medicamentos usados para tratar ou prevenir infecções em animais na produção agropecuária."
+   },
+   {
+    "termo": "Contramedidas Provisórias",
+    "significado": "Respostas rápidas adotadas para proteger interesses econômicos em negociações internacionais."
+   }
+  ],
+  "pergunta": "Como você vê o impacto dessas medidas no agro brasileiro e no mercado?",
+  "tamanhoTexto": 18911,
+  "numeros": [
+   {
+    "valor": "3 de setembro de 2026",
+    "rotulo": "Data de início das restrições da União Europeia"
+   },
+   {
+    "valor": "28 de dezembro de 2026",
+    "rotulo": "Data do pedido brasileiro para acionamento da Lei de Reciprocidade"
+   },
+   {
+    "valor": "abril de 2025",
+    "rotulo": "Ano de sanção da Lei de Reciprocidade Econômica no Brasil"
+   },
+   {
+    "valor": "24 de agosto a 4 de setembro de 2026",
+    "rotulo": "Período da auditoria europeia no Brasil"
+   },
+   {
+    "valor": "9 de dezembro de 2026",
+    "rotulo": "Data da votação europeia que manteve as restrições"
+   },
+   {
+    "valor": "12%",
+    "rotulo": "Estimativa de aumento de custo da soja para o mercado europeu pela EUDR"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "28/12/2026 - pedido",
+  "porQueImporta": "A ativação da Lei de Reciprocidade pode influenciar relações comerciais bilaterais e proteger os produtores brasileiros contra barreiras técnicas e comerciais injustificadas, garantindo maior segurança jurídica e competitividade no mercado internacional para quem opera ou investe no agro.",
+  "impactoMercado": "O movimento gera maior atenção para o setor agropecuário, principal exportador do país, e pode causar ajustes em cadeias produtivas como carne de aves, mel e bovina, afetando negociações, preços e ações relacionadas a esses setores na Bolsa e no ambiente de investimentos.",
+  "entenda": "A Lei de Reciprocidade Econômica permite que o Brasil adote medidas comerciais em resposta a barreiras ou restrições impostas por outros países que prejudiquem seus produtos, buscando equilíbrio nas trocas internacionais. É um instrumento legal para defesa comercial e proteção de setores estratégicos.",
+  "observar": "Fique atento à reavaliação que a UE fará em janeiro sobre o embargo; acompanhe também negociações mercosul-UE e possíveis movimentações do governo brasileiro para mitigar impactos ao setor agropecuário.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Empresários",
+   "Day traders",
+   "CLT"
+  ],
+  "angulo": "Entenda como medidas comerciais internacionais e a Lei de Reciprocidade protegem a competitividade do agro brasileiro, conectando aprendizado prático para quem quer operar ou investir no mercado financeiro com base em notícias do momento.",
+  "gancho": "Reciprocidade: luta pelo agro",
+  "ideias": [
+   "O que é a Lei de Reciprocidade Econômica e por que foi acionada contra a UE?",
+   "Entenda as restrições da União Europeia ao agro brasileiro em 2026",
+   "Como barrar exportações afeta o setor agro e o mercado financeiro"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Política monetária",
+  "icone": "escudo",
+  "fonte": "Folha Mercado; BP Money; G1 Economia",
+  "impacto": "medio",
+  "ordem": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-29T18:55:31-03:00",
+  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-aciona-lei-de-reciprocidade-contra-uniao-europeia-por-restricoes-ao-agro-brasileiro.shtml",
+  "publicadoEm": "2026-12-29T18:07:00-03:00",
+  "data": "2026-12-29",
+  "id": "2026-12-29-12"
+ },
+ {
+  "tipo": "sinal",
+  "slug": "fed-decision-in-june-2027",
+  "titulo": "Mercado de previsões vê 62,5% de chance de nenhuma alteração em junho",
+  "resumo": "Expectativa de manutenção de juros do Fed é forte entre os apostadores.",
+  "probs": [
+   {
+    "opcao": "Sem alteração",
+    "prob": 62.5
+   },
+   {
+    "opcao": "Aumento de 25 bps",
+    "prob": 29.5
+   },
+   {
+    "opcao": "Redução de 25 bps",
+    "prob": 5.0
+   },
+   {
+    "opcao": "Redução de 50+ bps",
+    "prob": 1.8
+   }
+  ],
+  "prazo": "2027-06-09",
+  "volume24h": "US$ 13 mil",
+  "fatos": [
+   "Sem alteração: 62,5%",
+   "Aumento de 25 bps: 29,5%",
+   "Redução de 25 bps: 5,0%",
+   "Redução de 50+ bps: 1,8%"
+  ],
+  "numeros": [
+   {
+    "valor": "62,5%",
+    "rotulo": "Sem alteração"
+   },
+   {
+    "valor": "29,5%",
+    "rotulo": "Aumento de 25 bps"
+   },
+   {
+    "valor": "5,0%",
+    "rotulo": "Redução de 25 bps"
+   },
+   {
+    "valor": "1,8%",
+    "rotulo": "Redução de 50+ bps"
+   }
+  ],
+  "destaque": "62,5%",
+  "gancho": "*Estabilidade* esperada em junho",
+  "entenda": "Mantendo os juros em um nível estável, o Fed pode fomentar um ambiente econômico mais previsível.",
+  "categoria": "Previsões",
+  "icone": "alvo",
+  "impacto": "medio",
+  "ordem": 50,
+  "fonte": "Polymarket (mercado de previsões)",
+  "url": "https://polymarket.com/event/fed-decision-in-june-2027",
+  "publicadoEm": "2026-12-29T18:55:31-03:00",
+  "horaEstimada": true,
+  "coletadoEm": "2026-12-29T18:55:31-03:00",
+  "data": "2026-12-29",
+  "status": "nova",
+  "id": "2026-12-29-p2"
+ },
+ {
   "titulo": "Dólar cai refletindo tensões entre EUA e Cuba e dados do emprego no Brasil",
   "resumo": "Dólar à vista operou em baixa de 0,18%, cotado a R$ 5,6704, após ataque dos EUA a Cuba. Taxa de desemprego brasileira recuou para 5,0% no trimestre até novembro, menor desde 2012.",
   "fatos": [

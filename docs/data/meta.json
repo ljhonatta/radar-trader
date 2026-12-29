@@ -1,13 +1,14 @@
 {
  "coleta": {
-  "ultimaColeta": "2026-12-29T14:34:19-03:00",
-  "novas": 5,
-  "atualizadas": 2,
+  "ultimaColeta": "2026-12-29T18:55:31-03:00",
+  "novas": 4,
+  "atualizadas": 0,
   "status": "ok",
-  "mensagem": "5 nova(s) e 2 atualizada(s): Dólar e geopolítica em foco; IGP-M desacelera em dezembro; Venda de participação em níquel.",
+  "mensagem": "4 nova(s): Ibovespa, Banco do Brasil e Dados Econômicos; Magazine Luiza e ataques na Bolsa; Reciprocidade: luta pelo agro.",
   "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-29T18:55:31-03:00",
    "2026-12-29T14:34:19-03:00",
    "2026-12-29T00:59:08-03:00",
    "2026-12-28T21:18:13-03:00",
@@ -18,62 +19,61 @@
    "2026-12-26T22:01:19-03:00",
    "2026-12-26T16:42:50-03:00",
    "2026-12-26T12:55:10-03:00",
-   "2026-12-25T22:45:21-03:00",
-   "2026-12-25T17:52:40-03:00"
+   "2026-12-25T22:45:21-03:00"
   ],
   "modelo": "gpt-4o-mini",
   "modeloEscrita": "gpt-4.1-mini",
-  "textosCompletos": 6
+  "textosCompletos": 5
  },
  "placar": {
   "itens": [
    {
     "k": "IBOV",
     "nome": "Ibovespa",
-    "v": "168.226",
+    "v": "168.225",
     "var": "+0,74%"
    },
    {
     "k": "USD",
     "nome": "Dólar comercial",
     "v": "R$ 5,67",
-    "var": "-0,06%"
+    "var": "-0,08%"
    },
    {
     "k": "EUR",
     "nome": "Euro",
-    "v": "R$ 6,04",
-    "var": "-0,37%"
+    "v": "R$ 6,03",
+    "var": "-0,53%"
    },
    {
     "k": "BTC",
     "nome": "Bitcoin",
-    "v": "US$ 48,2 mil",
-    "var": "-1,65%"
+    "v": "US$ 48,1 mil",
+    "var": "-1,83%"
    },
    {
     "k": "SPX",
     "nome": "S&P 500",
-    "v": "7.389",
-    "var": "-0,40%"
+    "v": "7.393",
+    "var": "-0,34%"
    },
    {
     "k": "NDX",
     "nome": "Nasdaq 100",
-    "v": "27.812",
-    "var": "-0,40%"
+    "v": "27.756",
+    "var": "-0,60%"
    },
    {
     "k": "BRENT",
     "nome": "Petróleo Brent",
-    "v": "US$ 87,48",
-    "var": "-0,58%"
+    "v": "US$ 86,89",
+    "var": "-1,25%"
    },
    {
     "k": "OURO",
     "nome": "Ouro",
-    "v": "US$ 3.570,70",
-    "var": "-0,90%"
+    "v": "US$ 3.556,70",
+    "var": "-1,29%"
    },
    {
     "k": "SELIC",
@@ -88,14 +88,14 @@
     "var": ""
    }
   ],
-  "obs": "Parcial do pregão",
-  "hora": "ter 14h",
+  "obs": "Fechamento",
+  "hora": "ter 18h",
   "data": "2026-12-29",
-  "atualizadoEm": "2026-12-29T14:34:19-03:00",
-  "ibov": "168.226",
+  "atualizadoEm": "2026-12-29T18:55:31-03:00",
+  "ibov": "168.225",
   "ibovVar": "+0,74%",
   "dolar": "R$ 5,67",
-  "dolarVar": "-0,06%",
-  "btc": "US$ 48,2 mil"
+  "dolarVar": "-0,08%",
+  "btc": "US$ 48,1 mil"
  }
 }
