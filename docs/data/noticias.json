@@ -1,5 +1,638 @@
 [
  {
+  "titulo": "Dólar cai refletindo tensões entre EUA e Cuba e dados do emprego no Brasil",
+  "resumo": "Dólar à vista operou em baixa de 0,18%, cotado a R$ 5,6704, após ataque dos EUA a Cuba. Taxa de desemprego brasileira recuou para 5,0% no trimestre até novembro, menor desde 2012.",
+  "fatos": [
+   "Dólar à vista operava em queda de 0,18% a R$ 5,6704 às 13h de 29/12/2026.",
+   "Ataque dos EUA contra alvos militares em Havana, Cuba, ocorreu na madrugada de segunda-feira, 28/12/2026.",
+   "Taxa de desemprego no Brasil chegou a 5,0% no trimestre encerrado em novembro de 2026, menor da série histórica do IBGE iniciada em 2012.",
+   "Índice dólar (DXY) se manteve estável em torno de 106,380 no período matutino.",
+   "Dólar futuro para janeiro teve leve alta de 0,02% cotado a R$ 5,6795.",
+   "Nas Bolsas dos EUA, Dow Jones caiu 0,11%, S&P 500 recuou 0,31%, Nasdaq caiu 0,28%.",
+   "Relatório do Tesouro projeta dívida bruta do Brasil subindo até 92,1% do PIB em 2031.",
+   "85% dos analistas esperam alta dos juros americanos na ata do Fed em 30/12/2026 para entre 4,25% e 4,50% ao ano."
+  ],
+  "explicacao": [
+   "Na terça-feira, 29 de dezembro de 2026, o dólar à vista cedeu 0,18%, negociado a R$ 5,6704, sob influência da instabilidade gerada pelo ataque militar dos Estados Unidos contra alvos em Cuba na véspera.",
+   "Os mercados reagiram inicialmente com alta do dólar, por busca de segurança, mas o movimento perdeu força com a estabilização do conflito, junto da cautela com a situação fiscal brasileira e dados domésticos recentes.",
+   "No Brasil, o IBGE revelou que a taxa de desemprego caiu para 5,0% no trimestre até novembro, patamar mais baixo da série desde 2012, reforçando a boa performance econômica doméstica em meio a turbulências externas.",
+   "Investidores seguem atentos à divulgação da ata do Federal Reserve prevista para o dia 30, que pode influenciar a percepção sobre juros americanos e impactar moedas emergentes e ativos locais."
+  ],
+  "detalhes": [
+   "Os ataques em Cuba foram qualificados como 'ataques de precisão' pelo presidente Trump, visando neutralizar programa de drones e mísseis.",
+   "A reação inicial ao conflito foi de alta do dólar no mercado brasileiro, mas recuou no dia seguinte.",
+   "A divulgação da taxa de desemprego pelo IBGE traz um sinal positivo para o mercado doméstico.",
+   "Investidores avaliam também o risco fiscal do Brasil diante da alta projetada da dívida pública.",
+   "Mercado está com liquidez reduzida diante do feriado de Ano Novo, ampliando a volatilidade dos ativos.",
+   "As restrições à exportação de chips para a China e as incertezas sobre a equipe econômica brasileira influenciam o apetite por risco.",
+   "O Fed deve divulgar ata que indicará sequência na política de juros, impactando câmbio e ativos globais."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Otávio Araújo, consultor sênior da ZERO Markets Brasil",
+    "oque": "Estresse geopolítico perdeu força rápido; cenário fiscal e liquidez reduzida influenciam mercados."
+   },
+   {
+    "quem": "João Vitor Araujo Saccardo, head de renda variável da Convexa",
+    "oque": "Restrições comerciais e dúvidas sobre equipe econômica brasileira reduzem o apetite por risco."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "28/12/2026",
+    "oque": "Ataque dos EUA a alvos militares em Havana, Cuba"
+   },
+   {
+    "quando": "29/12/2026",
+    "oque": "IBGE divulga taxa de desemprego de 5,0% no Brasil"
+   },
+   {
+    "quando": "30/12/2026",
+    "oque": "Divulgação da ata do Fed esperada com possível alta de juros"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Taxa de desemprego",
+    "significado": "Percentual da população ativa sem emprego remunerado"
+   },
+   {
+    "termo": "Índice DXY",
+    "significado": "Medida do valor do dólar contra seis moedas fortes"
+   },
+   {
+    "termo": "Ata do Fed",
+    "significado": "Relatório que explica decisão de juros do banco central americano"
+   }
+  ],
+  "pergunta": "Como você acha que conflitos geopolíticos influenciam o dólar e nosso mercado?",
+  "tamanhoTexto": 11275,
+  "numeros": [
+   {
+    "valor": "5,6704",
+    "rotulo": "cotação do dólar à vista em R$ no dia 29/12/2026"
+   },
+   {
+    "valor": "-0,18%",
+    "rotulo": "variação do dólar à vista no dia 29/12/2026 até 13h"
+   },
+   {
+    "valor": "5,0%",
+    "rotulo": "taxa de desemprego no Brasil no trimestre até novembro de 2026"
+   },
+   {
+    "valor": "92,1%",
+    "rotulo": "projeção da dívida bruta do Brasil em % do PIB para 2031"
+   },
+   {
+    "valor": "106,380",
+    "rotulo": "índice dólar (DXY) na manhã de 29/12/2026"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "5,0% taxa de",
+  "porQueImporta": "A queda recente do dólar e o recuo do desemprego brasileiro indicam movimentos importantes que podem alterar a percepção de risco e confiança no mercado. Isso afeta a decisão de investidores em moedas, Bolsa e renda fixa, além de orientar o entendimento da economia doméstica diante de conflitos externos.",
+  "impactoMercado": "Tensões entre EUA e Cuba pressionam câmbio e juros, mas a melhora no emprego brasileiro alivia agentes locais. A expectativa na ata do Fed sobre juros americanos também pode influenciar o apetite por ativos emergentes e a volatilidade na Bolsa e títulos públicos.",
+  "entenda": "O dólar é a moeda americana e seu preço no Brasil influencia importações, exportações e investimentos. A taxa de desemprego mede a parcela da população sem trabalho. Ataques militares e decisões do Federal Reserve sobre juros impactam o câmbio e o mercado global, refletindo no que acontece no Brasil.",
+  "observar": "Acompanhe a divulgação da ata do Fed em 30/12 para entender tendência dos juros americanos e o impacto no dólar e nos mercados emergentes.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders"
+  ],
+  "angulo": "A notícia mostra como eventos externos, junto de dados domésticos como o emprego, influenciam o dólar e o mercado brasileiro, ensinando o investidor a interpretar sinais globais e locais para atuar melhor.",
+  "gancho": "*Dólar* e *geopolítica* em foco",
+  "ideias": [
+   "Por que o dólar caiu após ataque dos EUA a Cuba?",
+   "Entenda o impacto da taxa de desemprego na cotação do dólar",
+   "Como a ata do Fed pode mexer com o dólar e a Bolsa em 2027"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "categoria": "Câmbio",
+  "icone": "moeda",
+  "fonte": "InfoMoney; Folha Mercado; Money Times",
+  "impacto": "alto",
+  "ordem": 1,
+  "status": "nova",
+  "coletadoEm": "2026-12-29T14:34:19-03:00",
+  "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abre-estavel-ainda-refletindo-tensoes-entre-estados-unidos-e-cuba/",
+  "publicadoEm": "2026-12-29T13:01:21-03:00",
+  "data": "2026-12-29",
+  "id": "2026-12-29-05"
+ },
+ {
+  "titulo": "IGP-M desacelera para 0,43% em dezembro e fecha 2026 em 6,73%",
+  "resumo": "IGP-M subiu 0,43% em dezembro, contra 1,24% em novembro, acumulando 6,73% no ano. O índice, que reajusta contratos de aluguel, teve deflação de 1,05% em 2025.",
+  "fatos": [
+   "IGP-M subiu 0,43% em dezembro de 2026.",
+   "Em novembro, o IGP-M teve alta de 1,24%.",
+   "Acumulado do IGP-M em 12 meses foi 6,73% em 2026.",
+   "Em 2025, IGP-M registrou deflação de 1,05%.",
+   "IPA passou de alta de 1,62% em novembro para 0,37% em dezembro.",
+   "Bens intermediários subiram 1,77% em dezembro, ante 0,85% em novembro.",
+   "Matérias-primas brutas caíram 0,94% em dezembro, depois de subir 2,82% em novembro.",
+   "IPC avançou 0,74% em dezembro, depois de 0,39% em novembro.",
+   "INCC subiu 0,22% em dezembro, abaixo de 0,30% em novembro.",
+   "Habitação teve alta de 1,31% em dezembro, após recuo de 0,09% em novembro."
+  ],
+  "explicacao": [
+   "Em dezembro de 2026, o Índice Geral de Preços – Mercado (IGP-M) avançou 0,43%, desacelerando em relação a novembro, quando teve alta de 1,24%. No acumulado dos últimos 12 meses, o índice fechou em 6,73%, revertendo a deflação de 1,05% registrada em 2025.",
+   "Essa desaceleração foi motivada principalmente pela queda nos preços das matérias-primas brutas, como suínos, leite in natura e laranja. Ao mesmo tempo, os preços dos bens intermediários e finais continuaram acelerando, pressionados principalmente pelos custos ao produtor.",
+   "O IGP-M é composto por três indicadores: o Índice de Preços ao Produtor Amplo (IPA), que subiu 0,37% em dezembro; o Índice de Preços ao Consumidor (IPC), que avançou 0,74%; e o Índice Nacional de Custo da Construção (INCC), que teve alta de 0,22%. O IPA refletiu recuo nos preços das matérias-primas, mas aumento nos bens intermediários.",
+   "O índice é muito usado para reajustar contratos de aluguel. A desaceleração em dezembro sinaliza menor pressão inflacionária recente para esses contratos, mas a alta acumulada do ano indica que os reajustes em 2027 ainda poderão ser elevados. É importante acompanhar os próximos dados para entender a tendência."
+  ],
+  "detalhes": [
+   "IGP-M é calculado pela FGV IBRE e usado para reajustar aluguéis.",
+   "A queda nos preços de suínos, leite in natura e laranja contribuiu para a desaceleração do índice.",
+   "O IPA, componente do IGP-M focado nos preços do produtor, teve desaceleração significativa nas matérias-primas brutas.",
+   "Já os bens intermediários, usados por empresas para produção, aceleraram em dezembro.",
+   "O IPC, que reflete preços ao consumidor, teve alta principalmente em habitação e alimentação.",
+   "O INCC, índice que representa o custo da construção, desacelerou em dezembro.",
+   "Desaceleração dos preços em alguns setores mostra pressão inflacionária menos intensa ao final de 2026."
+  ],
+  "declaracoes": [
+   {
+    "quem": "André Braz, economista do FGV IBRE",
+    "oque": "Disse que a desaceleração do IGP-M em dezembro foi devido principalmente à queda nos preços das matérias-primas brutas, como suínos, leite e laranja."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "dezembro de 2026",
+    "oque": "IGP-M subiu 0,43%, desacelerando frente a novembro."
+   },
+   {
+    "quando": "novembro de 2026",
+    "oque": "IGP-M teve alta de 1,24%."
+   },
+   {
+    "quando": "2025",
+    "oque": "IGP-M registrou deflação de 1,05% no ano."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "IGP-M",
+    "significado": "Índice que mede inflação para contratos e aluguéis."
+   },
+   {
+    "termo": "IPA",
+    "significado": "Índice de preços ao produtor, parte do IGP-M."
+   },
+   {
+    "termo": "IPC",
+    "significado": "Índice de preços ao consumidor."
+   }
+  ],
+  "pergunta": "Você sente o impacto da inflação do IGP-M no seu aluguel?",
+  "tamanhoTexto": 12942,
+  "numeros": [
+   {
+    "valor": "0,43%",
+    "rotulo": "IGP-M de dezembro de 2026"
+   },
+   {
+    "valor": "6,73%",
+    "rotulo": "IGP-M acumulado em 12 meses em 2026"
+   },
+   {
+    "valor": "1,24%",
+    "rotulo": "IGP-M de novembro de 2026"
+   },
+   {
+    "valor": "-1,05%",
+    "rotulo": "IGP-M acumulado em 2025 (deflação)"
+   },
+   {
+    "valor": "0,37%",
+    "rotulo": "IPA em dezembro de 2026"
+   },
+   {
+    "valor": "0,74%",
+    "rotulo": "IPC em dezembro de 2026"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "IGP-M",
+    "antes": "1,24% em novembro de 2026",
+    "depois": "0,43% em dezembro de 2026"
+   },
+   {
+    "item": "IPA",
+    "antes": "1,62% em novembro de 2026",
+    "depois": "0,37% em dezembro de 2026"
+   },
+   {
+    "item": "Bens intermediários no IPA",
+    "antes": "0,85% em novembro de 2026",
+    "depois": "1,77% em dezembro de 2026"
+   },
+   {
+    "item": "Matérias-primas brutas no IPA",
+    "antes": "2,82% em novembro de 2026",
+    "depois": "-0,94% em dezembro de 2026"
+   }
+  ],
+  "destaque": "0,43%",
+  "porQueImporta": "O IGP-M é referência para reajustes de contratos de aluguel e indicadores de inflação que impactam o custo de vida e negócios. A desaceleração em dezembro indica redução da pressão inflacionária recente, mas o acumulado elevado sinaliza reajustes importantes em 2027, afetando despesas e investimentos.",
+  "impactoMercado": "O resultado do IGP-M influencia contratos de aluguel e setores ligados a insumos e construção. A desaceleração pode moderar expectativas de alta em setores produtivos e imobiliários, enquanto o IPC sugere pressões contínuas em itens como habitação e alimentação, importantes para o consumo.",
+  "entenda": "O IGP-M é um índice que mede a inflação para diferentes setores da economia: produtores, consumidores e construção. Ele é fundamental para reajustes como aluguéis, porque reflete mudanças nos preços ao longo da cadeia produtiva, ao consumidor e da construção civil.",
+  "observar": "Acompanhe os próximos relatórios do IGP-M e seus componentes para entender se a inflação continuará desacelerando e como isso afetará contratos de aluguel e custos empresariais em 2027.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Empresários",
+   "CLT",
+   "Aposentados"
+  ],
+  "angulo": "Esta notícia explica de forma simples como o IGP-M impacta contratos e preços no dia a dia, mostrando a importância de acompanhar índices e aprender sobre economia na faculdade de mercado financeiro.",
+  "gancho": "*IGP-M* desacelera em dezembro",
+  "ideias": [
+   "O que é IGP-M e por que importa no aluguel",
+   "Como a inflação de dezembro afeta contratos e preços",
+   "Entenda a queda dos preços das matérias-primas em dezembro"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Inflação",
+  "icone": "seta",
+  "fonte": "Agência Brasil Economia; InvestNews; BP Money",
+  "impacto": "medio",
+  "ordem": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-29T14:34:19-03:00",
+  "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/igp-m-desacelera-para-043-em-dezembro-e-fecha-o-ano-em-673",
+  "publicadoEm": "2026-12-29T13:25:00-03:00",
+  "data": "2026-12-29",
+  "id": "2026-12-29-06"
+ },
+ {
+  "titulo": "Lifezone Metals vende participação na Tembo Nickel por US$ 831 milhões",
+  "resumo": "A Lifezone Metals planeja vender sua fatia na Tembo Nickel para a chinesa Lygend Resources & Technology por US$ 831 milhões, operação anunciada em 29 de dezembro de 2026.",
+  "fatos": [
+   "A venda foi anunciada em 29 de dezembro de 2026.",
+   "O comprador é a companhia chinesa Lygend Resources & Technology.",
+   "O valor da transação é de US$ 831 milhões.",
+   "Envolve a participação da Lifezone Metals na Tembo Nickel.",
+   "A operação foi divulgada pelo Valor Econômico."
+  ],
+  "explicacao": [
+   "A Lifezone Metals anunciou em 29 de dezembro de 2026 a venda de sua participação na Tembo Nickel para a empresa chinesa Lygend Resources & Technology pelo valor de US$ 831 milhões. A negociação envolve a transferência de uma fatia da operação ligada ao níquel.",
+   "A venda ocorre em um contexto de movimentações estratégicas da Lifezone Metals para realinhar seus investimentos, enquanto a Lygend Resources & Technology busca ampliar sua presença e capacidade no setor de minérios, especialmente metais estratégicos como o níquel.",
+   "Essa transação demonstra o interesse crescente de empresas chinesas em ativos minerais globais, visando garantir matéria-prima para indústrias estratégicas, como a de baterias para veículos elétricos. Para a Lifezone, representa uma oportunidade de monetizar parte de seu portfólio.",
+   "Os próximos passos envolverão a formalização do acordo e eventuais aprovações regulatórias necessárias, com acompanhamento próximo do mercado de metais, dada a relevância do níquel para o setor industrial e tecnológico."
+  ],
+  "detalhes": [
+   "Quem vende: Lifezone Metals.",
+   "Quem compra: Lygend Resources & Technology, empresa chinesa.",
+   "O que está sendo vendido: participação acionária na Tembo Nickel.",
+   "Valor da venda: US$ 831 milhões.",
+   "Quando foi anunciado: 29 de dezembro de 2026.",
+   "Setor envolvido: mineração de níquel, metal estratégico.",
+   "Contexto: expansão da chinesa Lygend em mineração."
+  ],
+  "declaracoes": [],
+  "cronologia": [
+   {
+    "quando": "29/12/2026",
+    "oque": "Anúncio da venda da participação da Lifezone na Tembo Nickel"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Participação acionária",
+    "significado": "Parte do capital de uma empresa que um investidor possui."
+   },
+   {
+    "termo": "Níquel",
+    "significado": "Metal usado em baterias e ligas metálicas."
+   }
+  ],
+  "pergunta": "O que você acha da expansão chinesa no setor de metais estratégicos?",
+  "tamanhoTexto": 1740,
+  "numeros": [
+   {
+    "valor": "831 milhões",
+    "rotulo": "Valor da venda em dólares"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "US$ 831 milhões",
+  "porQueImporta": "A venda da participação na Tembo Nickel por US$ 831 milhões reflete estratégias corporativas em mineradoras e influencia o mercado de metais estratégicos como o níquel, essencial para tecnologias emergentes, impactando investidores e stakeholders do setor de commodities.",
+  "impactoMercado": "Essa operação pode alterar a dinâmica de participação no setor de níquel, com impacto na oferta e demanda, além de fortalecer empresas chinesas no mercado global de metais, o que pode influenciar aspectos como preço e investimentos em mineração.",
+  "entenda": "A Tembo Nickel é ligada à extração de níquel, metal usado em baterias e indústrias. A venda de participação significa transferir controle ou lucro da empresa. A Lifezone está negociando uma parte significativa para a chinesa Lygend, que deseja ampliar seu portfólio no setor.",
+  "observar": "Fique atento a futuras confirmações e aprovações regulatórias da venda, além de notícias sobre impacto no mercado de metais e investimentos da Lygend no setor.",
+  "publico": [
+   "Investidores",
+   "Empresários"
+  ],
+  "angulo": "A notícia detalha um movimento importante no mercado de metais, mostrando como grandes vendas e investimentos influenciam o cenário global, sendo útil para quem quer entender decisões e oportunidades em setores estratégicos.",
+  "gancho": "*Venda* de participação em *níquel*",
+  "ideias": [
+   "O que significa vender participação em empresa de mineração?",
+   "Quem é a Lygend Resources e sua estratégia no mercado de níquel",
+   "Por que o níquel é tão importante para o mercado financeiro e tecnológico"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Empresas",
+  "icone": "moeda",
+  "fonte": "Valor Econômico",
+  "impacto": "medio",
+  "ordem": 5,
+  "status": "nova",
+  "coletadoEm": "2026-12-29T14:34:19-03:00",
+  "url": "https://valor.globo.com/empresas/noticia/2026/12/29/lifezone-metals-vende-fatia-na-tembo-nickel-para-lygend-por-us-831-milhes.ghtml",
+  "publicadoEm": "2026-12-29T14:26:27-03:00",
+  "data": "2026-12-29",
+  "id": "2026-12-29-07"
+ },
+ {
+  "titulo": "Raízen antecipa R$ 3 bilhões em dívidas e abandona projeções financeiras",
+  "resumo": "Raízen marcou para 7 jan/27 o pagamento antecipado de R$ 3 bilhões em dívidas, após recuperar extrajudicial de R$ 61,4 bi. Também deixa de atualizar projeções feitas aos credores na renegociação.",
+  "fatos": [
+   "R$ 3 bilhões em dívidas serão pagos antecipadamente em 7 de janeiro de 2027",
+   "O processo de recuperação extrajudicial envolveu R$ 61,4 bilhões em dívidas",
+   "Cerca de 45% dos créditos viraram participação na empresa, totalizando R$ 28,72 bilhões",
+   "Aumento de capital no valor de R$ 32,26 bilhões ocorreu com aporte de R$ 3,5 bilhões da Shell",
+   "Novos títulos das dívidas terão vencimento entre 2032 e 2035",
+   "A decisão de antecipar pagamentos foi tomada em 23 de novembro",
+   "Raízen decidiu não atualizar nem acompanhar mais as projeções financeiras feitas na renegociação",
+   "Plano entrou em vigor em 18 de dezembro",
+   "Formulário de Referência será atualizado em até sete dias úteis"
+  ],
+  "explicacao": [
+   "A Raízen programou para 7 de janeiro de 2027 o pagamento antecipado de R$ 3 bilhões para abater parte das dívidas renegociadas da Raízen Energia, uma das divisões do grupo. A antecipação não encerra as dívidas, mas reduz parcela significativa.",
+   "Esse movimento ocorre logo após a conclusao da maior recuperação extrajudicial do Brasil, que envolveu R$ 61,4 bilhões em dívidas e converteu cerca de 45% do crédito em participação societária, valor equivalente a R$ 28,72 bilhões.",
+   "Além da antecipação, a empresa optou por não mais atualizar as projeções financeiras e operacionais apresentadas aos credores durante o processo, pois foram feitas apenas para fins de renegociação e não são projeções oficiais para o mercado.",
+   "O próximo passo será a atualização do Formulário de Referência em até sete dias úteis para retirar essas projeções. A antecipação também acontece antes da separação dos negócios para que Raízen Energia opere independentemente."
+  ],
+  "detalhes": [
+   "Quem: Raízen e sua divisão Raízen Energia",
+   "Quanto: R$ 3 bilhões antecipados da dívida renegociada",
+   "Quando: pagamento antecipado marcado para 7 de janeiro de 2027",
+   "Onde: Dívidas renegociadas envolvendo credores e Shell",
+   "Como: Sem cobrança de prêmio pela antecipação, proporcional entre títulos vencendo em 2033",
+   "Comparação: Dívida original foi de R$ 61,4 bilhões antes da recuperação extrajudicial",
+   "Contexto: Maior recuperação extrajudicial já feita no país, com conversão de dívida em participação"
+  ],
+  "declaracoes": [
+   {
+    "quem": "Raízen, em comunicado oficial",
+    "oque": "Projeções serviam só para renegociação e não representam estatuto oficial para mercado"
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "março de 2023",
+    "oque": "Início do processo de recuperação extrajudicial da Raízen"
+   },
+   {
+    "quando": "23 de novembro de 2023",
+    "oque": "Decisão de antecipar R$ 3 bilhões foi tomada"
+   },
+   {
+    "quando": "18 de dezembro de 2023",
+    "oque": "Plano de recuperação entrou em vigor"
+   },
+   {
+    "quando": "7 de janeiro de 2027",
+    "oque": "Pagamento antecipado de R$ 3 bilhões programado"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Recuperação extrajudicial",
+    "significado": "Acordo com credores para reestruturar dívidas sem processo judicial"
+   },
+   {
+    "termo": "Aumento de capital",
+    "significado": "Emissão de novas ações para captar recursos financeiros"
+   },
+   {
+    "termo": "Formulário de Referência",
+    "significado": "Documento que reúne informações financeiras e operacionais de uma empresa"
+   }
+  ],
+  "pergunta": "Como você avalia a antecipação de dívidas pela Raízen para a saúde financeira da empresa?",
+  "tamanhoTexto": 2904,
+  "numeros": [
+   {
+    "valor": "3 bilhões",
+    "rotulo": "Valor da dívida antecipada"
+   },
+   {
+    "valor": "61,4 bilhões",
+    "rotulo": "Valor total da dívida envolvida na recuperação extrajudicial"
+   },
+   {
+    "valor": "45%",
+    "rotulo": "Porcentagem da dívida convertida em participação"
+   },
+   {
+    "valor": "28,72 bilhões",
+    "rotulo": "Valor convertido em participação societária"
+   },
+   {
+    "valor": "32,26 bilhões",
+    "rotulo": "Valor do aumento de capital realizado"
+   },
+   {
+    "valor": "3,5 bilhões",
+    "rotulo": "Aporte da Shell no aumento de capital"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "R$ 3 bilhões",
+  "porQueImporta": "A antecipação de dívidas pela Raízen mostra uma gestão financeira ativa e utilização eficiente do caixa, impactando positivamente a saúde financeira e percepção de risco do grupo. Abandonar projeções feitas apenas para renegociação evita confusão e gera mais transparência para investidores.",
+  "impactoMercado": "Essa redução antecipada da dívida e a reorganização do capital podem melhorar a confiança dos investidores, especialmente para ativos ligados à Raízen e seu setor. A mudança nos prazos das dívidas afeta o perfil de risco e o custo financeiro do grupo, influenciando decisões no mercado de crédito e renda variável.",
+  "entenda": "Recuperação extrajudicial é um acordo entre empresa e credores para reorganizar dívidas fora da justiça, facilitando o pagamento em prazos maiores e, às vezes, convertendo dívida em participação. Antecipar dívidas significa pagar antes do vencimento para reduzir juros e riscos financeiros.",
+  "observar": "Fique atento à atualização do Formulário de Referência nos próximos dias, que deve retirar as projeções abandonadas. Também acompanhe os próximos passos da separação operacional da Raízen Energia e eventuais impactos nos resultados trimestrais.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Empresários",
+   "Day traders"
+  ],
+  "angulo": "Mostramos como a Raízen gerencia suas dívidas e projeta suas finanças, ajudando a entender práticas de grandes empresas no mercado financeiro, essencial para quem quer se aprofundar ou operar melhor.",
+  "gancho": "Raízen: *dívidas*, *antecipação* e *projeções*",
+  "ideias": [
+   "O que significa antecipar dívidas? Entenda com Raízen",
+   "Recuperação extrajudicial: Raízen e a maior reestruturação do país",
+   "Por que Raízen abandona projeções financeiras?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Empresas",
+  "icone": "cadeado",
+  "fonte": "Suno Notícias",
+  "impacto": "medio",
+  "ordem": 6,
+  "status": "nova",
+  "coletadoEm": "2026-12-29T14:34:19-03:00",
+  "url": "https://www.suno.com.br/noticias/raizen-raiz55-antecipa-dividas-janeiro-2027-projecoes/",
+  "publicadoEm": "2026-12-29T14:11:09-03:00",
+  "data": "2026-12-29",
+  "id": "2026-12-29-08"
+ },
+ {
+  "titulo": "Ofertas de FIIs crescem 34%, mas captação estabiliza em R$ 81,8 bi",
+  "resumo": "Em 2026, 479 ofertas de FIIs pediram R$ 153 bilhões, alta de 34%. Apesar disso, a captação efetiva fechou estável em R$ 81,8 bilhões, igual ao ano anterior.",
+  "fatos": [
+   "Foram 479 ofertas públicas de FIIs registradas até 29 de dezembro de 2026.",
+   "O volume solicitado chegou a R$ 153 bilhões, 33,9% maior que em 2025.",
+   "A captação efetiva das 325 ofertas encerradas alcançou R$ 81,8 bilhões.",
+   "A captação de 2026 ficou estável em relação a 2025, que teve R$ 81,4 bilhões.",
+   "150 ofertas continuam abertas com registro total de R$ 36,2 bilhões.",
+   "Se essas ofertas abertas captarem 70%, a captação total subiria para cerca de R$ 107 bilhões.",
+   "Em agosto, o maior volume mensal foi registrado: R$ 27,9 bilhões em 48 ofertas.",
+   "A maior captação fechada foi do TRXF11, com R$ 3,26 bilhões.",
+   "Da solicitação ao caixa, até aqui, apenas R$ 53 de cada R$ 100 pedidos foram efetivamente captados em 2026.",
+   "Em 2025, essa conversão foi maior: R$ 71 de cada R$ 100 solicitados."
+  ],
+  "explicacao": [
+   "Em 2026, os fundos imobiliários registraram 479 ofertas públicas, solicitando até R$ 153 bilhões em emissões de novas cotas, aumento de 33,9% em volume e 13% em número de ofertas na comparação com 2025.",
+   "Apesar do maior volume solicitado, o montante efetivamente captado foi praticamente o mesmo do ano anterior, com R$ 81,8 bilhões contra R$ 81,4 bilhões em 2025, variação insignificante de 0,5%.",
+   "Essa discrepância ocorre porque 150 ofertas ainda estão em aberto e seguem em processo de captação. Caso essas ofertas convertam na mesma taxa das encerradas (cerca de 70%), a captação total em 2026 poderá chegar perto de R$ 107 bilhões.",
+   "O ano teve maior fluxo de pedidos no segundo semestre, com destaque para agosto que registrou R$ 27,9 bilhões em 48 ofertas, incluindo a maior oferta do ano, o TRX Real Estate (TRXF11), com teto de R$ 10 bilhões."
+  ],
+  "detalhes": [
+   "O levantamento foi feito com base no Sistema de Registro de Ofertas (SRE) da CVM em 29 de dezembro de 2026.",
+   "Excluíram-se ofertas restritas e cotas de FIAGRO-FII para manter o foco nas ofertas públicas regulares.",
+   "O número maior de ofertas em 2026 refletiu um crescimento no mercado, porém a captação não acompanhou essa alta de pedidos.",
+   "O TRX Real Estate (TRXF11) exemplifica a diferença entre teto autorizado e valor captado: pediu R$ 10 bilhões, captou R$ 3,26 bilhões.",
+   "O aumento no ritmo das ofertas ocorreu a partir do terceiro trimestre do ano.",
+   "A análise considera o valor captado pelo preço e quantidade vendidos nas ofertas finalizadas.",
+   "As 10 maiores captações somam R$ 21,5 bilhões, cerca de 26,2% do total captado."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Repórter de fundos imobiliários do InfoMoney",
+    "oque": "O valor captado é sempre menor que o teto solicitado, e as ofertas ainda abertas impactam o resultado final de 2026."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "Até 29 de dezembro de 2026",
+    "oque": "Foram registradas 479 ofertas públicas de FIIs no SRE da CVM."
+   },
+   {
+    "quando": "Terceiro trimestre de 2026",
+    "oque": "Aumento significativo no volume de ofertas, com pico em agosto."
+   },
+   {
+    "quando": "23 de dezembro de 2026",
+    "oque": "Anúncio de encerramento da maior captação do ano, o TRXF11, com R$ 3,26 bilhões."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Captação",
+    "significado": "Valor efetivamente arrecadado pelo fundo junto aos investidores."
+   },
+   {
+    "termo": "Teto",
+    "significado": "Valor máximo autorizado para emissão de cotas na oferta."
+   },
+   {
+    "termo": "Oferta pública",
+    "significado": "Emissão de cotas de FII disponível a qualquer investidor."
+   }
+  ],
+  "pergunta": "Você acompanha ofertas abertas de FIIs para avaliar oportunidades futuras?",
+  "tamanhoTexto": 4785,
+  "numeros": [
+   {
+    "valor": "479",
+    "rotulo": "ofertas registradas em 2026"
+   },
+   {
+    "valor": "R$ 153 bilhões",
+    "rotulo": "teto total de recursos pedidos em 2026"
+   },
+   {
+    "valor": "R$ 81,8 bilhões",
+    "rotulo": "captação efetiva em 2026 até 29/12"
+   },
+   {
+    "valor": "R$ 81,4 bilhões",
+    "rotulo": "captação efetiva em 2025"
+   },
+   {
+    "valor": "150",
+    "rotulo": "ofertas ainda em andamento em 2026"
+   },
+   {
+    "valor": "R$ 36,2 bilhões",
+    "rotulo": "teto registrado pelas ofertas abertas em 2026"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "Número de ofertas",
+    "antes": "424 em 2025",
+    "depois": "479 em 2026"
+   },
+   {
+    "item": "Volume de pedidos (teto)",
+    "antes": "R$ 114,2 bilhões em 2025",
+    "depois": "R$ 153 bilhões em 2026"
+   },
+   {
+    "item": "Captação efetiva",
+    "antes": "R$ 81,4 bilhões em 2025",
+    "depois": "R$ 81,8 bilhões em 2026"
+   },
+   {
+    "item": "Taxa conversão pedido-captação",
+    "antes": "71% em 2025",
+    "depois": "53% em 2026 (até agora)"
+   }
+  ],
+  "destaque": "R$ 81,8 bilhões",
+  "porQueImporta": "Esse dado mostra que mesmo com aumento do interesse dos FIIs em captar recursos, a parcela efetivamente investida pode não crescer na mesma proporção. Para investidores e operadores, isso indica que projetos e ofertas ainda em andamento podem impactar os próximos resultados.",
+  "impactoMercado": "A diferença entre valores pedidos e captados pode gerar oscilações na avaliação dos FIIs listados e influenciar o índice IFIX. Setores imobiliários mais ativos, como escritórios e fundos de crédito, podem sofrer ajustes na percepção de demanda e oferta.",
+  "entenda": "Um FII (Fundo de Investimento Imobiliário) capta recursos emitindo cotas no mercado, com um valor máximo autorizado (teto). Nem todo valor pedido pelo fundo é efetivamente captado; a captação indica quanto os investidores realmente compraram dessas cotas ofertadas.",
+  "observar": "Acompanhe o fechamento das 150 ofertas abertas restantes e anúncios de encerramento. Resultados e captações de janeiro de 2027 podem alterar o balanço final do ano de 2026.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders"
+  ],
+  "angulo": "Esta notícia permite entender o ciclo das ofertas de FIIs e o fluxo real de recursos, fundamental para quem quer se aprofundar no mercado imobiliário e na faculdade sobre investimentos.",
+  "gancho": "*FIIs* em alta e captação *estável*",
+  "ideias": [
+   "Por que ofertas de FIIs crescem sem aumentar captação?",
+   "Entenda teto vs captação nas ofertas de FIIs",
+   "Como o ritmo das ofertas de FIIs impacta investidores"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "FIIs",
+  "icone": "grafico",
+  "fonte": "InfoMoney",
+  "impacto": "medio",
+  "ordem": 7,
+  "status": "nova",
+  "coletadoEm": "2026-12-29T14:34:19-03:00",
+  "url": "https://www.infomoney.com.br/onde-investir/fiis-ofertas-153-bilhoes-captacao-2026/",
+  "publicadoEm": "2026-12-29T13:43:55-03:00",
+  "data": "2026-12-29",
+  "id": "2026-12-29-09"
+ },
+ {
   "titulo": "Dívida pública deve subir a 92% do PIB no fim de Lula 4, aponta Tesouro",
   "resumo": "Dívida pública brasileira deve alcançar 92,1% do PIB em 2031, no final do quarto mandato de Lula, devido a juros mais altos. Projeção considera cumprimento das metas fiscais pelo governo.",
   "fatos": [
@@ -716,53 +1349,53 @@
  {
   "tipo": "sinal",
   "slug": "what-price-will-ethereum-hit-in-december-2026",
-  "titulo": "Mercado de previsões vê 84.0% de chance de Ethereum acima de $1,600 em dezembro",
-  "resumo": "Apostadores estão confiantes em um valor elevado para Ethereum, refletindo otimismo no mercado de criptomoedas.",
+  "titulo": "Mercado de previsões vê 55.5% de chance de Ethereum abaixo de $1,500",
+  "resumo": "Apostadores precificam uma alta probabilidade de que o preço do Ethereum ficará abaixo de $1,500 em dezembro de 2026.",
   "probs": [
    {
-    "opcao": "↑ $1,600",
-    "prob": 84.0
+    "opcao": "Abaixo de $1,500",
+    "prob": 55.5
    },
    {
-    "opcao": "↓ $1,500",
-    "prob": 29.5
+    "opcao": "Acima de $1,600",
+    "prob": 42.5
    },
    {
-    "opcao": "↑ $1,700",
-    "prob": 17.5
+    "opcao": "Abaixo de $1,400",
+    "prob": 10.5
    },
    {
-    "opcao": "↓ $1,400",
+    "opcao": "Acima de $1,700",
     "prob": 5.5
    }
   ],
   "prazo": "2027-01-01",
-  "volume24h": "US$ 98 mil",
+  "volume24h": "US$ 107 mil",
   "fatos": [
-   "↑ $1,600: 84,0%",
-   "↓ $1,500: 29,5%",
-   "↑ $1,700: 17,5%",
-   "↓ $1,400: 5,5%"
+   "Abaixo de $1,500: 55,5%",
+   "Acima de $1,600: 42,5%",
+   "Abaixo de $1,400: 10,5%",
+   "Acima de $1,700: 5,5%"
   ],
   "numeros": [
    {
-    "valor": "84,0%",
-    "rotulo": "↑ $1,600"
+    "valor": "55,5%",
+    "rotulo": "Abaixo de $1,500"
    },
    {
-    "valor": "29,5%",
-    "rotulo": "↓ $1,500"
+    "valor": "42,5%",
+    "rotulo": "Acima de $1,600"
    },
    {
-    "valor": "17,5%",
-    "rotulo": "↑ $1,700"
+    "valor": "10,5%",
+    "rotulo": "Abaixo de $1,400"
    },
    {
     "valor": "5,5%",
-    "rotulo": "↓ $1,400"
+    "rotulo": "Acima de $1,700"
    }
   ],
-  "destaque": "84,0%",
+  "destaque": "55,5%",
   "gancho": "*Expectativas positivas* para Ethereum",
   "entenda": "O preço do Ethereum é influenciado por tendências de mercado e adoção de tecnologia blockchain, impactando o setor de criptomoedas.",
   "categoria": "Previsões",
@@ -777,7 +1410,7 @@
   "data": "2026-12-28",
   "status": "atualizada",
   "id": "2026-12-28-p3",
-  "atualizadoEm": "2026-12-29T00:59:08-03:00"
+  "atualizadoEm": "2026-12-29T14:34:19-03:00"
  },
  {
   "titulo": "Ataques hackers com IA crescem e alertam bancos globalmente",
@@ -4413,53 +5046,53 @@
  {
   "tipo": "sinal",
   "slug": "how-many-fed-rate-cuts-in-2027",
-  "titulo": "Mercado de previsões vê 50.5% de chance de zero cortes nas taxas do Fed em 2027",
-  "resumo": "Os apostadores estão divididos sobre a possibilidade de cortes nas taxas de juros pelo Fed no próximo ano.",
+  "titulo": "Mercado de previsões vê 44.5% de chance de 0 cortes no Fed",
+  "resumo": "Apostadores projetam uma probabilidade significativa de que o Fed não fará cortes nas taxas em 2027, estabilizando a política monetária.",
   "probs": [
    {
     "opcao": "0 cortes",
-    "prob": 50.5
+    "prob": 44.5
    },
    {
     "opcao": "1 corte",
-    "prob": 22.0
+    "prob": 27.5
    },
    {
     "opcao": "2 cortes",
-    "prob": 14.4
+    "prob": 16.4
    },
    {
     "opcao": "3 cortes",
-    "prob": 6.0
+    "prob": 7.0
    }
   ],
   "prazo": "2028-01-01",
-  "volume24h": "US$ 23 mil",
+  "volume24h": "US$ 34 mil",
   "fatos": [
-   "0 cortes: 50,5%",
-   "1 corte: 22,0%",
-   "2 cortes: 14,4%",
-   "3 cortes: 6,0%"
+   "0 cortes: 44,5%",
+   "1 corte: 27,5%",
+   "2 cortes: 16,4%",
+   "3 cortes: 7,0%"
   ],
   "numeros": [
    {
-    "valor": "50,5%",
+    "valor": "44,5%",
     "rotulo": "0 cortes"
    },
    {
-    "valor": "22,0%",
+    "valor": "27,5%",
     "rotulo": "1 corte"
    },
    {
-    "valor": "14,4%",
+    "valor": "16,4%",
     "rotulo": "2 cortes"
    },
    {
-    "valor": "6,0%",
+    "valor": "7,0%",
     "rotulo": "3 cortes"
    }
   ],
-  "destaque": "50,5%",
+  "destaque": "44,5%",
   "gancho": "*Sem cortes* visíveis no horizonte",
   "entenda": "As apostas sobre cortes de juros refletem a expectativa do mercado em relação à política monetária futura do Fed.",
   "categoria": "Previsões",
@@ -4472,8 +5105,9 @@
   "horaEstimada": true,
   "coletadoEm": "2026-12-26T12:55:10-03:00",
   "data": "2026-12-26",
-  "status": "nova",
-  "id": "2026-12-26-p2"
+  "status": "atualizada",
+  "id": "2026-12-26-p2",
+  "atualizadoEm": "2026-12-29T14:34:19-03:00"
  },
  {
   "tipo": "sinal",
