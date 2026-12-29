@@ -1,0 +1,476 @@
+{
+ "noticiaId": "2026-12-29-05",
+ "titulo": "Dólar cai refletindo tensões entre EUA e Cuba e dados do emprego no Brasil",
+ "perfil": "@traderjhonatta",
+ "voz": "JBFqnCBsd6RMkjVDRZzb",
+ "modelo": "eleven_v4",
+ "criadoEm": "2026-12-29T15:18:18-03:00",
+ "cenas": [
+  {
+   "cap": "O QUE ROLA",
+   "narracao": "Dólar cai no Brasil depois do ataque dos EUA a Cuba. Te conto o que isso significa.",
+   "visual": {
+    "tipo": "cena",
+    "topico": "DÓLAR E TENSÃO GLOBAL",
+    "continua": false,
+    "atores": []
+   },
+   "audio": "cena-01.mp3",
+   "dur": 5.59,
+   "tw": [
+    0.16,
+    0.56,
+    0.72,
+    0.84,
+    1.4,
+    1.76,
+    1.96,
+    2.32,
+    2.44,
+    2.853,
+    2.96,
+    3.72,
+    3.92,
+    4.24,
+    4.293,
+    4.36,
+    4.68
+   ]
+  },
+  {
+   "cap": "O QUE ROLA",
+   "narracao": "Na terça, vinte e nove de dezembro, o dólar à vista recuou zero vírgula um oito por cento, cotado a cinco vírgula seis sete zero quatro reais.",
+   "visual": {
+    "tipo": "cena",
+    "topico": "COTAÇÃO DO DÓLAR",
+    "continua": true,
+    "atores": [
+     {
+      "tipo": "numero",
+      "valor": "0,18%",
+      "rotulo": "queda do dólar hoje",
+      "gatilho": "zero vírgula um oito por cento"
+     },
+     {
+      "tipo": "numero",
+      "valor": "5,6704",
+      "rotulo": "cotação do dólar",
+      "gatilho": "cinco vírgula seis sete zero quatro reais"
+     }
+    ]
+   },
+   "audio": "cena-02.mp3",
+   "dur": 10.15,
+   "tw": [
+    0.08,
+    0.32,
+    1.0,
+    1.24,
+    1.32,
+    1.6,
+    1.68,
+    2.52,
+    2.64,
+    3.0,
+    3.12,
+    3.52,
+    4.2,
+    4.48,
+    4.96,
+    5.2,
+    5.44,
+    5.68,
+    6.36,
+    6.84,
+    7.04,
+    7.36,
+    7.84,
+    8.08,
+    8.6,
+    8.8,
+    9.2
+   ]
+  },
+  {
+   "cap": "O QUE ROLA",
+   "narracao": "E sabe o que aconteceu antes? Os Estados Unidos atacaram alvos militares em Cuba na madrugada de segunda.",
+   "visual": {
+    "tipo": "cena",
+    "topico": "ATAQUE NOS EUA",
+    "continua": false,
+    "atores": [
+     {
+      "tipo": "megafone",
+      "rotulo": "ataque militar EUA",
+      "gatilho": "Estados Unidos atacaram"
+     },
+     {
+      "tipo": "relógio",
+      "rotulo": "madrugada de 28/12",
+      "gatilho": "madrugada de segunda"
+     }
+    ]
+   },
+   "audio": "cena-03.mp3",
+   "dur": 7.35,
+   "tw": [
+    0.128,
+    0.2,
+    0.44,
+    0.52,
+    0.64,
+    1.2,
+    2.08,
+    2.24,
+    2.64,
+    3.16,
+    3.68,
+    4.0,
+    4.6,
+    4.8,
+    5.28,
+    5.44,
+    5.96,
+    6.08
+   ]
+  },
+  {
+   "cap": "OS NÚMEROS",
+   "narracao": "Mais notícia boa: taxa de desemprego no Brasil caiu para cinco por cento no trimestre até novembro. Menor desde dois mil e doze.",
+   "visual": {
+    "tipo": "cena",
+    "topico": "EMPREGO MELHORANDO",
+    "continua": false,
+    "atores": [
+     {
+      "tipo": "numero",
+      "valor": "5,0%",
+      "rotulo": "desemprego no Brasil",
+      "gatilho": "cinco por cento"
+     },
+     {
+      "tipo": "calendario",
+      "rotulo": "trimestre até novembro",
+      "gatilho": "trimestre até novembro"
+     },
+     {
+      "tipo": "numero",
+      "valor": "2012",
+      "rotulo": "menor desde",
+      "gatilho": "dois mil e doze"
+     }
+    ]
+   },
+   "audio": "cena-04.mp3",
+   "dur": 8.79,
+   "tw": [
+    0.08,
+    0.32,
+    0.88,
+    1.48,
+    1.68,
+    1.84,
+    2.44,
+    2.56,
+    3.04,
+    3.36,
+    3.68,
+    4.0,
+    4.24,
+    4.56,
+    4.72,
+    5.28,
+    5.44,
+    6.48,
+    6.88,
+    7.28,
+    7.6,
+    7.76,
+    7.92
+   ]
+  },
+  {
+   "cap": "POR QUE IMPORTA",
+   "narracao": "Essa queda do dólar e do desemprego mostram um movimento importante na economia brasileira.",
+   "visual": {
+    "tipo": "cena",
+    "topico": "IMPACTO ECONÔMICO",
+    "continua": false,
+    "atores": [
+     {
+      "tipo": "barril",
+      "rotulo": "câmbio em queda",
+      "gatilho": "queda do dólar"
+     },
+     {
+      "tipo": "grupo",
+      "rotulo": "mais emprego",
+      "gatilho": "queda do desemprego"
+     }
+    ]
+   },
+   "audio": "cena-05.mp3",
+   "dur": 5.99,
+   "tw": [
+    0.192,
+    0.4,
+    0.72,
+    0.88,
+    1.28,
+    1.387,
+    1.52,
+    2.4,
+    2.84,
+    2.96,
+    3.68,
+    4.2,
+    4.32,
+    4.92
+   ]
+  },
+  {
+   "cap": "O QUE MUDA",
+   "narracao": "Para você que investe ou quer começar, isso pode mudar o apetite a risco aqui no Brasil.",
+   "visual": {
+    "tipo": "cena",
+    "topico": "CONFIANÇA DO INVESTIDOR",
+    "continua": false,
+    "atores": [
+     {
+      "tipo": "cofre",
+      "rotulo": "investidores atentos",
+      "gatilho": "investe"
+     },
+     {
+      "tipo": "balança",
+      "rotulo": "risco e retorno",
+      "gatilho": "apetite a risco"
+     }
+    ]
+   },
+   "audio": "cena-06.mp3",
+   "dur": 6.07,
+   "tw": [
+    0.128,
+    0.2,
+    0.56,
+    0.92,
+    1.44,
+    1.6,
+    1.92,
+    2.72,
+    3.04,
+    3.24,
+    3.64,
+    3.76,
+    4.2,
+    4.32,
+    4.68,
+    4.88,
+    5.0
+   ]
+  },
+  {
+   "cap": "ENTENDA",
+   "narracao": "Dólar é a moeda americana que impacta tudo aqui: importação, exportação e investimentos.",
+   "visual": {
+    "tipo": "cena",
+    "topico": "O DÓLAR EXPLICADO",
+    "continua": false,
+    "atores": [
+     {
+      "tipo": "cifrao",
+      "rotulo": "moeda americana",
+      "gatilho": "Dólar é a moeda americana"
+     },
+     {
+      "tipo": "carrinho",
+      "rotulo": "importação e exportação",
+      "gatilho": "impacta tudo"
+     }
+    ]
+   },
+   "audio": "cena-07.mp3",
+   "dur": 7.03,
+   "tw": [
+    0.16,
+    0.72,
+    0.8,
+    0.88,
+    1.2,
+    1.84,
+    1.92,
+    2.6,
+    2.84,
+    3.6,
+    4.68,
+    5.44,
+    5.52
+   ]
+  },
+  {
+   "cap": "ENTENDA",
+   "narracao": "Já o desemprego mede quem não tem trabalho e diz muito sobre a saúde da nossa economia.",
+   "visual": {
+    "tipo": "cena",
+    "topico": "O DESEMPREGO",
+    "continua": false,
+    "atores": [
+     {
+      "tipo": "grupo",
+      "rotulo": "pessoas sem emprego",
+      "gatilho": "quem não tem trabalho"
+     },
+     {
+      "tipo": "balança",
+      "rotulo": "economia saudável",
+      "gatilho": "saúde da economia"
+     }
+    ]
+   },
+   "audio": "cena-08.mp3",
+   "dur": 5.99,
+   "tw": [
+    0.16,
+    0.32,
+    0.4,
+    1.24,
+    1.44,
+    1.68,
+    1.92,
+    2.08,
+    2.8,
+    2.92,
+    3.28,
+    3.68,
+    3.88,
+    4.0,
+    4.4,
+    4.52,
+    4.8
+   ]
+  },
+  {
+   "cap": "E AGORA",
+   "narracao": "Fique de olho na ata do Federal Reserve, que sai dia trinta de dezembro, pode mexer com os juros americanos.",
+   "visual": {
+    "tipo": "cena",
+    "topico": "FED E JUROS",
+    "continua": false,
+    "atores": [
+     {
+      "tipo": "cartao",
+      "rotulo": "ata do Fed",
+      "gatilho": "ata do Federal Reserve"
+     },
+     {
+      "tipo": "relogio",
+      "rotulo": "trinta de dezembro",
+      "gatilho": "dia trinta de dezembro"
+     }
+    ]
+   },
+   "audio": "cena-09.mp3",
+   "dur": 7.03,
+   "tw": [
+    0.12,
+    0.4,
+    0.56,
+    0.8,
+    0.96,
+    1.28,
+    1.52,
+    1.76,
+    2.587,
+    2.68,
+    2.88,
+    3.16,
+    3.48,
+    3.68,
+    4.373,
+    4.6,
+    5.0,
+    5.12,
+    5.28,
+    5.6
+   ]
+  },
+  {
+   "cap": "E AGORA",
+   "narracao": "A decisão dos juros pode balançar moedas emergentes, Bolsa e até a renda fixa aqui no Brasil.",
+   "visual": {
+    "tipo": "cena",
+    "topico": "IMPACTO MUNDIAL",
+    "continua": false,
+    "atores": [
+     {
+      "tipo": "seta-baixo",
+      "rotulo": "moedas emergentes",
+      "gatilho": "moedas emergentes"
+     },
+     {
+      "tipo": "monitor",
+      "rotulo": "Bolsa de valores",
+      "gatilho": "Bolsa"
+     },
+     {
+      "tipo": "moedas",
+      "rotulo": "renda fixa",
+      "gatilho": "renda fixa"
+     }
+    ]
+   },
+   "audio": "cena-10.mp3",
+   "dur": 6.79,
+   "tw": [
+    0.064,
+    0.2,
+    0.64,
+    0.88,
+    1.36,
+    1.64,
+    2.16,
+    2.56,
+    3.68,
+    4.24,
+    4.44,
+    4.613,
+    4.72,
+    5.12,
+    5.44,
+    5.64,
+    5.76
+   ]
+  },
+  {
+   "cap": "FECHAMENTO",
+   "narracao": "Quer entender mais sobre o mercado? Segue o perfil pra ficar por dentro das novidades todo dia!",
+   "visual": {
+    "tipo": "fim",
+    "texto": "Seguir"
+   },
+   "audio": "cena-11.mp3",
+   "dur": 5.99,
+   "tw": [
+    0.064,
+    0.24,
+    0.72,
+    1.013,
+    1.147,
+    1.2,
+    2.24,
+    2.48,
+    2.56,
+    3.04,
+    3.2,
+    3.52,
+    3.8,
+    4.08,
+    4.24,
+    4.96,
+    5.28
+   ]
+  }
+ ],
+ "legenda": "O dólar recuou no Brasil após ataque dos EUA a Cuba e a taxa de desemprego caiu para cinco por cento, menor desde 2012. Essa combinação mexe direto com o humor do mercado e mostra a força da nossa economia diante das tensões externas.\n\nFique atento à ata do Federal Reserve no dia trinta de dezembro. Ela pode movimentar os juros nos Estados Unidos e impactar moedas, Bolsa e renda fixa aqui no Brasil. Fonte: InfoMoney, Folha Mercado, Money Times."
+}
