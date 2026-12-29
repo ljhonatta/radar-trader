@@ -132,53 +132,53 @@
  {
   "tipo": "sinal",
   "slug": "what-price-will-ethereum-hit-in-december-2026",
-  "titulo": "Mercado de previsões vê 59% de chance de Ethereum ultrapassar $1.600 em dezembro de 2026",
-  "resumo": "A probabilidade indica otimismo sobre a valorização do Ethereum no final de 2026.",
+  "titulo": "Mercado de previsões vê 74.5% de chance de Ethereum a $1,600 em dezembro",
+  "resumo": "Expectativa entre apostadores indica alta significativa para preço do Ethereum até dezembro de 2026.",
   "probs": [
    {
     "opcao": "↑ 1,600",
-    "prob": 59.0
+    "prob": 74.5
    },
    {
     "opcao": "↓ 1,500",
-    "prob": 52.5
+    "prob": 36.5
    },
    {
     "opcao": "↑ 1,700",
-    "prob": 13.0
+    "prob": 16.0
    },
    {
     "opcao": "↓ 1,400",
-    "prob": 12.0
+    "prob": 7.5
    }
   ],
   "prazo": "2027-01-01",
-  "volume24h": "US$ 71 mil",
+  "volume24h": "US$ 85 mil",
   "fatos": [
-   "↑ 1,600: 59,0%",
-   "↓ 1,500: 52,5%",
-   "↑ 1,700: 13,0%",
-   "↓ 1,400: 12,0%"
+   "↑ 1,600: 74,5%",
+   "↓ 1,500: 36,5%",
+   "↑ 1,700: 16,0%",
+   "↓ 1,400: 7,5%"
   ],
   "numeros": [
    {
-    "valor": "59,0%",
+    "valor": "74,5%",
     "rotulo": "↑ 1,600"
    },
    {
-    "valor": "52,5%",
+    "valor": "36,5%",
     "rotulo": "↓ 1,500"
    },
    {
-    "valor": "13,0%",
+    "valor": "16,0%",
     "rotulo": "↑ 1,700"
    },
    {
-    "valor": "12,0%",
+    "valor": "7,5%",
     "rotulo": "↓ 1,400"
    }
   ],
-  "destaque": "59,0%",
+  "destaque": "74,5%",
   "gancho": "*Expectativas positivas* para Ethereum",
   "entenda": "O preço do Ethereum é influenciado por tendências de mercado e adoção de tecnologia blockchain, impactando o setor de criptomoedas.",
   "categoria": "Previsões",
@@ -191,8 +191,9 @@
   "horaEstimada": true,
   "coletadoEm": "2026-12-28T17:21:02-03:00",
   "data": "2026-12-28",
-  "status": "nova",
-  "id": "2026-12-28-p3"
+  "status": "atualizada",
+  "id": "2026-12-28-p3",
+  "atualizadoEm": "2026-12-28T21:18:13-03:00"
  },
  {
   "titulo": "Ataques hackers com IA crescem e alertam bancos globalmente",
