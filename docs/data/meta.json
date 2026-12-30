@@ -1,28 +1,14 @@
 {
  "coleta": {
-  "ultimaColeta": "2026-12-29T23:14:13-03:00",
-  "novas": 3,
-  "atualizadas": 0,
+  "ultimaColeta": "2026-12-30T14:19:18-03:00",
+  "novas": 15,
+  "atualizadas": 1,
   "status": "ok",
-  "mensagem": "3 nova(s): crescimento global 2027.",
-  "falhas": [
-   "Google Notícias 'mini índice hoje' (HTTPError)",
-   "Google Notícias 'mini dólar hoje' (HTTPError)",
-   "Google Notícias 'day trade B3' (HTTPError)",
-   "Google Notícias 'Ibovespa hoje' (HTTPError)",
-   "Google Notícias 'Ibovespa futuro' (HTTPError)",
-   "Google Notícias 'dólar hoje fechamento' (HTTPError)",
-   "Google Notícias 'Copom Selic' (HTTPError)",
-   "Google Notícias 'Boletim Focus' (HTTPError)",
-   "Google Notícias 'IPCA IBGE' (HTTPError)",
-   "Google Notícias 'juros futuros DI' (HTTPError)",
-   "Google Notícias 'Fed juros' (HTTPError)",
-   "Google Notícias 'payroll Estados Unidos' (HTTPError)",
-   "Google Notícias 'Wall Street hoje' (HTTPError)",
-   "Google Notícias 'minério de ferro' (HTTPError)"
-  ],
+  "mensagem": "15 nova(s) e 1 atualizada(s): Dólar oscila com Fed e Bolsa sobe; Déficit Estatais Recorde; Heineken compra Better Drinks.",
+  "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-30T14:19:18-03:00",
    "2026-12-29T23:14:13-03:00",
    "2026-12-29T18:55:31-03:00",
    "2026-12-29T14:34:19-03:00",
@@ -33,62 +19,61 @@
    "2026-12-27T17:01:43-03:00",
    "2026-12-27T13:39:17-03:00",
    "2026-12-26T22:01:19-03:00",
-   "2026-12-26T16:42:50-03:00",
-   "2026-12-26T12:55:10-03:00"
+   "2026-12-26T16:42:50-03:00"
   ],
   "modelo": "gpt-4o-mini",
   "modeloEscrita": "gpt-4.1-mini",
-  "textosCompletos": 4
+  "textosCompletos": 19
  },
  "placar": {
   "itens": [
    {
     "k": "IBOV",
     "nome": "Ibovespa",
-    "v": "168.225",
-    "var": "+0,74%"
+    "v": "168.343",
+    "var": "+0,07%"
    },
    {
     "k": "USD",
     "nome": "Dólar comercial",
-    "v": "R$ 5,67",
-    "var": ""
+    "v": "R$ 5,71",
+    "var": "+0,65%"
    },
    {
     "k": "EUR",
     "nome": "Euro",
-    "v": "R$ 6,03",
-    "var": ""
+    "v": "R$ 6,05",
+    "var": "+0,36%"
    },
    {
     "k": "BTC",
     "nome": "Bitcoin",
-    "v": "US$ 48,2 mil",
-    "var": "+0,25%"
+    "v": "US$ 48,6 mil",
+    "var": "+1,19%"
    },
    {
     "k": "SPX",
     "nome": "S&P 500",
-    "v": "7.393",
-    "var": "-0,34%"
+    "v": "7.348",
+    "var": "-0,61%"
    },
    {
     "k": "NDX",
     "nome": "Nasdaq 100",
-    "v": "27.756",
-    "var": "-0,60%"
+    "v": "27.624",
+    "var": "-0,47%"
    },
    {
     "k": "BRENT",
     "nome": "Petróleo Brent",
-    "v": "US$ 86,31",
-    "var": "-1,00%"
+    "v": "US$ 84,94",
+    "var": "-2,57%"
    },
    {
     "k": "OURO",
     "nome": "Ouro",
-    "v": "US$ 3.561,10",
-    "var": "-0,09%"
+    "v": "US$ 3.529,50",
+    "var": "-0,97%"
    },
    {
     "k": "SELIC",
@@ -103,14 +88,14 @@
     "var": ""
    }
   ],
-  "obs": "Fechamento",
-  "hora": "ter 23h",
-  "data": "2026-12-29",
-  "atualizadoEm": "2026-12-29T23:14:13-03:00",
-  "ibov": "168.225",
-  "ibovVar": "+0,74%",
-  "dolar": "R$ 5,67",
-  "dolarVar": "",
-  "btc": "US$ 48,2 mil"
+  "obs": "Parcial do pregão",
+  "hora": "qua 14h",
+  "data": "2026-12-30",
+  "atualizadoEm": "2026-12-30T14:19:18-03:00",
+  "ibov": "168.343",
+  "ibovVar": "+0,07%",
+  "dolar": "R$ 5,71",
+  "dolarVar": "+0,65%",
+  "btc": "US$ 48,6 mil"
  }
 }
