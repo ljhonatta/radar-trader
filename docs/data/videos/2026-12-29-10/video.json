@@ -1,0 +1,328 @@
+{
+ "noticiaId": "2026-12-29-10",
+ "titulo": "Ibovespa fecha em alta com troca no comando do Banco do Brasil e dados econômicos",
+ "perfil": "@traderjhonatta",
+ "voz": "JBFqnCBsd6RMkjVDRZzb",
+ "modelo": "eleven_v4",
+ "criadoEm": "2026-12-30T15:00:27-03:00",
+ "cenas": [
+  {
+   "cap": "IBOVESPA",
+   "narracao": "Ibovespa fechou em alta, mas sabe qual foi a faísca desse movimento?",
+   "visual": {
+    "tipo": "cena",
+    "topico": "IBOVESPA EM ALTA",
+    "continua": false,
+    "atores": [
+     {
+      "tipo": "numero",
+      "valor": "0,74%",
+      "rotulo": "Alta do Ibovespa",
+      "gatilho": "alta"
+     },
+     {
+      "tipo": "etiqueta",
+      "texto": "Fechou aos 168 mil pontos",
+      "gatilho": "fechou"
+     }
+    ]
+   },
+   "audio": "cena-01.mp3",
+   "dur": 4.79,
+   "tw": [
+    0.067,
+    0.72,
+    1.04,
+    1.32,
+    1.92,
+    2.48,
+    2.84,
+    3.0,
+    3.2,
+    3.36,
+    3.76,
+    4.0
+   ]
+  },
+  {
+   "cap": "BANCO DO BRASIL",
+   "narracao": "Teve troca no comando do Banco do Brasil que impulsionou as ações. Curioso pra saber quem assumiu?",
+   "visual": {
+    "tipo": "cena",
+    "topico": "MUDANÇA NO BB",
+    "continua": false,
+    "atores": [
+     {
+      "tipo": "pessoa",
+      "rotulo": "Rossano Maranhão novo presidente",
+      "gatilho": "quem"
+     },
+     {
+      "tipo": "numero",
+      "valor": "2,54%",
+      "rotulo": "Alta na ação do BB",
+      "gatilho": "ações"
+     }
+    ]
+   },
+   "audio": "cena-02.mp3",
+   "dur": 6.39,
+   "tw": [
+    0.128,
+    0.44,
+    0.72,
+    0.88,
+    1.28,
+    1.4,
+    1.64,
+    1.76,
+    2.28,
+    2.4,
+    3.04,
+    3.64,
+    4.267,
+    4.64,
+    4.76,
+    5.12,
+    5.28
+   ]
+  },
+  {
+   "cap": "NÚMEROS CHAVE",
+   "narracao": "O desemprego despencou, galera! Caiu pra cinco por cento. Já pensou no impacto disso?",
+   "visual": {
+    "tipo": "cena",
+    "topico": "TAXA DE DESEMPREGO",
+    "continua": false,
+    "atores": [
+     {
+      "tipo": "numero",
+      "valor": "5%",
+      "rotulo": "Menor taxa desde 2012",
+      "gatilho": "cinco"
+     },
+     {
+      "tipo": "etiqueta",
+      "texto": "Dólar caiu 0,03%",
+      "gatilho": "dólar"
+     }
+    ]
+   },
+   "audio": "cena-03.mp3",
+   "dur": 5.91,
+   "tw": [
+    0.067,
+    0.2,
+    0.84,
+    1.52,
+    2.2,
+    2.56,
+    2.8,
+    3.12,
+    3.36,
+    4.04,
+    4.24,
+    4.52,
+    4.76,
+    5.16
+   ]
+  },
+  {
+   "cap": "POR QUE IMPORTA",
+   "narracao": "Esses números mostram que economia e política brasileiras seguem ditando o ritmo do mercado local.",
+   "visual": {
+    "tipo": "cena",
+    "topico": "POR QUE IMPORTA",
+    "continua": false,
+    "atores": [
+     {
+      "tipo": "escudo",
+      "rotulo": "Confiança no mercado",
+      "gatilho": "confiança"
+     },
+     {
+      "tipo": "grupo",
+      "rotulo": "Investidores atentos",
+      "gatilho": "Investidores"
+     }
+    ]
+   },
+   "audio": "cena-04.mp3",
+   "dur": 6.39,
+   "tw": [
+    0.2,
+    0.48,
+    0.96,
+    1.4,
+    1.48,
+    2.08,
+    2.24,
+    2.64,
+    3.44,
+    3.84,
+    4.36,
+    4.52,
+    4.8,
+    5.0,
+    5.72
+   ]
+  },
+  {
+   "cap": "IMPACTO NO DIA A DIA",
+   "narracao": "Se você investe em bancos ou commodities, fica de olho. Essas altas e baixas afetam seu bolso.",
+   "visual": {
+    "tipo": "cena",
+    "topico": "IMPACTO LOCAL",
+    "continua": false,
+    "atores": [
+     {
+      "tipo": "cifrao",
+      "rotulo": "Setor financeiro em alta",
+      "gatilho": "alta"
+     },
+     {
+      "tipo": "barril",
+      "rotulo": "Alta na Petrobras",
+      "gatilho": "Petrobras"
+     }
+    ]
+   },
+   "audio": "cena-05.mp3",
+   "dur": 6.95,
+   "tw": [
+    0.16,
+    0.24,
+    0.56,
+    1.04,
+    1.24,
+    1.68,
+    1.84,
+    2.72,
+    3.0,
+    3.2,
+    3.84,
+    4.24,
+    4.56,
+    4.72,
+    5.36,
+    5.76,
+    6.133
+   ]
+  },
+  {
+   "cap": "ENTENDA",
+   "narracao": "O Ibovespa acompanha ações mais negociadas. Quando muda o presidente do Banco do Brasil, o mercado sente.",
+   "visual": {
+    "tipo": "cena",
+    "topico": "O QUE É IBOVESPA?",
+    "continua": false,
+    "atores": [
+     {
+      "tipo": "monitor",
+      "rotulo": "Índice da Bolsa",
+      "gatilho": "Ibovespa"
+     },
+     {
+      "tipo": "predio",
+      "rotulo": "Banco do Brasil impacta",
+      "gatilho": "presidente"
+     }
+    ]
+   },
+   "audio": "cena-06.mp3",
+   "dur": 7.27,
+   "tw": [
+    0.128,
+    0.2,
+    0.96,
+    1.52,
+    1.84,
+    2.08,
+    3.32,
+    3.6,
+    3.8,
+    3.92,
+    4.48,
+    4.64,
+    4.84,
+    4.96,
+    5.64,
+    5.84,
+    6.28
+   ]
+  },
+  {
+   "cap": "O QUE OBSERVAR",
+   "narracao": "Fique ligado, porque a ata do Federal Reserve vem aí e pode agitar tudo lá fora e cá também.",
+   "visual": {
+    "tipo": "cena",
+    "topico": "ATÉ 30 DE DEZEMBRO",
+    "continua": false,
+    "atores": [
+     {
+      "tipo": "calendario",
+      "rotulo": "Ata do Fed em 30/12",
+      "gatilho": "ata"
+     },
+     {
+      "tipo": "megafone",
+      "rotulo": "Pode mexer com o mercado",
+      "gatilho": "mexer"
+     }
+    ]
+   },
+   "audio": "cena-07.mp3",
+   "dur": 6.63,
+   "tw": [
+    0.08,
+    0.48,
+    1.04,
+    1.32,
+    1.44,
+    1.76,
+    2.0,
+    2.24,
+    2.76,
+    2.96,
+    3.44,
+    3.56,
+    3.8,
+    4.32,
+    4.64,
+    4.8,
+    5.28,
+    5.44,
+    5.56
+   ]
+  },
+  {
+   "cap": "FECHAMENTO",
+   "narracao": "Quer ficar ligado nas novidades do mercado todo dia? Segue o perfil e não perde nada!",
+   "visual": {
+    "tipo": "fim",
+    "texto": "Seguir"
+   },
+   "audio": "cena-08.mp3",
+   "dur": 5.59,
+   "tw": [
+    0.067,
+    0.24,
+    0.48,
+    0.96,
+    1.12,
+    1.56,
+    1.72,
+    2.16,
+    2.48,
+    3.2,
+    3.44,
+    3.52,
+    4.0,
+    4.24,
+    4.48,
+    4.88
+   ]
+  }
+ ],
+ "legenda": "O Ibovespa fechou em alta impulsionado pela troca no comando do Banco do Brasil e pela queda histórica da taxa de desemprego, que chegou a cinco por cento, o menor nível desde 2012. As ações do Banco do Brasil subiram dois vírgula cinquenta e quatro por cento e movimentaram o mercado financeiro.\n\nEsses acontecimentos mostram como os indicadores políticos e econômicos internos são essenciais para o mercado brasileiro. Fique atento à ata do Federal Reserve e às nomeações no Brasil para entender o que vem por aí em 2027.\nFonte: Money Times; InfoMoney; BP Money"
+}
