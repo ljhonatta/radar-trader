@@ -1,5 +1,613 @@
 [
  {
+  "titulo": "Marinho aponta tarifas dos EUA e cenário global impactando empregos no Brasil",
+  "resumo": "Ministro Luiz Marinho atribui queda de 12.751 vagas formais em novembro a guerras e tarifas de Trump. Brasil acumula 1,25 milhão de empregos criados até novembro, 34,3% menos que em 2025.",
+  "fatos": [
+   "Ministro Luiz Marinho comentou em 30 de dezembro sobre o mercado de trabalho brasileiro.",
+   "Tarifas dos EUA sob Trump classificadas como 'maluquices' pelo ministro.",
+   "Brasil fechou 12.751 empregos formais em novembro de 2026, primeiro saldo negativo no ano.",
+   "Acúmulo de 1,25 milhão de vagas formais criadas entre janeiro e novembro de 2026.",
+   "Esse resultado está 34,3% abaixo do mesmo período em 2025.",
+   "Marinho criticou juros elevados para conter inflação e apontou necessidade de choque de produção.",
+   "Subsecretária Paula Montagner destacou influência da tecnologia e comércio eletrônico na redução de empregos.",
+   "Setores industriais afetados incluem têxtil, vestuário e calçados devido a plataformas internacionais."
+  ],
+  "explicacao": [
+   "O ministro do Trabalho, Luiz Marinho, destacou no dia 30 que fatores externos, como guerras globais e as tarifas impostas pelos EUA durante o governo Trump, afetaram negativamente o mercado de trabalho brasileiro, refletindo na perda de 12.751 vagas formais em novembro.",
+   "Segundo Marinho, essas 'maluquices do Trump' criam turbulências no comércio internacional, influenciando o desempenho econômico do Brasil. A resposta do governo Lula foi diversificar a busca por novos mercados, reduzindo a gravidade dos impactos.",
+   "O Caged indicou que mesmo com a queda em novembro, o Brasil gerou 1,25 milhão de empregos formais entre janeiro e novembro, porém esse número é 34,3% inferior ao observado no mesmo período do ano anterior. A alta dos juros foi criticada pelo ministro como estratégia ineficaz contra a inflação.",
+   "Para o futuro, o governo aposta na ampliação da produção para estimular empregos, em oposição à restrição do crédito. Também foram destacados os efeitos das transformações tecnológicas e do comércio eletrônico, que diminuem o emprego em setores tradicionais como lojas físicas e indústria têxtil."
+  ],
+  "detalhes": [
+   "Quem: Ministro do Trabalho e Emprego Luiz Marinho e subsecretária Paula Montagner.",
+   "Quando: declarações feitas em 30 de dezembro de 2026, baseadas em dados de novembro de 2026.",
+   "Onde: Brasil, comentando índice do Cadastro Geral de Empregados e Desempregados (Caged).",
+   "Como: queda de 12.751 empregos formais em novembro, acumulando 1,25 milhão em 2026.",
+   "Comparação: criação de empregos 34,3% menor que no mesmo período de 2025.",
+   "Contexto: influência de guerras, tarifas comerciais dos EUA e avanços tecnológicos globais.",
+   "Resposta: diversificação dos mercados internacionais para minimizar impactos negativos."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Luiz Marinho, ministro do Trabalho e Emprego",
+    "oque": "Tarifas dos EUA e guerras afetam mercado de trabalho brasileiro, chamou de 'maluquices'."
+   },
+   {
+    "quem": "Luiz Marinho, ministro do Trabalho e Emprego",
+    "oque": "Criticou o aumento de juros como forma de controle da inflação e defendeu choque de produção."
+   },
+   {
+    "quem": "Paula Montagner, subsecretária de Estatísticas e Estudos do Trabalho",
+    "oque": "Transformações tecnológicas e comércio eletrônico já impactam negativamente empregos em lojas físicas e indústria."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "Novembro de 2026",
+    "oque": "Brasil fechou 12.751 vagas formais."
+   },
+   {
+    "quando": "Janeiro a novembro de 2026",
+    "oque": "Brasil acumulou criação de 1,25 milhão de empregos formais."
+   },
+   {
+    "quando": "30 de dezembro de 2026",
+    "oque": "Declarações do ministro Luiz Marinho sobre impacto das tarifas e cenário global."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Tarifas comerciais",
+    "significado": "Taxas impostas sobre importações ou exportações para proteger ou restringir comércio."
+   },
+   {
+    "termo": "Caged",
+    "significado": "Cadastro oficial dos empregos formais no Brasil, registrando admissões e demissões."
+   }
+  ],
+  "pergunta": "Você acha que as políticas internacionais influenciam muito o mercado de trabalho brasileiro?",
+  "tamanhoTexto": 12276,
+  "numeros": [
+   {
+    "valor": "12.751",
+    "rotulo": "vagas formais fechadas em novembro de 2026"
+   },
+   {
+    "valor": "1.250.000",
+    "rotulo": "vagas formais criadas entre janeiro e novembro de 2026"
+   },
+   {
+    "valor": "34,3%",
+    "rotulo": "redução na criação de empregos em 2026 comparado a 2025"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "12.751 vagas formais",
+  "porQueImporta": "Este cenário mostra a relação direta entre políticas globais e o mercado de trabalho local, importante para investidores e trabalhadores entenderem como questões externas e tecnológicas influenciam o emprego e a economia do Brasil.",
+  "impactoMercado": "O cenário indica desafios para setores intensivos em mão de obra e reforça a importância do governo buscar novos mercados e estratégias produtivas, impactando decisões sobre investimentos e negociações no mercado financeiro.",
+  "entenda": "O Cadastro Geral de Empregados e Desempregados (Caged) registra as movimentações formais de emprego no Brasil, sendo uma referência importante para avaliar a saúde do mercado de trabalho e entender o impacto de fatores econômicos e políticos.",
+  "observar": "Monitorar próximas divulgações do Caged e possíveis alterações nas políticas comerciais internacionais e nas taxas de juros domésticas que podem influenciar o emprego.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "CLT",
+   "Empresários"
+  ],
+  "angulo": "Explicamos como eventos globais e políticas econômicas impactam empregos, ajudando a entender o mercado e a importância da educação financeira na prática.",
+  "gancho": "Emprego, *tarifas* e *cenário* global",
+  "ideias": [
+   "Como as tarifas dos EUA afetam o emprego no Brasil?",
+   "O impacto das guerras e tecnologia no mercado de trabalho brasileiro.",
+   "Por que o Brasil fechou vagas formais em novembro? Entenda o cenário."
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Economia",
+  "icone": "seta",
+  "fonte": "Agência Brasil Economia; Folha Mercado; Forbes Brasil",
+  "impacto": "alto",
+  "ordem": 1,
+  "status": "nova",
+  "coletadoEm": "2026-12-30T18:40:15-03:00",
+  "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/marinho-cenario-externo-e-tarifaco-dos-eua-afetaram-emprego-no-brasil",
+  "publicadoEm": "2026-12-30T14:04:00-03:00",
+  "data": "2026-12-30",
+  "id": "2026-12-30-16"
+ },
+ {
+  "titulo": "Juros futuros caem com Caged fraco, mas ata do Fed limita baixa",
+  "resumo": "Juros futuros brasileiros recuaram após dados fracos do Caged em novembro, reforçando sinal de desaceleração. Ata do Fed, com postura mais rígida, impediu queda maior, elevando taxas longas no último pregão de 2026.",
+  "fatos": [
+   "Juros DI jan/2028 caíram de 13,42% para 13,335%",
+   "Juros DI jan/2029 recuaram de 13,275% para 13,215%",
+   "Juros DI jan/2031 tiveram leve queda de 13,55% para 13,525%",
+   "Juros DI jan/2037 subiram de 13,725% para 13,77%",
+   "Fechamento líquido do Caged em novembro foi de –12.751 vagas",
+   "Expectativa mediana para novembro era abertura de 27,5 mil vagas segundo Valor Data",
+   "Fed estudou aumentar juros em 0,5 ponto percentual, mas subiu só 0,25",
+   "Mais de 80% de chance de aumento da taxa Fed funds para 4,25%-4,5% em 27/01/2027",
+   "Desemprego nos EUA próximo do pleno emprego, dificultando meta de inflação"
+  ],
+  "explicacao": [
+   "No último pregão de 2026, os juros futuros no Brasil caíram principalmente nas taxas de curto e médio prazo após o Caged de novembro mostrar fechamento líquido de 12.751 vagas, bem abaixo da expectativa de abertura de 27,5 mil vagas. Isso indicou desaceleração da economia.",
+   "O resultado fraco do Caged levou o mercado a ajustar a precificação da Selic para patamares menores nos próximos anos, refletindo menor dinamismo do emprego formal e dúvidas sobre crescimento econômico, com especulações sobre recessão em 2027.",
+   "Entretanto, a ata da última reunião do Federal Reserve apontou tom hawkish, sugerindo que nos EUA a política monetária pode apertar. Essa comunicação limitou a queda dos juros futuros no Brasil e até elevou as taxas de longo prazo, que terminaram em alta.",
+   "Agora, o mercado monitora as decisões futuras do Banco Central americano, previsto para subir juros novamente em janeiro, enquanto no Brasil as curvas refletem a combinação de desaceleração local com cenário externo de juros mais altos."
+  ],
+  "detalhes": [
+   "Os dados do Caged indicam perda líquida de empregos formais em novembro, sinalizando fraqueza no mercado de trabalho brasileiro.",
+   "O anúncio deu novo cenário para o mercado brasileiro, que passou a esperar taxa Selic mais baixa ao longo dos próximos anos.",
+   "A ata do Fed reforçou postura mais cautelosa e indicou possibilidade real de aumentos maiores nos juros básicos americanos em breve.",
+   "As taxas futuras de longo prazo no Brasil subiram levemente ao final da sessão, refletindo influência do cenário externo.",
+   "Os juros futuros com vencimentos em 2028 e 2037 subiram mais de 1% no ano de 2026.",
+   "A menor disposição das empresas para contratar foi evidenciada pela queda nas admissões e na média móvel de emprego.",
+   "O mercado precifica a curva a termo, indicando maior distância entre juros de curto e longo prazo."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Leandro Padulla, economista do ASA",
+    "oque": "Desaceleração do emprego formal persiste, com recuo nas admissões e redução na média móvel."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "30/12/2026",
+    "oque": "Juros futuros brasileiros ajustam-se no último pregão do ano, dados Caged e ata do Fed influenciam"
+   },
+   {
+    "quando": "Novembro de 2026",
+    "oque": "Caged mostra fechamento líquido de 12.751 vagas formais"
+   },
+   {
+    "quando": "27/01/2027",
+    "oque": "Mercado espera possível alta da taxa dos Fed funds para 4,25%-4,5%"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Caged",
+    "significado": "Cadastro Geral de Empregados e Desempregados, indicador do mercado de trabalho formal."
+   },
+   {
+    "termo": "Selic",
+    "significado": "Taxa básica de juros da economia brasileira, usada pelo Banco Central para controle monetário."
+   },
+   {
+    "termo": "Ata do Fed",
+    "significado": "Documento que resume as decisões e discussões do Federal Reserve sobre política monetária."
+   }
+  ],
+  "pergunta": "Como você acha que os dados do emprego influenciam os juros futuros no Brasil?",
+  "tamanhoTexto": 7445,
+  "numeros": [
+   {
+    "valor": "12.751",
+    "rotulo": "vagas líquidas fechadas no Caged em novembro"
+   },
+   {
+    "valor": "27.500",
+    "rotulo": "vagas esperadas para novembro (mediana das projeções)"
+   },
+   {
+    "valor": "13,335%",
+    "rotulo": "taxa do DI jan/2028 após ajuste"
+   },
+   {
+    "valor": "13,77%",
+    "rotulo": "taxa do DI jan/2037 após alta"
+   },
+   {
+    "valor": "0,25",
+    "rotulo": "ponto percentual do último aumento dos juros nos EUA"
+   },
+   {
+    "valor": "80%",
+    "rotulo": "chance precificada de alta dos Fed funds em janeiro"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "Juros DI jan/2028",
+    "antes": "13,42%",
+    "depois": "13,335%"
+   },
+   {
+    "item": "Juros DI jan/2037",
+    "antes": "13,725%",
+    "depois": "13,77%"
+   }
+  ],
+  "destaque": "12.751 vagas fechadas",
+  "porQueImporta": "Os dados do Caged evidenciam uma desaceleração no mercado de trabalho, impactando a política monetária futura e a precificação da Selic. Entender essas variações ajuda investidores a interpretar os movimentos dos juros futuros e potencial impacto nas decisões de investimento.",
+  "impactoMercado": "A queda nas taxas de curto e médio prazo tende a beneficiar segmentos sensíveis a juros, enquanto o tom hawkish do Fed pode manter juros longos pressionados, influenciando custos de financiamento e estratégias na renda fixa e outras classes de ativos.",
+  "entenda": "Juros futuros são taxas que o mercado espera para empréstimos em datas futuras, influenciadas por dados econômicos como emprego e decisões de bancos centrais. A curva a termo mostra a diferença entre juros de curto e longo prazo, indicadora das expectativas econômicas.",
+  "observar": "Acompanhe a decisão do Fed em janeiro e os próximos dados econômicos brasileiros, que podem alterar a trajetória dos juros futuros e influenciar estratégias do mercado.",
+  "publico": [
+   "Investidores",
+   "Day traders",
+   "Iniciantes"
+  ],
+  "angulo": "Esta notícia ajuda a entender como indicadores econômicos e decisões externas impactam os juros futuros, essencial para quem quer dominar análises e estratégias no mercado financeiro.",
+  "gancho": "Juros futuros e *Fed*: impacto e *mercado*",
+  "ideias": [
+   "O que impacta os juros futuros no Brasil?",
+   "Como a ata do Fed afeta os juros locais?",
+   "Caged fraco e o que isso significa para a Selic"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels"
+  ],
+  "categoria": "Juros",
+  "icone": "seta",
+  "fonte": "Valor Econômico",
+  "impacto": "medio",
+  "ordem": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-30T18:40:15-03:00",
+  "url": "https://valor.globo.com/financas/noticia/2026/12/30/juros-futuros-recuam-com-caged-fraco-mas-ata-do-fed-limita-queda.ghtml",
+  "publicadoEm": "2026-12-30T17:20:40-03:00",
+  "data": "2026-12-30",
+  "id": "2026-12-30-17"
+ },
+ {
+  "titulo": "Wall Street perde US$ 1,18 tri com temor de juros mais altos em 2027",
+  "resumo": "Ata do Fed indicou possível alta dos juros americanos em 2027, derrubando o mercado. Setor de tecnologia liderou as perdas, com Nasdaq caindo 2,09% na semana.",
+  "fatos": [
+   "Wall Street perdeu US$ 1,18 trilhão em três pregões no fim de 2026",
+   "S&P 500 recuou 1,46% na semana encerrada em 30 de dezembro",
+   "Nasdaq caiu 2,09%, principal índice das ações de tecnologia",
+   "Dow Jones ficou 1,10% em queda parcial no dia 30",
+   "Juros americanos estão entre 4% a 4,25% ao ano atualmente",
+   "Ata do FOMC indicou possibilidade de aumento de juros em 2027",
+   "Cálculo da perda de valor considerou US$ 81 trilhões do Russell 3000",
+   "Dólar fechou 2026 a R$ 5,72, com alta acumulada de 4,34%"
+  ],
+  "explicacao": [
+   "Wall Street acumulou perdas de cerca de US$ 1,18 trilhão em três pregões consecutivos no fim de 2026, com S&P 500 caindo 1,46% e Nasdaq recuando 2,09%. O Dow Jones também caiu 1,10 na quarta-feira (30).",
+   "A causa principal foi a ata do FOMC, que mostrou preocupação do Federal Reserve com a inflação persistente, indicando que a taxa básica de juros pode subir novamente em 2027, atualmente entre 4% e 4,25% ao ano.",
+   "Taxas de juros mais altas reduzem o apetite por ativos de risco, já que aumentam a atratividade da renda fixa e encarecem empréstimos para empresas. Isso afeta especialmente ações de tecnologia, que dependem de projeções futuras.",
+   "Além do receio monetário, o mercado também está incerto sobre a inteligência artificial, o que aumenta a aversão ao risco. O mercado agora acompanha de perto as perspectivas econômicas para 2027 para ajustar suas posições."
+  ],
+  "detalhes": [
+   "Perda de US$ 1,18 trilhão baseou-se na capitalização de mercado de US$ 81 trilhões em outubro",
+   "S&P 500 e Russell 3000 têm composições diferentes, cálculos são aproximados",
+   "Alta nos juros torna investimentos em renda fixa mais atrativos que ações",
+   "Setor de tecnologia sofre mais devido à valorização ligada a projeções futuras",
+   "Ata do FOMC foi divulgada no fim de dezembro de 2026",
+   "Investidores buscam menor risco diante de incertezas sobre inteligência artificial",
+   "Dólar subiu em um pregão volátil por baixa liquidez e disputa pela Ptax"
+  ],
+  "declaracoes": [
+   {
+    "quem": "Ata do FOMC (Federal Reserve)",
+    "oque": "Indicou risco de novos aumentos de juros em 2027 por inflação persistente"
+   },
+   {
+    "quem": "Reuters",
+    "oque": "Destacou que dúvidas sobre inteligência artificial aumentam aversão ao risco"
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "30 de dezembro de 2026",
+    "oque": "Último pregão do período com queda no índice Dow Jones e Nasdaq"
+   },
+   {
+    "quando": "30 de outubro de 2026",
+    "oque": "Base usada para capitalização do Russell 3000: US$ 81 trilhões"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "FOMC",
+    "significado": "Comitê do Fed que define a política de juros nos EUA"
+   },
+   {
+    "termo": "Capitalização de mercado",
+    "significado": "Valor total das ações de uma empresa ou índice"
+   },
+   {
+    "termo": "Valuation",
+    "significado": "Avaliação do valor de uma empresa baseado em expectativas"
+   }
+  ],
+  "pergunta": "Como você acha que a alta dos juros em 2027 vai afetar suas operações em tecnologia?",
+  "tamanhoTexto": 4954,
+  "numeros": [
+   {
+    "valor": "US$ 1,18 trilhão",
+    "rotulo": "Perda estimada em valor de mercado em três pregões"
+   },
+   {
+    "valor": "1,46%",
+    "rotulo": "Queda do S&P 500 na semana encerrada em 30/12/2026"
+   },
+   {
+    "valor": "2,09%",
+    "rotulo": "Queda do Nasdaq no mesmo período"
+   },
+   {
+    "valor": "1,10%",
+    "rotulo": "Queda parcial do Dow Jones no dia 30/12/2026"
+   },
+   {
+    "valor": "4% a 4,25%",
+    "rotulo": "Faixa atual da taxa básica de juros americana"
+   },
+   {
+    "valor": "US$ 81 trilhões",
+    "rotulo": "Capitalização teórica do Russell 3000 em 30/10/2026"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "US$ 1,18 trilhão",
+  "porQueImporta": "Essa queda bilionária mostra como a mudança na política monetária, com juros americanos possivelmente mais altos, afeta o apetite por risco e o valor das ações, principalmente de tecnologia. Investidores e traders devem entender como expectativas econômicas influenciam o mercado para ajustar suas estratégias.",
+  "impactoMercado": "A expectativa de juros maiores torna a renda fixa mais competitiva e pressiona setores que dependem do crescimento futuro, como tecnologia. Isso pode levar a ajustes em portfólios, aumento da volatilidade e influência no dólar, que fechou com alta em 2026.",
+  "entenda": "A ata do FOMC é o documento que detalha a avaliação do Fed sobre a economia e a política monetária. Juros mais altos tornam o custo do dinheiro maior, afetando ações que valorizam lucros futuros, como as de tecnologia. O mercado reage antecipando essas mudanças.",
+  "observar": "Fique atento à próxima divulgação de dados de inflação e às reuniões do Fed para 2027, pois podem influenciar a trajetória dos juros e a direção do mercado globalmente.",
+  "publico": [
+   "Iniciantes",
+   "Day traders",
+   "Investidores"
+  ],
+  "angulo": "Explicamos a relação entre política monetária, juros e o impacto direto nas ações de tecnologia, mostrando por que é fundamental entender notícias como a ata do Fed para operar o mercado com mais segurança.",
+  "gancho": "Perdas bilionárias com *juros* e *tecnologia*",
+  "ideias": [
+   "Como a ata do Fed afeta o mercado de tecnologia?",
+   "O que significa alta dos juros para ações e renda fixa?",
+   "Por que o Nasdaq liderou as perdas em Wall Street?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Juros",
+  "icone": "seta",
+  "fonte": "BP Money",
+  "impacto": "medio",
+  "ordem": 4,
+  "status": "nova",
+  "coletadoEm": "2026-12-30T18:40:15-03:00",
+  "url": "https://bpmoney.com.br/noticias/wall-street-perda-118-trilhao-valor-mercado-tres-pregoes/",
+  "publicadoEm": "2026-12-30T17:45:47-03:00",
+  "data": "2026-12-30",
+  "id": "2026-12-30-18"
+ },
+ {
+  "titulo": "Mega da Virada 2026 muda data e prêmio estimado é R$ 1 bilhão",
+  "resumo": "Caixa antecipou o sorteio da Mega da Virada para 1º de janeiro de 2027, com prêmio estimado em R$ 1 bilhão. A aposta pode ser feita até 22h do dia 31 de dezembro, presencialmente ou online.",
+  "fatos": [
+   "Sorteio da Mega da Virada 2026 será no dia 1º de janeiro de 2027, às 11h.",
+   "Prêmio estimado em R$ 1 bilhão, sujeito à arrecadação.",
+   "Apostas individuais encerram em 31 de dezembro, às 22h.",
+   "Cotação de bolões oficiais até 1º de janeiro, às 9h.",
+   "Aposta simples custa R$ 6 e permite escolher seis dezenas entre 60 números.",
+   "Em 2025, seis vencedores dividiram prêmio recorde de R$ 1,09 bilhão.",
+   "Mega da Virada não acumula prêmio, diferente dos concursos regulares.",
+   "Mudança na data busca evitar problemas operacionais da edição anterior."
+  ],
+  "explicacao": [
+   "A Caixa Econômica Federal alterou a data e horário do sorteio especial da Mega da Virada 2026. Em vez de acontecer na noite de 31 de dezembro, o sorteio será às 11h do dia 1º de janeiro de 2027.",
+   "Essa mudança veio após problemas técnicos na edição anterior, quando a alta demanda sobrecarregou os sistemas da Caixa e atrasou o sorteio para 1º de janeiro de 2026. Agora, a Caixa ampliou o prazo para apostas, facilitando a participação.",
+   "Os apostadores podem registrar seus jogos até às 22h do dia 31 de dezembro nas lotéricas e canais digitais, mas os bolões oficiais estarão disponíveis até às 9h do dia 1º de janeiro, duas horas antes do sorteio.",
+   "O prêmio estimado é de R$ 1 bilhão, mas o valor exato depende da arrecadação. Se ninguém acertar os seis números sorteados, o prêmio será distribuído a quem acertar a quina ou, na falta destes, a quadra."
+  ],
+  "detalhes": [
+   "A mudança foi oficializada pela Caixa para ampliar o prazo das apostas após problemas em 2025.",
+   "O sorteio terá transmissão pelos canais oficiais da Caixa.",
+   "A aposta simples pode ser feita nas casas lotéricas, pelo site e aplicativo da Caixa, e Internet Banking.",
+   "É possível apostar em mais de seis dezenas para aumentar chances, com custo maior.",
+   "Os bolões oficiais têm preço mínimo de R$ 18, com cotas individuais a partir de R$ 7.",
+   "Se ninguém acertar as seis dezenas, o prêmio vai para quina ou quadra, garantindo distribuição.",
+   "Horário para aposta presencial depende do funcionamento das lotéricas na véspera de Ano Novo."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Caixa Econômica Federal",
+    "oque": "Mudou data e horário para ampliar prazo e evitar problemas técnicos do ano anterior"
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "31 de dezembro de 2025",
+    "oque": "Sorteio da Mega da Virada atrasado para 1º de janeiro de 2026 devido a sobrecarga"
+   },
+   {
+    "quando": "Até 22h de 31 de dezembro",
+    "oque": "Prazo para apostas individuais na Mega da Virada"
+   },
+   {
+    "quando": "1º de janeiro de 2027 às",
+    "oque": "Sorteio oficial da Mega da Virada 2026"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Bolão",
+    "significado": "Aposta coletiva com divisão do custo e do prêmio entre participantes."
+   },
+   {
+    "termo": "Quina",
+    "significado": "Acerto de cinco números no sorteio da Mega-Sena."
+   },
+   {
+    "termo": "Quadra",
+    "significado": "Acerto de quatro números no sorteio da Mega-Sena."
+   }
+  ],
+  "pergunta": "Você já apostou na Mega da Virada? Prefere aposta simples ou bolão?",
+  "tamanhoTexto": 7250,
+  "numeros": [
+   {
+    "valor": "R$ 1 bilhão",
+    "rotulo": "Prêmio estimado para a Mega da Virada 2026"
+   },
+   {
+    "valor": "R$ 6",
+    "rotulo": "Preço da aposta simples na Mega"
+   },
+   {
+    "valor": "22h",
+    "rotulo": "Horário limite para apostas individuais em 31 de dezembro"
+   },
+   {
+    "valor": "9h",
+    "rotulo": "Prazo para cotas de bolões até o dia 1º de janeiro"
+   },
+   {
+    "valor": "60",
+    "rotulo": "Números disponíveis para escolher no volante"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "Data do sorteio da Mega da Virada",
+    "antes": "31 de dezembro à noite",
+    "depois": "1º de janeiro às 11h"
+   }
+  ],
+  "destaque": "R$ 1 bilhão",
+  "porQueImporta": "Essa mudança na Mega da Virada amplia o prazo para participação dos jogadores, oferecendo mais acessibilidade e evitando problemas técnicos como os do ano anterior, além de movimentar apostas para um prêmio bilionário que impacta o hábito de consumo e expectativa dos brasileiros no fim do ano.",
+  "impactoMercado": "O sorteio da Mega da Virada 2026 influencia o fluxo financeiro de loterias, com possível aumento nas apostas digitais e presenciais. Também movimenta setores como lotéricas e canais de pagamento, além de despertar interesse por investimentos em renda fixa a partir do prêmio milionário.",
+  "entenda": "A Mega da Virada é um sorteio especial da Mega-Sena com prêmio gigante que não acumula. Para participar, escolhe-se de 6 a 15 dezenas entre 60 números, pagando pelo jogo. O sorteio prevê prêmios para 6, 5 e 4 acertos, com arrecadação influenciando o valor final do prêmio principal.",
+  "observar": "Fique atento ao horário das lotéricas em 31/12 para não perder o prazo presencial. Acompanhe o sorteio ao vivo em 1º/01 às 11h pelos canais oficiais da Caixa para ver o resultado e saber mais sobre os bolões até 9h do mesmo dia.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders",
+   "CLT",
+   "Aposentados",
+   "Empresários"
+  ],
+  "angulo": "Entenda como o calendário da Mega da Virada mudou para dar mais tempo de apostar, mostrando a dinâmica das loterias e seus reflexos no mercado financeiro e na cultura brasileira. Conheça o passo a passo do jogo e veja como",
+  "gancho": "Mega da Virada *Data* e *Prêmio*",
+  "ideias": [
+   "Mudança na Mega da Virada 2026: novo horário e prazo",
+   "Como participar da Mega da Virada 2026: guia completo",
+   "O que acontece se ninguém ganhar a Mega da Virada?"
+  ],
+  "formatos": [
+   "Carrossel"
+  ],
+  "categoria": "Produtos",
+  "icone": "alvo",
+  "fonte": "Seu Dinheiro",
+  "impacto": "medio",
+  "ordem": 7,
+  "status": "nova",
+  "coletadoEm": "2026-12-30T18:40:15-03:00",
+  "url": "https://www.seudinheiro.com/2026/economia/mega-da-virada-ainda-da-para-apostar-rsgp/",
+  "publicadoEm": "2026-12-30T11:07:00-03:00",
+  "data": "2026-12-30",
+  "id": "2026-12-30-19"
+ },
+ {
+  "titulo": "General Francisco Montenegro Jr. será novo comandante do Exército no governo Lula",
+  "resumo": "O presidente Lula escolheu o general Francisco Montenegro Jr. para comandar o Exército, substituindo Tomás Paiva. A posse oficial será em 5 de janeiro, e a troca ocorreu com o apoio do atual comandante.",
+  "fatos": [
+   "Lula escolheu general Francisco Montenegro Jr. para comandar o Exército.",
+   "Montenegro é chefe do Estado-Maior, o segundo na hierarquia da Força.",
+   "General Tomás Paiva assume coordenação do Gabinete de Segurança Institucional.",
+   "Mudança comunicada em 29 de dezembro de 2026.",
+   "Posse oficial de Paiva marcada para 5 de janeiro.",
+   "Participaram das tratativas ministros da Defesa José Múcio e Márcio Elias Rosa.",
+   "Montenegro é formado pela Academia Militar das Agulhas Negras.",
+   "Troca dos comandos militares é praxe a cada mandato presidencial.",
+   "Esperada escolha para segundos comandos da Marinha e Aeronáutica em breve."
+  ],
+  "explicacao": [
+   "O presidente Luiz Inácio Lula da Silva indicou o general Francisco Montenegro Júnior, atual chefe do Estado-Maior do Exército, para assumir o comando da Força no início do novo mandato. Ele substituirá o general Tomás Paiva, que foi designado para o Gabinete de Segurança Institucional.",
+   "Essa mudança ocorreu porque o general Paiva fará a transição para o GSI, órgão que cuida da segurança da Presidência. A troca entre os comandos das Forças Armadas é uma prática comum a cada mandato presidencial, mesmo em casos de reeleição.",
+   "Montenegro Júnior é o segundo na hierarquia do Exército atualmente e tem uma ampla experiência, tendo sido secretário-geral da instituição e chefe de gabinete do comandante. Sua nomeação foi confirmada oficialmente na última terça-feira, 29 de dezembro.",
+   "Além do Exército, espera-se que Lula também defina os segundos comandos da Marinha e da Aeronáutica em breve, consolidando a nova estrutura militar para o mandato. A posse oficial do novo comandante do Exército está marcada para 5 de janeiro."
+  ],
+  "detalhes": [
+   "Quem? Presidente Lula e generais Francisco Montenegro Jr. e Tomás Paiva.",
+   "Quando? Escolha comunicada em 29/12/2026; posse em 5/1/2027.",
+   "Onde? No comando do Exército Brasileiro e Gabinete de Segurança Institucional.",
+   "Como? Substituição prevista e com apoio do comandante atual.",
+   "Cargo de Montenegro? Chefe do Estado-Maior do Exército, segundo na hierarquia.",
+   "Currículo de Montenegro: formado na Aman, ex-secretário-geral do Exército.",
+   "Contexto: trocas militares a cada mandato, mesmo em reeleições."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Reportagem Valor Econômico e Folha de S. Paulo",
+    "oque": "Confirmaram a nomeação e os detalhes da troca de comando no Exército."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "29/12/2026",
+    "oque": "Comunicação oficial das mudanças no comando do Exército e GSI."
+   },
+   {
+    "quando": "05/01/2027",
+    "oque": "Posse oficial do general Tomás Paiva no Gabinete de Segurança Institucional."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Estado-Maior do Exército",
+    "significado": "Órgão que auxilia na gestão e planejamento do Exército."
+   },
+   {
+    "termo": "Gabinete de Segurança Institucional (GSI)",
+    "significado": "Órgão responsável pela segurança da Presidência e informações estratégicas."
+   }
+  ],
+  "pergunta": "Você sabia como as trocas no comando militar impactam a estabilidade do país?",
+  "tamanhoTexto": 2794,
+  "numeros": [
+   {
+    "valor": "5",
+    "rotulo": "data oficial da posse"
+   },
+   {
+    "valor": "29/12/2026",
+    "rotulo": "data da comunicação das mudanças"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "Francisco Montenegro Jr.",
+  "porQueImporta": "A liderança do Exército é fundamental para a estabilidade institucional do país, principalmente em um ano de transição presidencial. Entender quem assume esses postos ajuda investidores e operadores a avaliar o ambiente político-militar que pode influenciar a confiança e a percepção de risco no mercado.",
+  "impactoMercado": "Mudanças no alto comando militar podem afetar o andamento de políticas de segurança e a estabilidade institucional, fatores que influenciam o senso de segurança dos mercados, setores ligados à defesa e investimentos de longo prazo em infraestrutura e segurança pública.",
+  "entenda": "O Estado-Maior do Exército é o órgão que auxilia o comandante na gestão da Força. O comandante do Exército é o principal oficial da instituição responsável por liderar sua tropa e organizá-la, sendo uma posição estratégica para assuntos de defesa nacional.",
+  "observar": "Acompanhe as próximas nomeações para os segundos comandos da Marinha e da Aeronáutica, além da posse oficial em 5 de janeiro, para entender as mudanças completas nas Forças Armadas.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Empresários",
+   "CLT",
+   "Aposentados"
+  ],
+  "angulo": "Explicamos a troca no alto comando do Exército para você entender o impacto da segurança institucional nas decisões do governo e no ambiente dos investimentos, com uma linguagem simples para aprender sobre o mercado financeiro.",
+  "gancho": "*General* no Comando",
+  "ideias": [
+   "Quem é Francisco Montenegro Jr. e sua trajetória no Exército",
+   "Entenda a importância do comando do Exército para o Brasil",
+   "Como as mudanças nas Forças Armadas afetam o mercado financeiro"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Política monetária",
+  "icone": "escudo",
+  "fonte": "Valor Econômico",
+  "impacto": "medio",
+  "ordem": 8,
+  "status": "nova",
+  "coletadoEm": "2026-12-30T18:40:15-03:00",
+  "url": "https://valor.globo.com/politica/noticia/2026/12/30/lula-escolhe-chefe-do-estado-maior-francisco-montenegro-jr-para-assumir-comando-do-exrcito.ghtml",
+  "publicadoEm": "2026-12-30T17:37:52-03:00",
+  "data": "2026-12-30",
+  "id": "2026-12-30-20"
+ },
+ {
   "titulo": "Dólar oscila e Bolsa sobe no último pregão do ano com Fed no radar",
   "resumo": "No último pregão de 2026, dólar oscilou e fechou próximo a R$ 5,67; Ibovespa avançou 0,08% aos 168.368 pontos. Investidores aguardam a ata do Fed para sinais sobre juros americanos.",
   "fatos": [
@@ -3890,41 +4498,41 @@
  {
   "tipo": "sinal",
   "slug": "fed-decision-in-april-2027",
-  "titulo": "Mercado de previsões vê 58,5% de chance de não haver mudança nas taxas em abril de 2027",
-  "resumo": "A probabilidade indica uma expectativa de estabilidade nas taxas de juros do Fed para a reunião de abril.",
+  "titulo": "Mercado de previsões vê 50,5% de chance de nenhuma mudança pelas taxas de juros em abril",
+  "resumo": "Há uma expectativa equilibrada para a próxima decisão do Fed, onde a inércia é muito considerada.",
   "probs": [
    {
-    "opcao": "Sem mudança",
-    "prob": 58.5
+    "opcao": "Sem alteração",
+    "prob": 50.5
    },
    {
     "opcao": "Aumento de 25 bps",
-    "prob": 31.0
+    "prob": 36.5
    },
    {
     "opcao": "Redução de 25 bps",
     "prob": 6.5
    },
    {
-    "opcao": "Aumento de 50+ bps",
-    "prob": 1.6
+    "opcao": "Redução de 50 bps ou mais",
+    "prob": 2.8
    }
   ],
   "prazo": "2027-04-28",
-  "volume24h": "US$ 36 mil",
+  "volume24h": "US$ 32 mil",
   "fatos": [
-   "Sem mudança: 58,5%",
-   "Aumento de 25 bps: 31,0%",
+   "Sem alteração: 50,5%",
+   "Aumento de 25 bps: 36,5%",
    "Redução de 25 bps: 6,5%",
-   "Aumento de 50+ bps: 1,6%"
+   "Redução de 50 bps ou mais: 2,8%"
   ],
   "numeros": [
    {
-    "valor": "58,5%",
-    "rotulo": "Sem mudança"
+    "valor": "50,5%",
+    "rotulo": "Sem alteração"
    },
    {
-    "valor": "31,0%",
+    "valor": "36,5%",
     "rotulo": "Aumento de 25 bps"
    },
    {
@@ -3932,11 +4540,11 @@
     "rotulo": "Redução de 25 bps"
    },
    {
-    "valor": "1,6%",
-    "rotulo": "Aumento de 50+ bps"
+    "valor": "2,8%",
+    "rotulo": "Redução de 50 bps ou mais"
    }
   ],
-  "destaque": "58,5%",
+  "destaque": "50,5%",
   "gancho": "*Estabilidade esperada* nas taxas de juros",
   "entenda": "Uma decisão de manter as taxas pode ser interpretada como uma sinalização de cautela em relação à economia.",
   "categoria": "Previsões",
@@ -3949,8 +4557,9 @@
   "horaEstimada": true,
   "coletadoEm": "2026-12-28T17:21:02-03:00",
   "data": "2026-12-28",
-  "status": "nova",
-  "id": "2026-12-28-p1"
+  "status": "atualizada",
+  "id": "2026-12-28-p1",
+  "atualizadoEm": "2026-12-30T18:40:15-03:00"
  },
  {
   "tipo": "sinal",
