@@ -1,13 +1,30 @@
 {
  "coleta": {
-  "ultimaColeta": "2026-12-30T18:40:15-03:00",
-  "novas": 5,
+  "ultimaColeta": "2026-12-30T22:56:38-03:00",
+  "novas": 13,
   "atualizadas": 1,
   "status": "ok",
-  "mensagem": "5 nova(s) e 1 atualizada(s): Emprego, tarifas e cenário global; Juros futuros e Fed: impacto e mercado; Perdas bilionárias com juros e tecnologia.",
-  "falhas": [],
+  "mensagem": "13 nova(s) e 1 atualizada(s): Gringos saem da B3; Ibovespa fecha 2026 em queda; linha de crédito para aéreas.",
+  "falhas": [
+   "Google Notícias 'mini índice hoje' (HTTPError)",
+   "Google Notícias 'mini dólar hoje' (HTTPError)",
+   "Google Notícias 'day trade B3' (HTTPError)",
+   "Google Notícias 'Ibovespa hoje' (HTTPError)",
+   "Google Notícias 'Ibovespa futuro' (HTTPError)",
+   "Google Notícias 'dólar hoje fechamento' (HTTPError)",
+   "Google Notícias 'Copom Selic' (HTTPError)",
+   "Google Notícias 'Boletim Focus' (HTTPError)",
+   "Google Notícias 'IPCA IBGE' (HTTPError)",
+   "Google Notícias 'juros futuros DI' (HTTPError)",
+   "Google Notícias 'Fed juros' (HTTPError)",
+   "Google Notícias 'payroll Estados Unidos' (HTTPError)",
+   "Google Notícias 'Wall Street hoje' (HTTPError)",
+   "Google Notícias 'petróleo Brent' (HTTPError)",
+   "Google Notícias 'minério de ferro' (HTTPError)"
+  ],
   "manual": false,
   "historico": [
+   "2026-12-30T22:56:38-03:00",
    "2026-12-30T18:40:15-03:00",
    "2026-12-30T14:19:18-03:00",
    "2026-12-29T23:14:13-03:00",
@@ -18,12 +35,11 @@
    "2026-12-28T17:21:02-03:00",
    "2026-12-27T22:42:08-03:00",
    "2026-12-27T17:01:43-03:00",
-   "2026-12-27T13:39:17-03:00",
-   "2026-12-26T22:01:19-03:00"
+   "2026-12-27T13:39:17-03:00"
   ],
   "modelo": "gpt-4o-mini",
   "modeloEscrita": "gpt-4.1-mini",
-  "textosCompletos": 9
+  "textosCompletos": 13
  },
  "placar": {
   "itens": [
@@ -37,18 +53,18 @@
     "k": "USD",
     "nome": "Dólar comercial",
     "v": "R$ 5,71",
-    "var": "+0,56%"
+    "var": ""
    },
    {
     "k": "EUR",
     "nome": "Euro",
     "v": "R$ 6,05",
-    "var": "+0,33%"
+    "var": "-0,04%"
    },
    {
     "k": "BTC",
     "nome": "Bitcoin",
-    "v": "US$ 48,9 mil",
+    "v": "US$ 50,8 mil",
     "var": "+1,74%"
    },
    {
@@ -66,14 +82,14 @@
    {
     "k": "BRENT",
     "nome": "Petróleo Brent",
-    "v": "US$ 85,10",
-    "var": "-2,39%"
+    "v": "US$ 85,87",
+    "var": "-1,50%"
    },
    {
     "k": "OURO",
     "nome": "Ouro",
-    "v": "US$ 3.532,40",
-    "var": "-0,89%"
+    "v": "US$ 3.521,60",
+    "var": "-1,20%"
    },
    {
     "k": "SELIC",
@@ -89,13 +105,13 @@
    }
   ],
   "obs": "Fechamento",
-  "hora": "qua 18h",
+  "hora": "qua 22h",
   "data": "2026-12-30",
-  "atualizadoEm": "2026-12-30T18:40:15-03:00",
+  "atualizadoEm": "2026-12-30T22:56:38-03:00",
   "ibov": "168.104",
   "ibovVar": "-0,07%",
   "dolar": "R$ 5,71",
-  "dolarVar": "+0,56%",
-  "btc": "US$ 48,9 mil"
+  "dolarVar": "",
+  "btc": "US$ 50,8 mil"
  }
 }
