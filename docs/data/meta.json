@@ -1,17 +1,14 @@
 {
  "coleta": {
-  "ultimaColeta": "2026-12-31T14:31:10-03:00",
-  "novas": 5,
-  "atualizadas": 3,
+  "ultimaColeta": "2026-12-31T18:32:27-03:00",
+  "novas": 14,
+  "atualizadas": 2,
   "status": "ok",
-  "mensagem": "5 nova(s) e 3 atualizada(s): Petróleo em alta, bolsas em queda; Santander JCP R$ 1,25 bi; STF autoriza visita de família a Bolsonaro.",
-  "falhas": [
-   "Google Notícias 'mini dólar hoje' (HTTPError)",
-   "Google Notícias 'dólar hoje fechamento' (HTTPError)",
-   "Google Notícias 'Boletim Focus' (HTTPError)"
-  ],
+  "mensagem": "14 nova(s) e 2 atualizada(s): Ouro e Juros em 2026; Renda fixa e juros em alta; Tarifa de Cobre nos EUA.",
+  "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-31T18:32:27-03:00",
    "2026-12-31T14:31:10-03:00",
    "2026-12-30T22:56:38-03:00",
    "2026-12-30T18:40:15-03:00",
@@ -22,12 +19,11 @@
    "2026-12-29T00:59:08-03:00",
    "2026-12-28T21:18:13-03:00",
    "2026-12-28T17:21:02-03:00",
-   "2026-12-27T22:42:08-03:00",
-   "2026-12-27T17:01:43-03:00"
+   "2026-12-27T22:42:08-03:00"
   ],
   "modelo": "gpt-4o-mini",
   "modeloEscrita": "gpt-4.1-mini",
-  "textosCompletos": 10
+  "textosCompletos": 18
  },
  "placar": {
   "itens": [
@@ -52,32 +48,32 @@
    {
     "k": "BTC",
     "nome": "Bitcoin",
-    "v": "US$ 49,1 mil",
-    "var": "-1,60%"
+    "v": "US$ 49,4 mil",
+    "var": "-1,12%"
    },
    {
     "k": "SPX",
     "nome": "S&P 500",
-    "v": "7.236",
-    "var": "-1,30%"
+    "v": "7.266",
+    "var": "-0,90%"
    },
    {
     "k": "NDX",
     "nome": "Nasdaq 100",
-    "v": "27.112",
-    "var": "-1,61%"
+    "v": "27.264",
+    "var": "-1,06%"
    },
    {
     "k": "BRENT",
     "nome": "Petróleo Brent",
-    "v": "US$ 89,99",
-    "var": "+6,72%"
+    "v": "US$ 90,16",
+    "var": "+6,93%"
    },
    {
     "k": "OURO",
     "nome": "Ouro",
-    "v": "US$ 3.593,70",
-    "var": "+1,70%"
+    "v": "US$ 3.584,80",
+    "var": "+1,45%"
    },
    {
     "k": "SELIC",
@@ -93,13 +89,13 @@
    }
   ],
   "obs": "Último fechamento",
-  "hora": "qui 14h",
+  "hora": "qui 18h",
   "data": "2026-12-31",
-  "atualizadoEm": "2026-12-31T14:31:10-03:00",
+  "atualizadoEm": "2026-12-31T18:32:27-03:00",
   "ibov": "168.104",
   "ibovVar": "-0,07%",
   "dolar": "R$ 5,72",
   "dolarVar": "+0,19%",
-  "btc": "US$ 49,1 mil"
+  "btc": "US$ 49,4 mil"
  }
 }
