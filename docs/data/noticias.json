@@ -1,5 +1,592 @@
 [
  {
+  "titulo": "Bolsas de NY caem com disparada do petróleo e temor de ataques ao Irã",
+  "resumo": "Nas últimas horas de 2026, Dow Jones, S&P 500 e Nasdaq abriram em queda, influenciadas pela alta de 6% no petróleo Brent próxima a US$ 90, após notícias de que Trump considera novos ataques militares ao Irã.",
+  "fatos": [
+   "Dow Jones caiu 0,56% às 11h40 de 31/12/2026, aos 49.683 pontos.",
+   "S&P 500 recuou 0,51% aos 7.294 pontos, Nasdaq perdeu 0,61% aos 24.579 pontos na mesma hora.",
+   "Petróleo Brent subiu cerca de 6%, perto de US$ 90 por barril.",
+   "Rendimento do Treasury de 10 anos avançou para cerca de 5,15%.",
+   "Trump avalia nova ofensiva militar contra Irã após reunião em 30/12/2026.",
+   "Tarifa de 15% sobre cobre refinado entra em vigor em 1º de janeiro de 2027.",
+   "Preços do cobre subiram até 9% nesta quinta-feira.",
+   "Ações da Southern Copper e Freeport-McMoRan subiram até 9,5%.",
+   "Pedidos semanais de seguro-desemprego nos EUA subiram para 188 mil.",
+   "Bolsas de NY fecham na sexta-feira, 1º de janeiro de 2027."
+  ],
+  "explicacao": [
+   "Na manhã de 31 de dezembro de 2026, último pregão do ano, as bolsas de Nova York abriram em queda: Dow Jones (-0,56%), S&P 500 (-0,51%) e Nasdaq (-0,61%). O petróleo Brent subiu cerca de 6%, chegando perto dos US$ 90 o barril, entre temores de uma ofensiva militar dos EUA contra o Irã.",
+   "Essas oscilações ocorreram em meio a reuniões do governo Trump para avaliar ações contra o Irã após semanas de tensão, especialmente por ataques iranianos no estreito de Ormuz e falta de diálogo diplomático. O fortalecimento do petróleo elevou o rendimento dos títulos do Tesouro americano, próximo de 5,15%.",
+   "O aumento do preço do petróleo gera preocupações sobre interrupções no fornecimento e pressões inflacionárias, que podem influenciar o Federal Reserve a manter ou aumentar juros em 2027. A decisão de Trump de impor tarifa de 15% sobre cobre refinado elevou os preços do metal em até 9%, afetando mercados de commodities e ações de mineradoras.",
+   "Além disso, o setor de tecnologia sofre com receios sobre os retornos dos investimentos em inteligência artificial, custos financeiros e restrições comerciais, pressionando ações de empresas como Micron e AMD. A liquidez reduzida pela proximidade do Ano-Novo também contribuiu para maior volatilidade no mercado."
+  ],
+  "detalhes": [
+   "Reuniões do governo Trump em Mar-a-Lago e Cincinnati avaliaram ações militares.",
+   "Temores de conflito aumentam risco de interrupção no fornecimento de petróleo pelo Estreito de Ormuz.",
+   "Ata da reunião do Fed indica necessidade de altas adicionais de juros em 2027.",
+   "Baixa liquidez típica do período do Ano-Novo aumenta volatilidade no mercado.",
+   "Setor de tecnologia sofre pressão por dúvidas sobre IA, financiamento e restrições comerciais.",
+   "Decisão tarifária impacta preços internacionais do cobre e mineradoras listadas nos EUA.",
+   "Exército iraniano relatou 13 embarcações atingidas por minas em área de navegação contestada."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Stephen Innes, analista da SPI AM",
+    "oque": "O principal risco para os mercados é a instabilidade no Estreito de Ormuz devido aos ataques e agravamento das relações EUA-Irã."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "30/12/2026",
+    "oque": "Equipe de segurança nacional dos EUA se reuniu para discutir ações contra o Irã."
+   },
+   {
+    "quando": "31/12/2026, manhã",
+    "oque": "Petróleo Brent subiu cerca de 6%, se aproximando de US$ 90 o barril."
+   },
+   {
+    "quando": "31/12/2026, 11h40",
+    "oque": "Dow Jones caiu 0,56%, S&P 500 0,51%, Nasdaq 0,61%."
+   },
+   {
+    "quando": "1º de janeiro de 2027",
+    "oque": "Tarifa de 15% sobre cobre refinado entra em vigor."
+   },
+   {
+    "quando": "1º de janeiro de 2027",
+    "oque": "Bolsas de Nova York ficam fechadas pelo feriado."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Treasury",
+    "significado": "Título público emitido pelo governo dos EUA, usado como referência de juros."
+   },
+   {
+    "termo": "Brent",
+    "significado": "Tipo internacional de petróleo bruto usado como referência de preço."
+   },
+   {
+    "termo": "Tarifa",
+    "significado": "Imposto sobre importação ou exportação de produtos."
+   }
+  ],
+  "pergunta": "Como você avalia o impacto das tensões no Irã sobre seus investimentos?",
+  "tamanhoTexto": 12150,
+  "numeros": [
+   {
+    "valor": "0,56%",
+    "rotulo": "queda do Dow Jones em 31/12/2026"
+   },
+   {
+    "valor": "6%",
+    "rotulo": "alta do petróleo Brent em 31/12/2026"
+   },
+   {
+    "valor": "5,15%",
+    "rotulo": "rendimento do Treasury de 10 anos"
+   },
+   {
+    "valor": "15%",
+    "rotulo": "tarifa dos EUA sobre cobre refinado"
+   },
+   {
+    "valor": "188 mil",
+    "rotulo": "pedidos semanais de seguro-desemprego nos EUA"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "6% alta do",
+  "porQueImporta": "A alta do petróleo e o risco geopolítico no Estreito de Ormuz são fatores que elevam o risco de inflação e pressionam o mercado americano, especialmente os setores de energia e tecnologia, além de influenciar as expectativas para as taxas de juros nos EUA.",
+  "impactoMercado": "Os altos preços do petróleo afetam custos de energia globalmente, pressionam inflação e rendimentos de títulos americanos, aumentando a volatilidade e impacto nos índices, ações de mineradoras e o setor tecnológico, que já enfrenta incertezas com investimentos em IA e restrições comerciais.",
+  "entenda": "O petróleo Brent é uma referência internacional do preço do petróleo. A alta nos preços pode indicar tensão no fornecimento global. O rendimento do Treasury de 10 anos mostra quanto os investidores ganham em títulos americanos, influenciando crédito e investimentos. Tarifas alteram custos e preços de commodities como o cobre.",
+  "observar": "Fique atento a notícias sobre tensões no Oriente Médio, decisões do Fed sobre juros em 2027 e as negociações comerciais internacionais, que podem influenciar liquidez, preços do petróleo e desempenho das bolsas.",
+  "publico": [
+   "Iniciantes",
+   "Day traders",
+   "Investidores"
+  ],
+  "angulo": "Analisar como riscos geopolíticos afetam preços de energia, juros e ações ajuda a compreender dinâmica do mercado, incentivando aprendizado e operação consciente.",
+  "gancho": "*Petróleo* em alta, *bolsas* em queda",
+  "ideias": [
+   "Como a tensão EUA-Irã afeta o preço do petróleo?",
+   "Impacto da alta do petróleo nas bolsas americanas em 2026",
+   "Por que os juros dos títulos americanos subiram com o conflito no Oriente Médio?"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Global",
+  "icone": "foguete",
+  "fonte": "Valor Econômico; Folha Mercado; Estadão Economia",
+  "impacto": "alto",
+  "ordem": 1,
+  "status": "nova",
+  "coletadoEm": "2026-12-31T14:31:10-03:00",
+  "url": "https://valor.globo.com/financas/noticia/2026/12/31/bolsas-de-ny-caem-com-disparada-do-petroleo-e-temor-de-novos-ataques-dos-eua-ao-ira.ghtml",
+  "publicadoEm": "2026-12-31T12:03:38-03:00",
+  "data": "2026-12-31",
+  "id": "2026-12-31-01"
+ },
+ {
+  "titulo": "Santander distribuirá R$ 1,25 bilhão em JCP a acionistas em 2027",
+  "resumo": "Santander Brasil pagará R$ 1,25 bilhão em juros sobre capital próprio a partir de 20 de janeiro de 2027. Acionistas com SANB11 receberão R$ 0,3342 brutos por unit, com desconto de IR da fonte.",
+  "fatos": [
+   "Santander Brasil vai pagar R$ 1,25 bilhão em JCP.",
+   "Pagamento começa em 20 de janeiro de 2027.",
+   "Valor bruto por unit (SANB11): R$ 0,3342.",
+   "Valor líquido por unit após IR: R$ 0,2757.",
+   "Direito garantido para acionistas até o fim do pregão de 11 de janeiro de 2027.",
+   "Após essa data, ações são negociadas ex-JCP.",
+   "JCP total líquido será cerca de R$ 1,03 bilhão.",
+   "Conselho de administração comunicou a decisão em 30 de dezembro.",
+   "Oferta do controlador espanhol para comprar ações gira em torno de 1,7 bilhão de euros.",
+   "Adesão à troca de ações é voluntária."
+  ],
+  "explicacao": [
+   "O Santander Brasil anunciou que irá distribuir R$ 1,25 bilhão em juros sobre capital próprio (JCP) aos seus acionistas, com pagamento previsto para começar em 20 de janeiro de 2027. O valor bruto por ação unitária SANB11 será de R$ 0,3342.",
+   "Essa remuneração acontece porque o JCP é uma forma usada pelas empresas para retornar lucro ao acionista, semelhante ao dividendo, mas com retenção do Imposto de Renda na fonte, que nesse caso reduz o valor líquido para R$ 0,2757 por unit.",
+   "Para ter direito a esse pagamento, o investidor precisa estar com suas ações até o fim do pregão de 11 de janeiro de 2027; depois disso, os papéis serão negociados sem esse direito. O total líquido pago aos acionistas será próximo de R$ 1,03 bilhão.",
+   "Além disso, essa operação impacta a oferta do controlador espanhol para a compra das ações em circulação, ajustando o número de BDRs que cada unit do Santander Brasil garante, algo que será definido próximo da data-limite."
+  ],
+  "detalhes": [
+   "A remuneração do JCP será paga a partir de 20 de janeiro de 2027.",
+   "Para receber, é necessário possuir ações até 11 de janeiro, último dia com direito ao JCP.",
+   "Investidores imunes ou isentos não pagam o Imposto de Renda sobre o JCP.",
+   "Uma unit do Santander reúne uma ação ordinária e uma preferencial.",
+   "O valor bruto pago na ordinária (SANB3) é R$ 0,1591 e na preferencial (SANB4) é R$ 0,1750.",
+   "A B3 não abre nos dias 31 de dezembro e 1º de janeiro, limitando as negociações nesse período.",
+   "O montante do JCP será contabilizado como parte dos dividendos obrigatórios de 2026, a ser confirmado em assembleia de 2027."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Conselho de administração do Santander Brasil",
+    "oque": "Decidiu pagar R$ 1,25 bilhão em juros sobre capital próprio, comunicado em 30/12."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "30 de dezembro de 2026",
+    "oque": "Divulgação da decisão do pagamento de JCP pelo conselho."
+   },
+   {
+    "quando": "11 de janeiro de 2027",
+    "oque": "Data limite para compra das ações com direito ao JCP."
+   },
+   {
+    "quando": "20 de janeiro de 2027",
+    "oque": "Início do pagamento dos juros sobre capital próprio."
+   },
+   {
+    "quando": "28 de janeiro de 2027",
+    "oque": "Leilão da oferta do controlador na B3."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Juros sobre capital próprio (JCP)",
+    "significado": "Remuneração ao acionista com retenção de IR, similar a dividendo."
+   },
+   {
+    "termo": "Unit",
+    "significado": "Pacote que reúne uma ação ordinária e uma preferencial."
+   },
+   {
+    "termo": "BDR",
+    "significado": "Recibo de ações estrangeiras negociado na B3."
+   }
+  ],
+  "pergunta": "Você sabia como funciona o pagamento de JCP e sua repercussão para acionistas?",
+  "tamanhoTexto": 2863,
+  "numeros": [
+   {
+    "valor": "1,25 bilhão",
+    "rotulo": "valor total bruto de JCP a pagar"
+   },
+   {
+    "valor": "0,3342",
+    "rotulo": "JCP bruto por unit (SANB11)"
+   },
+   {
+    "valor": "0,2757",
+    "rotulo": "JCP líquido por unit após IR"
+   },
+   {
+    "valor": "0,1591",
+    "rotulo": "JCP bruto por ação ordinária (SANB3)"
+   },
+   {
+    "valor": "0,1750",
+    "rotulo": "JCP bruto por ação preferencial (SANB4)"
+   },
+   {
+    "valor": "1,03 bilhão",
+    "rotulo": "valor total líquido pago após IR"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "R$ 1,25 bilhão",
+  "porQueImporta": "A distribuição de R$ 1,25 bilhão em JCP pelo Santander impacta diretamente os acionistas que detêm ações até 11 de janeiro, influenciando o fluxo de rendimento e o valor líquido recebido após imposto. Esse movimento reforça a forma como o banco remunera seus investidores e influencia decisões estratégicas de posse acionária.",
+  "impactoMercado": "O pagamento em JCP pode afetar o comportamento das ações SANB11 no curto prazo, especialmente próximo ao ex-direito em janeiro. Além disso, ajusta os termos da oferta de compra do controlador espanhol, que pode influenciar liquidez e concentração acionária no mercado.",
+  "entenda": "Juros sobre capital próprio (JCP) são uma forma da empresa remunerar acionistas, semelhante ao dividendo, porém com retenção de Imposto de Renda na fonte, reduzindo o valor líquido recebido. A data para garantir o direito ao pagamento (data-com) é importante para investidores planejarem suas operações.",
+  "observar": "Fique atento ao pregão de 11 de janeiro para garantir o direito ao JCP. A partir do dia 12, ações são negociadas ex-direito. Em 28 de janeiro, haverá leilão da oferta do controlador na B3, que pode modificar a estrutura acionária.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders"
+  ],
+  "angulo": "A notícia sobre o JCP do Santander explica na prática como os acionistas são remunerados e como a data-com influencia rendimentos, aprendizado fundamental para quem quer atuar e entender o mercado na faculdade Trader School Wendell Guimarães.",
+  "gancho": "Santander *JCP* R$ 1,25 bi",
+  "ideias": [
+   "O que é JCP e como impacta seu investimento no Santander",
+   "Santander paga R$ 1,25 bi em juros sobre capital próprio: datas para ficar atento",
+   "Como a oferta do controlador espanhol do Santander influencia seus papéis"
+  ],
+  "formatos": [
+   "Carrossel"
+  ],
+  "categoria": "Dividendos",
+  "icone": "moeda",
+  "fonte": "Suno Notícias",
+  "impacto": "medio",
+  "ordem": 3,
+  "status": "nova",
+  "coletadoEm": "2026-12-31T14:31:10-03:00",
+  "url": "https://www.suno.com.br/noticias/santander-sanb11-jcp-janeiro-2027-acionistas/",
+  "publicadoEm": "2026-12-31T10:43:00-03:00",
+  "data": "2026-12-31",
+  "id": "2026-12-31-02"
+ },
+ {
+  "titulo": "Moraes autoriza irmãos de Michelle visitarem Bolsonaro no réveillon",
+  "resumo": "O ministro Alexandre de Moraes autorizou que três irmãos de Michelle Bolsonaro passem o réveillon com o ex-presidente. Bolsonaro cumpre pena domiciliar em Brasília por golpe de Estado.",
+  "fatos": [
+   "Alexandre de Moraes autorizou visitas para o réveillon em 31/12/2026.",
+   "Três irmãos de Michelle Bolsonaro foram autorizados: Suyane, Geovanna e Yuri Ferreira Lima.",
+   "Bolsonaro cumpre pena domiciliar de 27 anos e 3 meses desde 2025.",
+   "A autorização justifica-se por problemas de transporte e segurança na virada do ano.",
+   "Moraes negou pedido para redução da pena de Bolsonaro com base na Lei da Dosimetria.",
+   "Bolsonaro vive no Jardim Botânico, Brasília, em condomínio de alto padrão.",
+   "A visita é para a véspera de Ano Novo, dia 31 de dezembro."
+  ],
+  "explicacao": [
+   "Nesta quinta-feira (31), o ministro Alexandre de Moraes, do STF, liberou a visita de três irmãos de Michelle Bolsonaro para o réveillon na residência do ex-presidente Jair Bolsonaro. A decisão contempla Suyane Lanuze, Geovanna Kathleen e Yuri Daniel Ferreira Lima.",
+   "A autorização foi dada principalmente por razões de segurança, pois os familiares não têm veículos próprios e o transporte público na madrugada de 1º de janeiro é escasso. Moraes considerou adequada a medida para possibilitar comemorações familiares na festa de fim de ano.",
+   "Bolsonaro cumpre pena domiciliar no Jardim Botânico, Brasília, por condenação em 2025 a 27 anos e três meses por liderar tentativa de golpe de Estado. Ele recebe tratamento humanitário devido à saúde delicada. O decreto de visitas acontece após Moraes negar relaxamento da pena com base na Lei da Dosimetria.",
+   "O episódio mostra o cuidado do STF em equilibrar segurança e direitos do ex-presidente. A autorização vale especificamente para o réveillon e espelha a atenção às condições práticas e de segurança dos visitantes."
+  ],
+  "detalhes": [
+   "O ministro do STF avaliou a segurança dos visitantes por falta de veículo e transporte público reduzido.",
+   "Bolsonaro cumpre pena em casa por decisão humanitária devido à sua saúde.",
+   "A decisão foi tomada pouco antes do Ano Novo, momento delicado para regras de visita.",
+   "Os irmãos de Michelle são ligados à família do ex-presidente, mas não tinham autorização prévia.",
+   "A penalidade de Bolsonaro é resultado de condenação por tentar golpe de Estado em 2025.",
+   "A pena é longa: 27 anos e três meses, ainda cumprida em regime domiciliar.",
+   "A decisão de Moraes mantém firmeza no caso, negando benefícios anteriores pedidos."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Ministro Alexandre de Moraes, STF",
+    "oque": "Autorização para pernoite justificada por segurança e transporte reduzido na madruga de 1º/1."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "31/12/2026",
+    "oque": "Moraes autoriza visita de irmãos de Michelle a Bolsonaro para réveillon."
+   },
+   {
+    "quando": "30/12/2026",
+    "oque": "Moraes nega redução de pena de Bolsonaro pela Lei da Dosimetria."
+   },
+   {
+    "quando": "2025",
+    "oque": "Bolsonaro condenado a 27 anos e 3 meses por golpe de Estado."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Lei da Dosimetria",
+    "significado": "Norma que ajusta a pena conforme agravantes ou atenuantes."
+   },
+   {
+    "termo": "Condenação",
+    "significado": "Sentença judicial que determina punição por crime."
+   },
+   {
+    "termo": "Pena domiciliar",
+    "significado": "Cumprimento da pena em casa por motivos especiais."
+   }
+  ],
+  "pergunta": "Você considera justo permitir visitas familiares para presos em regime domiciliar?",
+  "tamanhoTexto": 2759,
+  "numeros": [
+   {
+    "valor": "27 anos e 3 meses",
+    "rotulo": "pena de Bolsonaro por tentativa de golpe"
+   },
+   {
+    "valor": "3",
+    "rotulo": "irmãos autorizados a visitar Bolsonaro"
+   },
+   {
+    "valor": "31/12/2026",
+    "rotulo": "data da autorização para réveillon"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "27 anos e",
+  "porQueImporta": "Essa autorização mostra como o sistema judicial administra direitos e segurança mesmo em casos delicados, influenciando a imagem e a rotina do ex-presidente. Para investidores, é um exemplo de como decisões judiciais podem refletir estabilidade institucional e ambiente político.",
+  "impactoMercado": "Embora não afete diretamente ativos ou o mercado financeiro, decisões judiciais envolvendo figuras políticas relevantes podem influenciar a percepção de risco político e de governança no Brasil, impactando setores sensíveis à política.",
+  "entenda": "Pena domiciliar é quando o condenado cumpre a sentença em casa, uma exceção motivada por questões de saúde. Autorizações de visitas podem ser concedidas para garantir direitos humanos e familiares, mesmo em casos de alta penalidade.",
+  "observar": "Acompanhe possíveis novas decisões do STF sobre o caso e informações sobre o cumprimento da pena e medidas judiciais relacionadas no início de 2027.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "CLT"
+  ],
+  "angulo": "Explicamos uma decisão do STF que liga política, direito e direitos humanos para quem quer entender como o mercado financeiro também enxerga a estabilidade institucional.",
+  "gancho": "*STF* autoriza visita de família a *Bolsonaro*",
+  "ideias": [
+   "Três irmãos de Michelle visitam Bolsonaro no réveillon",
+   "Entenda a pena domiciliar de Bolsonaro e autorização judicial",
+   "Como decisões judiciais podem impactar a política e o mercado"
+  ],
+  "formatos": [
+   "Carrossel"
+  ],
+  "categoria": "Política monetária",
+  "icone": "escudo",
+  "fonte": "Valor Econômico",
+  "impacto": "medio",
+  "ordem": 6,
+  "status": "nova",
+  "coletadoEm": "2026-12-31T14:31:10-03:00",
+  "url": "https://valor.globo.com/politica/noticia/2026/12/31/moraes-autoriza-bolsonaro-a-receber-visitas-de-irmos-de-michelle-para-o-rveillon.ghtml",
+  "publicadoEm": "2026-12-31T14:02:08-03:00",
+  "data": "2026-12-31",
+  "id": "2026-12-31-03"
+ },
+ {
+  "titulo": "Trump sanciona lei e proíbe carros chineses nos EUA até 2042",
+  "resumo": "Presidente Donald Trump oficializa proibição de automóveis chineses, incluindo elétricos, nos EUA até, pelo menos, 2042.",
+  "fatos": [
+   "Donald Trump sancionou a lei em 30 de dezembro de 2026.",
+   "A proibição vale para veículos elétricos e todos os demais carros chineses.",
+   "A medida está vigente até pelo menos 2042.",
+   "A sanção é uma resposta a tensões comerciais EUA-China.",
+   "A proibição impede entrada de automóveis chineses no mercado americano."
+  ],
+  "explicacao": [
+   "O presidente dos Estados Unidos, Donald Trump, sancionou um projeto de lei que impede a entrada de veículos chineses, de todos os tipos, no mercado americano até pelo menos o ano de 2042. A medida foi oficializada em 30 de dezembro de 2026.",
+   "Essa decisão visa restringir a participação da indústria automobilística chinesa, principalmente os veículos elétricos, nos Estados Unidos, refletindo tensões comerciais e preocupações com segurança nacional entre os dois países.",
+   "Para o mercado, essa proibição representa uma barreira importante para as montadoras chinesas que tentam expandir sua presença global, impactando decisões de investidores e operadores ligados a setores de automóveis e tecnologia.",
+   "Agora, a aplicação dessa lei deve ser acompanhada para entender seus efeitos na competitividade do setor automotivo americano e em negociações futuras entre os Estados Unidos e a China."
+  ],
+  "detalhes": [
+   "A proibição foi oficializada pelo presidente dos EUA, Donald Trump.",
+   "Inclui veículos elétricos e todos os tipos de automóveis chineses.",
+   "Vigorará até, no mínimo, o ano de 2042.",
+   "Foi sancionada em 30 de dezembro de 2026.",
+   "Reflete tensões comerciais e preocupações com segurança nacional.",
+   "Afeta diretamente montadoras chinesas e setor automotivo dos EUA."
+  ],
+  "declaracoes": [],
+  "cronologia": [
+   {
+    "quando": "30/12/2026",
+    "oque": "Trump sanciona lei que barra carros chineses até 2042"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Veículo elétrico",
+    "significado": "Carro movido por motor elétrico em vez de combustão."
+   },
+   {
+    "termo": "Sanção",
+    "significado": "Ato oficial de aprovação de uma lei pelo presidente."
+   }
+  ],
+  "pergunta": "Como essa proibição pode impactar o mercado automotivo global?",
+  "tamanhoTexto": 1583,
+  "numeros": [
+   {
+    "valor": "2042",
+    "rotulo": "ano até o qual a proibição vale"
+   },
+   {
+    "valor": "30/12/2026",
+    "rotulo": "data da sanção da lei"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "proibição até 2042",
+  "porQueImporta": "Essa proibição altera o cenário para investidores que acompanham o mercado automotivo e tecnologias de veículos elétricos, pois restringe a competição chinesa nos EUA, podendo impactar estratégias de empresas e movimentação de capitais no setor.",
+  "impactoMercado": "Investidores e traders devem monitorar mudanças no setor automobilístico, especialmente empresas ligadas a veículos elétricos e montadoras chinesas, que terão limitações para atuar no maior mercado mundial, afetando ações e negociações internacionais.",
+  "entenda": "Veículos elétricos são automóveis movidos a energia elétrica, considerados estratégicos no futuro da mobilidade. A proibição impede que carros chineses dessa categoria entrem no mercado americano, influenciando concorrência global e políticas comerciais.",
+  "observar": "Vale acompanhar negociações comerciais entre EUA e China e possíveis respostas de fabricantes chinesas diante da lei nos próximos anos.",
+  "publico": [
+   "Investidores",
+   "Day traders",
+   "Iniciantes"
+  ],
+  "angulo": "Essa notícia ajuda a entender como decisões políticas influenciam setores e mercados econômicos globais, mostrando a importância de acompanhar fatores externos no mercado financeiro.",
+  "gancho": "*Proibição* de Carros Chineses EUA",
+  "ideias": [
+   "EUA proíbem carros chineses até 2042",
+   "Entenda a lei que barra veículos chineses nos EUA",
+   "Impactos da proibição de carros elétricos chineses"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Política monetária",
+  "icone": "escudo",
+  "fonte": "Valor Econômico",
+  "impacto": "medio",
+  "ordem": 8,
+  "status": "nova",
+  "coletadoEm": "2026-12-31T14:31:10-03:00",
+  "url": "https://valor.globo.com/empresas/noticia/2026/12/31/trump-sanciona-lei-que-probe-carros-chineses-nos-eua-ao-menos-at-2042.ghtml",
+  "publicadoEm": "2026-12-31T11:24:19-03:00",
+  "data": "2026-12-31",
+  "id": "2026-12-31-04"
+ },
+ {
+  "titulo": "GPA reduz dívida federal de R$ 10,3 bi para R$ 2,47 bi com acordo",
+  "resumo": "Grupo Pão de Açúcar fechou acordo com União que garante desconto de 75,9% em dívidas tributárias, caindo de R$ 10,3 bilhões para R$ 2,47 bilhões. O pagamento será parcelado em até 85 meses com correção pela Selic.",
+  "fatos": [
+   "Grupo Pão de Açúcar anunciou acordo em 30 de novembro com governo federal.",
+   "Dívida total inicial de R$ 10,3 bilhões em débitos tributários e contingências.",
+   "Desconto garantido de 75,9%, reduzindo dívida para R$ 2,47 bilhões.",
+   "Pagamento parcelado em 85 meses para débitos tributários e 58 para previdenciários.",
+   "Valores corrigidos pela taxa Selic durante o parcelamento.",
+   "Assaí ofereceu R$ 2,42 bilhões em garantias para o acordo.",
+   "Marca Pão de Açúcar usada como garantia via alienação fiduciária.",
+   "Assaí pode assumir dívida se GPA não pagar, mantendo termos do acordo.",
+   "Encerramento de processo de arbitragem contra GPA, Casino e Segisor."
+  ],
+  "explicacao": [
+   "O Grupo Pão de Açúcar (GPA) assinou um acordo com a Procuradoria-Geral da Fazenda Nacional e Receita Federal para reduzir sua dívida tributária e previdenciária federal de R$ 10,3 bilhões para R$ 2,47 bilhões, um desconto de 75,9%.",
+   "A diminuição no valor das dívidas ocorre para facilitar o cumprimento das obrigações do GPA junto ao governo e ajudar na regularização financeira da empresa, que parcelará os débitos em até 85 meses, corrigidos pela Selic.",
+   "Para garantir essa negociação, a rede Assaí, que pertence ao mesmo grupo, disponibilizou R$ 2,42 bilhões em garantias, incluindo a possível alienação fiduciária da marca Pão de Açúcar, sua principal bandeira no varejo.",
+   "O acordo também encerra processos de arbitragem anteriores e possibilita que o Assaí assuma a negociação se o GPA não cumprir os pagamentos, mantendo descontos e prazos, além de proteger o direito de cobrar e receber indenizações."
+  ],
+  "detalhes": [
+   "Acordo foi firmado com a Procuradoria-Geral da Fazenda Nacional e Receita Federal.",
+   "Pagamento de dívida será feito em parcelas mensais corrigidas pela Selic.",
+   "Rede Assaí não envolveu bens específicos na oferta de garantias.",
+   "Alienação fiduciária permite ao credor tomar a marca em caso de inadimplência.",
+   "O acordo facilita cumprimento das obrigações e protege o grupo Assaí.",
+   "O processo de arbitragem relacionado será encerrado por conta do acordo.",
+   "O valor da dívida antes e depois da negociação indica desconto de cerca de R$ 8 bilhões."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Grupo Pão de Açúcar (GPA)",
+    "oque": "Anunciou que o acordo favorece o cumprimento das obrigações e reforça garantias para negociação com autoridades."
+   },
+   {
+    "quem": "Rede Assaí",
+    "oque": "Informou que as garantias oferecidas não envolvem bens específicos da empresa e que poderá assumir a negociação se necessário."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "30 de novembro",
+    "oque": "GPA anuncia acordo com governo federal para redução da dívida."
+   },
+   {
+    "quando": "Fim de novembro",
+    "oque": "Companhia já buscava acordo com autoridades federais."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Alienação fiduciária",
+    "significado": "Garantia que transfere um bem ao credor até a dívida ser paga."
+   },
+   {
+    "termo": "Selic",
+    "significado": "Taxa básica de juros usada para correção monetária no Brasil."
+   },
+   {
+    "termo": "Dívidas contingentes",
+    "significado": "Possíveis dívidas que dependem de decisões futuras ou processos."
+   }
+  ],
+  "pergunta": "Como você acha que a redução da dívida do GPA pode influenciar os investimentos na empresa?",
+  "tamanhoTexto": 3020,
+  "numeros": [
+   {
+    "valor": "10,3 bilhões",
+    "rotulo": "Valor inicial da dívida tributária e contingências"
+   },
+   {
+    "valor": "75,9%",
+    "rotulo": "Desconto garantido no acordo de dívidas"
+   },
+   {
+    "valor": "2,47 bilhões",
+    "rotulo": "Valor a ser pago após o desconto"
+   },
+   {
+    "valor": "85",
+    "rotulo": "Número de parcelas mensais para débitos tributários"
+   },
+   {
+    "valor": "58",
+    "rotulo": "Número de parcelas mensais para dívidas previdenciárias"
+   },
+   {
+    "valor": "2,42 bilhões",
+    "rotulo": "Garantias oferecidas pela rede Assaí"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "Dívida total do GPA",
+    "antes": "R$ 10,3 bilhões",
+    "depois": "R$ 2,47 bilhões"
+   }
+  ],
+  "destaque": "R$ 2,47 bilhões",
+  "porQueImporta": "A redução significativa da dívida tributária do GPA melhora sua saúde financeira e reduz riscos legais, impactando sua capacidade de investimento e crescimento no varejo, importante para investidores e operadores do mercado.",
+  "impactoMercado": "Esse acordo pode aliviar a pressão financeira sobre GPA e o grupo Assaí, beneficiando ações relacionadas ao setor varejista e reduzindo incertezas sobre passivos fiscais e previdenciários a longo prazo.",
+  "entenda": "A alienação fiduciária é uma garantia usada em dívidas onde um bem ou direito fica em poder do credor até a quitação, assim protegendo o pagamento em caso de inadimplência do devedor.",
+  "observar": "Fique atento aos próximos pagamentos e negociações entre GPA e Assaí, além do andamento do parcelamento da dívida e eventuais impactos sobre resultados financeiros do grupo.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Empresários"
+  ],
+  "angulo": "A notícia mostra como acordos estratégicos entre empresas e governos podem melhorar a saúde financeira e possibilitar crescimento sustentável, incentivando o aprendizado sobre dívidas e garantias no mercado.",
+  "gancho": "*Dívida* reduzida no GPA",
+  "ideias": [
+   "Entenda o acordo fiscal do Grupo Pão de Açúcar",
+   "Como a alienação fiduciária protege credores e devedores",
+   "O impacto do parcelamento da dívida para investidores"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Empresas",
+  "icone": "cadeado",
+  "fonte": "G1 Economia",
+  "impacto": "medio",
+  "ordem": 10,
+  "status": "nova",
+  "coletadoEm": "2026-12-31T14:31:10-03:00",
+  "url": "https://g1.globo.com/economia/noticia/2026/12/30/gpa-acordo-uniao.ghtml",
+  "publicadoEm": "2026-12-30T21:24:52-03:00",
+  "data": "2026-12-30",
+  "id": "2026-12-31-05"
+ },
+ {
   "titulo": "Estrangeiros retiram R$ 533 milhões da B3 em um dia; saldo anual positivo",
   "resumo": "Na sessão de 28/12, estrangeiros saíram da B3 com R$ 533 milhões. No ano, o saldo líquido dos gringos é positivo em R$ 8 bilhões.",
   "fatos": [
@@ -4847,20 +5434,20 @@
  {
   "tipo": "sinal",
   "slug": "fed-decision-in-june-2027",
-  "titulo": "Mercado de previsões vê 62,5% de chance de nenhuma alteração em junho",
-  "resumo": "Expectativa de manutenção de juros do Fed é forte entre os apostadores.",
+  "titulo": "Mercado de previsões vê 49.5% de chance de manutenção da taxa pelo Fed em junho",
+  "resumo": "Os investidores apostam que o Fed pode optar por não mudar a taxa, refletindo incertezas econômicas.",
   "probs": [
    {
     "opcao": "Sem alteração",
-    "prob": 62.5
+    "prob": 49.5
    },
    {
     "opcao": "Aumento de 25 bps",
-    "prob": 29.5
+    "prob": 42.5
    },
    {
     "opcao": "Redução de 25 bps",
-    "prob": 5.0
+    "prob": 5.5
    },
    {
     "opcao": "Redução de 50+ bps",
@@ -4868,24 +5455,24 @@
    }
   ],
   "prazo": "2027-06-09",
-  "volume24h": "US$ 13 mil",
+  "volume24h": "US$ 65 mil",
   "fatos": [
-   "Sem alteração: 62,5%",
-   "Aumento de 25 bps: 29,5%",
-   "Redução de 25 bps: 5,0%",
+   "Sem alteração: 49,5%",
+   "Aumento de 25 bps: 42,5%",
+   "Redução de 25 bps: 5,5%",
    "Redução de 50+ bps: 1,8%"
   ],
   "numeros": [
    {
-    "valor": "62,5%",
+    "valor": "49,5%",
     "rotulo": "Sem alteração"
    },
    {
-    "valor": "29,5%",
+    "valor": "42,5%",
     "rotulo": "Aumento de 25 bps"
    },
    {
-    "valor": "5,0%",
+    "valor": "5,5%",
     "rotulo": "Redução de 25 bps"
    },
    {
@@ -4893,7 +5480,7 @@
     "rotulo": "Redução de 50+ bps"
    }
   ],
-  "destaque": "62,5%",
+  "destaque": "49,5%",
   "gancho": "*Estabilidade* esperada em junho",
   "entenda": "Mantendo os juros em um nível estável, o Fed pode fomentar um ambiente econômico mais previsível.",
   "categoria": "Previsões",
@@ -4906,8 +5493,9 @@
   "horaEstimada": true,
   "coletadoEm": "2026-12-29T18:55:31-03:00",
   "data": "2026-12-29",
-  "status": "nova",
-  "id": "2026-12-29-p2"
+  "status": "atualizada",
+  "id": "2026-12-29-p2",
+  "atualizadoEm": "2026-12-31T14:31:10-03:00"
  },
  {
   "titulo": "Dólar cai refletindo tensões entre EUA e Cuba e dados do emprego no Brasil",
@@ -8843,53 +9431,53 @@
  {
   "tipo": "sinal",
   "slug": "fed-decision-in-march-2027",
-  "titulo": "Mercado de previsões vê 61.5% de chance de aumento de 25 bps pelo Fed em março",
-  "resumo": "Reflete como os apostadores percebem a trajetória futura da política monetária do Fed.",
+  "titulo": "Mercado de previsões vê 68.0% de chance de aumento de 25 bps pelo Fed em março",
+  "resumo": "Os apostadores esperam um aumento moderado na taxa de juros na próxima reunião, refletindo confiança na estratégia do Fed.",
   "probs": [
    {
     "opcao": "Aumento de 25 bps",
-    "prob": 61.5
+    "prob": 68.0
    },
    {
-    "opcao": "Sem mudança",
-    "prob": 34.5
+    "opcao": "Sem alteração",
+    "prob": 28.5
    },
    {
     "opcao": "Redução de 25 bps",
-    "prob": 3.1
+    "prob": 2.5
    },
    {
-    "opcao": "Redução de 50+ bps",
-    "prob": 1.1
+    "opcao": "Aumento de 50+ bps",
+    "prob": 1.2
    }
   ],
   "prazo": "2027-03-18",
-  "volume24h": "US$ 23 mil",
+  "volume24h": "US$ 150 mil",
   "fatos": [
-   "Aumento de 25 bps: 61,5%",
-   "Sem mudança: 34,5%",
-   "Redução de 25 bps: 3,1%",
-   "Redução de 50+ bps: 1,1%"
+   "Aumento de 25 bps: 68,0%",
+   "Sem alteração: 28,5%",
+   "Redução de 25 bps: 2,5%",
+   "Aumento de 50+ bps: 1,2%"
   ],
   "numeros": [
    {
-    "valor": "61,5%",
+    "valor": "68,0%",
     "rotulo": "Aumento de 25 bps"
    },
    {
-    "valor": "34,5%",
-    "rotulo": "Sem mudança"
+    "valor": "28,5%",
+    "rotulo": "Sem alteração"
    },
    {
-    "valor": "3,1%",
+    "valor": "2,5%",
     "rotulo": "Redução de 25 bps"
    },
    {
-    "valor": "1,1%",
-    "rotulo": "Redução de 50+ bps"
+    "valor": "1,2%",
+    "rotulo": "Aumento de 50+ bps"
    }
   ],
-  "destaque": "61,5%",
+  "destaque": "68,0%",
   "gancho": "*Perspectiva sobre juros* do Fed",
   "entenda": "As decisões do Fed são cruciais para a economia, afetando tudo, desde hipotecas até investimentos.",
   "categoria": "Previsões",
@@ -8902,8 +9490,9 @@
   "horaEstimada": true,
   "coletadoEm": "2026-12-26T22:01:19-03:00",
   "data": "2026-12-26",
-  "status": "nova",
-  "id": "2026-12-26-p6"
+  "status": "atualizada",
+  "id": "2026-12-26-p6",
+  "atualizadoEm": "2026-12-31T14:31:10-03:00"
  },
  {
   "tipo": "sinal",
@@ -9335,53 +9924,53 @@
  {
   "tipo": "sinal",
   "slug": "what-price-will-bitcoin-hit-in-december-2026",
-  "titulo": "Mercado de previsões vê 39% de chance do Bitcoin abaixo de 47,500 em dezembro",
-  "resumo": "Apostadores estão divididos sobre o preço do Bitcoin, com uma chance significativa de queda.",
+  "titulo": "Mercado de previsões vê 31.5% de chance de Bitcoin atingir 50,000 até dezembro",
+  "resumo": "Os apostadores estão otimistas sobre o preço do Bitcoin, com uma significativa probabilidade de alta.",
   "probs": [
    {
-    "opcao": "Abaixo de 47,500",
-    "prob": 39.0
+    "opcao": "↑ 50,000",
+    "prob": 31.5
    },
    {
-    "opcao": "Acima de 50,000",
-    "prob": 38.5
+    "opcao": "↓ 47,500",
+    "prob": 10.0
    },
    {
-    "opcao": "Acima de 52,500",
-    "prob": 4.8
+    "opcao": "↑ 52,500",
+    "prob": 1.8
    },
    {
-    "opcao": "Abaixo de 45,000",
-    "prob": 4.5
+    "opcao": "↓ 45,000",
+    "prob": 1.4
    }
   ],
   "prazo": "2027-01-01",
-  "volume24h": "US$ 467 mil",
+  "volume24h": "US$ 1,4 mi",
   "fatos": [
-   "Abaixo de 47,500: 39,0%",
-   "Acima de 50,000: 38,5%",
-   "Acima de 52,500: 4,8%",
-   "Abaixo de 45,000: 4,5%"
+   "↑ 50,000: 31,5%",
+   "↓ 47,500: 10,0%",
+   "↑ 52,500: 1,8%",
+   "↓ 45,000: 1,4%"
   ],
   "numeros": [
    {
-    "valor": "39,0%",
-    "rotulo": "Abaixo de 47,500"
+    "valor": "31,5%",
+    "rotulo": "↑ 50,000"
    },
    {
-    "valor": "38,5%",
-    "rotulo": "Acima de 50,000"
+    "valor": "10,0%",
+    "rotulo": "↓ 47,500"
    },
    {
-    "valor": "4,8%",
-    "rotulo": "Acima de 52,500"
+    "valor": "1,8%",
+    "rotulo": "↑ 52,500"
    },
    {
-    "valor": "4,5%",
-    "rotulo": "Abaixo de 45,000"
+    "valor": "1,4%",
+    "rotulo": "↓ 45,000"
    }
   ],
-  "destaque": "39,0%",
+  "destaque": "31,5%",
   "gancho": "*ocorrência positiva* no Bitcoin",
   "entenda": "O preço do Bitcoin é volátil e influenciado por diversas condições de mercado, incluindo a adoção e regulação.",
   "categoria": "Previsões",
@@ -9396,7 +9985,7 @@
   "data": "2026-12-26",
   "status": "atualizada",
   "id": "2026-12-26-p5",
-  "atualizadoEm": "2026-12-30T14:19:18-03:00"
+  "atualizadoEm": "2026-12-31T14:31:10-03:00"
  },
  {
   "titulo": "Investidores estrangeiros retiram US$ 666 mi da Bolsa em semana até 18/12",
@@ -12144,1493 +12733,5 @@
   "url": "https://www.google.com/search?q=Boletim+Focus%3A+previs%C3%A3o+para+os+juros+em+2027+cai%2C+apesar+da+piora+nas+expectativas+de+infla%C3%A7%C3%A3o+Estad%C3%A3o",
   "urlBusca": true,
   "id": "2026-12-24-20"
- },
- {
-  "titulo": "Wall Street fecha em alta e Nasdaq avança 1% com dado de inflação e queda do petróleo",
-  "resumo": "O Departamento de Comércio dos EUA informou que a inflação mensal desacelerou em novembro, mas as pressões subjacentes sobre os preços persistiram",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Inflação",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "InfoMoney",
-  "impacto": "alto",
-  "ordem": 1,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T22:54:08-03:00",
-  "publicadoEm": "2026-12-23T18:52:09-03:00",
-  "data": "2026-12-23",
-  "url": "https://www.infomoney.com.br/mercados/wall-street-fecha-em-alta-e-nasdaq-avanca-1-com-dado-de-inflacao-e-queda-do-petroleo/",
-  "id": "2026-12-23-62"
- },
- {
-  "titulo": "Ibovespa fecha em alta de 0,63% e dólar comercial recua a R$ 5,6476",
-  "resumo": "",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Bolsa",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "Canal Rural",
-  "impacto": "alto",
-  "ordem": 2,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T22:54:08-03:00",
-  "publicadoEm": "2026-12-23T18:42:29-03:00",
-  "data": "2026-12-23",
-  "url": "https://www.google.com/search?q=Ibovespa+fecha+em+alta+de+0%2C63%25+e+d%C3%B3lar+comercial+recua+a+R%24+5%2C6476+Canal+Rural",
-  "urlBusca": true,
-  "id": "2026-12-23-63"
- },
- {
-  "titulo": "Juros futuros têm pregão volátil e fecham perto da estabilidade",
-  "resumo": "",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Bolsa",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "Tribuna do Agreste",
-  "impacto": "alto",
-  "ordem": 3,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T22:54:08-03:00",
-  "publicadoEm": "2026-12-23T18:27:00-03:00",
-  "data": "2026-12-23",
-  "url": "https://www.google.com/search?q=Juros+futuros+t%C3%AAm+preg%C3%A3o+vol%C3%A1til+e+fecham+perto+da+estabilidade+Tribuna+do+Agreste",
-  "urlBusca": true,
-  "id": "2026-12-23-64"
- },
- {
-  "titulo": "Na contramão da queda de 20% do bitcoin, ETFs da cripto captam R$ 147 milhões na B3 em dezembro",
-  "resumo": "Na B3, há nove ETFs com exposição exclusiva ao preço da cripto; veja as diferenças entre esses fundos e a compra direta",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Bolsa",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "InvestNews",
-  "impacto": "medio",
-  "ordem": 4,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T22:54:08-03:00",
-  "publicadoEm": "2026-12-23T19:15:34-03:00",
-  "data": "2026-12-23",
-  "url": "https://investnews.com.br/investimentos/na-contramao-da-queda-de-20-do-bitcoin-etfs-da-cripto-captam-r-147-milhoes-na-b3-em-dezembro/",
-  "id": "2026-12-23-65"
- },
- {
-  "titulo": "Ibovespa sobe 0,63% e fecha aos 166,9 mil pontos com apoio de bancos, Petrobras e Vale",
-  "resumo": "",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Bolsa",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "Brasil 61",
-  "impacto": "medio",
-  "ordem": 5,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T22:54:08-03:00",
-  "publicadoEm": "2026-12-23T20:30:00-03:00",
-  "data": "2026-12-23",
-  "url": "https://www.google.com/search?q=Ibovespa+sobe+0%2C63%25+e+fecha+aos+166%2C9+mil+pontos+com+apoio+de+bancos%2C+Petrobras+e+Vale+Brasil+61",
-  "urlBusca": true,
-  "id": "2026-12-23-66"
- },
- {
-  "titulo": "Às vésperas do Natal, Ibovespa avança de olho em equipe econômica",
-  "resumo": "A confirmação da equipe do futuro ministro da Fazenda, Luiz Carlos Trabuco, animou os investidores de ações nesta quarta-feira.",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Bolsa",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "Valor Econômico",
-  "impacto": "medio",
-  "ordem": 6,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T22:54:08-03:00",
-  "publicadoEm": "2026-12-23T18:28:29-03:00",
-  "data": "2026-12-23",
-  "url": "https://valor.globo.com/financas/noticia/2026/12/23/ibovespa-encerra-em-alta-apos-confirmacao-da-equipe-de-trabuco.ghtml",
-  "id": "2026-12-23-67"
- },
- {
-  "titulo": "Bolsas em NY sobem com retomada da recuperação em ‘techs’",
-  "resumo": "Após uma pausa na véspera, os principais índices de ações de Nova York deram continuidade ao movimento de recuperação iniciado na semana passada e fecharam em alta nesta quarta-feira.",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Bolsa",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "Valor Econômico",
-  "impacto": "medio",
-  "ordem": 7,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T22:54:08-03:00",
-  "publicadoEm": "2026-12-23T18:13:16-03:00",
-  "data": "2026-12-23",
-  "url": "https://valor.globo.com/financas/noticia/2026/12/23/bolsas-em-ny-sobem-com-retomada-da-recuperacao-em-techs.ghtml",
-  "id": "2026-12-23-68"
- },
- {
-  "titulo": "Maiores altas e baixas do Ibovespa na semana (23/12/2026, 19:18:00)",
-  "resumo": "",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Bolsa",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "TradeMap",
-  "impacto": "medio",
-  "ordem": 8,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T22:54:08-03:00",
-  "publicadoEm": "2026-12-23T19:18:00-03:00",
-  "data": "2026-12-23",
-  "url": "https://www.google.com/search?q=Maiores+altas+e+baixas+do+Ibovespa+na+semana+%2823%2F12%2F2026%2C+19%3A18%3A00%29+TradeMap",
-  "urlBusca": true,
-  "id": "2026-12-23-69"
- },
- {
-  "titulo": "Nasdaq atinge máxima em um mês e Dow Jones supera 50 mil pontos com recuperação de Wall Street",
-  "resumo": "",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Global",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "ADVFN",
-  "impacto": "medio",
-  "ordem": 9,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T22:54:08-03:00",
-  "publicadoEm": "2026-12-23T18:42:44-03:00",
-  "data": "2026-12-23",
-  "url": "https://www.google.com/search?q=Nasdaq+atinge+m%C3%A1xima+em+um+m%C3%AAs+e+Dow+Jones+supera+50+mil+pontos+com+recupera%C3%A7%C3%A3o+de+Wall+Street+ADVFN",
-  "urlBusca": true,
-  "id": "2026-12-23-70"
- },
- {
-  "titulo": "Fechamento (23/12) | Ibovespa recupera perdas recentes e avança 0,63% na última sessão antes do Natal",
-  "resumo": "",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Bolsa",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "InvesTalk",
-  "impacto": "medio",
-  "ordem": 10,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T22:54:08-03:00",
-  "publicadoEm": "2026-12-23T18:38:00-03:00",
-  "data": "2026-12-23",
-  "url": "https://www.google.com/search?q=Fechamento+%2823%2F12%29+%7C+Ibovespa+recupera+perdas+recentes+e+avan%C3%A7a+0%2C63%25+na+%C3%BAltima+sess%C3%A3o+antes+do+Natal+InvesTalk",
-  "urlBusca": true,
-  "id": "2026-12-23-71"
- },
- {
-  "titulo": "EUA: núcleo da inflação atinge maior nível em 3 anos e reforça aposta em juro maior",
-  "resumo": "",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Inflação",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "Estadão Economia",
-  "impacto": "medio",
-  "ordem": 11,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T22:54:08-03:00",
-  "publicadoEm": "2026-12-23T19:22:36-03:00",
-  "data": "2026-12-23",
-  "url": "https://www.estadao.com.br/economia/eua-nucleo-inflacao-maior-nivel-3-anos-aposta-juro-maior/",
-  "id": "2026-12-23-72"
- },
- {
-  "titulo": "Taxas fecham estáveis, entre novos nomes da equipe econômica e IPCA-15",
-  "resumo": "",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Inflação",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "Tribuna do Sertão",
-  "impacto": "medio",
-  "ordem": 12,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T22:54:08-03:00",
-  "publicadoEm": "2026-12-23T18:27:00-03:00",
-  "data": "2026-12-23",
-  "url": "https://www.google.com/search?q=Taxas+fecham+est%C3%A1veis%2C+entre+novos+nomes+da+equipe+econ%C3%B4mica+e+IPCA-15+Tribuna+do+Sert%C3%A3o",
-  "urlBusca": true,
-  "id": "2026-12-23-73"
- },
- {
-  "titulo": "Guarda Revolucionária diz que quatro petroleiros bateram em minas em Ormuz; petróleo Brent cai a US$ 90,65",
-  "resumo": "",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Commodities",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "Gazeta do Povo",
-  "impacto": "medio",
-  "ordem": 13,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T22:54:08-03:00",
-  "publicadoEm": "2026-12-23T17:45:00-03:00",
-  "data": "2026-12-23",
-  "url": "https://www.google.com/search?q=Guarda+Revolucion%C3%A1ria+diz+que+quatro+petroleiros+bateram+em+minas+em+Ormuz%3B+petr%C3%B3leo+Brent+cai+a+US%24+90%2C65+Gazeta+do+Povo",
-  "urlBusca": true,
-  "id": "2026-12-23-74"
- },
- {
-  "titulo": "Wall Street prevê queda no preço do petróleo em 2027 com volta de exportações do Oriente Médio",
-  "resumo": "Os bancos de Wall Street esperam que os preços do petróleo caiam no próximo ano, prevendo que o fim do conflito no Oriente Médio desencadeará uma onda de petróleo bruto",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Global",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "Folha Mercado",
-  "impacto": "alto",
-  "ordem": 1,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T17:53:46-03:00",
-  "publicadoEm": "2026-12-23T17:10:00-03:00",
-  "data": "2026-12-23",
-  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/wall-street-preve-queda-no-preco-do-petroleo-em-2027-com-volta-de-exportacoes-do-oriente-medio.shtml",
-  "id": "2026-12-23-45"
- },
- {
-  "titulo": "B3: Axia (AXIA3) resgata R$ 2,2 bi; Petrobras retoma campos",
-  "resumo": "",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Bolsa",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "Guia do Investidor",
-  "impacto": "medio",
-  "ordem": 2,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T17:53:46-03:00",
-  "publicadoEm": "2026-12-23T17:13:50-03:00",
-  "data": "2026-12-23",
-  "url": "https://www.google.com/search?q=B3%3A+Axia+%28AXIA3%29+resgata+R%24+2%2C2+bi%3B+Petrobras+retoma+campos+Guia+do+Investidor",
-  "urlBusca": true,
-  "id": "2026-12-23-46"
- },
- {
-  "titulo": "Ouro tem leve alta com demanda após queda recente, apesar de PCE reforçar Fed ‘hawkish’",
-  "resumo": "Os contratos futuros de ouro encerraram esta quarta-feira em leve alta, dando fim a uma sequência de três sessões consecutivas de fortes perdas.",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Global",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "Valor Econômico",
-  "impacto": "medio",
-  "ordem": 3,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T17:53:46-03:00",
-  "publicadoEm": "2026-12-23T16:01:41-03:00",
-  "data": "2026-12-23",
-  "url": "https://valor.globo.com/financas/noticia/2026/12/23/ouro-tem-leve-alta-com-demanda-apos-queda-recente-apesar-de-pce-reforcar-fed-hawkish.ghtml",
-  "id": "2026-12-23-47"
- },
- {
-  "titulo": "Ouro fecha em leve alta com inflação dos EUA e dólar no radar",
-  "resumo": "O metal foi beneficiado pela busca por ativos considerados seguros",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Câmbio",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "Money Times",
-  "impacto": "medio",
-  "ordem": 4,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T17:53:46-03:00",
-  "publicadoEm": "2026-12-23T15:59:52-03:00",
-  "data": "2026-12-23",
-  "url": "https://www.moneytimes.com.br/ouro-23-12-26-lils/",
-  "id": "2026-12-23-48"
- },
- {
-  "titulo": "B3 fica sem pregão em quatro datas; veja o que abre no Natal",
-  "resumo": "",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Bolsa",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "Guia do Investidor",
-  "impacto": "medio",
-  "ordem": 5,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T17:53:46-03:00",
-  "publicadoEm": "2026-12-23T17:46:06-03:00",
-  "data": "2026-12-23",
-  "url": "https://www.google.com/search?q=B3+fica+sem+preg%C3%A3o+em+quatro+datas%3B+veja+o+que+abre+no+Natal+Guia+do+Investidor",
-  "urlBusca": true,
-  "id": "2026-12-23-49"
- },
- {
-  "titulo": "Vale (VALE3): lucro cai 53% e minério pressiona 3T26",
-  "resumo": "",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Commodities",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "Guia do Investidor",
-  "impacto": "medio",
-  "ordem": 6,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T17:53:46-03:00",
-  "publicadoEm": "2026-12-23T16:58:41-03:00",
-  "data": "2026-12-23",
-  "url": "https://www.google.com/search?q=Vale+%28VALE3%29%3A+lucro+cai+53%25+e+min%C3%A9rio+pressiona+3T26+Guia+do+Investidor",
-  "urlBusca": true,
-  "id": "2026-12-23-50"
- },
- {
-  "titulo": "DIs curtos recuam e longos sobem após IPCA-15 acelerar para 0,67% em dezembro",
-  "resumo": "Foto: Pexels Prévia da inflação acelerou para 0,67% em dezembro e fechou 12 meses em 5,08%, acima do limite da meta contínua O post DIs curtos recuam e longos sobem",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Juros",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "BP Money",
-  "impacto": "medio",
-  "ordem": 7,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T17:53:46-03:00",
-  "publicadoEm": "2026-12-23T17:46:24-03:00",
-  "data": "2026-12-23",
-  "url": "https://bpmoney.com.br/mercado/renda-fixa/dis-curtos-caem-longos-sobem-ipca-15-dezembro/",
-  "id": "2026-12-23-51"
- },
- {
-  "titulo": "Juros futuros terminam perto dos ajustes na última sessão antes do Natal",
-  "resumo": "Na última sessão antes do Natal, os juros futuros exibiram um comportamento mais instável, mas terminaram o dia próximos dos ajustes ao longo de toda a curva.",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Juros",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "Valor Econômico",
-  "impacto": "medio",
-  "ordem": 8,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T17:53:46-03:00",
-  "publicadoEm": "2026-12-23T17:44:38-03:00",
-  "data": "2026-12-23",
-  "url": "https://valor.globo.com/financas/noticia/2026/12/23/juros-futuros-terminam-perto-dos-ajustes-na-ultima-sessao-antes-do-natal.ghtml",
-  "id": "2026-12-23-52"
- },
- {
-  "titulo": "Dólar à vista tem leve recuo em mais um dia de baixa liquidez",
-  "resumo": "O dólar à vista encerrou o pregão em leve queda nesta quarta-feira, em um movimento descolado do observado no exterior.",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Câmbio",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "Valor Econômico",
-  "impacto": "medio",
-  "ordem": 9,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T17:53:46-03:00",
-  "publicadoEm": "2026-12-23T17:32:11-03:00",
-  "data": "2026-12-23",
-  "url": "https://valor.globo.com/financas/noticia/2026/12/23/dolar-a-vista-tem-leve-recuo-em-mais-um-dia-de-baixa-liquidez.ghtml",
-  "id": "2026-12-23-53"
- },
- {
-  "titulo": "Incerteza fiscal e inflação acima da meta tornam persistentes choques que deveriam passar",
-  "resumo": "O Copom atribui a piora do cenário a quatro choques de oferta : a alta do petróleo, o El Niño, o fim da escala 6x1 e a depreciação do real.",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Inflação",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "Folha Mercado",
-  "impacto": "medio",
-  "ordem": 10,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T17:53:46-03:00",
-  "publicadoEm": "2026-12-23T17:27:00-03:00",
-  "data": "2026-12-23",
-  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/solange-srour/2026/12/incerteza-fiscal-e-inflacao-acima-da-meta-tornam-persistentes-choques-que-deveriam-passar.shtml",
-  "id": "2026-12-23-54"
- },
- {
-  "titulo": "Taxas curtas dos DIs caem e longas sobem com IPCA-15 no foco",
-  "resumo": "O IPCA-15, considerado a prévia da inflação oficial, subiu 0,67% em dezembro, em linha com o esperado",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Juros",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "InfoMoney",
-  "impacto": "medio",
-  "ordem": 11,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T17:53:46-03:00",
-  "publicadoEm": "2026-12-23T17:24:41-03:00",
-  "data": "2026-12-23",
-  "url": "https://www.infomoney.com.br/mercados/taxas-curtas-dos-dis-caem-e-longas-sobem-com-ipca-15-no-foco/",
-  "id": "2026-12-23-55"
- },
- {
-  "titulo": "Petróleo cai 3% em sessão de ajuste e após alinhamento em reunião entre EUA e Israel",
-  "resumo": "O petróleo passou a ser negociado em queda após subir mais de 3% ontem",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Commodities",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "InfoMoney",
-  "impacto": "medio",
-  "ordem": 12,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T17:53:46-03:00",
-  "publicadoEm": "2026-12-23T17:20:41-03:00",
-  "data": "2026-12-23",
-  "url": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-23122026/",
-  "id": "2026-12-23-56"
- },
- {
-  "titulo": "Dólar hoje: moeda fecha a R$ 5,65 nesta quarta-feira (23)",
-  "resumo": "",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Câmbio",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "tmc.com.br",
-  "impacto": "medio",
-  "ordem": 13,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T17:53:46-03:00",
-  "publicadoEm": "2026-12-23T17:07:25-03:00",
-  "data": "2026-12-23",
-  "url": "https://www.google.com/search?q=D%C3%B3lar+hoje%3A+moeda+fecha+a+R%24+5%2C65+nesta+quarta-feira+%2823%29+tmc.com.br",
-  "urlBusca": true,
-  "id": "2026-12-23-57"
- },
- {
-  "titulo": "Selic fica em 13,75% e mantém juros altos até 2027",
-  "resumo": "",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Juros",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "Guia do Investidor",
-  "impacto": "medio",
-  "ordem": 14,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T17:53:46-03:00",
-  "publicadoEm": "2026-12-23T17:04:57-03:00",
-  "data": "2026-12-23",
-  "url": "https://www.google.com/search?q=Selic+fica+em+13%2C75%25+e+mant%C3%A9m+juros+altos+at%C3%A9+2027+Guia+do+Investidor",
-  "urlBusca": true,
-  "id": "2026-12-23-58"
- },
- {
-  "titulo": "Focus aponta risco de estagflação no Brasil: inflação sobe e PIB perde força",
-  "resumo": "",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Inflação",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "O Tempo",
-  "impacto": "medio",
-  "ordem": 15,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T17:53:46-03:00",
-  "publicadoEm": "2026-12-23T14:50:54-03:00",
-  "data": "2026-12-23",
-  "url": "https://www.google.com/search?q=Focus+aponta+risco+de+estagfla%C3%A7%C3%A3o+no+Brasil%3A+infla%C3%A7%C3%A3o+sobe+e+PIB+perde+for%C3%A7a+O+Tempo",
-  "urlBusca": true,
-  "id": "2026-12-23-59"
- },
- {
-  "titulo": "Excedente de petróleo em 2027: por que o Brent resiste?",
-  "resumo": "",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Commodities",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "EBC Financial Group",
-  "impacto": "medio",
-  "ordem": 16,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T17:53:46-03:00",
-  "publicadoEm": "2026-12-23T14:50:00-03:00",
-  "data": "2026-12-23",
-  "url": "https://www.google.com/search?q=Excedente+de+petr%C3%B3leo+em+2027%3A+por+que+o+Brent+resiste%3F+EBC+Financial+Group",
-  "urlBusca": true,
-  "id": "2026-12-23-60"
- },
- {
-  "titulo": "Fed eleva juros para a faixa de 4,00% a 4,25% e sinaliza mais altas em 2027",
-  "resumo": "",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Juros",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "Nord Investimentos",
-  "impacto": "medio",
-  "ordem": 17,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T17:53:46-03:00",
-  "publicadoEm": "2026-12-23T14:14:18-03:00",
-  "data": "2026-12-23",
-  "url": "https://www.google.com/search?q=Fed+eleva+juros+para+a+faixa+de+4%2C00%25+a+4%2C25%25+e+sinaliza+mais+altas+em+2027+Nord+Investimentos",
-  "urlBusca": true,
-  "id": "2026-12-23-61"
- },
- {
-  "titulo": "IPCA-15 de dezembro sai nesta quarta; B3 e bancos mudam horário no Natal",
-  "resumo": "",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Bolsa",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "Paraíba Business",
-  "impacto": "alto",
-  "ordem": 1,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T15:12:38-03:00",
-  "publicadoEm": "2026-12-23T12:15:00-03:00",
-  "data": "2026-12-23",
-  "url": "https://www.google.com/search?q=IPCA-15+de+dezembro+sai+nesta+quarta%3B+B3+e+bancos+mudam+hor%C3%A1rio+no+Natal+Para%C3%ADba+Business",
-  "urlBusca": true,
-  "id": "2026-12-23-23"
- },
- {
-  "titulo": "UBS vê cenário difícil para Bolsa brasileira em 2027 e prefere ativos globais",
-  "resumo": "",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Bolsa",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "InfoMoney",
-  "impacto": "medio",
-  "ordem": 2,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T15:12:38-03:00",
-  "publicadoEm": "2026-12-23T13:15:00-03:00",
-  "data": "2026-12-23",
-  "url": "https://www.google.com/search?q=UBS+v%C3%AA+cen%C3%A1rio+dif%C3%ADcil+para+Bolsa+brasileira+em+2027+e+prefere+ativos+globais+InfoMoney",
-  "urlBusca": true,
-  "id": "2026-12-23-24"
- },
- {
-  "titulo": "CVM eleva limite de RLP de 15% para 20% em minicontratos do Ibovespa",
-  "resumo": "",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Bolsa",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "InfoMoney",
-  "impacto": "medio",
-  "ordem": 3,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T15:12:38-03:00",
-  "publicadoEm": "2026-12-23T12:55:21-03:00",
-  "data": "2026-12-23",
-  "url": "https://www.google.com/search?q=CVM+eleva+limite+de+RLP+de+15%25+para+20%25+em+minicontratos+do+Ibovespa+InfoMoney",
-  "urlBusca": true,
-  "id": "2026-12-23-25"
- },
- {
-  "titulo": "Bradesco vê Selic em 13,75% por boa parte de 2027",
-  "resumo": "",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Juros",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "Let's Money",
-  "impacto": "medio",
-  "ordem": 4,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T15:12:38-03:00",
-  "publicadoEm": "2026-12-23T12:43:16-03:00",
-  "data": "2026-12-23",
-  "url": "https://www.google.com/search?q=Bradesco+v%C3%AA+Selic+em+13%2C75%25+por+boa+parte+de+2027+Let%27s+Money",
-  "urlBusca": true,
-  "id": "2026-12-23-26"
- },
- {
-  "titulo": "GFSA3 sobe 5,3% e PDGR3 cai 7,7% na bolsa; Ibovespa recua 0,1% hoje",
-  "resumo": "",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Bolsa",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "Visno Invest",
-  "impacto": "medio",
-  "ordem": 5,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T15:12:38-03:00",
-  "publicadoEm": "2026-12-23T12:25:44-03:00",
-  "data": "2026-12-23",
-  "url": "https://www.google.com/search?q=GFSA3+sobe+5%2C3%25+e+PDGR3+cai+7%2C7%25+na+bolsa%3B+Ibovespa+recua+0%2C1%25+hoje+Visno+Invest",
-  "urlBusca": true,
-  "id": "2026-12-23-27"
- },
- {
-  "titulo": "Estoques de petróleo dos EUA sobem 828 mil barris, contrariando expectativa de queda",
-  "resumo": "Os estoques comerciais de petróleo dos Estados Unidos aumentaram 828 mil barris na semana encerrada em 18 de dezembro e chegaram a 423,3 milhões de barris, informou nesta quarta-feira, 23,",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Commodities",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "Times Brasil",
-  "impacto": "medio",
-  "ordem": 6,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T15:12:38-03:00",
-  "publicadoEm": "2026-12-23T14:56:17-03:00",
-  "data": "2026-12-23",
-  "url": "https://timesbrasil.com.br/mundo/estoques-de-petroleo-dos-eua-sobem-828-mil-barris-contrariando-expectativa-de-queda/",
-  "id": "2026-12-23-28"
- },
- {
-  "titulo": "Estoque de petróleo dos EUA sobe 828 mil barris e contraria previsão de queda",
-  "resumo": "(Foto: Tânia Rêgo / Agência Brasil) Analistas ouvidos pelo The Wall Street Journal projetavam recuo de 1 milhão de barris nas reservas americanas na semana O post Estoque de petróleo",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Commodities",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "BP Money",
-  "impacto": "medio",
-  "ordem": 7,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T15:12:38-03:00",
-  "publicadoEm": "2026-12-23T14:37:09-03:00",
-  "data": "2026-12-23",
-  "url": "https://bpmoney.com.br/mercado/commodities/estoque-petroleo-eua-sobe-828-mil-barris-semana/",
-  "id": "2026-12-23-29"
- },
- {
-  "titulo": "Alimentação em alta: veja o ranking dos grupos de despesa que mais pesaram no IPCA-15 em 2026",
-  "resumo": "Os preços de alimentação e bebidas subiram 8,13% em 2026 pelo Índice Nacional de Preços ao Consumidor Amplo -15 (IPCA-15), do Instituto Brasileiro de Geografia e Estatística (IBGE).",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Inflação",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "Valor Econômico",
-  "impacto": "medio",
-  "ordem": 8,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T15:12:38-03:00",
-  "publicadoEm": "2026-12-23T14:32:07-03:00",
-  "data": "2026-12-23",
-  "url": "https://valor.globo.com/brasil/noticia/2026/12/23/alimentacao-em-alta-veja-o-ranking-dos-grupos-de-despesa-que-mais-pesaram-no-ipca-15-em-2026.ghtml",
-  "id": "2026-12-23-30"
- },
- {
-  "titulo": "Eneva fecha acordo com PDVSA para explorar petróleo na Venezuela",
-  "resumo": "A Eneva assinou nesta terça-feira (22) um acordo com a estatal PDVSA para explorar dois campos de petróleo e gás na Venezuela .",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Commodities",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "Folha Mercado",
-  "impacto": "medio",
-  "ordem": 9,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T15:12:38-03:00",
-  "publicadoEm": "2026-12-23T14:32:00-03:00",
-  "data": "2026-12-23",
-  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/eneva-fecha-acordo-com-pdvsa-para-explorar-petroleo-na-venezuela.shtml",
-  "id": "2026-12-23-31"
- },
- {
-  "titulo": "Carnes, tomate e cursos regulares: confira as principais pressões no IPCA-15 em 2026",
-  "resumo": "Carnes, tomate e cursos regulares estão entre as principais influências para a alta do Índice Nacional de Preços ao Consumidor Amplo -15 (IPCA-15) em 2026, informou o Instituto Brasileiro de",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Inflação",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "Valor Econômico",
-  "impacto": "medio",
-  "ordem": 10,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T15:12:38-03:00",
-  "publicadoEm": "2026-12-23T14:18:54-03:00",
-  "data": "2026-12-23",
-  "url": "https://valor.globo.com/brasil/noticia/2026/12/23/carnes-tomate-e-cursos-regulares-confira-as-principais-pressoes-no-ipca-15-em-2026.ghtml",
-  "id": "2026-12-23-32"
- },
- {
-  "titulo": "Preços do Petróleo caem após declaração de Trump sobre o Irã",
-  "resumo": "Declarações de Trump sobre novos ataques pode acalmar por hora as tensões na região O post Preços do Petróleo caem após declaração de Trump sobre o Irã apareceu primeiro em",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Commodities",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "Times Brasil",
-  "impacto": "medio",
-  "ordem": 11,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T15:12:38-03:00",
-  "publicadoEm": "2026-12-23T14:00:00-03:00",
-  "data": "2026-12-23",
-  "url": "https://timesbrasil.com.br/empresas-e-negocios/energia/precos-do-petroleo-caem-apos-declaracao-de-trump-sobre-o-ira/",
-  "id": "2026-12-23-33"
- },
- {
-  "titulo": "Trabuco anuncia Felipe Salto no Tesouro Nacional; veja as propostas para meta de inflação e ajuste das contas públicas",
-  "resumo": "Economista Felipe Salto acompanha a coletiva de imprensa de anúncio do novo pacote fiscal do governo, em Brasília.",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Inflação",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "G1 Economia",
-  "impacto": "medio",
-  "ordem": 12,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T15:12:38-03:00",
-  "publicadoEm": "2026-12-23T13:14:35-03:00",
-  "data": "2026-12-23",
-  "url": "https://g1.globo.com/economia/noticia/2026/12/23/trabuco-anuncia-felipe-salto-no-tesouro-nacional-veja-suas-propostas-para-meta-de-inflacao-e-ajuste-das-contas-publicas.ghtml",
-  "id": "2026-12-23-34"
- },
- {
-  "titulo": "Prévia da inflação acelera em dezembro e faz ano fechar em 5,08%",
-  "resumo": "IPCA-15 sobe 0,67% no mês, puxado principalmente por alimentos",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Inflação",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "Bora Investir (B3)",
-  "impacto": "medio",
-  "ordem": 13,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T15:12:38-03:00",
-  "publicadoEm": "2026-12-23T12:21:32-03:00",
-  "data": "2026-12-23",
-  "url": "https://borainvestir.b3.com.br/noticias/previa-da-inflacao-acelera-em-dezembro-e-faz-ano-fechar-em-508/",
-  "id": "2026-12-23-35"
- },
- {
-  "titulo": "Sob ordem de Flávio Dino no STF, CVM e Banco Central unem forças para regular tokenização e criptomoedas",
-  "resumo": "Ministro determinou prazo até 15 de janeiro de 2027 para fórum conjunto, enquanto Piloto DLT da CVM já testa oito redes com B3 e ABCripto Fonte: Sob ordem de Flávio",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Cripto",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "Livecoins (cripto)",
-  "impacto": "medio",
-  "ordem": 14,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T15:12:38-03:00",
-  "publicadoEm": "2026-12-23T12:03:09-03:00",
-  "data": "2026-12-23",
-  "url": "https://livecoins.com.br/sob-ordem-de-flavio-dino-no-stf-cvm-e-banco-central-unem-forcas-para-regular-tokenizacao-e-criptomoedas/",
-  "id": "2026-12-23-36"
- },
- {
-  "titulo": "Inflação nos EUA desacelera em novembro, mas sobe a 3,8% em 12 meses",
-  "resumo": "A inflação nos EUA desacelerou em novembro em meio à queda nos custos de energia, mas as pressões subjacentes sobre os preços persistiram, reforçando as expectativas dos mercados financeiros de",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Inflação",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "Folha Mercado",
-  "impacto": "medio",
-  "ordem": 15,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T15:12:38-03:00",
-  "publicadoEm": "2026-12-23T11:34:00-03:00",
-  "data": "2026-12-23",
-  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/inflacao-nos-eua-desacelera-em-novembro-mas-sobe-a-38-em-12-meses.shtml",
-  "id": "2026-12-23-37"
- },
- {
-  "titulo": "IPCA-15 sobe 0,67% em dezembro e fecha 2026 acima do teto da meta",
-  "resumo": "",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Inflação",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "Estadão Economia",
-  "impacto": "medio",
-  "ordem": 16,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T15:12:38-03:00",
-  "publicadoEm": "2026-12-23T10:15:46-03:00",
-  "data": "2026-12-23",
-  "url": "https://www.estadao.com.br/economia/ipca-15-sobe-067-em-dezembro-e-fecha-2026-acima-do-teto-da-meta/",
-  "id": "2026-12-23-38"
- },
- {
-  "titulo": "Petróleo pode cair em 2027 — mas isso não significa combustível mais barato",
-  "resumo": "Goldman Sachs prevê Brent na faixa dos US$ 70, enquanto outros bancos estimam até US$ 88",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Commodities",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "Exame Invest",
-  "impacto": "medio",
-  "ordem": 17,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T15:12:38-03:00",
-  "publicadoEm": "2026-12-23T08:47:50-03:00",
-  "data": "2026-12-23",
-  "url": "https://exame.com/invest/mercados/petroleo-pode-cair-em-2027-mas-isso-nao-significa-combustivel-mais-barato/",
-  "id": "2026-12-23-39"
- },
- {
-  "titulo": "Petróleo recua após Trump afirmar que não há planos imediatos em relação ao Irã",
-  "resumo": "Os preços do petróleo caem cerca de 2% nesta quarta-feira (23), depois que o presidente dos Estados Unidos, Donald Trump, afirmou que não há planos imediatos de ação militar contra",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Commodities",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "Money Times",
-  "impacto": "medio",
-  "ordem": 18,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T15:12:38-03:00",
-  "publicadoEm": "2026-12-23T05:25:54-03:00",
-  "data": "2026-12-23",
-  "url": "https://www.moneytimes.com.br/petroleo-cai-apos-trump-afirmar-que-nao-ha-planos-imediatos-em-relacao-ao-ira-fets/",
-  "id": "2026-12-23-40"
- },
- {
-  "titulo": "Inflação do PCE nos EUA reacende alerta sobre juros",
-  "resumo": "",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Juros",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "Acionista.com.br",
-  "impacto": "medio",
-  "ordem": 19,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T15:12:38-03:00",
-  "publicadoEm": "2026-12-23T15:08:30-03:00",
-  "data": "2026-12-23",
-  "url": "https://www.google.com/search?q=Infla%C3%A7%C3%A3o+do+PCE+nos+EUA+reacende+alerta+sobre+juros+Acionista.com.br",
-  "urlBusca": true,
-  "id": "2026-12-23-41"
- },
- {
-  "titulo": "Petróleo cai quase 3% após Trump descartar ataque imediato ao Irã",
-  "resumo": "",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Commodities",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "O Tempo",
-  "impacto": "medio",
-  "ordem": 20,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T15:12:38-03:00",
-  "publicadoEm": "2026-12-23T13:55:28-03:00",
-  "data": "2026-12-23",
-  "url": "https://www.google.com/search?q=Petr%C3%B3leo+cai+quase+3%25+ap%C3%B3s+Trump+descartar+ataque+imediato+ao+Ir%C3%A3+O+Tempo",
-  "urlBusca": true,
-  "id": "2026-12-23-42"
- },
- {
-  "titulo": "Inflação resistente e consumo forte reforçam pressão sobre o Fed",
-  "resumo": "",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Inflação",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "VEJA",
-  "impacto": "medio",
-  "ordem": 21,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T15:12:38-03:00",
-  "publicadoEm": "2026-12-23T13:21:27-03:00",
-  "data": "2026-12-23",
-  "url": "https://www.google.com/search?q=Infla%C3%A7%C3%A3o+resistente+e+consumo+forte+refor%C3%A7am+press%C3%A3o+sobre+o+Fed+VEJA",
-  "urlBusca": true,
-  "id": "2026-12-23-43"
- },
- {
-  "titulo": "Inflação dos EUA segue alta e sustenta aposta em dois novos aumentos de juros em 2027",
-  "resumo": "",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Juros",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "BPMoney",
-  "impacto": "medio",
-  "ordem": 22,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T15:12:38-03:00",
-  "publicadoEm": "2026-12-23T13:13:47-03:00",
-  "data": "2026-12-23",
-  "url": "https://www.google.com/search?q=Infla%C3%A7%C3%A3o+dos+EUA+segue+alta+e+sustenta+aposta+em+dois+novos+aumentos+de+juros+em+2027+BPMoney",
-  "urlBusca": true,
-  "id": "2026-12-23-44"
- },
- {
-  "titulo": "Mercado financeiro hoje: BC soma 25 liquidações em 2026; investidores esperam dados de inflação em último pregão antes do Natal",
-  "resumo": "Banco Central registra maior número de liquidações em duas décadas; na bolsa, investidores acompanham IPCA-15 no Brasil e PCE nos Estados Unidos",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Bolsa",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "Seu Dinheiro",
-  "impacto": "alto",
-  "ordem": 1,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T15:09:43-03:00",
-  "publicadoEm": "2026-12-23T08:16:59-03:00",
-  "data": "2026-12-23",
-  "url": "https://www.seudinheiro.com/2026/colunistas/mercado-financeiro-hoje-bc-liquidacoes-ipca-15-pce-rmjk/",
-  "id": "2026-12-23-01"
- },
- {
-  "titulo": "Mercado acompanha inflação no Brasil e nos EUA; Ibovespa em dólar sobe hoje (23)",
-  "resumo": "Apesar da liquidez reduzida e da semana encurtada pelo feriado de Natal, a quarta-feira (23) reserva uma agenda importante para o mercado financeiro, tanto no Brasil quanto no exterior.",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Bolsa",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "Money Times",
-  "impacto": "alto",
-  "ordem": 2,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T15:09:43-03:00",
-  "publicadoEm": "2026-12-23T07:03:41-03:00",
-  "data": "2026-12-23",
-  "url": "https://www.moneytimes.com.br/ipca-15-e-dados-de-inflacao-nos-eua-mexem-com-mercado-o-que-esperar-do-ibovespa-hoje-igdl/",
-  "id": "2026-12-23-02"
- },
- {
-  "titulo": "Ibovespa futuro, dólar, Aura garante direitos exclusivos de cobre e ouro em Carajás e outras notícias",
-  "resumo": "",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Bolsa",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "Finance News",
-  "impacto": "alto",
-  "ordem": 4,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T15:09:43-03:00",
-  "publicadoEm": "2026-12-23T12:29:42-03:00",
-  "data": "2026-12-23",
-  "url": "https://www.google.com/search?q=Ibovespa+futuro%2C+d%C3%B3lar%2C+Aura+garante+direitos+exclusivos+de+cobre+e+ouro+em+Caraj%C3%A1s+e+outras+not%C3%ADcias+Finance+News",
-  "urlBusca": true,
-  "id": "2026-12-23-04"
- },
- {
-  "titulo": "Bolsas europeias emendam 5ª alta seguida com tombo do petróleo e alívio no Oriente Médio",
-  "resumo": "Foto: CanvaPro Descarte de ação militar contra o Irã derrubou o petróleo e ampliou o apetite por risco em pregão de liquidez reduzida O post Bolsas europeias emendam 5ª alta",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Bolsa",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "BP Money",
-  "impacto": "alto",
-  "ordem": 5,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T15:09:43-03:00",
-  "publicadoEm": "2026-12-23T14:54:46-03:00",
-  "data": "2026-12-23",
-  "url": "https://bpmoney.com.br/economia/internacional-economia/bolsas-europeias-alta-5a-sessao-stoxx-600-petroleo/",
-  "id": "2026-12-23-05"
- },
- {
-  "titulo": "Construtoras: o setor mais sensível aos juros voltará a brilhar na Bolsa?",
-  "resumo": "Grande parte das notícias negativas já estão incorporadas nos preços, apontam analistas, o que pode trazer algum alívio",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Bolsa",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "InfoMoney",
-  "impacto": "medio",
-  "ordem": 6,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T15:09:43-03:00",
-  "publicadoEm": "2026-12-23T14:00:00-03:00",
-  "data": "2026-12-23",
-  "url": "https://www.infomoney.com.br/mercados/construtoras-o-setor-mais-sensivel-aos-juros-voltara-a-brilhar/",
-  "id": "2026-12-23-06"
- },
- {
-  "titulo": "Wall Street tem tom misto com inflação acima do esperado e dúvidas sobre a lei de chips",
-  "resumo": "Os índices de Wall Street operam sem direção única com dados de inflação reforçando a postura “mais dura” do Banco Central norte-americano e incertezas sobre a restrição de exportação de",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Inflação",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "Money Times",
-  "impacto": "medio",
-  "ordem": 7,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T15:09:43-03:00",
-  "publicadoEm": "2026-12-23T11:41:14-03:00",
-  "data": "2026-12-23",
-  "url": "https://www.moneytimes.com.br/wall-street-abertura-23-12-26-lils/",
-  "id": "2026-12-23-07"
- },
- {
-  "titulo": "Ibovespa cai com prévia de inflação e à espera de definição de equipe econômica; 5 coisas para saber antes de investir hoje (23)",
-  "resumo": "O Ibovespa (IBOV) estende as perdas da véspera no último pregão da semana, que é mais curta devido ao Natal.",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Bolsa",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "Money Times",
-  "impacto": "medio",
-  "ordem": 8,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T15:09:43-03:00",
-  "publicadoEm": "2026-12-23T10:18:34-03:00",
-  "data": "2026-12-23",
-  "url": "https://www.moneytimes.com.br/ibovespa-5-coisas-23-12-26-lils/",
-  "id": "2026-12-23-08"
- },
- {
-  "titulo": "Dólar opera em queda, após Trabuco anunciar nova equipe econômica; Ibovespa sobe",
-  "resumo": "Entenda o que faz o preço do dólar subir ou cair 1%a 9, referente que mede a abertura de vagas no mercado de trabalho do país.",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Bolsa",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "G1 Economia",
-  "impacto": "medio",
-  "ordem": 9,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T15:09:43-03:00",
-  "publicadoEm": "2026-12-23T09:00:00-03:00",
-  "data": "2026-12-23",
-  "url": "https://g1.globo.com/economia/noticia/2026/12/23/dolar-ibovespa.ghtml",
-  "id": "2026-12-23-09"
- },
- {
-  "titulo": "SpaceNow ao vivo (23/12): Ibovespa, dólar, bolsas e cripto hoje",
-  "resumo": "",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Bolsa",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "SpaceMoney",
-  "impacto": "medio",
-  "ordem": 10,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T15:09:43-03:00",
-  "publicadoEm": "2026-12-23T15:03:00-03:00",
-  "data": "2026-12-23",
-  "url": "https://www.google.com/search?q=SpaceNow+ao+vivo+%2823%2F12%29%3A+Ibovespa%2C+d%C3%B3lar%2C+bolsas+e+cripto+hoje+SpaceMoney",
-  "urlBusca": true,
-  "id": "2026-12-23-10"
- },
- {
-  "titulo": "Wall Street abre sem direção definida após dados de inflação, enquanto preocupações com IA persistem",
-  "resumo": "",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Inflação",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "CNN Brasil",
-  "impacto": "medio",
-  "ordem": 11,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T15:09:43-03:00",
-  "publicadoEm": "2026-12-23T13:13:01-03:00",
-  "data": "2026-12-23",
-  "url": "https://www.google.com/search?q=Wall+Street+abre+sem+dire%C3%A7%C3%A3o+definida+ap%C3%B3s+dados+de+infla%C3%A7%C3%A3o%2C+enquanto+preocupa%C3%A7%C3%B5es+com+IA+persistem+CNN+Brasil",
-  "urlBusca": true,
-  "id": "2026-12-23-11"
- },
- {
-  "titulo": "Bolsas globais sobem antes do Natal; veja o desempenho dos mercados",
-  "resumo": "Bolsas europeias avançam, enquanto mercados asiáticos fecham sem direção única e futuros de NY sobem",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Bolsa",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "Exame Invest",
-  "impacto": "medio",
-  "ordem": 12,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T15:09:43-03:00",
-  "publicadoEm": "2026-12-23T07:23:52-03:00",
-  "data": "2026-12-23",
-  "url": "https://exame.com/invest/mercados/bolsas-globais-sobem-na-vespera-do-natal-veja-o-desempenho-dos-mercados/",
-  "id": "2026-12-23-12"
- },
- {
-  "titulo": "Trabuco confirma Samuel Pessôa, George Santoro e Laura Carvalho na equipe econômica, e Ibovespa vira para alta",
-  "resumo": "Bolsa passou a renovar máximas, e dólar, mínimas, após confirmação do nome de Samuel Pessôa, economista bem visto pelo mercado; Felipe Salto também foi confirmado no Tesouro",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Bolsa",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "Seu Dinheiro",
-  "impacto": "medio",
-  "ordem": 13,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T15:09:43-03:00",
-  "publicadoEm": "2026-12-23T14:36:28-03:00",
-  "data": "2026-12-23",
-  "url": "https://www.seudinheiro.com/2026/economia/trabuco-confirma-samuel-pessoa-george-santoro-e-laura-carvalho-na-equipe-economica-e-ibovespa-vira-para-alta-julw/",
-  "id": "2026-12-23-13"
- },
- {
-  "titulo": "Bolsas da Europa fecham em alta pela 5ª sessão consecutiva",
-  "resumo": "As bolsas europeias fecharam em alta nesta quarta-feira (23), pela quinta sessão consecutiva, com o apetite por risco impulsionado pela forte queda dos preços do petróleo diante da possibilidade de",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Bolsa",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "Money Times",
-  "impacto": "medio",
-  "ordem": 14,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T15:09:43-03:00",
-  "publicadoEm": "2026-12-23T14:32:45-03:00",
-  "data": "2026-12-23",
-  "url": "https://www.moneytimes.com.br/europa-23-12-26-lils/",
-  "id": "2026-12-23-14"
- },
- {
-  "titulo": "Ibovespa ganha fôlego e vai às máximas com equipe econômica da Fazenda",
-  "resumo": "O Ibovespa ganhou fôlego e opera perto das máximas do dia no começo da tarde desta quarta-feira, com investidores reagindo positivamente aos nomes que irão compor a equipe econômica do",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Bolsa",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "Valor Econômico",
-  "impacto": "medio",
-  "ordem": 15,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T15:09:43-03:00",
-  "publicadoEm": "2026-12-23T14:31:08-03:00",
-  "data": "2026-12-23",
-  "url": "https://valor.globo.com/financas/noticia/2026/12/23/ibovespa-ganha-folego-e-vai-as-maximas-com-equipe-economica-da-fazenda.ghtml",
-  "id": "2026-12-23-15"
- },
- {
-  "titulo": "Bolsas sobem na Europa com impulso de bancos e indústria",
-  "resumo": "A poucos dias do Natal, com um menor volume de negociações do que de costume, os principais índices de ações da Europa tiveram firme alta nesta quarta-feira.",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Bolsa",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "Valor Econômico",
-  "impacto": "medio",
-  "ordem": 16,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T15:09:43-03:00",
-  "publicadoEm": "2026-12-23T14:00:10-03:00",
-  "data": "2026-12-23",
-  "url": "https://valor.globo.com/financas/noticia/2026/12/23/bolsas-sobem-na-europa-com-impulso-de-bancos-e-industria.ghtml",
-  "id": "2026-12-23-16"
- },
- {
-  "titulo": "Ações de PRIO e Brava caem com baixa do petróleo; Petrobras vira para alta",
-  "resumo": "Os preços do petróleo caíam depois que o presidente Donald Trump sinalizou não ter planos a curto prazo para ataques ao Irã",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Commodities",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "InfoMoney",
-  "impacto": "medio",
-  "ordem": 17,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T15:09:43-03:00",
-  "publicadoEm": "2026-12-23T13:57:17-03:00",
-  "data": "2026-12-23",
-  "url": "https://www.infomoney.com.br/mercados/petrobras-prio-e-brava-acoes-caem-na-bolsa-seguindo-baixa-do-petroleo/",
-  "id": "2026-12-23-17"
- },
- {
-  "titulo": "Petrobras anuncia compra de campos de petróleo e parceria com empresa da Malásia para construção de plataforma",
-  "resumo": "A Petrobras informou, em comunicado ao mercado, que concluiu a aquisição das participações de 50% nos campos de Tartaruga Verde e Espadarte Módulo 3, localizados na Bacia de Campos.",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Commodities",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "Folha Mercado",
-  "impacto": "medio",
-  "ordem": 18,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T15:09:43-03:00",
-  "publicadoEm": "2026-12-23T12:24:00-03:00",
-  "data": "2026-12-23",
-  "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/petrobras-anuncia-compra-de-campos-de-petroleo-e-parceria-com-empresa-da-malasia-para-construcao-de-plataforma.shtml",
-  "id": "2026-12-23-18"
- },
- {
-  "titulo": "Mercados hoje: IPCA-15 no Brasil e inflação nos EUA estão no radar",
-  "resumo": "Mercados iniciam o dia com as atenções voltadas para a divulgação de novos indicadores de inflação",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Inflação",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "Bora Investir (B3)",
-  "impacto": "medio",
-  "ordem": 19,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T15:09:43-03:00",
-  "publicadoEm": "2026-12-23T09:10:12-03:00",
-  "data": "2026-12-23",
-  "url": "https://borainvestir.b3.com.br/noticias/mercado/mercados-hoje-ipca-15-no-brasil-e-inflacao-nos-eua-estao-no-radar/",
-  "id": "2026-12-23-19"
- },
- {
-  "titulo": "Bolsa vira para alta nesta quarta; Ibovespa renova máxima aos 166,5 mil pontos",
-  "resumo": "Prévia da inflação subiu 0,67% em dezembro, enquanto petróleo recua quase 3% no exterior",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Bolsa",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "Exame Invest",
-  "impacto": "medio",
-  "ordem": 20,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T15:09:43-03:00",
-  "publicadoEm": "2026-12-23T08:02:08-03:00",
-  "data": "2026-12-23",
-  "url": "https://exame.com/invest/mercados/ibovespa-hoje-23-12-2026/",
-  "id": "2026-12-23-20"
- },
- {
-  "titulo": "Bolsas da Ásia fecham mistas após ceticismo de Trump sobre lei para restringir exportação de chip",
-  "resumo": "As bolsas asiáticas fecharam com desempenhos distintos nesta quarta-feira (23), com algumas praças financeiras em tentativa de recuperação das perdas acentuadas da véspera.",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Bolsa",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "Money Times",
-  "impacto": "medio",
-  "ordem": 21,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T15:09:43-03:00",
-  "publicadoEm": "2026-12-23T06:39:00-03:00",
-  "data": "2026-12-23",
-  "url": "https://www.moneytimes.com.br/bolsas-da-asia-fecham-mistas-apos-ceticismo-de-trump-sobre-lei-para-restringir-exportacao-de-chip-fets/",
-  "id": "2026-12-23-21"
- },
- {
-  "titulo": "Inflação no Brasil e nos EUA e PIB americano: o que move os mercados antes do Natal",
-  "resumo": "Investidores acompanham indicadores que podem alterar as projeções para os juros em 2027; no Brasil, impasse sobre a reforma tributária segue no radar",
-  "fatos": [],
-  "numeros": [],
-  "categoria": "Inflação",
-  "icone": "grafico",
-  "gancho": "",
-  "destaque": "",
-  "fonte": "Exame Invest",
-  "impacto": "medio",
-  "ordem": 22,
-  "status": "nova",
-  "semIA": true,
-  "coletadoEm": "2026-12-23T15:09:43-03:00",
-  "publicadoEm": "2026-12-23T03:24:10-03:00",
-  "data": "2026-12-23",
-  "url": "https://exame.com/invest/mercados/inflacao-no-brasil-e-nos-eua-e-pib-americano-o-que-move-os-mercados-antes-do-natal/",
-  "id": "2026-12-23-22"
  }
 ]

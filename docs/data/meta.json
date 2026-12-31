@@ -1,29 +1,18 @@
 {
  "coleta": {
-  "ultimaColeta": "2026-12-30T22:56:38-03:00",
-  "novas": 13,
-  "atualizadas": 1,
+  "ultimaColeta": "2026-12-31T14:31:10-03:00",
+  "novas": 5,
+  "atualizadas": 3,
   "status": "ok",
-  "mensagem": "13 nova(s) e 1 atualizada(s): Gringos saem da B3; Ibovespa fecha 2026 em queda; linha de crédito para aéreas.",
+  "mensagem": "5 nova(s) e 3 atualizada(s): Petróleo em alta, bolsas em queda; Santander JCP R$ 1,25 bi; STF autoriza visita de família a Bolsonaro.",
   "falhas": [
-   "Google Notícias 'mini índice hoje' (HTTPError)",
    "Google Notícias 'mini dólar hoje' (HTTPError)",
-   "Google Notícias 'day trade B3' (HTTPError)",
-   "Google Notícias 'Ibovespa hoje' (HTTPError)",
-   "Google Notícias 'Ibovespa futuro' (HTTPError)",
    "Google Notícias 'dólar hoje fechamento' (HTTPError)",
-   "Google Notícias 'Copom Selic' (HTTPError)",
-   "Google Notícias 'Boletim Focus' (HTTPError)",
-   "Google Notícias 'IPCA IBGE' (HTTPError)",
-   "Google Notícias 'juros futuros DI' (HTTPError)",
-   "Google Notícias 'Fed juros' (HTTPError)",
-   "Google Notícias 'payroll Estados Unidos' (HTTPError)",
-   "Google Notícias 'Wall Street hoje' (HTTPError)",
-   "Google Notícias 'petróleo Brent' (HTTPError)",
-   "Google Notícias 'minério de ferro' (HTTPError)"
+   "Google Notícias 'Boletim Focus' (HTTPError)"
   ],
   "manual": false,
   "historico": [
+   "2026-12-31T14:31:10-03:00",
    "2026-12-30T22:56:38-03:00",
    "2026-12-30T18:40:15-03:00",
    "2026-12-30T14:19:18-03:00",
@@ -34,12 +23,11 @@
    "2026-12-28T21:18:13-03:00",
    "2026-12-28T17:21:02-03:00",
    "2026-12-27T22:42:08-03:00",
-   "2026-12-27T17:01:43-03:00",
-   "2026-12-27T13:39:17-03:00"
+   "2026-12-27T17:01:43-03:00"
   ],
   "modelo": "gpt-4o-mini",
   "modeloEscrita": "gpt-4.1-mini",
-  "textosCompletos": 13
+  "textosCompletos": 10
  },
  "placar": {
   "itens": [
@@ -52,44 +40,44 @@
    {
     "k": "USD",
     "nome": "Dólar comercial",
-    "v": "R$ 5,71",
-    "var": ""
+    "v": "R$ 5,72",
+    "var": "+0,19%"
    },
    {
     "k": "EUR",
     "nome": "Euro",
-    "v": "R$ 6,05",
-    "var": "-0,04%"
+    "v": "R$ 6,04",
+    "var": "-0,18%"
    },
    {
     "k": "BTC",
     "nome": "Bitcoin",
-    "v": "US$ 50,8 mil",
-    "var": "+1,74%"
+    "v": "US$ 49,1 mil",
+    "var": "-1,60%"
    },
    {
     "k": "SPX",
     "nome": "S&P 500",
-    "v": "7.331",
-    "var": "-0,84%"
+    "v": "7.236",
+    "var": "-1,30%"
    },
    {
     "k": "NDX",
     "nome": "Nasdaq 100",
-    "v": "27.555",
-    "var": "-0,72%"
+    "v": "27.112",
+    "var": "-1,61%"
    },
    {
     "k": "BRENT",
     "nome": "Petróleo Brent",
-    "v": "US$ 85,87",
-    "var": "-1,50%"
+    "v": "US$ 89,99",
+    "var": "+6,72%"
    },
    {
     "k": "OURO",
     "nome": "Ouro",
-    "v": "US$ 3.521,60",
-    "var": "-1,20%"
+    "v": "US$ 3.593,70",
+    "var": "+1,70%"
    },
    {
     "k": "SELIC",
@@ -104,14 +92,14 @@
     "var": ""
    }
   ],
-  "obs": "Fechamento",
-  "hora": "qua 22h",
-  "data": "2026-12-30",
-  "atualizadoEm": "2026-12-30T22:56:38-03:00",
+  "obs": "Último fechamento",
+  "hora": "qui 14h",
+  "data": "2026-12-31",
+  "atualizadoEm": "2026-12-31T14:31:10-03:00",
   "ibov": "168.104",
   "ibovVar": "-0,07%",
-  "dolar": "R$ 5,71",
-  "dolarVar": "",
-  "btc": "US$ 50,8 mil"
+  "dolar": "R$ 5,72",
+  "dolarVar": "+0,19%",
+  "btc": "US$ 49,1 mil"
  }
 }
