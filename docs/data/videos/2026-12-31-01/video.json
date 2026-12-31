@@ -1,0 +1,460 @@
+{
+ "noticiaId": "2026-12-31-01",
+ "titulo": "Bolsas de NY caem com disparada do petróleo e temor de ataques ao Irã",
+ "perfil": "@traderjhonatta",
+ "voz": "JBFqnCBsd6RMkjVDRZzb",
+ "modelo": "eleven_v4",
+ "criadoEm": "2026-12-31T15:08:57-03:00",
+ "cenas": [
+  {
+   "cap": "A NOTÍCIA",
+   "narracao": "As bolsas de Nova York caíram com uma alta forte do petróleo. Quer entender?",
+   "visual": {
+    "tipo": "cena",
+    "topico": "BOLSAS EM QUEDA",
+    "continua": false,
+    "atores": [
+     {
+      "tipo": "numero",
+      "valor": "0,56",
+      "rotulo": "queda do Dow Jones"
+     },
+     {
+      "tipo": "numero",
+      "valor": "0,51",
+      "rotulo": "queda do S&P 500"
+     },
+     {
+      "tipo": "numero",
+      "valor": "0,61",
+      "rotulo": "queda do Nasdaq"
+     }
+    ]
+   },
+   "audio": "cena-01.mp3",
+   "dur": 5.19,
+   "tw": [
+    0.206,
+    0.28,
+    0.68,
+    0.8,
+    1.04,
+    1.36,
+    1.72,
+    1.84,
+    2.16,
+    2.64,
+    3.04,
+    3.24,
+    4.053,
+    4.24
+   ]
+  },
+  {
+   "cap": "A NOTÍCIA",
+   "narracao": "O petróleo Brent disparou seis por cento, quase noventa dólares o barril. E sabe o que isso causou?",
+   "visual": {
+    "tipo": "cena",
+    "topico": "PETRÓLEO EM ALTA",
+    "continua": true,
+    "atores": [
+     {
+      "tipo": "numero",
+      "valor": "6",
+      "rotulo": "alta do petróleo Brent"
+     },
+     {
+      "tipo": "objeto",
+      "objeto": "barril",
+      "rotulo": "petróleo Brent",
+      "direcao": "sobe",
+      "gatilho": "seis por cento"
+     }
+    ]
+   },
+   "audio": "cena-02.mp3",
+   "dur": 6.71,
+   "tw": [
+    0.064,
+    0.2,
+    0.64,
+    1.04,
+    1.6,
+    1.96,
+    2.24,
+    2.72,
+    3.08,
+    3.6,
+    4.04,
+    4.12,
+    4.96,
+    5.08,
+    5.32,
+    5.4,
+    5.48,
+    5.68
+   ]
+  },
+  {
+   "cap": "A CONTA",
+   "narracao": "O rendimento do título americano de dez anos subiu para cinco vírgula quinze por cento. Isso é importante!",
+   "visual": {
+    "tipo": "cena",
+    "topico": "RENDA FIXA",
+    "continua": false,
+    "atores": [
+     {
+      "tipo": "numero",
+      "valor": "5,15",
+      "rotulo": "rendimento do Treasury 10 anos"
+     },
+     {
+      "tipo": "objeto",
+      "objeto": "relógio",
+      "rotulo": "rendimento crescente",
+      "direcao": "sobe",
+      "gatilho": "cinco vírgula quinze por cento"
+     }
+    ]
+   },
+   "audio": "cena-03.mp3",
+   "dur": 7.11,
+   "tw": [
+    0.067,
+    0.2,
+    0.68,
+    0.8,
+    1.16,
+    1.68,
+    1.84,
+    2.24,
+    2.72,
+    3.12,
+    3.36,
+    3.68,
+    4.24,
+    4.48,
+    4.72,
+    5.52,
+    5.787,
+    5.84
+   ]
+  },
+  {
+   "cap": "O IMPACTO",
+   "narracao": "Trump avalia uma ofensiva militar contra o Irã — o que mexe direto com o preço do petróleo...",
+   "visual": {
+    "tipo": "cena",
+    "topico": "RISCO GEOPOLÍTICO",
+    "continua": false,
+    "atores": [
+     {
+      "tipo": "pessoa",
+      "rotulo": "Trump"
+     },
+     {
+      "tipo": "escudo",
+      "rotulo": "Conflito Irã - EUA"
+     },
+     {
+      "tipo": "barril",
+      "rotulo": "alta do petróleo"
+     }
+    ]
+   },
+   "audio": "cena-04.mp3",
+   "dur": 6.23,
+   "tw": [
+    0.256,
+    0.48,
+    0.96,
+    1.12,
+    1.68,
+    2.24,
+    2.52,
+    2.64,
+    3.28,
+    3.36,
+    3.48,
+    3.6,
+    3.92,
+    4.44,
+    4.56,
+    4.72,
+    5.0,
+    5.16
+   ]
+  },
+  {
+   "cap": "O IMPACTO",
+   "narracao": "E não parou aí: tarifa de quinze por cento sobre o cobre refinado entrou em vigor. O cobre subiu até nove por cento.",
+   "visual": {
+    "tipo": "cena",
+    "topico": "COMMODITIES",
+    "continua": true,
+    "atores": [
+     {
+      "tipo": "numero",
+      "valor": "15",
+      "rotulo": "tarifa cobre EUA"
+     },
+     {
+      "tipo": "numero",
+      "valor": "9",
+      "rotulo": "alta do cobre"
+     },
+     {
+      "tipo": "objeto",
+      "objeto": "cifrao",
+      "rotulo": "preço do cobre",
+      "direcao": "sobe",
+      "gatilho": "até nove por cento"
+     }
+    ]
+   },
+   "audio": "cena-05.mp3",
+   "dur": 8.47,
+   "tw": [
+    0.08,
+    0.24,
+    0.48,
+    0.84,
+    1.44,
+    1.96,
+    2.2,
+    2.48,
+    2.72,
+    3.08,
+    3.44,
+    3.493,
+    3.88,
+    4.4,
+    4.76,
+    4.88,
+    5.68,
+    5.88,
+    6.32,
+    6.64,
+    6.96,
+    7.32,
+    7.6
+   ]
+  },
+  {
+   "cap": "O IMPACTO",
+   "narracao": "Mineradoras como Southern Copper e Freeport-McMoRan tiveram ações subindo até nove vírgula cinco por cento.",
+   "visual": {
+    "tipo": "cena",
+    "topico": "MINERADORAS",
+    "continua": false,
+    "atores": [
+     {
+      "tipo": "numero",
+      "valor": "9,5",
+      "rotulo": "alta ações mineradoras"
+     },
+     {
+      "tipo": "objeto",
+      "objeto": "prédio",
+      "rotulo": "Southern Copper"
+     },
+     {
+      "tipo": "objeto",
+      "objeto": "prédio",
+      "rotulo": "Freeport-McMoRan"
+     }
+    ]
+   },
+   "audio": "cena-06.mp3",
+   "dur": 7.35,
+   "tw": [
+    0.08,
+    0.8,
+    1.12,
+    1.52,
+    2.0,
+    2.16,
+    3.32,
+    3.68,
+    4.2,
+    4.6,
+    4.88,
+    5.28,
+    5.76,
+    6.0,
+    6.32
+   ]
+  },
+  {
+   "cap": "O QUE MUDA",
+   "narracao": "Mas e o setor de tecnologia? A pressão veio com dúvidas sobre investimentos em inteligência artificial e custos maiores.",
+   "visual": {
+    "tipo": "cena",
+    "topico": "TECNOLOGIA EM ALERTA",
+    "continua": false,
+    "atores": [
+     {
+      "tipo": "objeto",
+      "objeto": "monitor",
+      "rotulo": "IA em foco"
+     },
+     {
+      "tipo": "objeto",
+      "objeto": "moedas",
+      "rotulo": "custos financeiros"
+     },
+     {
+      "tipo": "objeto",
+      "objeto": "placa-pare",
+      "rotulo": "restrições comerciais"
+     }
+    ]
+   },
+   "audio": "cena-07.mp3",
+   "dur": 8.63,
+   "tw": [
+    0.16,
+    0.72,
+    0.8,
+    0.88,
+    1.28,
+    1.36,
+    2.76,
+    2.88,
+    3.36,
+    3.68,
+    3.92,
+    4.44,
+    4.8,
+    5.52,
+    5.76,
+    6.4,
+    7.2,
+    7.36,
+    7.76
+   ]
+  },
+  {
+   "cap": "ENTENDA",
+   "narracao": "Petróleo Brent é a referência global. Quando sobe, há medo no fornecimento, que pesa na inflação e juros.",
+   "visual": {
+    "tipo": "cena",
+    "topico": "ENTENDA O PETRÓLEO",
+    "continua": false,
+    "atores": [
+     {
+      "tipo": "objeto",
+      "objeto": "barril",
+      "rotulo": "brent petróleo"
+     },
+     {
+      "tipo": "balanca",
+      "rotulo": "oferta x demanda"
+     }
+    ]
+   },
+   "audio": "cena-08.mp3",
+   "dur": 7.75,
+   "tw": [
+    0.08,
+    0.6,
+    1.04,
+    1.147,
+    1.2,
+    1.84,
+    2.76,
+    3.12,
+    3.64,
+    3.84,
+    4.16,
+    4.293,
+    5.24,
+    5.44,
+    5.8,
+    5.92,
+    6.56,
+    6.72
+   ]
+  },
+  {
+   "cap": "OBservar",
+   "narracao": "Fique de olho nas notícias sobre o Oriente Médio, decisões do Fed e negociações internacionais. É o pulso do mercado.",
+   "visual": {
+    "tipo": "cena",
+    "topico": "FIQUE ATENTO",
+    "continua": false,
+    "atores": [
+     {
+      "tipo": "lupa",
+      "rotulo": "notícias Oriente Médio"
+     },
+     {
+      "tipo": "cartao",
+      "rotulo": "Fed taxas juros"
+     },
+     {
+      "tipo": "megafone",
+      "rotulo": "comércio internacional"
+     }
+    ]
+   },
+   "audio": "cena-09.mp3",
+   "dur": 8.07,
+   "tw": [
+    0.08,
+    0.36,
+    0.56,
+    0.8,
+    1.08,
+    1.56,
+    1.8,
+    1.88,
+    2.32,
+    2.96,
+    3.6,
+    3.88,
+    4.16,
+    4.24,
+    5.12,
+    6.24,
+    6.4,
+    6.52,
+    6.84,
+    6.96
+   ]
+  },
+  {
+   "cap": "E AGORA",
+   "narracao": "Quer ficar por dentro do que impacta seu bolso? Segue o perfil e acompanhe as novidades do mercado todo dia!",
+   "visual": {
+    "tipo": "fim",
+    "texto": "Seguir"
+   },
+   "audio": "cena-10.mp3",
+   "dur": 6.55,
+   "tw": [
+    0.08,
+    0.24,
+    0.56,
+    0.8,
+    1.12,
+    1.2,
+    1.48,
+    1.76,
+    2.04,
+    2.84,
+    3.0,
+    3.28,
+    3.56,
+    3.68,
+    4.16,
+    4.32,
+    4.84,
+    5.04,
+    5.64,
+    5.84
+   ]
+  }
+ ],
+ "legenda": "Último pregão de 2026 teve queda nas bolsas de NY com disparada do petróleo e tensão no Oriente Médio. Trump avalia ação militar no Irã, e tarifa de 15% sobre o cobre afeta preços das commodities.\n\nAlta do petróleo e riscos geopolíticos podem pressionar inflação, juros e o mercado americano, com impacto direto na energia, tecnologia e mineração. Fique ligado!\n\nFonte: Valor Econômico, Folha Mercado, Estadão Economia\n\n#MercadoFinanceiro #BolsaDeValores #Petroleo #Investimentos #Geopolítica"
+}
