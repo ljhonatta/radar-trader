@@ -1,13 +1,14 @@
 {
  "coleta": {
-  "ultimaColeta": "2027-01-01T14:45:26-03:00",
-  "novas": 6,
+  "ultimaColeta": "2027-01-01T18:49:41-03:00",
+  "novas": 7,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "6 nova(s): Carros chineses proibidos nos EUA; QAV cai 20,9%, entenda; Energia Brasil 2036.",
+  "mensagem": "7 nova(s): IRS em LCIs e LCAs 2027; chips, tecnologia, Brasil; Indústria projeta crescimento 2027.",
   "falhas": [],
   "manual": false,
   "historico": [
+   "2027-01-01T18:49:41-03:00",
    "2027-01-01T14:45:26-03:00",
    "2026-12-31T23:07:28-03:00",
    "2026-12-31T18:32:27-03:00",
@@ -18,12 +19,11 @@
    "2026-12-29T23:14:13-03:00",
    "2026-12-29T18:55:31-03:00",
    "2026-12-29T14:34:19-03:00",
-   "2026-12-29T00:59:08-03:00",
-   "2026-12-28T21:18:13-03:00"
+   "2026-12-29T00:59:08-03:00"
   ],
   "modelo": "gpt-4o-mini",
   "modeloEscrita": "gpt-4.1-mini",
-  "textosCompletos": 6
+  "textosCompletos": 9
  },
  "placar": {
   "itens": [
@@ -48,8 +48,8 @@
    {
     "k": "BTC",
     "nome": "Bitcoin",
-    "v": "US$ 49,2 mil",
-    "var": "-0,19%"
+    "v": "US$ 47,6 mil",
+    "var": "-3,59%"
    },
    {
     "k": "SPX",
@@ -89,13 +89,13 @@
    }
   ],
   "obs": "Último fechamento",
-  "hora": "sex 14h",
+  "hora": "sex 18h",
   "data": "2027-01-01",
-  "atualizadoEm": "2027-01-01T14:45:26-03:00",
+  "atualizadoEm": "2027-01-01T18:49:41-03:00",
   "ibov": "168.104",
   "ibovVar": "-0,07%",
   "dolar": "R$ 5,71",
   "dolarVar": "",
-  "btc": "US$ 49,2 mil"
+  "btc": "US$ 47,6 mil"
  }
 }

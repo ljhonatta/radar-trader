@@ -1,5 +1,730 @@
 [
  {
+  "titulo": "LCIs e LCAs perdem isenção e passam a pagar 5% de IR a partir de 2027",
+  "resumo": "A partir de 1º de janeiro de 2027, LCIs e LCAs emitidas serão tributadas com 5% de Imposto de Renda. Papéis emitidos até 31/12/2026 mantêm isenção, mas novas emissões terão cobrança sobre os rendimentos.",
+  "fatos": [
+   "Data da mudança: 1º de janeiro de 2027",
+   "IR sobre LCIs, LCAs, CRIs, CRAs e LIGs será de 5%",
+   "Títulos emitidos até 31/12/2026 continuam isentos de IR",
+   "Governo estima arrecadar R$ 4 bilhões em 2027 e R$ 16,9 bilhões até 2030 com a medida",
+   "Exemplo: aplicação em LCI que paga 90% do CDI renderia 11,67% ao ano após 5% de IR",
+   "CDBs com prazo >2 anos têm IR de 15%, LCIs e LCAs terão IR fixo de 5%",
+   "Mudança substitui cobrança inicial prevista de IOF por IR, após debate no Congresso",
+   "Setores imobiliário e agropecuário criticam a medida devido ao custo maior para captar recursos",
+   "Abrainc estima perda de mais de 600 mil empregos diretos e indiretos com aumento do custo do financiamento",
+   "Deputado Pedro Lupion chama medida de 'tarifação fiscal' e alerta para competição dos títulos"
+  ],
+  "explicacao": [
+   "A partir desta sexta-feira (1º de janeiro de 2027), as letras de crédito imobiliário (LCIs) e do agronegócio (LCAs) emitidas deixam de ter isenção do Imposto de Renda (IR), passando a ser tributadas em 5%. A mudança também abrange CRIs, CRAs e LIGs.",
+   "A medida faz parte de um projeto do governo federal visando aumentar a arrecadação e melhorar as contas públicas, com previsão de captar R$ 4 bilhões em 2027, chegando a R$ 16,9 bilhões até 2030. Títulos emitidos até 31 de dezembro de 2026 continuam isentos, mesmo quando negociados no mercado secundário.",
+   "Com a nova tributação, os investidores poderão receber retornos líquidos menores, e os emissores podem precisar oferecer taxas maiores para atrair recursos, especialmente no setor imobiliário e do agronegócio, afetando custos de financiamento. Apesar disso, esses títulos mantêm atratividade sobre os CDBs devido ao IR fixo de 5%, inferior à alíquota do CDB.",
+   "O próximo passo para investidores é avaliar se mantêm aplicações já existentes, que permanecem isentas, ou consideram o impacto da nova tributação nas renovação de investimentos e em suas estratégias de renda fixa. Para o mercado, a mudança pode influenciar custos e taxas de juros dos setores envolvidos."
+  ],
+  "detalhes": [
+   "A alíquota de 5% incide sobre os rendimentos dos títulos para pessoas físicas",
+   "Os rendimentos terão retenção do imposto na fonte, facilitando o recolhimento",
+   "Títulos já emitidos até 30 de dezembro de 2026 não sofrem alteração mesmo se negociados no mercado",
+   "Se o investidor resgatar e fizer nova aplicação em 2027, o novo título será tributado em 5%",
+   "Inicialmente, governo previa IOF, mas o Senado negociou para aplicar IR em 5%",
+   "O aumento de custo para empresas pode levar a juros maiores para tomadores de crédito",
+   "Mesmo com tributo, LCIs e LCAs podem ser mais vantajosos que CDBs para investidores que buscam isenção fiscal"
+  ],
+  "declaracoes": [
+   {
+    "quem": "Carlos Castro, planejador financeiro CFP",
+    "oque": "Simulação mostra que LCIs com 5% de IR ainda podem render mais que CDBs tributados em 17,5%"
+   },
+   {
+    "quem": "Igor Rocha, economista e professor da FGV-SP",
+    "oque": "Cobrança de 5% de IR corrige distorção que encarecia dívida e enfraquecia política monetária"
+   },
+   {
+    "quem": "Pedro Lupion, deputado federal e presidente da Frente Parlamentar da",
+    "oque": "Chama o plano de 'tarifação fiscal' e alerta que tirará competitividade do financiamento agropecuário"
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "Até 31 de dezembro de 2026",
+    "oque": "Títulos emitidos continuam isentos de IR mesmo se negociados no mercado secundário"
+   },
+   {
+    "quando": "1º de janeiro de 2027",
+    "oque": "Entram em vigor cobrança de IR de 5% sobre LCIs, LCAs, CRIs, CRAs e LIGs novos"
+   },
+   {
+    "quando": "Projetado 2027",
+    "oque": "Governo espera arrecadar R$ 4 bilhões com a nova cobrança"
+   },
+   {
+    "quando": "Até 2030",
+    "oque": "Perspectiva de arrecadação total de R$ 16,9 bilhões com a medida"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "LCI",
+    "significado": "Letra de crédito imobiliário, título para financiar setor imobiliário"
+   },
+   {
+    "termo": "LCA",
+    "significado": "Letra de crédito do agronegócio, título para financiar o setor agrícola"
+   },
+   {
+    "termo": "IR",
+    "significado": "Imposto de Renda cobrado sobre rendimentos financeiros"
+   }
+  ],
+  "pergunta": "O que você acha da cobrança de IR sobre LCIs e LCAs a partir de 2027?",
+  "tamanhoTexto": 9739,
+  "numeros": [
+   {
+    "valor": "5%",
+    "rotulo": "Alíquota de Imposto de Renda sobre os novos títulos"
+   },
+   {
+    "valor": "R$ 4 bilhões",
+    "rotulo": "Arrecadação prevista em 2027 pelo governo com a medida"
+   },
+   {
+    "valor": "R$ 16,9 bilhões",
+    "rotulo": "Arrecadação estimada até 2030"
+   },
+   {
+    "valor": "11,67%",
+    "rotulo": "Taxa anual líquida estimada para LCI pagadora de 90% do CDI com 5% IR"
+   },
+   {
+    "valor": "15%",
+    "rotulo": "Alíquota IR para CDBs em aplicações com prazo superior a dois anos"
+   },
+   {
+    "valor": "600 mil",
+    "rotulo": "Empregos diretos e indiretos que setor imobiliário pode perder"
+   }
+  ],
+  "comparativo": [
+   {
+    "item": "LCI/ LCA x CDB com IR",
+    "antes": "Isentas de IR",
+    "depois": "Pagam 5% de IR sobre rendimentos"
+   },
+   {
+    "item": "Alíquota IR CDB > 2 anos",
+    "antes": "17,5%",
+    "depois": "15%"
+   }
+  ],
+  "destaque": "5% de IR",
+  "porQueImporta": "Essa mudança impacta diretamente investidores que utilizavam títulos incentivados para obter isenção fiscal, reduzindo o rendimento líquido. Para quem opera no mercado de renda fixa, entender essa tributação é essencial para ajustar estratégias e comparar as opções com outras aplicações como CDBs.",
+  "impactoMercado": "O aumento do custo para emissores pode elevar juros pagos no setor imobiliário e do agronegócio, afetando financiamentos. Para investidores, a alteração pode modificar a preferência por esses títulos frente a outras opções de renda fixa, influenciando o mercado e as taxas praticadas.",
+  "entenda": "LCIs e LCAs são títulos de crédito que financiam o setor imobiliário e o agronegócio, antes isentos de IR para atrair investidores. A isenção diminuía o custo desses financiamentos. Agora, com 5% de IR sobre rendimentos, o retorno líquido pode ser menor, exigindo atenção na escolha dos investimentos.",
+  "observar": "Acompanhe possíveis movimentos do setor imobiliário e do agronegócio na oferta de títulos. Observe anúncios de taxas maiores para atrair investidores e novos dados sobre arrecadação do governo em 2027 relacionados à medida.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders"
+  ],
+  "angulo": "Explicamos como a tributação afeta investimentos em renda fixa, auxiliando a entender opções e estratégias e fortalecendo o conteúdo educacional da Trader School Wendell Guimarães.",
+  "gancho": "*IRS* em LCIs e LCAs 2027",
+  "ideias": [
+   "O que muda com o IR de 5% em LCIs e LCAs?",
+   "Como calcular o impacto do IR na sua LCI e LCA",
+   "Comparação: LCIs e LCAs x CDB antes e depois da tributação"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Renda fixa",
+  "icone": "moeda",
+  "fonte": "Valor Econômico; Folha Mercado",
+  "impacto": "alto",
+  "ordem": 1,
+  "status": "nova",
+  "coletadoEm": "2027-01-01T18:49:41-03:00",
+  "url": "https://valor.globo.com/financas/noticia/2027/01/01/lcis-e-lcas-passam-a-pagar-ir-de-5-pontos-percentuais-a-partir-desta-sexta-feira.ghtml",
+  "publicadoEm": "2027-01-01T14:57:11-03:00",
+  "data": "2027-01-01",
+  "id": "2027-01-01-05"
+ },
+ {
+  "titulo": "Restrições dos EUA a chips criam blocos e afetam acesso do Brasil",
+  "resumo": "Professor Sandro Teixeira destaca que leis nos EUA limitam exportação de semicondutores avançados, impactando o Brasil. Disputa tecnológica entre EUA e China pressiona países a escolhas estratégicas.",
+  "fatos": [
+   "Projeto de lei aprovado pelo Congresso dos EUA em dezembro endurece controle de exportação de chips",
+   "Lei entrou em vigor em 1º de janeiro de 2027",
+   "Donald Trump não sancionou nem vetou a lei",
+   "China anunciou possível retaliação sem detalhar medidas",
+   "Professor Sandro Teixeira é especialista em Defesa e Segurança Internacional",
+   "Disputa pela liderança em inteligência artificial entre EUA e China se intensifica",
+   "Reexportação de componentes a China restringe acesso de empresas brasileiras",
+   "Brasil não se alinhou formalmente a nenhum dos lados da disputa"
+  ],
+  "explicacao": [
+   "Os Estados Unidos endureceram em dezembro as leis que controlam a exportação de semicondutores avançados, com um projeto aprovado no Congresso que entrou em vigor no dia 1º de janeiro de 2027. O presidente Donald Trump optou por não sancionar nem vetar a medida.",
+   "Essa decisão visa restringir o acesso da China a chips americanos, parte da disputa em tecnologia e inteligência artificial entre Washington e Pequim. A China já sinalizou que pode retaliar, embora sem detalhar quais ações pretende adotar.",
+   "O professor Sandro Teixeira, em entrevista ao Times Brasil, ressalta que essas restrições aceleram a formação de blocos tecnológicos e, mesmo países neutros como o Brasil, acabam sendo afetados. Empresas brasileiras podem ter o acesso condicionado por regras sobre reexportação, mesmo não estando envolvidas diretamente na rivalidade.",
+   "A tendência é que essa disputa provoque uma reorganização global na cadeia de semicondutores, pressionando todos os países a se posicionarem. O Brasil precisa acompanhar as mudanças para entender os efeitos nas suas indústrias e tecnologias importadas."
+  ],
+  "detalhes": [
+   "A lei dos EUA limita exportações de semicondutores avançados para proteger tecnologia local",
+   "Disputa tecnológica envolve chips essenciais para inteligência artificial e outras áreas",
+   "O risco de intermediários chineses obterem chips americanos ampliou restrições",
+   "Brasil sofre efeitos indiretos mesmo sem posicionamento formal na disputa",
+   "Medida influenciará formação de blocos tecnológicos globais",
+   "Data relevante: 1º de janeiro de 2027, entrada em vigor da lei",
+   "Possível escalada de disputas tecnológicas entre EUA e China pode alterar cadeias globais"
+  ],
+  "declaracoes": [
+   {
+    "quem": "Sandro Teixeira, professor de Defesa e Segurança Internacional",
+    "oque": "As restrições americanas aos chips já afetam o Brasil e forçam soluções tecnológicas separadas."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "dezembro de 2026",
+    "oque": "Congresso dos EUA aprova projeto para controlar exportação de chips"
+   },
+   {
+    "quando": "1º de janeiro de 2027",
+    "oque": "Lei de restrição de exportação de semicondutores dos EUA entra em vigor"
+   },
+   {
+    "quando": "1º de janeiro de 2027",
+    "oque": "Donald Trump mantém neutralidade, nem sanciona nem veta a lei"
+   },
+   {
+    "quando": "1º de janeiro de 2027",
+    "oque": "China anuncia possíveis retaliações às restrições dos EUA"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Semicondutor",
+    "significado": "Componentes eletrônicos fundamentais para circuitos e tecnologia inteligente"
+   },
+   {
+    "termo": "Reexportação",
+    "significado": "Venda de produtos importados para um terceiro país"
+   },
+   {
+    "termo": "Blocos tecnológicos",
+    "significado": "Grupos de países alinhados em padrões e comércio tecnológico"
+   }
+  ],
+  "pergunta": "Como você acha que a disputa por chips impacta a tecnologia no Brasil?",
+  "tamanhoTexto": 1876,
+  "numeros": [
+   {
+    "valor": "1º de janeiro de 2027",
+    "rotulo": "data de início da lei dos EUA para restrição de chips"
+   },
+   {
+    "valor": "35%",
+    "rotulo": "tarifa de importação de automóveis canadenses anunciada por Trump"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "restrição de semicondutores",
+  "porQueImporta": "A limitação no acesso a chips avançados afeta a competitividade tecnológica do Brasil, refletindo nas indústrias que dependem dessas peças. Entender essa dinâmica ajuda investidores e operadores a antecipar mudanças no mercado global de tecnologia e abastecimento.",
+  "impactoMercado": "As restrições podem pressionar setores que usam semicondutores, desde tecnologia até automotivo. O aumento da fragmentação global em blocos pode influenciar importações brasileiras e a escolha de ativos ligados a setores tecnológicos.",
+  "entenda": "Semicondutores são chips essenciais para equipamentos eletrônicos e para inteligência artificial. O controle sobre sua exportação é estratégico, pois mantém vantagens no desenvolvimento tecnológico, mas pode limitar o acesso de países terceiros.",
+  "observar": "Acompanhe novas medidas dos EUA e respostas chinesas que podem alterar o comércio de chips e afetar fornecedores brasileiros.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Empresários",
+   "Day traders"
+  ],
+  "angulo": "Demonstrar como uma disputa mundial por tecnologia pode afetar o acesso a componentes e a cadeia produtiva no Brasil, instigando o aprendizado de temas geopolíticos e seu impacto financeiro.",
+  "gancho": "*chips*, *tecnologia*, *Brasil*",
+  "ideias": [
+   "Como as restrições dos EUA a chips afetam o Brasil?",
+   "Disputa EUA-China e a cadeia dos semicondutores",
+   "O que são blocos tecnológicos e por que você deve saber"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Global",
+  "icone": "globo",
+  "fonte": "Times Brasil",
+  "impacto": "alto",
+  "ordem": 2,
+  "status": "nova",
+  "coletadoEm": "2027-01-01T18:49:41-03:00",
+  "url": "https://timesbrasil.com.br/mundo/disputa-por-chips-entre-eua-e-china-divide-blocos-e-afeta-brasil/",
+  "publicadoEm": "2027-01-01T17:15:25-03:00",
+  "data": "2027-01-01",
+  "id": "2027-01-01-06"
+ },
+ {
+  "titulo": "Indústria de eletrodomésticos projeta até 10% de crescimento em 2027",
+  "resumo": "Setor projeta expansão de 5% a 10% em 2027, com investimentos locais e novos produtos. Alta depende da demanda em cenário de juros elevados e endividamento das famílias.",
+  "fatos": [
+   "A indústria cresceu entre 8% e 10% em 2026, estimativa da Eletros",
+   "Projeção para 2027 é crescimento entre 5% e 10%",
+   "Vendas cresceram 7% de janeiro a setembro de 2026, mas desaceleraram",
+   "A linha branca teve alta acumulada de 12% até setembro de 2026",
+   "Empresas investiram quase R$ 10 bilhões nos últimos dois anos",
+   "Electrolux investe R$ 700 milhões até 2027, com R$ 300 milhões do BNDES",
+   "Electrolux vai lançar 26 novos produtos conectados e mais eficientes",
+   "Midea Carrier planeja nova fábrica e 49 lançamentos para 2027",
+   "Importações de geladeiras cresceram 280,4% entre 2022 e 2025",
+   "80% das residências brasileiras ainda não têm ar-condicionado"
+  ],
+  "explicacao": [
+   "A indústria de eletrodomésticos e eletrônicos no Brasil projeta crescimento entre 5% e 10% para 2027, segundo a Associação Nacional de Fabricantes de Produtos Eletroeletrônicos (Eletros). Em 2026, as vendas ao varejo cresceram de 8% a 10%.",
+   "Apesar das projeções positivas, o avanço depende da capacidade de sustentar a demanda, que sofre impacto dos juros altos e do endividamento das famílias. Estes fatores fazem consumidores adiar compras de bens mais caros, que são financiados ou parcelados.",
+   "Para enfrentar esse cenário, as fabricantes têm investido na produção local, inovação e lançamento de novos produtos. Nos últimos dois anos, foram quase R$ 10 bilhões em aportes, algo inédito no setor em décadas.",
+   "Agora, o setor monitora riscos como a manutenção prolongada dos juros elevados, a reforma tributária e possíveis mudanças na jornada de trabalho, que podem aumentar custos e afetar a produção e vendas em 2027."
+  ],
+  "detalhes": [
+   "Projeção da Eletros, 2026 e 2027",
+   "Setores principais: linha branca (geladeiras, fogões, lavadoras) e eletroportáteis",
+   "Investimentos em inovação e expansão da produção local",
+   "Impacto dos juros e endividamento nas decisões de compra",
+   "Crescimento das importações de eletrodomésticos nos últimos anos",
+   "Projetos para lançamento de produtos mais eficientes e conectados",
+   "Desafios com reforma tributária e redução da jornada de trabalho"
+  ],
+  "declaracoes": [
+   {
+    "quem": "Jorge Nascimento, presidente-executivo da Eletros",
+    "oque": "Juros elevados por período longo são o principal risco para o setor"
+   },
+   {
+    "quem": "Eduardo Mello, CEO do Electrolux Group América Latina",
+    "oque": "Consumidor está mais criterioso, pesquisando preço e benefício"
+   },
+   {
+    "quem": "Jorge Nascimento",
+    "oque": "Queremos condições justas para competir, sem privilégios"
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "2026",
+    "oque": "Vendas de eletrodomésticos cresceram entre 8% e 10%"
+   },
+   {
+    "quando": "Janeiro a setembro de 2026",
+    "oque": "Vendas cresceram 7%, com desaceleração da alta durante o ano"
+   },
+   {
+    "quando": "De 2022 a 2025",
+    "oque": "Importações de geladeiras cresceram 280,4%"
+   },
+   {
+    "quando": "Até 2027",
+    "oque": "Electrolux concluirá ciclo de R$700 milhões em investimentos"
+   },
+   {
+    "quando": "Meta para 2027",
+    "oque": "Midea Carrier iniciará produção de geladeiras lado a lado"
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Linha branca",
+    "significado": "Eletrodomésticos como geladeiras, fogões e lavadoras"
+   },
+   {
+    "termo": "Juros elevados",
+    "significado": "Taxas de juros altas que encarecem empréstimos e financiamentos"
+   },
+   {
+    "termo": "Produção local",
+    "significado": "Fabricação de produtos dentro do próprio país"
+   }
+  ],
+  "pergunta": "Como você acha que os juros elevados impactam suas compras de eletrodomésticos?",
+  "tamanhoTexto": 6637,
+  "numeros": [
+   {
+    "valor": "5% a 10%",
+    "rotulo": "Crescimento projetado para 2027"
+   },
+   {
+    "valor": "8% a 10%",
+    "rotulo": "Crescimento estimado em 2026"
+   },
+   {
+    "valor": "7%",
+    "rotulo": "Crescimento das vendas entre janeiro e setembro de 2026"
+   },
+   {
+    "valor": "12%",
+    "rotulo": "Alta acumulada da linha branca até setembro de 2026"
+   },
+   {
+    "valor": "R$ 10 bilhões",
+    "rotulo": "Investimentos feitos no setor nos últimos dois anos"
+   },
+   {
+    "valor": "R$ 700 milhões",
+    "rotulo": "Investimentos da Electrolux até 2027"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "5% a 10%",
+  "porQueImporta": "Esse crescimento projetado mostra que, apesar dos juros altos e maior endividamento, o setor de eletrodomésticos ainda busca expansão, importante para investidores e profissionais do mercado alinharem expectativas e entenderem riscos e oportunidades em consumo e produção local.",
+  "impactoMercado": "A expectativa de investimentos e lançamentos pode beneficiar setores ligados à indústria, inovação e varejo, enquanto o cenário de juros elevados pode limitar o desempenho de consumo de bens duráveis e financiamento, afetando vendas, produção e preços.",
+  "entenda": "O crescimento projetado representa o aumento esperado das vendas e produção no setor de eletrodomésticos e eletrônicos. A indústria investe mais para inovar e ampliar produção, mas altas taxas de juros dificultam o crédito, influenciando o consumidor a adiar compras parceladas.",
+  "observar": "Acompanhe dados de juros, evolução das vendas trimestrais e anúncios sobre a reforma tributária e mudanças na jornada de trabalho, que podem impactar custos e o ritmo de crescimento em 2027.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Empresários",
+   "Day traders"
+  ],
+  "angulo": "Mostra como fatores econômicos como juros e endividamento afetam o setor industrial e as decisões de consumo, conectando investimentos, produção e inovação para entender oportunidades reais no mercado financeiro.",
+  "gancho": "*Indústria* projeta *crescimento* 2027",
+  "ideias": [
+   "Por que a indústria de eletrodomésticos deve crescer em 2027?",
+   "Como os juros elevados impactam vendas de eletrodomésticos?",
+   "Investimentos bilionários no setor de eletroeletrônicos em 2027"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Stories"
+  ],
+  "categoria": "Empresas",
+  "icone": "foguete",
+  "fonte": "Valor Econômico",
+  "impacto": "medio",
+  "ordem": 5,
+  "status": "nova",
+  "coletadoEm": "2027-01-01T18:49:41-03:00",
+  "url": "https://valor.globo.com/empresas/noticia/2027/01/01/indstria-de-eletrodomsticos-projeta-alta-de-at-10-pontos-percentuais-em-2027-apesar-dos-juros.ghtml",
+  "publicadoEm": "2027-01-01T14:00:46-03:00",
+  "data": "2027-01-01",
+  "id": "2027-01-01-07"
+ },
+ {
+  "titulo": "Próximo Halving do Bitcoin previsto para abril de 2028",
+  "resumo": "O quinto halving do Bitcoin diminuirá a recompensa dos mineradores pela metade em 2028, mantendo a escassez do ativo digital.",
+  "fatos": [
+   "O halving reduz em 50% a recompensa por bloco minerado a cada 210 mil blocos.",
+   "O próximo halving será o quinto e está previsto para abril de 2028.",
+   "O evento ocorrerá aproximadamente no bloco 1.050.000.",
+   "Desde 2009 já aconteceram quatro halvings do Bitcoin.",
+   "Inicialmente, os mineradores recebiam 50 BTC por bloco.",
+   "O Bitcoin tem oferta máxima limitada a 21 milhões de unidades.",
+   "A emissão de bitcoins deve acabar por volta do ano 2140.",
+   "O halving ajuda a manter a escassez e controla a inflação da moeda digital."
+  ],
+  "explicacao": [
+   "O halving do Bitcoin é um evento programado que ocorre a cada 210 mil blocos minerados, reduzindo em 50% a emissão de novas moedas por bloco. Desde 2009, já aconteceram quatro eventos, com o próximo previsto para abril de 2028, no bloco 1.050.000.",
+   "Este mecanismo foi criado para controlar a oferta máxima de 21 milhões de bitcoins, desacelerando o ritmo de emissão e preservando a escassez da criptomoeda. A redução da recompensa motiva a manutenção da rede e diminui a inflação do ativo.",
+   "Embora o halving costume gerar expectativas de valorização devido à oferta menor, o preço do Bitcoin depende também de vários outros fatores, como política monetária, adoção institucional e regulamentação do mercado cripto.",
+   "O evento de 2028 pode ter sua data ajustada dependendo do poder computacional da rede, e espera-se que a emissão de novos bitcoins termine por volta de 2140, quando mineradores passarão a depender exclusivamente das taxas de transação."
+  ],
+  "detalhes": [
+   "O halving acontece a cada 210 mil blocos minerados, com velocidade média de um bloco a cada 10 minutos.",
+   "O evento não tem data fixa, pois o tempo de mineração pode variar conforme o poder da rede.",
+   "Após cada halving, a recompensa paga aos mineradores diminui pela metade para desacelerar a emissão.",
+   "Isso significa menor oferta de novas moedas no mercado, o que pode impactar o preço dependendo da demanda.",
+   "A emissão total do Bitcoin está programada para se encerrar por volta de 2140, quando não haverão mais bitcoins novos.",
+   "Após o fim da emissão, mineradores dependerão das taxas de transação para obter receita.",
+   "O halving é um diferencial do Bitcoin em relação às moedas tradicionais, por controlar oferta e inflação de forma automática."
+  ],
+  "declaracoes": [
+   {
+    "quem": "Protocolo do Bitcoin",
+    "oque": "Reduz a recompensa dos mineradores pela metade a cada 210 mil blocos para controlar a emissão."
+   }
+  ],
+  "cronologia": [
+   {
+    "quando": "2009",
+    "oque": "Lançamento do Bitcoin com recompensa inicial de 50 BTC por bloco."
+   },
+   {
+    "quando": "Últimos quatro eventos",
+    "oque": "Quatro halvings já ocorreram reduzindo sucessivamente a recompensa."
+   },
+   {
+    "quando": "Por volta de abril de 2028",
+    "oque": "Quinto halving previsto para ocorrer no bloco 1.050.000."
+   }
+  ],
+  "glossario": [
+   {
+    "termo": "Halving",
+    "significado": "Redução pela metade da recompensa dos mineradores de Bitcoin."
+   },
+   {
+    "termo": "Mineradores",
+    "significado": "Pessoas ou máquinas que validam transações na blockchain."
+   },
+   {
+    "termo": "Bloco",
+    "significado": "Conjunto de transações registradas na blockchain."
+   }
+  ],
+  "pergunta": "Você sabia como o halving impacta o Bitcoin e o mercado cripto?",
+  "tamanhoTexto": 6075,
+  "numeros": [
+   {
+    "valor": "210000",
+    "rotulo": "blocos entre cada halving"
+   },
+   {
+    "valor": "50",
+    "rotulo": "recompensa inicial de bitcoins por bloco (BTC)"
+   },
+   {
+    "valor": "5",
+    "rotulo": "número do próximo halving"
+   },
+   {
+    "valor": "2140",
+    "rotulo": "ano estimado para emissão total do Bitcoin"
+   },
+   {
+    "valor": "21 milhões",
+    "rotulo": "oferta máxima de bitcoins"
+   },
+   {
+    "valor": "10 minutos",
+    "rotulo": "tempo médio para mineração de um bloco"
+   }
+  ],
+  "comparativo": [],
+  "destaque": "abril de 2028",
+  "porQueImporta": "O halving do Bitcoin é essencial para preservar a escassez da criptomoeda, limitando sua oferta e influenciando a dinâmica de preço. Entender esse mecanismo ajuda investidores e traders a melhor analisar movimentos no mercado de criptoativos.",
+  "impactoMercado": "O evento reduz a quantidade de novos bitcoins disponíveis, o que pode afetar a valorização do ativo. Mineradores também são impactados na receita, e investidores acompanham para ajustar estratégias, embora outros fatores externos também influenciem o preço.",
+  "entenda": "Halving é o evento que reduz pela metade a recompensa paga a mineradores de Bitcoin a cada 210 mil blocos. Isso diminui a quantidade de bitcoins novos emitidos, mantendo o controle da oferta e a escassez da criptomoeda ao longo do tempo.",
+  "observar": "Acompanhe a evolução da rede Bitcoin e datas aproximadas para o halving em 2028, além das notícias sobre poder computacional da rede e fatores que podem influenciar a mineração.",
+  "publico": [
+   "Iniciantes",
+   "Investidores",
+   "Day traders"
+  ],
+  "angulo": "Explicamos o que é o halving e sua importância para o Bitcoin, mostrando como esse mecanismo afeta a oferta e o mercado, instigando a curiosidade sobre a dinâmica das criptomoedas.",
+  "gancho": "*Halving* do Bitcoin 2028",
+  "ideias": [
+   "O que é o halving do Bitcoin e por que importa?",
+   "Entenda o impacto do halving para mineradores e investidores",
+   "Quando será o próximo halving e o que esperar do mercado cripto"
+  ],
+  "formatos": [
+   "Carrossel",
+   "Reels",
+   "Stories"
+  ],
+  "categoria": "Cripto",
+  "icone": "moeda",
+  "fonte": "BP Money",
+  "impacto": "medio",
+  "ordem": 10,
+  "status": "nova",
+  "coletadoEm": "2027-01-01T18:49:41-03:00",
+  "url": "https://bpmoney.com.br/mercado/halving-do-bitcoin-quando-sera-o-proximo-e-como-funciona/",
+  "publicadoEm": "2027-01-01T14:00:00-03:00",
+  "data": "2027-01-01",
+  "id": "2027-01-01-08"
+ },
+ {
+  "tipo": "sinal",
+  "slug": "what-price-will-bitcoin-hit-on-january-1-2027",
+  "titulo": "Mercado de previsões vê 49% de chance de Bitcoin a menos de 47.000.",
+  "resumo": "A volatilidade do Bitcoin gera expectativas variadas no mercado de criptoativos.",
+  "probs": [
+   {
+    "opcao": "↓ 47,000",
+    "prob": 49.0
+   },
+   {
+    "opcao": "↓ 46,000",
+    "prob": 13.5
+   },
+   {
+    "opcao": "↓ 45,000",
+    "prob": 5.2
+   },
+   {
+    "opcao": "↑ 50,000",
+    "prob": 2.2
+   }
+  ],
+  "prazo": "2027-01-02",
+  "volume24h": "US$ 424 mil",
+  "fatos": [
+   "↓ 47,000: 49,0%",
+   "↓ 46,000: 13,5%",
+   "↓ 45,000: 5,2%",
+   "↑ 50,000: 2,2%"
+  ],
+  "numeros": [
+   {
+    "valor": "49,0%",
+    "rotulo": "↓ 47,000"
+   },
+   {
+    "valor": "13,5%",
+    "rotulo": "↓ 46,000"
+   },
+   {
+    "valor": "5,2%",
+    "rotulo": "↓ 45,000"
+   },
+   {
+    "valor": "2,2%",
+    "rotulo": "↑ 50,000"
+   }
+  ],
+  "destaque": "49,0%",
+  "gancho": "*Futuro do Bitcoin em jogo*",
+  "entenda": "O preço do Bitcoin oscila bastante, refletindo o sentimento do mercado e a demanda.",
+  "categoria": "Previsões",
+  "icone": "alvo",
+  "impacto": "medio",
+  "ordem": 50,
+  "fonte": "Polymarket (mercado de previsões)",
+  "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-on-january-1-2027",
+  "publicadoEm": "2027-01-01T18:49:41-03:00",
+  "horaEstimada": true,
+  "coletadoEm": "2027-01-01T18:49:41-03:00",
+  "data": "2027-01-01",
+  "status": "nova",
+  "id": "2027-01-01-p3"
+ },
+ {
+  "tipo": "sinal",
+  "slug": "what-price-will-ethereum-hit-december-28-january-3-2027",
+  "titulo": "Mercado de previsões vê 39.5% de chance de Ethereum abaixo de 46.000.",
+  "resumo": "Expectativas de preços para Ethereum refletem a intensidade da negociação no mercado.",
+  "probs": [
+   {
+    "opcao": "↓ 46,000",
+    "prob": 38.0
+   },
+   {
+    "opcao": "↑ 50,000",
+    "prob": 9.5
+   },
+   {
+    "opcao": "↓ 44,000",
+    "prob": 6.2
+   },
+   {
+    "opcao": "↑ 52,000",
+    "prob": 2.4
+   }
+  ],
+  "prazo": "2027-01-04",
+  "volume24h": "US$ 81 mil",
+  "fatos": [
+   "↓ 46,000: 38,0%",
+   "↑ 50,000: 9,5%",
+   "↓ 44,000: 6,2%",
+   "↑ 52,000: 2,4%"
+  ],
+  "numeros": [
+   {
+    "valor": "38,0%",
+    "rotulo": "↓ 46,000"
+   },
+   {
+    "valor": "9,5%",
+    "rotulo": "↑ 50,000"
+   },
+   {
+    "valor": "6,2%",
+    "rotulo": "↓ 44,000"
+   },
+   {
+    "valor": "2,4%",
+    "rotulo": "↑ 52,000"
+   }
+  ],
+  "destaque": "38,0%",
+  "gancho": "*Ethereum em destaque*",
+  "entenda": "Assim como Bitcoin, Ethereum é impactado por tendências de mercado e inovação.",
+  "categoria": "Previsões",
+  "icone": "alvo",
+  "impacto": "medio",
+  "ordem": 50,
+  "fonte": "Polymarket (mercado de previsões)",
+  "url": "https://polymarket.com/event/what-price-will-ethereum-hit-december-28-january-3-2027",
+  "publicadoEm": "2027-01-01T18:49:41-03:00",
+  "horaEstimada": true,
+  "coletadoEm": "2027-01-01T18:49:41-03:00",
+  "data": "2027-01-01",
+  "status": "nova",
+  "id": "2027-01-01-p4"
+ },
+ {
+  "tipo": "sinal",
+  "slug": "how-high-will-10-year-treasury-yield-go-in-2027",
+  "titulo": "Mercado de previsões vê 99.4% de chance do rendimento do Tesouro de 10 anos a 5.10%.",
+  "resumo": "Expectativas sobre rendimento indicam confiança na tendência de subida.",
+  "probs": [
+   {
+    "opcao": "5.10%",
+    "prob": 99.4
+   },
+   {
+    "opcao": "5.20%",
+    "prob": 96.8
+   },
+   {
+    "opcao": "5.30%",
+    "prob": 59.0
+   },
+   {
+    "opcao": "5.40%",
+    "prob": 52.0
+   }
+  ],
+  "prazo": "2028-01-01",
+  "volume24h": "US$ 13 mil",
+  "fatos": [
+   "5.10%: 99,4%",
+   "5.20%: 96,8%",
+   "5.30%: 59,0%",
+   "5.40%: 52,0%"
+  ],
+  "numeros": [
+   {
+    "valor": "99,4%",
+    "rotulo": "5.10%"
+   },
+   {
+    "valor": "96,8%",
+    "rotulo": "5.20%"
+   },
+   {
+    "valor": "59,0%",
+    "rotulo": "5.30%"
+   },
+   {
+    "valor": "52,0%",
+    "rotulo": "5.40%"
+   }
+  ],
+  "destaque": "99,4%",
+  "gancho": "*Rendimentos em foco*",
+  "entenda": "Os rendimentos de títulos do governo são um termômetro da saúde econômica e inflação.",
+  "categoria": "Previsões",
+  "icone": "alvo",
+  "impacto": "medio",
+  "ordem": 50,
+  "fonte": "Polymarket (mercado de previsões)",
+  "url": "https://polymarket.com/event/how-high-will-10-year-treasury-yield-go-in-2027",
+  "publicadoEm": "2027-01-01T18:49:41-03:00",
+  "horaEstimada": true,
+  "coletadoEm": "2027-01-01T18:49:41-03:00",
+  "data": "2027-01-01",
+  "status": "nova",
+  "id": "2027-01-01-p5"
+ },
+ {
   "titulo": "China promete retaliação à lei dos EUA que proíbe carros chineses até 2042",
   "resumo": "A China reagiu nesta sexta (1º) à lei americana que proíbe carros chineses nos EUA até 2042 e anunciou medidas de retaliação. A legislação, apoiada por montadoras dos EUA, visa proteger empregos e segurança nacional americanos.",
   "fatos": [
