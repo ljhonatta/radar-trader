@@ -1,13 +1,14 @@
 {
  "coleta": {
-  "ultimaColeta": "2026-12-31T18:32:27-03:00",
-  "novas": 14,
-  "atualizadas": 2,
+  "ultimaColeta": "2026-12-31T23:07:28-03:00",
+  "novas": 4,
+  "atualizadas": 0,
   "status": "ok",
-  "mensagem": "14 nova(s) e 2 atualizada(s): Ouro e Juros em 2026; Renda fixa e juros em alta; Tarifa de Cobre nos EUA.",
+  "mensagem": "4 nova(s): Petróleo em alta por geopolítica; Dólar em alta 2026; Bitcoin em baixa: desafios 2027.",
   "falhas": [],
   "manual": false,
   "historico": [
+   "2026-12-31T23:07:28-03:00",
    "2026-12-31T18:32:27-03:00",
    "2026-12-31T14:31:10-03:00",
    "2026-12-30T22:56:38-03:00",
@@ -18,12 +19,11 @@
    "2026-12-29T14:34:19-03:00",
    "2026-12-29T00:59:08-03:00",
    "2026-12-28T21:18:13-03:00",
-   "2026-12-28T17:21:02-03:00",
-   "2026-12-27T22:42:08-03:00"
+   "2026-12-28T17:21:02-03:00"
   ],
   "modelo": "gpt-4o-mini",
   "modeloEscrita": "gpt-4.1-mini",
-  "textosCompletos": 18
+  "textosCompletos": 4
  },
  "placar": {
   "itens": [
@@ -42,14 +42,14 @@
    {
     "k": "EUR",
     "nome": "Euro",
-    "v": "R$ 6,04",
-    "var": "-0,18%"
+    "v": "R$ 6,02",
+    "var": ""
    },
    {
     "k": "BTC",
     "nome": "Bitcoin",
-    "v": "US$ 49,4 mil",
-    "var": "-1,12%"
+    "v": "US$ 49,3 mil",
+    "var": "-0,10%"
    },
    {
     "k": "SPX",
@@ -66,14 +66,14 @@
    {
     "k": "BRENT",
     "nome": "Petróleo Brent",
-    "v": "US$ 90,16",
-    "var": "+6,93%"
+    "v": "US$ 90,26",
+    "var": "+7,04%"
    },
    {
     "k": "OURO",
     "nome": "Ouro",
-    "v": "US$ 3.584,80",
-    "var": "+1,45%"
+    "v": "US$ 3.588,90",
+    "var": "+1,56%"
    },
    {
     "k": "SELIC",
@@ -89,13 +89,13 @@
    }
   ],
   "obs": "Último fechamento",
-  "hora": "qui 18h",
+  "hora": "qui 23h",
   "data": "2026-12-31",
-  "atualizadoEm": "2026-12-31T18:32:27-03:00",
+  "atualizadoEm": "2026-12-31T23:07:28-03:00",
   "ibov": "168.104",
   "ibovVar": "-0,07%",
   "dolar": "R$ 5,72",
   "dolarVar": "+0,19%",
-  "btc": "US$ 49,4 mil"
+  "btc": "US$ 49,3 mil"
  }
 }
