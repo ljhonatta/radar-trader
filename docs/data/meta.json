@@ -1,13 +1,14 @@
 {
  "coleta": {
-  "ultimaColeta": "2026-12-31T23:07:28-03:00",
-  "novas": 4,
+  "ultimaColeta": "2027-01-01T14:45:26-03:00",
+  "novas": 6,
   "atualizadas": 0,
   "status": "ok",
-  "mensagem": "4 nova(s): Petróleo em alta por geopolítica; Dólar em alta 2026; Bitcoin em baixa: desafios 2027.",
+  "mensagem": "6 nova(s): Carros chineses proibidos nos EUA; QAV cai 20,9%, entenda; Energia Brasil 2036.",
   "falhas": [],
   "manual": false,
   "historico": [
+   "2027-01-01T14:45:26-03:00",
    "2026-12-31T23:07:28-03:00",
    "2026-12-31T18:32:27-03:00",
    "2026-12-31T14:31:10-03:00",
@@ -18,12 +19,11 @@
    "2026-12-29T18:55:31-03:00",
    "2026-12-29T14:34:19-03:00",
    "2026-12-29T00:59:08-03:00",
-   "2026-12-28T21:18:13-03:00",
-   "2026-12-28T17:21:02-03:00"
+   "2026-12-28T21:18:13-03:00"
   ],
   "modelo": "gpt-4o-mini",
   "modeloEscrita": "gpt-4.1-mini",
-  "textosCompletos": 4
+  "textosCompletos": 6
  },
  "placar": {
   "itens": [
@@ -36,8 +36,8 @@
    {
     "k": "USD",
     "nome": "Dólar comercial",
-    "v": "R$ 5,72",
-    "var": "+0,19%"
+    "v": "R$ 5,71",
+    "var": ""
    },
    {
     "k": "EUR",
@@ -48,8 +48,8 @@
    {
     "k": "BTC",
     "nome": "Bitcoin",
-    "v": "US$ 49,3 mil",
-    "var": "-0,10%"
+    "v": "US$ 49,2 mil",
+    "var": "-0,19%"
    },
    {
     "k": "SPX",
@@ -89,13 +89,13 @@
    }
   ],
   "obs": "Último fechamento",
-  "hora": "qui 23h",
-  "data": "2026-12-31",
-  "atualizadoEm": "2026-12-31T23:07:28-03:00",
+  "hora": "sex 14h",
+  "data": "2027-01-01",
+  "atualizadoEm": "2027-01-01T14:45:26-03:00",
   "ibov": "168.104",
   "ibovVar": "-0,07%",
-  "dolar": "R$ 5,72",
-  "dolarVar": "+0,19%",
-  "btc": "US$ 49,3 mil"
+  "dolar": "R$ 5,71",
+  "dolarVar": "",
+  "btc": "US$ 49,2 mil"
  }
 }
